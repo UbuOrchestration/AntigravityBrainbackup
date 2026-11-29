@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
           ${o.directDepositRequired ? '<div style="font-size:.72rem; color:var(--accent-amber); margin-top:4px;"><i class="fa-solid fa-money-bill-transfer"></i> Direct deposit required</div>' : ''}
         </div>
         ${o.restrictions ? `<div style="font-size:.75rem; color:var(--text-secondary); border-left:3px solid var(--accent-amber); padding-left:.5rem; margin-bottom:.5rem;"><strong>Fine print:</strong> ${esc(o.restrictions)}</div>` : ''}
-        <div style="display:flex; gap:.4rem; flex-wrap:wrap; margin-bottom:.5rem;">${flBadge(o)} ${expiryBadge(o)} ${verifyBadge(o)}</div>
+        <div style="display:flex; gap:.4rem; flex-wrap:wrap; margin-bottom:.5rem;">${o.bonusReceived ? `<span class="badge badge-green">Received ${money(o.bonusReceived)}${o.receivedDate ? " (" + esc(o.receivedDate) + ")" : ""}</span>` : ""} ${flBadge(o)} ${expiryBadge(o)} ${verifyBadge(o)}</div>
         ${o.notes ? `<p style="font-size:.75rem; color:var(--text-muted);">${esc(o.notes)}</p>` : ''}
         <div style="margin-top:.5rem;">${statusSelect(o, 'offers', ['Watching', 'Applied', 'Completed', 'Skipped'])}</div>
         ${actions(o, 'offers')}

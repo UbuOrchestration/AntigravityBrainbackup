@@ -12,12 +12,14 @@
     "minDeposit": 1000,
     "monthlyFee": "$15 (waive: $500 DD/mo or $1,500 bal)",
     "expires": "2027-01-27",
-    "status": "Watching",
+    "status": "Completed",
     "sourceUrl": "https://www.chase.com",
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-11-28",
     "florida": "Yes",
     "restrictions": "New customers; no prior bonus/account restrictions per terms",
-    "notes": "Reconfirmed. Coupon enrollment required; 90 days counted from enrollment."
+    "notes": "$400 bonus RECEIVED. Account being closed week of 2026-11-30 (owner decision). Chase may restrict re-bonus for a period after closing.",
+    "bonusReceived": 400,
+    "receivedDate": "week of 2026-11-23"
   },
   {
     "id": "offer-truist",
@@ -34,7 +36,7 @@
     "expires": "2027-02-02",
     "status": "Watching",
     "sourceUrl": "https://www.truist.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-11-28",
     "florida": "Yes",
     "restrictions": "Must use promo-code link",
     "notes": ""
@@ -52,12 +54,13 @@
     "minDeposit": 2000,
     "monthlyFee": "Varies by account",
     "expires": "2027-01-31",
-    "status": "Watching",
+    "status": "Completed",
     "sourceUrl": "https://www.bankofamerica.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-11-28",
     "florida": "Yes",
     "restrictions": "Open online via promo page",
-    "notes": ""
+    "notes": "Bonus reportedly received (amount not recorded). Account being closed week of 2026-11-30. This is the checking account only; the BofA interest-free card balance is unaffected.",
+    "receivedDate": "week of 2026-11-23"
   },
   {
     "id": "offer-regions",
@@ -91,13 +94,13 @@
     "directDepositRequired": true,
     "minDeposit": 1000,
     "monthlyFee": "Varies",
-    "expires": "",
+    "expires": "2026-12-15",
     "status": "Watching",
     "sourceUrl": "https://www.bmo.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-11-28",
     "florida": "Yes",
     "restrictions": "Florida is on BMO's eligible-state list; primary applicant must live in an eligible state",
-    "notes": ""
+    "notes": "Reported to end 12/15/2026. Open soon if interested."
   },
   {
     "id": "offer-td",
@@ -132,12 +135,12 @@
     "minDeposit": 1000,
     "monthlyFee": "Waivable",
     "expires": "2027-01-13",
-    "status": "Watching",
+    "status": "Completed",
     "sourceUrl": "https://www.wellsfargo.com",
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-11-28",
     "florida": "Yes",
     "restrictions": "New customers only",
-    "notes": "End date extended to 01/13/2027 (reported)."
+    "notes": "Wells Fargo checking account CLOSED (bonus amount not recorded). Reflect card debt-watch entry is separate and unchanged."
   },
   {
     "id": "offer-citi",
@@ -162,22 +165,22 @@
   {
     "id": "offer-pnc",
     "institution": "PNC",
-    "product": "Virtual Wallet",
+    "product": "Virtual Wallet with Performance Select",
     "category": "Checking",
     "bonusAmount": 400,
-    "bonusLabel": "$100 - $400",
-    "requirement": "Tiered; higher tier needs ~$5,000 direct deposits within 60 days; use promo link/coupon",
+    "bonusLabel": "$400 public top tier (you report $700 offer)",
+    "requirement": "$5,000+ qualifying direct deposits to the Spend account within 60 days; open via promo link/coupon",
     "timeframe": "60 days",
     "directDepositRequired": true,
     "minDeposit": 5000,
-    "monthlyFee": "Waivable",
-    "expires": "",
+    "monthlyFee": "$25 (waive: $5,000 combined avg balance or $5,000/mo direct deposits)",
+    "expires": "2027-01-07",
     "status": "Watching",
     "sourceUrl": "https://www.pnc.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-11-28",
     "florida": "Yes",
-    "restrictions": "Ineligible if you have PNC checking, closed one within 12 months, or got a PNC bonus within 24 months",
-    "notes": ""
+    "restrictions": "Ineligible if you have PNC consumer checking, closed one in the past 12 months, or got a PNC bonus in the past 24 months.",
+    "notes": "A $700 tier is NOT in the public offer I found; $700-$800 appears only on targeted mailers. Confirm your $700 offer and its promo code/expiry in writing."
   },
   {
     "id": "offer-53",
@@ -185,16 +188,16 @@
     "product": "Momentum / Preferred Checking",
     "category": "Checking",
     "bonusAmount": 300,
-    "bonusLabel": "$300",
-    "requirement": "$500+ direct deposits within 90 days",
+    "bonusLabel": "$300 (up to $450 with +$5,000 new money)",
+    "requirement": "$500+ direct deposits within 90 days; extra $150 for $5,000 new money held 90 days",
     "timeframe": "90 days",
     "directDepositRequired": true,
     "minDeposit": 500,
     "monthlyFee": "Waivable",
-    "expires": "",
+    "expires": "2027-03-31",
     "status": "Watching",
     "sourceUrl": "https://www.53.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-11-28",
     "florida": "Yes",
     "restrictions": "No Fifth Third deposit account in the past 13 months",
     "notes": ""
