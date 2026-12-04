@@ -866,6 +866,25 @@
         "Winter Park Farmers' Market (Saturday, Nov 28 (8:00 AM – 1:00 PM))",
         "Harry P. Leu Gardens Weekend Exploration (Saturday & Sunday, Nov 28 – Nov 29 (9:00 AM – 5:00 PM))"
       ]
+    },
+    {
+      "date": "2026-12-04T18:00:07.141Z",
+      "subjectWeekend": "Dec 4 – Dec 6, 2026",
+      "weekendDates": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "liveEvents": [
+        "WHCC Presents: Celebrating the Season - Family Fun Day (Sat, Dec 5)",
+        "MashBit @ CELINE ORLANDO (Fri, Dec 4)",
+        "Gorgeous - First Fridays (Fri, Dec 4)"
+      ],
+      "staples": [
+        "Avalon Park Town Center Weekend Stroll (Saturday & Sunday Daytime)",
+        "Boxi Park Open-Air Family Lawn (Lake Nona) (Saturday & Sunday, Dec 5 – Dec 6 (Opens 12:00 PM))",
+        "Winter Park Farmers' Market (Saturday, Dec 5 (8:00 AM – 1:00 PM))"
+      ]
     }
   ]
 }
