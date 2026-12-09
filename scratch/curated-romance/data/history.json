@@ -407,6 +407,12 @@
       "id": "tst_01",
       "category": "thoughtful_surprises_and_treats",
       "title": "Drive-Thru Seasonal Coffee Drop-off"
+    },
+    {
+      "date": "2026-12-09T15:20:02.935Z",
+      "id": "cpq_01",
+      "category": "conversational_prompts_and_questions",
+      "title": "The Low-Pressure Check-In"
     }
   ],
   "date_ideas_proposed": [
@@ -534,6 +540,13 @@
       "ideas": [
         "Post-Bedtime Backyard Porch & Tea Date",
         "Low-Carb Thai Feast & Thriller Movie Night"
+      ]
+    },
+    {
+      "date": "2026-12-09T15:20:02.935Z",
+      "ideas": [
+        "Low-Carb Thai Feast & Thriller Movie Night",
+        "Drive-Thru Seasonal Coffee Ride While Baby Naps"
       ]
     }
   ],
