@@ -4,7 +4,7 @@ const path = require('path');
 const cors = require('cors');
 const { runBackup, logFile } = require('./scripts/archiver');
 const { computePropertyMetrics } = require('./scripts/finance');
-const { lookupFloridaParcel, fetchNeighborhoodComps, countyFromDorCode } = require('./scripts/sources');
+const { lookupFloridaParcel, fetchNeighborhoodComps, fetchOcpaSalesHistory, countyFromDorCode } = require('./scripts/sources');
 
 const app = express();
 const PORT = process.env.PORT || 3006;
@@ -134,17 +134,26 @@ app.post('/api/dor/lookup', async (req, res) => {
       lng: lng || dor._lng
     });
     const useSale2 = (Number(dor.SALE_PRC1) || 0) < 100000 && (Number(dor.SALE_PRC2) || 0) >= 100000;
-    const saleYr = useSale2 ? dor.SALE_YR2 : dor.SALE_YR1;
-    const saleMo = useSale2 ? dor.SALE_MO2 : dor.SALE_MO1;
-    const salePrc = useSale2 ? dor.SALE_PRC2 : dor.SALE_PRC1;
+    let saleDate = (useSale2 ? dor.SALE_YR2 : dor.SALE_YR1)
+      ? `${useSale2 ? dor.SALE_YR2 : dor.SALE_YR1}-${String((useSale2 ? dor.SALE_MO2 : dor.SALE_MO1) || 1).padStart(2, '0')}`
+      : '';
+    let salePrc = Number(useSale2 ? dor.SALE_PRC2 : dor.SALE_PRC1) || 0;
+    const county = countyFromDorCode(dor.CO_NO);
+    if (county === 'Orange' && (!saleDate || salePrc < 50000)) {
+      const ocpaSale = await fetchOcpaSalesHistory(dor.PARCELNO);
+      if (ocpaSale) {
+        saleDate = ocpaSale.date;
+        salePrc = ocpaSale.price;
+      }
+    }
     res.json({
       apn: dor.PARCELNO,
       altKey: (dor.ALT_KEY || '').trim() || null,
-      county: countyFromDorCode(dor.CO_NO),
+      county,
       ownerName: dor.OWN_NAME,
       ownerMailingAddress: [dor.OWN_ADDR1, dor.OWN_CITY, dor.OWN_STATE, dor.OWN_ZIPCD].filter(Boolean).join(', '),
-      purchaseDate: saleYr ? `${saleYr}-${String(saleMo || 1).padStart(2, '0')}` : '',
-      purchasePrice: Number(salePrc) || 0,
+      purchaseDate: saleDate,
+      purchasePrice: salePrc,
       justValue: Number(dor.JV) || 0,
       assessedValue: Number(dor.AV_SD) || 0,
       homesteaded: Number(dor.JV_HMSTD) > 0,

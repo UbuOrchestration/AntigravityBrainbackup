@@ -1,5 +1,21 @@
 [
   {
+    "id": "backup-2026-12-10T06-18-53-407Z",
+    "timestamp": "2026-12-10T06:18:53.412Z",
+    "formattedDate": "12/10/2026, 1:18:53 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-10T06-18-53-407Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-10T06-06-59-621Z",
+    "timestamp": "2026-12-10T06:06:59.626Z",
+    "formattedDate": "12/10/2026, 1:06:59 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-10T06-06-59-621Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
     "id": "backup-2026-12-10T05-44-50-239Z",
     "timestamp": "2026-12-10T05:44:50.245Z",
     "formattedDate": "12/10/2026, 12:44:50 AM",

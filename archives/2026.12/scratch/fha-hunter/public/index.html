@@ -67,20 +67,27 @@
         <span class="pill-tag">Max/Mo</span>
         <select id="filter-max-monthly" aria-label="Max Monthly Cost">
           <option value="2800">≤ $2,800</option>
-          <option value="3000" selected>≤ $3,000</option>
-          <option value="3250">≤ $3,250</option>
-          <option value="99999">Any</option>
+          <option value="3000">≤ $3,000</option>
+          <option value="3500">≤ $3,500</option>
+          <option value="99999" selected>Any</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">Era</span>
+        <select id="filter-era" aria-label="Purchase Era">
+          <option value="ALL" selected>All Years</option>
+          <option value="covid">2020–Mar 2022</option>
         </select>
       </div>
 
       <div class="filter-pill">
         <span class="pill-tag">Gap ≤</span>
         <select id="filter-max-gap" aria-label="Max Equity Gap">
-          <option value="15000">$15k</option>
           <option value="25000">$25k</option>
-          <option value="35000">$35k</option>
-          <option value="40000" selected>$40k</option>
-          <option value="60000">$60k</option>
+          <option value="40000">$40k</option>
+          <option value="50000" selected>$50k</option>
+          <option value="75000">$75k</option>
           <option value="999999">Any</option>
         </select>
         <select id="filter-gap-basis" aria-label="Equity Gap Basis" class="sub-select" title="Evaluate equity gap against Fair Market Value or Asking Price">
@@ -153,8 +160,9 @@
         </div>
         <div class="criteria-chips">
           <span class="chip">FHA Only</span>
-          <span class="chip">2–3 bd / 2–3 ba</span>
-          <span class="chip">1,500–2,100 SF</span>
+          <span class="chip">No Short Sales</span>
+          <span class="chip">Gap ≤ $50k</span>
+          <span class="chip">2–3 bd / 1,500–2,100 SF</span>
           <span class="chip">HOA ≤ $350</span>
         </div>
       </div>

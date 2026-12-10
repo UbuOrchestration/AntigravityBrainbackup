@@ -43,6 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function getFilteredProperties() {
     const city = $('filter-city').value;
     const type = $('filter-type').value;
+    const era = $('filter-era')?.value || 'ALL';
     const maxMonthly = Number($('filter-max-monthly').value);
     const maxGap = Number($('filter-max-gap').value);
     const gapBasis = $('filter-gap-basis').value; // 'fmv' or 'ask'
@@ -52,7 +53,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let list = state.properties.filter(p => {
       const c = p.computed;
-      // Core criteria enforcement
+      // Core criteria enforcement (strictly FHA only, NO short sales)
+      if (p.isShortSale) return false;
       if (p.beds < 2 || p.beds > 3) return false;
       if (p.baths < 2 || p.baths > 3) return false;
       if (p.sqft < 1500 || p.sqft > 2100) return false;
@@ -62,6 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Interactive controls
       if (city !== 'ALL' && (p.area || p.city) !== city) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
+      if (era === 'covid' && !c.isPrimeCovidEra) return false;
       if (c.estimatedMonthlyCost > maxMonthly) return false;
 
       const gap = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
@@ -147,9 +150,9 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="card-media-overlay"></div>
           <div class="media-badges-top">
             <div class="badge-group">
-              <span class="badge ${isVerified ? 'badge-teal' : 'badge-blue'}">
-                <i class="fa-solid ${isVerified ? 'fa-shield-check' : 'fa-file-signature'}"></i>
-                ${esc(isVerified ? 'FHA Verified' : 'FHA Candidate')}
+              <span class="badge ${c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue'}">
+                <i class="fa-solid ${c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature'}"></i>
+                ${c.isPrimeCovidEra ? 'COVID Era Rate' : esc(isVerified ? 'FHA Verified' : 'FHA Candidate')}
               </span>
               <span class="badge ${domBadgeClass}">
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
@@ -368,12 +371,23 @@ document.addEventListener('DOMContentLoaded', () => {
               <div class="monthly-total-val ${monthlyStatusColor}">${money(c.estimatedMonthlyCost)}<span style="font-size:0.85rem; font-weight:500;">/mo</span></div>
             </div>
 
-            <div class="savings-callout">
-              <i class="fa-solid fa-arrow-trend-down"></i>
+            <div class="savings-callout" style="${c.monthlySavingsVsMarket <= 0 ? 'color:var(--color-warning); background:var(--color-warning-bg); border-color:rgba(245,158,11,0.35);' : ''}">
+              <i class="fa-solid ${c.monthlySavingsVsMarket > 0 ? 'fa-arrow-trend-down' : 'fa-circle-exclamation'}"></i>
               <span>
-                Saves <strong>${money(Math.max(0, c.monthlySavingsVsMarket))}/mo</strong> vs. a new ${c.currentMarketRate}% loan (${money(c.marketMonthlyCost)}/mo)
+                ${c.monthlySavingsVsMarket > 0
+                  ? `Saves <strong>${money(c.monthlySavingsVsMarket)}/mo</strong> vs. a new ${c.currentMarketRate}% loan (${money(c.marketMonthlyCost)}/mo)`
+                  : `At est. ${c.interestRate.toFixed(2)}% rate, ~${money(Math.abs(c.monthlySavingsVsMarket))}/mo above a new ${c.currentMarketRate}% loan — confirm if seller has a lower builder-buydown rate!`}
               </span>
             </div>
+
+            ${c.bridgeLienAmount > 0 ? `
+              <div style="margin-top:0.55rem; padding:0.55rem 0.75rem; border-radius:8px; background:rgba(0,10,102,0.35); border:1px solid rgba(56,189,248,0.28); font-size:0.76rem; color:var(--color-text-muted);">
+                <strong style="color:#fff;"><i class="fa-solid fa-bridge text-teal"></i> $40k Cash + 2nd Lien Bridge Option:</strong>
+                Bring <strong>$40,000</strong> cash + <strong>${money(c.bridgeLienAmount)}</strong> 2nd lien (~8.25%/15yr = +${money(c.bridgeLienMonthly)}/mo) →
+                Blended total <strong class="${c.blendedMonthlyWithBridge <= 3000 ? 'text-green' : 'text-amber'}">${money(c.blendedMonthlyWithBridge)}/mo</strong>
+                ${c.blendedSavingsVsMarket > 0 ? ` (still saves <strong>${money(c.blendedSavingsVsMarket)}/mo</strong> vs. new loan!)` : ''}
+              </div>
+            ` : ''}
           </div>
         </div>
 
@@ -656,8 +670,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------------- EVENT LISTENERS ----------------
   function initEventListeners() {
-    ['filter-city', 'filter-type', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
-      .forEach(id => $(id).addEventListener('change', renderDashboard));
+    ['filter-city', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
+      .forEach(id => $(id)?.addEventListener('change', renderDashboard));
     $('search-input').addEventListener('input', renderDashboard);
 
     $('btn-sync').addEventListener('click', loadProperties);
@@ -725,8 +739,9 @@ document.addEventListener('DOMContentLoaded', () => {
   function resetFilters() {
     $('filter-city').value = 'ALL';
     $('filter-type').value = 'ALL';
-    $('filter-max-monthly').value = '3000';
-    $('filter-max-gap').value = '40000';
+    if ($('filter-era')) $('filter-era').value = 'ALL';
+    $('filter-max-monthly').value = '99999';
+    $('filter-max-gap').value = '50000';
     $('filter-gap-basis').value = 'fmv';
     $('filter-min-dom').value = '30';
     $('filter-sort').value = 'best_deal';

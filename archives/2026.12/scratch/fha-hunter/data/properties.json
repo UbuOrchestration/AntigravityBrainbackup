@@ -1,617 +1,1340 @@
 [
   {
-    "id": "prop-2724-white-isle",
-    "address": "2724 White Isle Ln",
+    "id": "prop-14445-chinese-elm",
+    "address": "14445 Chinese Elm Dr",
     "city": "Orlando",
     "area": "Alafaya",
     "state": "FL",
-    "zip": "32825",
+    "zip": "32828",
     "county": "Orange",
     "propertyType": "Townhome",
-    "askingPrice": 360000,
+    "isShortSale": false,
+    "askingPrice": 369000,
     "beds": 3,
     "baths": 2.5,
-    "sqft": 1717,
-    "yearBuilt": 2016,
-    "dom": 83,
-    "hoaMonthly": 195,
-    "mlsId": "O6438792",
-    "listingUrl": "https://www.redfin.com/FL/Orlando/2724-White-Isle-Ln-32825/home/105549383",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/792/genMid.O6438792_0.jpg",
-    "apn": "062331192000300",
-    "ownerName": "SUEN YUEN KAM",
-    "ownerMailingAddress": "724 WHITE ISLE LN, ORLANDO, FLORIDA 32825",
-    "homesteaded": false,
-    "realtorName": "Cinthia Gonsales",
-    "realtorBrokerage": "Redfin Corporation",
-    "realtorPhone": "(407) 534-0971",
-    "purchaseDate": "2022-08",
-    "purchasePrice": 350000,
+    "sqft": 1663,
+    "yearBuilt": 2005,
+    "dom": 111,
+    "hoaMonthly": 274,
+    "mlsId": "O6419643",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/14445-Chinese-Elm-Dr-32828/home/46967712",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/643/genMid.O6419643_0.jpg",
+    "apn": "052332100303090",
+    "altKey": "322305100303090",
+    "clerkInstrument": "20220418196",
+    "ownerName": "LINVILLE MICHAEL SCOTT",
+    "ownerMailingAddress": "14445 CHINESE ELM DR, ORLANDO, FLORIDA, 32828",
+    "homesteaded": true,
+    "realtorName": "Marian Schneider",
+    "realtorBrokerage": "RE/MAX Prime Properties",
+    "realtorPhone": "(407) 383-2105",
+    "purchaseDate": "2022-06-30",
+    "purchasePrice": 382371,
     "loanType": "FHA",
     "fhaStatus": "FHA Likely (Verify Clerk)",
-    "annualTax": 5705,
+    "annualTax": 5321,
+    "fairMarketValueOverride": 382000,
     "comps": [
       {
-        "address": "2779 ECON LANDING BLVD",
+        "address": "14469 Jamaica Dogwood Dr",
         "city": "Orlando",
-        "sqft": 1717,
-        "yearBuilt": 2016,
-        "salePrice": 367000,
+        "saleDate": "2026-08",
+        "salePrice": 210000,
+        "pricePerSqft": 118,
+        "sqft": 1780
+      },
+      {
+        "address": "14479 Tanja King Blvd",
+        "city": "Orlando",
         "saleDate": "2026-06",
-        "pricePerSqft": 214,
-        "apn": "062331192000360"
+        "salePrice": 429900,
+        "pricePerSqft": 247,
+        "sqft": 1740
       },
       {
-        "address": "2849 ECON LANDING BLVD",
+        "address": "2479 Flowering Dogwood Dr",
         "city": "Orlando",
-        "sqft": 1862,
-        "yearBuilt": 2016,
-        "salePrice": 340000,
-        "saleDate": "2026-05",
-        "pricePerSqft": 183,
-        "apn": "062331192000520"
-      },
-      {
-        "address": "2658 WHITE ISLE LN",
-        "city": "Orlando",
-        "sqft": 1675,
-        "yearBuilt": 2017,
-        "salePrice": 350000,
-        "saleDate": "2026-05",
-        "pricePerSqft": 209,
-        "apn": "062331192101100"
-      },
-      {
-        "address": "9826 SURREY RIDGE RD",
-        "city": "Orlando",
-        "sqft": 1473,
-        "yearBuilt": 1989,
-        "salePrice": 273000,
         "saleDate": "2026-04",
-        "pricePerSqft": 185,
-        "apn": "052331200000160"
+        "salePrice": 765000,
+        "pricePerSqft": 220,
+        "sqft": 3477
+      },
+      {
+        "address": "14308 Golden Rain Tree Blvd",
+        "city": "Orlando",
+        "saleDate": "2026-03",
+        "salePrice": 650000,
+        "pricePerSqft": 171,
+        "sqft": 3801
       }
     ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-10",
-    "notes": "Alafaya / East Orlando (Econ Landing) end-unit townhome. Cut from $369.9k to $360k (83 DOM) vs. same-street comp 2658 White Isle Ln ($350k) & Econ Landing avg (~$332k FMV). Negotiating to FMV drops the equity gap from ~$40k down to ~$11.6k. Verify recorded Aug 2022 mortgage is FHA via Orange County Comptroller.",
     "locationMetrics": {
       "schoolDistrict": {
         "district": "Orange County Public Schools (OCPS)",
         "districtGrade": "B+",
-        "districtNote": "Niche B+ overall; strong elementary zone + OCPS magnet choices",
-        "zonedAvg": "6.0 / 10",
+        "districtNote": "Top-rated Avalon Park 32828 feeder: 9/10 Elem, 9/10 Middle, 7/10 Timber Creek High",
         "schools": [
           {
             "level": "Elem",
-            "name": "Deerwood Elementary",
+            "name": "Avalon Elementary",
             "rating": "9/10"
           },
           {
             "level": "Mid",
-            "name": "Liberty Middle",
-            "rating": "5/10"
+            "name": "Avalon Middle",
+            "rating": "9/10"
           },
           {
             "level": "High",
-            "name": "University High",
-            "rating": "4/10"
+            "name": "Timber Creek High",
+            "rating": "7/10"
           }
         ]
       },
       "lifestyle": {
-        "rating": 8.4,
-        "grade": "A-",
-        "summary": "Econ Landing — Suburban commuter hub near Waterford Lakes & UCF",
+        "rating": 9.1,
+        "grade": "A",
+        "summary": "Avalon Park (32828) — Walkable master-planned town center with pools, splash pads & dining",
         "amenities": [
-          "Community Pool & Cabana",
-          "Playground & Sidewalk Trails",
-          "Waterford Lakes Town Center (~10 min)",
-          "UCF & Valencia College Corridor",
-          "MCO Airport (~15 min via SR-417)"
+          "Downtown Avalon Park Dining & Events",
+          "Community Pools & Splash Pads",
+          "Tennis, Basketball & Parks",
+          "Top-Rated Avalon/Timber Creek Schools",
+          "Publix 5 min away"
         ]
       },
       "highways": [
         {
-          "name": "SR-417 (Central Florida GreeneWay)",
-          "exit": "Exit 30 · Curry Ford Rd",
-          "distanceMi": 0.2,
-          "driveMins": 1
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 7.2,
+          "driveMins": 16
         },
         {
-          "name": "SR-408 (East-West Expressway)",
-          "exit": "Alafaya / Dean Rd",
-          "distanceMi": 4.5,
-          "driveMins": 8
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 33 Curry Ford/Colonial",
+          "distanceMi": 9.5,
+          "driveMins": 19
         }
       ],
       "groceries": [
         {
-          "name": "Publix Super Market",
-          "detail": "10250 Curry Ford Rd",
+          "name": "Publix at Avalon Park",
+          "detail": "3400 Avalon Park E Blvd",
           "distanceMi": 1.3,
           "driveMins": 5
         },
         {
-          "name": "Walmart Neighborhood Market",
-          "detail": "9047 Curry Ford Rd",
-          "distanceMi": 2.2,
-          "driveMins": 6
-        },
-        {
           "name": "ALDI",
-          "detail": "Curry Ford / Semoran",
-          "distanceMi": 4,
-          "driveMins": 10
-        }
-      ]
-    }
-  },
-  {
-    "id": "prop-2326-carrabelle",
-    "address": "2326 Carrabelle Way",
-    "city": "Sanford",
-    "area": "Sanford",
-    "state": "FL",
-    "zip": "32771",
-    "county": "Seminole",
-    "propertyType": "Townhome",
-    "askingPrice": 308000,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1575,
-    "yearBuilt": 2022,
-    "dom": 82,
-    "hoaMonthly": 250,
-    "mlsId": "O6443033",
-    "listingUrl": "https://www.redfin.com/FL/Sanford/2326-Carrabelle-Way-32771/home/173783286",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/033/genMid.O6443033_0.jpg",
-    "apn": "33193151800000990",
-    "ownerName": "TULLOCH, JACQUELINE V & WHATLE",
-    "ownerMailingAddress": "3890 ROYAL AZALEA WAY, SANFORD, FL 32773",
-    "homesteaded": true,
-    "realtorName": "Dana Gold",
-    "realtorBrokerage": "RE/MAX Assured",
-    "realtorPhone": "(407) 739-5900",
-    "purchaseDate": "2022-03",
-    "purchasePrice": 318000,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "annualTax": 4225,
-    "comps": [
-      {
-        "address": "3957 CENTERVILLE WAY",
-        "city": "SANFORD",
-        "sqft": 1697,
-        "yearBuilt": 2021,
-        "salePrice": 268100,
-        "saleDate": "2026-04",
-        "pricePerSqft": 158
-      },
-      {
-        "address": "2442 RIGHTWAY",
-        "city": "SANFORD",
-        "sqft": 1777,
-        "yearBuilt": 2022,
-        "salePrice": 355000,
-        "saleDate": "2026-03",
-        "pricePerSqft": 200
-      },
-      {
-        "address": "2416 MONTE CRISTO WAY",
-        "city": "SANFORD",
-        "sqft": 1711,
-        "yearBuilt": 2021,
-        "salePrice": 359900,
-        "saleDate": "2025-12",
-        "pricePerSqft": 210
-      },
-      {
-        "address": "4511 BLUE ROCK DR",
-        "city": "SANFORD",
-        "sqft": 1516,
-        "yearBuilt": 2020,
-        "salePrice": 355000,
-        "saleDate": "2025-10",
-        "pricePerSqft": 234
-      }
-    ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-10",
-    "notes": "2022 Landings at Riverbend townhome sitting at 82 DOM ($308k). Assessor shows owner mailing address is a different Sanford home (owner already relocated!). Lowest estimated monthly cost in the batch (~$2,375/mo). Verify exact 2022 mortgage & FHA status on Seminole Clerk.",
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Seminole County Public Schools (SCPS)",
-        "districtGrade": "A",
-        "districtNote": "Niche A (#1 Orlando Metro, Top 3 in FL, premier STEM district)",
-        "zonedAvg": "5.0 / 10",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Midway Elementary (Magnet)",
-            "rating": "5/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Millennium Middle",
-            "rating": "5/10"
-          },
-          {
-            "level": "High",
-            "name": "Seminole High",
-            "rating": "5/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 7.8,
-        "grade": "B+",
-        "summary": "The Landings at Riverbend — Modern townhomes near Lake Monroe & Riverwalk",
-        "amenities": [
-          "Sanford Riverwalk & Lake Monroe (~10 min)",
-          "Historic Downtown Sanford Dining & Breweries",
-          "St. Johns River Boating & Parks",
-          "Central Florida Zoo & Botanical Gardens",
-          "Low-Maintenance Townhome HOA"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-417 (Seminole Expressway)",
-          "exit": "Exit 52 · E 25th St / SR-46",
-          "distanceMi": 2.7,
-          "driveMins": 6
+          "detail": "12001 E Colonial Dr",
+          "distanceMi": 6.8,
+          "driveMins": 14
         },
         {
-          "name": "SR-46 (State Road 46)",
-          "exit": "Direct East Sanford Access",
-          "distanceMi": 0.5,
-          "driveMins": 2
-        },
-        {
-          "name": "Interstate 4 (I-4)",
-          "exit": "Exit 101C · SR-46",
-          "distanceMi": 8.3,
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd",
+          "distanceMi": 7,
           "driveMins": 15
         }
-      ],
-      "groceries": [
-        {
-          "name": "Publix at King's Crossing",
-          "detail": "4181 E State Rd 46",
-          "distanceMi": 1.4,
-          "driveMins": 4
-        },
-        {
-          "name": "Winn-Dixie",
-          "detail": "1514 S French Ave (Sanford Town Sq)",
-          "distanceMi": 4.8,
-          "driveMins": 10
-        },
-        {
-          "name": "ALDI",
-          "detail": "3707 S Orlando Dr",
-          "distanceMi": 5.5,
-          "driveMins": 11
-        }
       ]
-    }
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Avalon Park 32828 townhome! Official OCPA deed verified: Jun 30, 2022 for $382,371 — listed $13.4k BELOW purchase at $369k (111 DOM, Gap @ Ask only $19.7k!). Top-tier Avalon Elem/Mid (9/10) + Timber Creek High (7/10). Verify FHA mortgage via Orange County Comptroller."
   },
   {
-    "id": "prop-3648-sungrove",
-    "address": "3648 Sungrove Cir",
-    "city": "Sanford",
-    "area": "Sanford",
+    "id": "prop-13224-st-cole",
+    "address": "13224 ST Cole Ct",
+    "city": "Orlando",
+    "area": "Alafaya",
     "state": "FL",
-    "zip": "32771",
-    "county": "Seminole",
+    "zip": "32828",
+    "county": "Orange",
     "propertyType": "Single Family",
-    "askingPrice": 335000,
+    "isShortSale": false,
+    "askingPrice": 399000,
     "beds": 3,
     "baths": 2,
-    "sqft": 1510,
-    "yearBuilt": 2023,
-    "dom": 110,
-    "hoaMonthly": 141,
-    "mlsId": "B4902339",
-    "listingUrl": "https://www.redfin.com/FL/Sanford/3648-Sungrove-Cir-32771/home/182732006",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/339/genMid.B4902339_0.jpg",
-    "apn": "33193152200001990",
-    "ownerName": "LONG, APRIL R & LONG, TERI M",
-    "ownerMailingAddress": "3648 SUNGROVE CIR, SANFORD, FL 32771",
-    "homesteaded": true,
-    "realtorName": "Ashley Adams",
-    "realtorBrokerage": "Hogan & Associates Real Estate Firm",
-    "realtorPhone": "(863) 207-3043",
-    "purchaseDate": "2023-08",
-    "purchasePrice": 364990,
-    "estimatedInterestRate": 5.25,
+    "sqft": 1565,
+    "yearBuilt": 1999,
+    "dom": 40,
+    "hoaMonthly": 62,
+    "mlsId": "O6453861",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/13224-St-Cole-Ct-32828/home/46946723",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/861/genMid.O6453861_0.jpg",
+    "apn": "232231089100440",
+    "altKey": "312223089100440",
+    "clerkInstrument": "20220485310",
+    "ownerName": "WILSON ROBERT J",
+    "ownerMailingAddress": "5067 OTTERS DEN TRL, SANFORD, FLORIDA, 32771",
+    "homesteaded": false,
+    "realtorName": "Lisa Scott",
+    "realtorBrokerage": "Scott Realty Associates",
+    "realtorPhone": "(407) 415-7995",
+    "purchaseDate": "2022-08-03",
+    "purchasePrice": 390000,
     "loanType": "FHA",
     "fhaStatus": "FHA Likely (Verify Clerk)",
-    "annualTax": 4669,
+    "annualTax": 6429,
     "comps": [
       {
-        "address": "1532 LYONSDALE LN",
-        "city": "SANFORD",
-        "sqft": 1722,
-        "yearBuilt": 2021,
-        "salePrice": 405000,
-        "saleDate": "2026-05",
-        "pricePerSqft": 235,
-        "apn": "33193151200000960"
+        "address": "923 Bridgeway Blvd",
+        "city": "Orlando",
+        "saleDate": "2026-11",
+        "salePrice": 390000,
+        "pricePerSqft": 199,
+        "sqft": 1960
       },
       {
-        "address": "3957 CENTERVILLE WAY",
-        "city": "SANFORD",
-        "sqft": 1697,
-        "yearBuilt": 2021,
-        "salePrice": 268100,
+        "address": "1132 Bridgeway Blvd",
+        "city": "Orlando",
+        "saleDate": "2026-10",
+        "salePrice": 525000,
+        "pricePerSqft": 186,
+        "sqft": 2823
+      },
+      {
+        "address": "1024 Drift Creek Cv",
+        "city": "Orlando",
+        "saleDate": "2026-08",
+        "salePrice": 447000,
+        "pricePerSqft": 209,
+        "sqft": 2139
+      },
+      {
+        "address": "1114 Bridgeway Blvd",
+        "city": "Orlando",
         "saleDate": "2026-04",
-        "pricePerSqft": 158,
-        "apn": "33193151600002250"
-      },
-      {
-        "address": "4511 BLUE ROCK DR",
-        "city": "SANFORD",
-        "sqft": 1516,
-        "yearBuilt": 2021,
-        "salePrice": 355000,
-        "saleDate": "2025-10",
-        "pricePerSqft": 234,
-        "apn": "33193151700002980"
-      },
-      {
-        "address": "1501 HOPEDALE PL",
-        "city": "SANFORD",
-        "sqft": 1722,
-        "yearBuilt": 2021,
-        "salePrice": 400000,
-        "saleDate": "2025-10",
-        "pricePerSqft": 232,
-        "apn": "33193151200000570"
+        "salePrice": 495000,
+        "pricePerSqft": 203,
+        "sqft": 2438
       }
     ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-10",
-    "notes": "Single-family home in gated Eastgrove (HOA $141/mo). Verified bought Aug 11, 2023 for $364,990 — now listed at $335k ($30k below purchase price, 110 DOM, short sale). Zero equity gap! Confirm with Ashley Adams whether loan is FHA & exact builder-buydown rate.",
     "locationMetrics": {
       "schoolDistrict": {
-        "district": "Seminole County Public Schools (SCPS)",
-        "districtGrade": "A",
-        "districtNote": "Niche A (#1 Orlando Metro, Top 3 in FL, strong AP/STEM choices)",
-        "zonedAvg": "5.0 / 10",
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Waterford Lakes / Avalon Park 32828 corridor (Timber Creek High feeder)",
         "schools": [
           {
             "level": "Elem",
-            "name": "Midway Elementary (Magnet)",
-            "rating": "5/10"
+            "name": "Stone Lakes / Waterford Elem",
+            "rating": "8/10"
           },
           {
             "level": "Mid",
-            "name": "Millennium Middle",
-            "rating": "5/10"
+            "name": "Discovery / Avalon Middle",
+            "rating": "8/10"
           },
           {
             "level": "High",
-            "name": "Seminole High",
-            "rating": "5/10"
+            "name": "Timber Creek High",
+            "rating": "7/10"
           }
         ]
       },
       "lifestyle": {
-        "rating": 8,
-        "grade": "A-",
-        "summary": "Eastgrove — Newer gated single-family community with pool & quick SR-46 access",
+        "rating": 8.8,
+        "grade": "A",
+        "summary": "Waterford Lakes / Alafaya (32828) — Single-family home with $62/mo HOA, 8 min to SR-408",
         "amenities": [
-          "Gated Community Entrance",
-          "Community Swimming Pool & Playground",
-          "Historic Downtown Sanford (~10 min)",
-          "Sanford Riverwalk & Lake Monroe Waterfront",
-          "Orlando Sanford Intl Airport (SFB) (~8 min)"
+          "Ultra-Low HOA ($62/mo)",
+          "Waterford Lakes Town Center (8 min)",
+          "SR-408 Direct Commute (2.7 mi)",
+          "UCF & Research Park Nearby",
+          "Quiet Cul-de-Sac Street"
         ]
       },
       "highways": [
         {
-          "name": "SR-417 (Seminole Expressway)",
-          "exit": "Exit 52 · E 25th St / SR-46",
-          "distanceMi": 3,
-          "driveMins": 7
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 2.7,
+          "driveMins": 8
         },
         {
-          "name": "SR-46 (State Road 46)",
-          "exit": "Immediate Corridor Access",
-          "distanceMi": 0.4,
-          "driveMins": 2
-        },
-        {
-          "name": "Interstate 4 (I-4)",
-          "exit": "Exit 101C · SR-46",
-          "distanceMi": 8.6,
-          "driveMins": 17
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 33 Curry Ford/Colonial",
+          "distanceMi": 5.1,
+          "driveMins": 10
         }
       ],
       "groceries": [
         {
-          "name": "Publix at King's Crossing",
-          "detail": "4181 E State Rd 46",
-          "distanceMi": 1.3,
-          "driveMins": 4
-        },
-        {
-          "name": "Winn-Dixie",
-          "detail": "1514 S French Ave",
-          "distanceMi": 3.8,
-          "driveMins": 9
-        },
-        {
           "name": "ALDI",
-          "detail": "3707 S Orlando Dr",
-          "distanceMi": 5.8,
-          "driveMins": 13
-        }
-      ]
-    }
-  },
-  {
-    "id": "prop-3753-hampton-chase",
-    "address": "3753 Hampton Chase Ln",
-    "city": "Sanford",
-    "area": "Sanford",
-    "state": "FL",
-    "zip": "32771",
-    "county": "Seminole",
-    "propertyType": "Townhome",
-    "askingPrice": 305000,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1575,
-    "yearBuilt": 2020,
-    "dom": 43,
-    "hoaMonthly": 250,
-    "mlsId": "O6451229",
-    "listingUrl": "https://www.redfin.com/FL/Sanford/3753-Hampton-Chase-Ln-32771/home/173783371",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/229/genMid.O6451229_0.jpg",
-    "apn": "33193151800001730",
-    "ownerName": "ZICCARDI, JOSCELYN L & ZICCARD",
-    "ownerMailingAddress": "3753 HAMPTON CHASE LN, SANFORD, FL 32771",
-    "homesteaded": true,
-    "realtorName": "Nahed Georgy",
-    "realtorBrokerage": "Coldwell Banker Realty",
-    "realtorPhone": "(407) 951-2023",
-    "purchaseDate": "2021-01",
-    "purchasePrice": 300000,
-    "fairMarketValueOverride": 290000,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "annualTax": 3777,
-    "comps": [
-      {
-        "address": "3957 CENTERVILLE WAY",
-        "city": "SANFORD",
-        "sqft": 1697,
-        "yearBuilt": 2021,
-        "salePrice": 268100,
-        "saleDate": "2026-04",
-        "pricePerSqft": 158
-      },
-      {
-        "address": "2442 RIGHTWAY",
-        "city": "SANFORD",
-        "sqft": 1777,
-        "yearBuilt": 2022,
-        "salePrice": 355000,
-        "saleDate": "2026-03",
-        "pricePerSqft": 200
-      },
-      {
-        "address": "2416 MONTE CRISTO WAY",
-        "city": "SANFORD",
-        "sqft": 1711,
-        "yearBuilt": 2021,
-        "salePrice": 359900,
-        "saleDate": "2025-12",
-        "pricePerSqft": 210
-      },
-      {
-        "address": "4511 BLUE ROCK DR",
-        "city": "SANFORD",
-        "sqft": 1516,
-        "yearBuilt": 2020,
-        "salePrice": 355000,
-        "saleDate": "2025-10",
-        "pricePerSqft": 234
-      }
-    ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-10",
-    "notes": "43 DOM prime sweet spot! Built in 2020 in The Landings at Riverbend (homesteaded owner). If original early-2021 FHA loan (~2.55%–2.90%), monthly cost drops to ~$2,115/mo (saving ~$540/mo vs market). Confirm exact 2020/2021 purchase price & FHA mortgage on Seminole Clerk.",
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Seminole County Public Schools (SCPS)",
-        "districtGrade": "A",
-        "districtNote": "Niche A (#1 Orlando Metro, Top 3 in FL, premier STEM district)",
-        "zonedAvg": "5.0 / 10",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Midway Elementary (Magnet)",
-            "rating": "5/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Millennium Middle",
-            "rating": "5/10"
-          },
-          {
-            "level": "High",
-            "name": "Seminole High",
-            "rating": "5/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 7.8,
-        "grade": "B+",
-        "summary": "The Landings at Riverbend — Quiet 2020 townhomes minutes from SR-417 & Riverwalk",
-        "amenities": [
-          "Sanford Riverwalk & Lake Monroe (~10 min)",
-          "Historic Downtown Sanford Craft Dining",
-          "St. Johns River Outdoor Trails & Parks",
-          "Orlando Sanford Airport (SFB) (~7 min)",
-          "Low-Maintenance Townhome Living"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-417 (Seminole Expressway)",
-          "exit": "Exit 52 · E 25th St / SR-46",
-          "distanceMi": 2.5,
+          "detail": "12001 E Colonial Dr",
+          "distanceMi": 2.3,
           "driveMins": 5
         },
         {
-          "name": "SR-46 (State Road 46)",
-          "exit": "East Sanford Corridor",
-          "distanceMi": 0.5,
-          "driveMins": 2
+          "name": "Target",
+          "detail": "325 N Alafaya Trail · Waterford Lakes",
+          "distanceMi": 3.5,
+          "driveMins": 8
         },
         {
-          "name": "Interstate 4 (I-4)",
-          "exit": "Exit 101C · SR-46",
-          "distanceMi": 8.1,
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd",
+          "distanceMi": 3.8,
+          "driveMins": 8
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Single-family home with $62/mo HOA in desirable 32828 (40 DOM prime sweet spot!). Official OCPA deed verified: Aug 3, 2022 for $390,000 (~5.05% est. rate). Asking $399k vs. $374.5k FMV (+$24.5k over) — negotiating to FMV cuts equity gap from $42.5k down to ~$18k!"
+  },
+  {
+    "id": "prop-1076-spring-palms",
+    "address": "1076 Spring Palms Loop",
+    "city": "Orlando",
+    "area": "Alafaya",
+    "state": "FL",
+    "zip": "32828",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 395000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1559,
+    "yearBuilt": 2023,
+    "dom": 89,
+    "hoaMonthly": 305,
+    "mlsId": "O6440224",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/1076-Spring-Palms-Loop-32828/home/174050241",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/224/genMid.O6440224_0.jpg",
+    "apn": "302232789100140",
+    "altKey": "322230789100140",
+    "clerkInstrument": "20230065751",
+    "ownerName": "COLLISON JACOB AAGE",
+    "ownerMailingAddress": "1076 SPRING PALMS LOOP, ORLANDO, FLORIDA, 32828",
+    "homesteaded": true,
+    "realtorName": "Layla Zayed",
+    "realtorBrokerage": "Empire Network Realty",
+    "realtorPhone": "(407) 360-0994",
+    "purchaseDate": "2023-01-31",
+    "purchasePrice": 383200,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5344,
+    "fairMarketValueOverride": 392000,
+    "comps": [
+      {
+        "address": "14208 MORNING FROST DR",
+        "city": "Orlando",
+        "sqft": 1804,
+        "yearBuilt": 2005,
+        "salePrice": 425000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 236
+      },
+      {
+        "address": "14167 TURNING LEAF DR",
+        "city": "Orlando",
+        "sqft": 1708,
+        "yearBuilt": 2006,
+        "salePrice": 347500,
+        "saleDate": "2026-05",
+        "pricePerSqft": 203
+      },
+      {
+        "address": "13658 HIDDEN FOREST CIR",
+        "city": "Orlando",
+        "sqft": 1654,
+        "yearBuilt": 2006,
+        "salePrice": 435900,
+        "saleDate": "2026-01",
+        "pricePerSqft": 264
+      },
+      {
+        "address": "14502 WINDIGO LN",
+        "city": "Orlando",
+        "sqft": 1831,
+        "yearBuilt": 2008,
+        "salePrice": 408000,
+        "saleDate": "2026-01",
+        "pricePerSqft": 223
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Top-rated Avalon Park 32828 feeder: 8–9/10 Elem, 9/10 Avalon Middle, 7/10 Timber Creek High",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Stone Lakes Elementary",
+            "rating": "8/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Avalon Middle",
+            "rating": "9/10"
+          },
+          {
+            "level": "High",
+            "name": "Timber Creek High",
+            "rating": "7/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.9,
+        "grade": "A",
+        "summary": "The Grow / Avalon Park East (32828) — Newer construction townhome community near Downtown Avalon",
+        "amenities": [
+          "Newer 2023 Construction",
+          "Avalon Park Town Center (6 min)",
+          "Top-Rated 32828 Schools",
+          "Community Pool & Walking Trails",
+          "Waterford Lakes Retail (10 min)"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 5.2,
+          "driveMins": 11
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 33 Curry Ford/Colonial",
+          "distanceMi": 7.5,
           "driveMins": 14
         }
       ],
       "groceries": [
         {
-          "name": "Publix at King's Crossing",
-          "detail": "4181 E State Rd 46",
+          "name": "Publix at Avalon Park",
+          "detail": "3400 Avalon Park E Blvd",
+          "distanceMi": 2.7,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd",
+          "distanceMi": 3.9,
+          "driveMins": 10
+        },
+        {
+          "name": "Target",
+          "detail": "325 N Alafaya Trail · Waterford Lakes",
+          "distanceMi": 4.2,
+          "driveMins": 11
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Newer 2023 townhome in desirable 32828 (89 DOM). Official OCPA deed verified: Jan 31, 2023 for $383,200 (Gap @ Ask $39k / Gap @ FMV $36k). Confirm with Layla Zayed if seller secured a 2023 builder FHA rate buydown!"
+  },
+  {
+    "id": "prop-630-riomar",
+    "address": "630 Riomar Ave",
+    "city": "Orlando",
+    "area": "Alafaya",
+    "state": "FL",
+    "zip": "32828",
+    "county": "Orange",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 449900,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2032,
+    "yearBuilt": 1997,
+    "dom": 122,
+    "hoaMonthly": 103,
+    "mlsId": "O6431663",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/630-Riomar-Ave-32828/home/46865336",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/663/genMid.O6431663_0.jpg",
+    "apn": "262231905300680",
+    "altKey": "312226905300680",
+    "clerkInstrument": "20230334701",
+    "ownerName": "REEVES MARK LELAN",
+    "ownerMailingAddress": "630 RIOMAR AVE, ORLANDO, FLORIDA, 32828",
+    "homesteaded": true,
+    "realtorName": "Danielle Smith",
+    "realtorBrokerage": "Baldwin Park Realty LLC",
+    "realtorPhone": "(407) 986-9800",
+    "purchaseDate": "2023-06-08",
+    "purchasePrice": 463000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 6751,
+    "comps": [
+      {
+        "address": "609 Seascape Ave",
+        "city": "Orlando",
+        "saleDate": "2026-08",
+        "salePrice": 430000,
+        "pricePerSqft": 148,
+        "sqft": 2905
+      },
+      {
+        "address": "13620 Crystal River Dr",
+        "city": "Orlando",
+        "saleDate": "2026-07",
+        "salePrice": 435000,
+        "pricePerSqft": 206,
+        "sqft": 2112
+      },
+      {
+        "address": "13691 Crystal River Dr",
+        "city": "Orlando",
+        "saleDate": "2026-06",
+        "salePrice": 631300,
+        "pricePerSqft": 182,
+        "sqft": 3469
+      },
+      {
+        "address": "627 Seascape Ave",
+        "city": "Orlando",
+        "saleDate": "2026-03",
+        "salePrice": 614000,
+        "pricePerSqft": 238,
+        "sqft": 2580
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Waterford Lakes 32828 corridor — 4 min to Publix & 6 min to SR-408",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Waterford / Stone Lakes Elem",
+            "rating": "8/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Discovery Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Timber Creek High",
+            "rating": "7/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 9,
+        "grade": "A",
+        "summary": "Waterford Lakes (32828) — Spacious 2,032 SF single-family home right next to Town Center & SR-408",
+        "amenities": [
+          "Waterford Lakes Town Center (4 min)",
+          "SR-408 Commute (2.0 mi / 6 min)",
+          "Community Sports Park & Pool",
+          "Low HOA ($103/mo)",
+          "UCF & Lake Nona Corridor Access"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 2,
+          "driveMins": 6
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 33 Curry Ford/Colonial",
+          "distanceMi": 5.6,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd",
           "distanceMi": 1.5,
           "driveMins": 4
         },
         {
-          "name": "Winn-Dixie",
-          "detail": "1514 S French Ave",
-          "distanceMi": 4.7,
-          "driveMins": 9
+          "name": "Target",
+          "detail": "325 N Alafaya Trail · Waterford Lakes",
+          "distanceMi": 1.8,
+          "driveMins": 5
         },
         {
           "name": "ALDI",
-          "detail": "3707 S Orlando Dr",
-          "distanceMi": 5.3,
-          "driveMins": 11
+          "detail": "12001 E Colonial Dr",
+          "distanceMi": 2.9,
+          "driveMins": 7
         }
       ]
-    }
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Spacious 2,032 SF single-family home in Waterford Lakes (122 DOM). Official OCPA deed verified: Jun 8, 2023 for $463,000 — currently listed $13.1k BELOW purchase at $449.9k (Gap @ Ask $15.5k / Gap @ FMV $11.9k!). Check Orange County Comptroller for FHA status & exact rate."
+  },
+  {
+    "id": "prop-9418-meadow-crest",
+    "address": "9418 Meadow Crest Ln",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34711",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 449000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1814,
+    "yearBuilt": 1999,
+    "dom": 142,
+    "hoaMonthly": 90,
+    "mlsId": "O6426445",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/9418-Meadow-Crest-Ln-34711/home/45818704",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/445/genMid.O6426445_0.jpg",
+    "apn": "13-23-25-1905-000-06100",
+    "altKey": "3774204",
+    "clerkInstrument": "",
+    "ownerName": "FISCHER KATHLEEN G",
+    "ownerMailingAddress": "9418 MEADOW CREST LN, CLERMONT, FL, 34711",
+    "homesteaded": true,
+    "realtorName": "Elizabeth Murdock",
+    "realtorBrokerage": "Global Realty International",
+    "realtorPhone": "(321) 402-7314",
+    "purchaseDate": "2022-04-11",
+    "purchasePrice": 515000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 3387,
+    "comps": [
+      {
+        "address": "11126 SCENIC VISTA DR",
+        "city": "CLERMONT",
+        "sqft": 2072,
+        "yearBuilt": 2005,
+        "salePrice": 510000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 246
+      },
+      {
+        "address": "11634 GRAND HILLS BLVD",
+        "city": "CLERMONT",
+        "sqft": 1780,
+        "yearBuilt": 2004,
+        "salePrice": 390000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 219
+      },
+      {
+        "address": "11512 GRAND BAY BLVD",
+        "city": "CLERMONT",
+        "sqft": 1706,
+        "yearBuilt": 2003,
+        "salePrice": 340000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 199
+      },
+      {
+        "address": "11727 PINELOCH LOOP",
+        "city": "CLERMONT",
+        "sqft": 1810,
+        "yearBuilt": 2005,
+        "salePrice": 365000,
+        "saleDate": "2026-01",
+        "pricePerSqft": 202
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "South Clermont 34711 suburban school corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lost Lake Elementary (Niche B+)",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High (Niche B+)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "Clermont 34711 — Single-family home with $90/mo HOA, rolling hills & Lake Louisa nearby",
+        "amenities": [
+          "Low HOA ($90/mo)",
+          "Rolling Hills of Clermont 34711",
+          "Lake Louisa State Park Nearby",
+          "Single-Family Privacy (1,814 SF)",
+          "Near US-27 & Clermont Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "Grand Hwy",
+          "distanceMi": 6.6,
+          "driveMins": 18
+        },
+        {
+          "name": "SR-50",
+          "exit": "W Colonial Dr",
+          "distanceMi": 7.7,
+          "driveMins": 21
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 272 · SR-50",
+          "distanceMi": 10.1,
+          "driveMins": 23
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Citrus Tower",
+          "detail": "250 Citrus Tower Blvd",
+          "distanceMi": 7.1,
+          "driveMins": 19
+        },
+        {
+          "name": "ALDI",
+          "detail": "1410 E Hwy 50",
+          "distanceMi": 7.4,
+          "driveMins": 20
+        },
+        {
+          "name": "Walmart Supercenter",
+          "detail": "1450 Johns Lake Rd",
+          "distanceMi": 7.6,
+          "driveMins": 20
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "HUGE PRICE DROP VS PURCHASE! Official LCPA deed verified: Apr 11, 2022 for $515,000 (~4.75% rate!) — currently listed at $449,000 ($66,000 BELOW 2022 purchase, 142 DOM!). Zero equity gap ($0)! Confirm FHA mortgage on Lake County Clerk.",
+    "fairMarketValueOverride": 418000
+  },
+  {
+    "id": "prop-14825-greater-pines",
+    "address": "14825 Greater Pines Blvd",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34711",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 400000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1794,
+    "yearBuilt": 1994,
+    "dom": 190,
+    "hoaMonthly": 58,
+    "mlsId": "G5113117",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/14825-Greater-Pines-Blvd-34711/home/45861347",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/117/genMid.G5113117_0.jpg",
+    "apn": "28-22-26-0700-000-03800",
+    "altKey": "3510585",
+    "clerkInstrument": "",
+    "ownerName": "GAGER EMMA R & DYLAN M",
+    "ownerMailingAddress": "14825 GREATER PINES BLVD, CLERMONT, FL, 34711",
+    "homesteaded": true,
+    "realtorName": "Brandie Mathison-Klein",
+    "realtorBrokerage": "Keller Williams Elite Partners III",
+    "realtorPhone": "(407) 488-3446",
+    "purchaseDate": "2024-03-07",
+    "purchasePrice": 405000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5122,
+    "comps": [
+      {
+        "address": "13031 SCOTTISH PINE LN",
+        "city": "CLERMONT",
+        "sqft": 1591,
+        "yearBuilt": 1996,
+        "salePrice": 308000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 194
+      },
+      {
+        "address": "12731 PINE ARBOR DR",
+        "city": "CLERMONT",
+        "sqft": 2123,
+        "yearBuilt": 1999,
+        "salePrice": 510000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 240
+      },
+      {
+        "address": "1124 HIDDEN BLUFF",
+        "city": "CLERMONT",
+        "sqft": 2055,
+        "yearBuilt": 2004,
+        "salePrice": 374000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 182
+      },
+      {
+        "address": "13044 PINE SAP CT",
+        "city": "CLERMONT",
+        "sqft": 1944,
+        "yearBuilt": 1995,
+        "salePrice": 392000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 202
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Premier Clermont 34711 feeder (Lost Lake 7/10 + Windy Hill 7/10)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lost Lake Elementary (Niche B+)",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High (Niche B+)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.9,
+        "grade": "A",
+        "summary": "Greater Pines (Clermont 34711) — Prime established SFH neighborhood 5 min from SR-50, Turnpike & Publix",
+        "amenities": [
+          "Ultra-Low HOA ($58/mo)",
+          "Community Pool, Tennis & Clubhouse",
+          "Florida's Turnpike Access (2.4 mi / 5 min)",
+          "SR-50 & Publix Citrus Tower (5 min)",
+          "Waterfront Trail & Downtown Clermont (~8 min)"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-50",
+          "exit": "W Colonial Dr",
+          "distanceMi": 2.2,
+          "driveMins": 5
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 272 · SR-50",
+          "distanceMi": 2.4,
+          "driveMins": 5
+        },
+        {
+          "name": "US-27",
+          "exit": "Grand Hwy",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Walmart Supercenter",
+          "detail": "1450 Johns Lake Rd",
+          "distanceMi": 1.4,
+          "driveMins": 4
+        },
+        {
+          "name": "Publix at East Towne Center",
+          "detail": "13900 CR 455",
+          "distanceMi": 1.8,
+          "driveMins": 5
+        },
+        {
+          "name": "ALDI",
+          "detail": "1410 E Hwy 50",
+          "distanceMi": 2.3,
+          "driveMins": 5
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Premier Greater Pines neighborhood in Clermont 34711 (190 DOM, $58/mo HOA, 5 min to Turnpike!). Official LCPA deed verified: Mar 7, 2024 for $405,000 — currently listed $5k BELOW purchase at $400k (Gap @ Ask $15.9k / Gap @ FMV $9.9k!)."
+  },
+  {
+    "id": "prop-3850-beacon-ridge",
+    "address": "3850 Beacon Ridge Way",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34711",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 410000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1838,
+    "yearBuilt": 2001,
+    "dom": 82,
+    "hoaMonthly": 341,
+    "mlsId": "G5117855",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/3850-Beacon-Ridge-Way-34711/home/45888017",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/855/genMid.G5117855_0.jpg",
+    "apn": "08-23-26-0501-000-00200",
+    "altKey": "3799803",
+    "clerkInstrument": "",
+    "ownerName": "AMUNDSON ZACHARY",
+    "ownerMailingAddress": "3850 BEACON RIDGE WAY, CLERMONT, FL, 34711",
+    "homesteaded": true,
+    "realtorName": "Natthan Birkett",
+    "realtorBrokerage": "Keller Williams Elite Partners III",
+    "realtorPhone": "(561) 906-0665",
+    "purchaseDate": "2023-08-15",
+    "purchasePrice": 410000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5214,
+    "comps": [
+      {
+        "address": "10339 CASTILLO CT",
+        "city": "CLERMONT",
+        "sqft": 1640,
+        "yearBuilt": 2019,
+        "salePrice": 475000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 290
+      },
+      {
+        "address": "13319 VIA ROMA CIR",
+        "city": "CLERMONT",
+        "sqft": 1995,
+        "yearBuilt": 1999,
+        "salePrice": 520000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 261
+      },
+      {
+        "address": "1475 MISTY GLEN LN",
+        "city": "CLERMONT",
+        "sqft": 2232,
+        "yearBuilt": 2003,
+        "salePrice": 515200,
+        "saleDate": "2026-04",
+        "pricePerSqft": 231
+      },
+      {
+        "address": "13136 LAKEWIND DR",
+        "city": "CLERMONT",
+        "sqft": 2236,
+        "yearBuilt": 2000,
+        "salePrice": 475000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 212
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Clermont 34711 — Lost Lake Elem (7/10) & Windy Hill Middle (7/10)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lost Lake Elementary (Niche B+)",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High (Niche B+)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.7,
+        "grade": "A-",
+        "summary": "Clermont 34711 — Well-kept 1,838 SF single-family home in an amenity-rich hills community",
+        "amenities": [
+          "Community Clubhouse & Pool",
+          "Clermont 34711 Hills Corridor",
+          "US-27 & SR-50 Access (7–10 min)",
+          "Lake Minneola Trail & Waterfront",
+          "Publix & ALDI (~8 min)"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "Grand Hwy",
+          "distanceMi": 3.6,
+          "driveMins": 7
+        },
+        {
+          "name": "SR-50",
+          "exit": "W Colonial Dr",
+          "distanceMi": 4.2,
+          "driveMins": 10
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 272 · SR-50",
+          "distanceMi": 6.3,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Walmart Supercenter",
+          "detail": "1450 Johns Lake Rd",
+          "distanceMi": 3.8,
+          "driveMins": 9
+        },
+        {
+          "name": "Publix at Citrus Tower",
+          "detail": "250 Citrus Tower Blvd",
+          "distanceMi": 4.1,
+          "driveMins": 8
+        },
+        {
+          "name": "ALDI",
+          "detail": "1410 E Hwy 50",
+          "distanceMi": 4.3,
+          "driveMins": 9
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Clermont 34711 SFH sitting at 82 DOM. Official LCPA deed verified: Aug 15, 2023 for $410,000 — listed completely flat at $410k (Gap @ Ask $23.3k / Gap @ FMV $17.2k!). Verify FHA status & exact rate on Lake County Clerk.",
+    "fairMarketValueOverride": 412000
+  },
+  {
+    "id": "prop-4560-dulwik",
+    "address": "4560 Dulwik Pl",
+    "city": "Sanford",
+    "area": "Lake Mary",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 439000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1663,
+    "yearBuilt": 2021,
+    "dom": 69,
+    "hoaMonthly": 265,
+    "mlsId": "V4951248",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/4560-Dulwik-Pl-32771/home/173779012",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/248/genMid.V4951248_0.jpg",
+    "apn": "1719305VQ00000430",
+    "altKey": null,
+    "clerkInstrument": "",
+    "ownerName": "GARIKAPATI, SURESH & GANTA, GA",
+    "ownerMailingAddress": "4560 DULWIK PL, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Kat Gonzalez",
+    "realtorBrokerage": "Coldwell Banker Realty",
+    "realtorPhone": "(407) 967-9755",
+    "purchaseDate": "2022-03-08",
+    "purchasePrice": 435000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5582,
+    "fairMarketValueOverride": 425000,
+    "comps": [
+      {
+        "address": "1625 STARGAZER TER",
+        "city": "SANFORD",
+        "sqft": 1997,
+        "yearBuilt": 2004,
+        "salePrice": 490000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 245
+      },
+      {
+        "address": "1649 STARGAZER TER",
+        "city": "SANFORD",
+        "sqft": 2016,
+        "yearBuilt": 2003,
+        "salePrice": 450000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 223
+      },
+      {
+        "address": "5035 ROCK ROSE LOOP",
+        "city": "SANFORD",
+        "sqft": 1955,
+        "yearBuilt": 2004,
+        "salePrice": 480000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 246
+      },
+      {
+        "address": "4981 ROCK ROSE LOOP",
+        "city": "SANFORD",
+        "sqft": 1947,
+        "yearBuilt": 2005,
+        "salePrice": 455000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 234
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "Niche A (#1 Orlando Metro, Top 3 in FL) — Heathrow / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Wilson / Heathrow Corridor Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods Middle",
+            "rating": "8/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 9,
+        "grade": "A",
+        "summary": "Preserve / West Sanford – Heathrow & Lake Mary Border — Newer 2021 single-family home near I-4 & Colonial TownPark",
+        "amenities": [
+          "Heathrow / Lake Mary Border Location",
+          "Markham Woods Middle (8/10)",
+          "I-4 & SR-417 Access (7–8 min)",
+          "Colonial TownPark & Seminole Towne Center",
+          "Wekiva / Rinehart Dining Corridor"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Seminole Expy · Exit 54 Rinehart Rd",
+          "distanceMi": 3.1,
+          "driveMins": 8
+        },
+        {
+          "name": "Interstate 4",
+          "exit": "I-4 · Exit 101C / W SR-46",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        }
+      ],
+      "groceries": [
+        {
+          "name": "ALDI",
+          "detail": "4130 W SR 46",
+          "distanceMi": 2.9,
+          "driveMins": 7
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd",
+          "distanceMi": 3.2,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at Lake Forest",
+          "detail": "5240 W SR 46",
+          "distanceMi": 3.3,
+          "driveMins": 9
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "PRIME COVID ERA (Mar 8, 2022) + AFFLUENT LAKE MARY / HEATHROW CORRIDOR! Verified purchase Mar 8, 2022 for $435,000 (~4.05% est. rate!), listed at $439k (69 DOM sweet spot!). Official SCPAFL 2026 Tax Bill: $5,582. Negotiating to ~$425k FMV puts Equity Gap at ~$38.3k!"
+  },
+  {
+    "id": "prop-1506-travertine",
+    "address": "1506 Travertine Ter",
+    "city": "Sanford",
+    "area": "Lake Mary",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 354000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1914,
+    "yearBuilt": 2005,
+    "dom": 75,
+    "hoaMonthly": 298,
+    "mlsId": "O6441569",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/1506-Travertine-Ter-32771/home/46328328",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/569/genMid.O6441569_0.jpg",
+    "apn": "33193052000000680",
+    "altKey": null,
+    "clerkInstrument": "",
+    "ownerName": "WADE, MICHEAL K & LEWIS, DIANA",
+    "ownerMailingAddress": "1506 TRAVERTINE TER, SANFORD, FL, 32771",
+    "homesteaded": true,
+    "realtorName": "Lynda Miller",
+    "realtorBrokerage": "Premier Sotheby's International Realty",
+    "realtorPhone": "(407) 620-2924",
+    "purchaseDate": "2022-06-03",
+    "purchasePrice": 325000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 4886,
+    "fairMarketValueOverride": 340000,
+    "comps": [
+      {
+        "address": "107 BOULDER CT",
+        "city": "SANFORD",
+        "sqft": 1718,
+        "yearBuilt": 2001,
+        "salePrice": 410000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 239
+      },
+      {
+        "address": "2330 SAN JACINTO CIR",
+        "city": "SANFORD",
+        "sqft": 1624,
+        "yearBuilt": 2006,
+        "salePrice": 272000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 167
+      },
+      {
+        "address": "194 CEDAR BARK LN",
+        "city": "SANFORD",
+        "sqft": 1839,
+        "yearBuilt": 2021,
+        "salePrice": 345000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 188
+      },
+      {
+        "address": "142 SPANISH BAY DR",
+        "city": "SANFORD",
+        "sqft": 1874,
+        "yearBuilt": 2000,
+        "salePrice": 377200,
+        "saleDate": "2025-12",
+        "pricePerSqft": 201
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "Niche A (#1 Orlando Metro, Top 3 in FL); West Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Idyllwilde / Bentley Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford / Markham Woods Middle",
+            "rating": "9/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.8,
+        "grade": "A",
+        "summary": "Greystone (Lake Mary / West Sanford Border) — Gated 1,914 SF townhome next to Mike Kirby Park & Rinehart dining",
+        "amenities": [
+          "Gated Community Entrance",
+          "Clubhouse, Pool & Fitness Center",
+          "Adjacent to Mike Kirby Park",
+          "I-4 & SR-417 Access (4 min)",
+          "Lake Mary Colonial TownPark (6 min)"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Seminole Expy · Exit 54 Rinehart Rd",
+          "distanceMi": 1.6,
+          "driveMins": 5
+        },
+        {
+          "name": "Interstate 4",
+          "exit": "I-4 · Exit 101C / W SR-46",
+          "distanceMi": 1.9,
+          "driveMins": 5
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd",
+          "distanceMi": 1.7,
+          "driveMins": 5
+        },
+        {
+          "name": "Walmart Supercenter",
+          "detail": "1601 Rinehart Rd",
+          "distanceMi": 1.7,
+          "driveMins": 5
+        },
+        {
+          "name": "ALDI",
+          "detail": "4130 W SR 46",
+          "distanceMi": 1.8,
+          "driveMins": 5
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "UNDER $3,000/MO! Gated Greystone right on the Lake Mary / West Sanford border (75 DOM sweet spot!). Verified purchase Jun 3, 2022 for $325,000 (~5.25% est. rate; homesteaded owners). Official SCPAFL 2026 Tax Bill: $4,886. Monthly cost ~$2,920/mo with Gap @ FMV ~$43k!"
   },
   {
     "id": "prop-512-hockendale",
     "address": "512 Hockendale Cv #1",
     "city": "Sanford",
-    "area": "Sanford",
+    "area": "Lake Mary",
     "state": "FL",
     "zip": "32771",
     "county": "Seminole",
     "propertyType": "Condo",
+    "isShortSale": false,
     "askingPrice": 325000,
     "beds": 3,
     "baths": 2,
@@ -623,18 +1346,20 @@
     "listingUrl": "https://www.redfin.com/FL/Sanford/512-Hockendale-Cv-32771/unit-1/home/206644206",
     "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/975/genMid.O6451975_0.jpg",
     "apn": "29193050709001040",
+    "altKey": null,
+    "clerkInstrument": "",
     "ownerName": "SANGUINO SANGUINO, LISANA M",
-    "ownerMailingAddress": "512 HOCKENDALE CV, SANFORD, FL 32771",
+    "ownerMailingAddress": "512 HOCKENDALE CV, SANFORD, FL, 32771",
     "homesteaded": true,
     "realtorName": "Cesar Osorio Escobar",
     "realtorBrokerage": "La Rosa Realty CW Properties",
     "realtorPhone": "(407) 910-2168",
-    "purchaseDate": "2023-09",
+    "purchaseDate": "2023-09-29",
     "purchasePrice": 299000,
-    "fairMarketValueOverride": 310000,
     "loanType": "FHA",
     "fhaStatus": "FHA Likely (Verify Clerk)",
-    "annualTax": 3716,
+    "annualTax": 2911,
+    "fairMarketValueOverride": 310000,
     "comps": [
       {
         "address": "672 VENICE PL",
@@ -646,15 +1371,6 @@
         "pricePerSqft": 189
       },
       {
-        "address": "458 ELLIS SQUARE CT",
-        "city": "SANFORD",
-        "sqft": 1940,
-        "yearBuilt": 2007,
-        "salePrice": 385000,
-        "saleDate": "2026-06",
-        "pricePerSqft": 198
-      },
-      {
         "address": "5327 FACTORS WALK DR",
         "city": "SANFORD",
         "sqft": 1929,
@@ -662,17 +1378,22 @@
         "salePrice": 390000,
         "saleDate": "2026-06",
         "pricePerSqft": 202
+      },
+      {
+        "address": "1175 NEWBERG CT",
+        "city": "SANFORD",
+        "sqft": 1611,
+        "yearBuilt": 2007,
+        "salePrice": 440000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 273
       }
     ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-10",
-    "notes": "Spacious 1,864 SF 3/2 condo in Sanford (48 DOM sweet spot, HOA $335/mo under $350 cap). Verified bought Sep 29, 2023 for $299,000 (homesteaded owner), listed $26k above 2023 purchase. Reminder: HUD 4000.1 does not require active FHA condo roster approval for an assumption.",
     "locationMetrics": {
       "schoolDistrict": {
         "district": "Seminole County Public Schools (SCPS)",
         "districtGrade": "A",
         "districtNote": "Niche A district; includes 9/10 Sanford Middle School!",
-        "zonedAvg": "6.0 / 10",
         "schools": [
           {
             "level": "Elem",
@@ -694,25 +1415,25 @@
       "lifestyle": {
         "rating": 8.7,
         "grade": "A",
-        "summary": "Dunwoody Commons — Gated west Sanford enclave right off I-4, SR-417 & Lake Mary retail",
+        "summary": "Dunwoody Commons (Lake Forest / Lake Mary Border) — Gated 1,864 SF condo 4 min from I-4, SR-417, ALDI & Target",
         "amenities": [
           "Gated Community Entrance",
           "Community Pool, Cabana & Playground",
-          "Seminole Towne Center & Rinehart Dining (4 min)",
-          "Lake Mary Colonial TownPark (~8 min)",
+          "I-4 & SR-417 Access (4–5 min)",
+          "ALDI, Target & Publix (4–5 min)",
           "Exterior Maintenance Included in HOA"
         ]
       },
       "highways": [
         {
-          "name": "Interstate 4 (I-4)",
-          "exit": "Exit 101C · W SR-46",
+          "name": "Interstate 4",
+          "exit": "I-4 · Exit 101C / W SR-46",
           "distanceMi": 1.5,
           "driveMins": 4
         },
         {
-          "name": "SR-417 (Seminole Expressway)",
-          "exit": "Exit 54 · Rinehart Rd",
+          "name": "SR-417",
+          "exit": "Seminole Expy · Exit 54 Rinehart Rd",
           "distanceMi": 1.7,
           "driveMins": 5
         }
@@ -720,29 +1441,26 @@
       "groceries": [
         {
           "name": "ALDI",
-          "detail": "4130 W State Rd 46",
+          "detail": "4130 W SR 46",
           "distanceMi": 1.5,
           "driveMins": 4
         },
         {
-          "name": "Target (Grocery)",
+          "name": "Target",
           "detail": "1201 WP Ball Blvd",
           "distanceMi": 1.8,
           "driveMins": 4
         },
         {
           "name": "Publix at Lake Forest",
-          "detail": "5240 W State Rd 46",
+          "detail": "5240 W SR 46",
           "distanceMi": 1.9,
-          "driveMins": 5
-        },
-        {
-          "name": "Walmart Supercenter",
-          "detail": "1601 Rinehart Rd",
-          "distanceMi": 2.1,
           "driveMins": 5
         }
       ]
-    }
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "UNDER $2,800/MO! Spacious 1,864 SF 3/2 gated condo right off I-4 & Lake Forest (48 DOM sweet spot, HOA $335/mo). Verified purchase Sep 29, 2023 for $299,000 (official SCPAFL 2026 Tax Bill: $2,911). Gap @ FMV $27.4k; HUD 4000.1 does not require active condo roster approval for FHA assumptions."
   }
 ]

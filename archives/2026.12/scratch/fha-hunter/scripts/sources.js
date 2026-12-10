@@ -16,6 +16,36 @@ function countyFromDorCode(coNo) {
   return DOR_COUNTY_MAP[Number(coNo)] || 'Orange';
 }
 
+function dorToOcpaPid(apn) {
+  const clean = String(apn || '').replace(/[^0-9]/g, '');
+  if (clean.length !== 15) return clean;
+  return clean.slice(4, 6) + clean.slice(2, 4) + clean.slice(0, 2) + clean.slice(6);
+}
+
+/**
+ * Fetch exact official Sales History directly from Orange County Property Appraiser (OCPA)
+ * Solves the Florida DOR limitation where SALE_YR1 is 0 for sales older than ~2 years.
+ */
+async function fetchOcpaSalesHistory(apn) {
+  try {
+    const pid = dorToOcpaPid(apn);
+    const url = `https://ocpaservices.ocpafl.org/Searches/ParcelInfoPrinterFriendly.aspx/PFSettings/AA1AB1AD1AE1BA1BB1BC1BD0BE1CA1CD1CB1CC1CE1DA1DB1EA1EB1EC1ED1EE1EG1EH1EI1MA1ZA1/PDF/False/PID/${pid}`;
+    const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+    if (!r.ok) return null;
+    const html = await r.text();
+    const txt = html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    const sIdx = txt.indexOf('Sales History');
+    if (sIdx === -1) return null;
+    const chunk = txt.slice(sIdx, sIdx + 600);
+    const hit = [...chunk.matchAll(/(\d{2})\/(\d{2})\/(\d{4})\s+\$([\d,]+)/g)]
+      .map(m => ({ date: `${m[3]}-${m[1]}-${m[2]}`, price: parseInt(m[4].replace(/,/g, ''), 10) }))
+      .find(x => x.price >= 50000);
+    return hit || null;
+  } catch {
+    return null;
+  }
+}
+
 async function geocodeAddress(address, zip) {
   const url = `https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(`${address}, FL ${zip}`)}`;
   const r = await fetch(url, { headers: { 'User-Agent': 'KannemFHAHunter/1.0' } });
@@ -92,24 +122,33 @@ async function fetchNeighborhoodComps({ coNo, dorUc, sqft, excludeParcel, lat, l
     f: 'json'
   });
 
-  const r = await fetch(`${DOR_QUERY_URL}?${params}`);
-  const j = await r.json();
-  const feats = (j.features || []).map(f => f.attributes).filter(a => a.PARCELNO !== excludeParcel);
-
-  return feats.slice(0, 5).map(a => ({
-    address: a.PHY_ADDR1 || 'Adjacent Parcel',
-    city: a.PHY_CITY || '',
-    sqft: Number(a.TOT_LVG_AR) || 0,
-    yearBuilt: Number(a.ACT_YR_BLT) || null,
-    salePrice: Number(a.SALE_PRC1) || 0,
-    saleDate: `${a.SALE_YR1}-${String(a.SALE_MO1 || 1).padStart(2, '0')}`,
-    pricePerSqft: a.TOT_LVG_AR ? Math.round(Number(a.SALE_PRC1) / Number(a.TOT_LVG_AR)) : 0,
-    apn: a.PARCELNO
-  }));
+  const ac = new AbortController();
+  const tm = setTimeout(() => ac.abort(), 6000);
+  try {
+    const r = await fetch(`${DOR_QUERY_URL}?${params}`, { signal: ac.signal });
+    const j = await r.json();
+    clearTimeout(tm);
+    const feats = (j.features || []).map(f => f.attributes).filter(a => a.PARCELNO !== excludeParcel);
+    return feats.slice(0, 5).map(a => ({
+      address: a.PHY_ADDR1 || 'Adjacent Parcel',
+      city: a.PHY_CITY || '',
+      sqft: Number(a.TOT_LVG_AR) || 0,
+      yearBuilt: Number(a.ACT_YR_BLT) || null,
+      salePrice: Number(a.SALE_PRC1) || 0,
+      saleDate: `${a.SALE_YR1}-${String(a.SALE_MO1 || 1).padStart(2, '0')}`,
+      pricePerSqft: a.TOT_LVG_AR ? Math.round(Number(a.SALE_PRC1) / Number(a.TOT_LVG_AR)) : 0,
+      apn: a.PARCELNO
+    }));
+  } catch {
+    clearTimeout(tm);
+    return [];
+  }
 }
 
 module.exports = {
   countyFromDorCode,
+  dorToOcpaPid,
+  fetchOcpaSalesHistory,
   lookupFloridaParcel,
   fetchNeighborhoodComps
 };

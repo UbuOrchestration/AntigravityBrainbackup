@@ -1,0 +1,754 @@
+[
+  {
+    "id": "prop-10114-salt-point",
+    "address": "10114 Salt Point Dr",
+    "city": "Winter Garden",
+    "area": "Winter Garden",
+    "state": "FL",
+    "zip": "34787",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 390000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1626,
+    "yearBuilt": 2021,
+    "dom": 65,
+    "hoaMonthly": 290,
+    "mlsId": "O6447275",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Garden/10114-Salt-Point-Dr-34787/home/177524189",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/275/genMid.O6447275_0.jpg",
+    "apn": "072427750800740",
+    "ownerName": "DONG RUNPING",
+    "ownerMailingAddress": "1906 GREAT FALLS WAY, ORLANDO, FL 32824",
+    "homesteaded": false,
+    "realtorName": "Wenqin He & Ling Heung",
+    "realtorBrokerage": "Keller Williams Advantage 2 Realty",
+    "realtorPhone": "(646) 269-7060",
+    "purchaseDate": "2021-10-13",
+    "purchasePrice": 363800,
+    "clerkInstrument": "20210676138",
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5320,
+    "fairMarketValueOverride": 390000,
+    "comps": [
+      {
+        "address": "16372 BRISK BREEZE ALY",
+        "city": "Winter Garden",
+        "sqft": 1685,
+        "yearBuilt": 2018,
+        "salePrice": 470000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 279
+      },
+      {
+        "address": "9936 GOLDEN LAGOON ALY",
+        "city": "Winter Garden",
+        "sqft": 1814,
+        "yearBuilt": 2018,
+        "salePrice": 442000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 244
+      },
+      {
+        "address": "16125 AZURE KEY ST",
+        "city": "Winter Garden",
+        "sqft": 1685,
+        "yearBuilt": 2018,
+        "salePrice": 475000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 282
+      },
+      {
+        "address": "16156 ARBOR CREST ALY",
+        "city": "Winter Garden",
+        "sqft": 1814,
+        "yearBuilt": 2019,
+        "salePrice": 420000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 232
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Top-tier Horizon West feeder pattern: 10/10 Elem + 9/10 Middle + A-rated Horizon High",
+        "zonedAvg": "8.0 / 10",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Atwater Bay Elementary",
+            "rating": "10/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Water Spring Middle",
+            "rating": "9/10"
+          },
+          {
+            "level": "High",
+            "name": "Horizon High (Niche A)",
+            "rating": "5/10 (A)"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 9.3,
+        "grade": "A+",
+        "summary": "Waterleigh (Horizon West / Winter Garden) — Premier master-planned resort community",
+        "amenities": [
+          "Resort-Style Pools & Multiple Clubhouses",
+          "Fitness Centers, Sports Courts & Dog Parks",
+          "Lakeside Walking & Jogging Trails",
+          "Hamlin Town Center Dining & Cinema (~12 min)",
+          "Top-Rated Horizon West Schools (10/10 Elem)"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-429 (Western Beltway)",
+          "exit": "Exit 11 · Seidel Rd / Flamingo Crossings",
+          "distanceMi": 2.9,
+          "driveMins": 8
+        },
+        {
+          "name": "US-192 (Irlo Bronson Hwy)",
+          "exit": "Avalon Rd Corridor",
+          "distanceMi": 4.8,
+          "driveMins": 9
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Waterleigh",
+          "detail": "16090 New Independence / Flamingo",
+          "distanceMi": 2.8,
+          "driveMins": 7
+        },
+        {
+          "name": "Walmart Supercenter",
+          "detail": "16313 New Independence Pkwy",
+          "distanceMi": 5.5,
+          "driveMins": 11
+        },
+        {
+          "name": "Publix at Hamlin",
+          "detail": "14185 Shoreside Way",
+          "distanceMi": 6.2,
+          "driveMins": 13
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Premier Waterleigh (Winter Garden) resort community with 10/10 Elementary & 9/10 Middle. Official OCPA deed verified: Oct 13, 2021 for $363,800 (prime ~2.90% rate window!). Price reduced from $395k to $390k (65 DOM). Even with a $40k cash + $38k 2nd-lien bridge, blended monthly stays under $3,000/mo! Verify recorded FHA mortgage via Orange County Comptroller."
+  },
+  {
+    "id": "prop-2216-garden-belle",
+    "address": "2216 Garden Belle Dr",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34711",
+    "county": "Lake",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 349500,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1600,
+    "yearBuilt": 2021,
+    "dom": 33,
+    "hoaMonthly": 307,
+    "mlsId": "L4966231",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/2216-Garden-Belle-Dr-34711/home/148579090",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/231/genMid.L4966231_0.jpg",
+    "apn": "27-22-26-0200-000-09000",
+    "altKey": "3909743",
+    "ownerName": "HESSERT MELISSA",
+    "ownerMailingAddress": "2216 GARDEN BELLE DR, CLERMONT, FL 34711",
+    "homesteaded": true,
+    "realtorName": "Keller Williams Realty Smart 1",
+    "realtorBrokerage": "Keller Williams Realty Smart 1",
+    "realtorPhone": "(863) 508-3000",
+    "purchaseDate": "2021-01-29",
+    "purchasePrice": 285000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 3753,
+    "fairMarketValueOverride": 342000,
+    "comps": [
+      {
+        "address": "13031 SCOTTISH PINE LN",
+        "city": "CLERMONT",
+        "sqft": 1591,
+        "yearBuilt": 1996,
+        "salePrice": 308000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 194
+      },
+      {
+        "address": "2687 PINE SHADOW LN",
+        "city": "CLERMONT",
+        "sqft": 1610,
+        "yearBuilt": 2001,
+        "salePrice": 455000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 283
+      },
+      {
+        "address": "2716 SUNBURY ST",
+        "city": "CLERMONT",
+        "sqft": 1615,
+        "yearBuilt": 1999,
+        "salePrice": 370000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 229
+      },
+      {
+        "address": "2587 CHICKASAW PLUM LOOP",
+        "city": "CLERMONT",
+        "sqft": 1463,
+        "yearBuilt": 2024,
+        "salePrice": 340000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 232
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Strong Clermont 34711 feeder: 7/10 Lost Lake Elem + 7/10 Windy Hill Middle",
+        "zonedAvg": "6.3 / 10",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lost Lake Elementary (Niche B+)",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High (Niche B+)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.9,
+        "grade": "A",
+        "summary": "Waterbrooke (Clermont 34711) — Gated Mattamy master-planned community minutes from Turnpike",
+        "amenities": [
+          "Gated Master-Planned Community",
+          "Resort Pool, Clubhouse & Fitness Center",
+          "Dog Park, Playground & Scenic Walking Trails",
+          "Florida's Turnpike Access (4 min)",
+          "Downtown Clermont & Lake Minneola (~10 min)"
+        ]
+      },
+      "highways": [
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 272 · SR-50 Clermont",
+          "distanceMi": 1.5,
+          "driveMins": 4
+        },
+        {
+          "name": "SR-50 (W Colonial Dr)",
+          "exit": "East Clermont Corridor",
+          "distanceMi": 3,
+          "driveMins": 7
+        },
+        {
+          "name": "US-27",
+          "exit": "Clermont Corridor",
+          "distanceMi": 4,
+          "driveMins": 9
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at East Towne Center",
+          "detail": "13900 County Rd 455",
+          "distanceMi": 1.2,
+          "driveMins": 5
+        },
+        {
+          "name": "Walmart Supercenter",
+          "detail": "1450 Johns Lake Rd",
+          "distanceMi": 2.8,
+          "driveMins": 7
+        },
+        {
+          "name": "ALDI",
+          "detail": "1410 E Hwy 50",
+          "distanceMi": 3.1,
+          "driveMins": 7
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Gated Waterbrooke community in affluent Clermont 34711 (1.5 mi to Florida's Turnpike, 1.2 mi to Publix!). Official LCPA deed verified: Jan 29, 2021 for $285,000 — ultra-low ~2.55% COVID rate window ($2,090/mo assumed; ~$2,689/mo blended with $40k cash + 2nd lien bridge!). Verify FHA mortgage on Lake County Clerk."
+  },
+  {
+    "id": "prop-10217-spring-moss",
+    "address": "10217 Spring Moss Ave",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34711",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 399999,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1972,
+    "yearBuilt": 2005,
+    "dom": 117,
+    "hoaMonthly": 32,
+    "mlsId": "G5116451",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/10217-Spring-Moss-Ave-34711/home/45882776",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/451/genMid.G5116451_0.jpg",
+    "apn": "12-23-25-0800-000-01500",
+    "altKey": "3783302",
+    "ownerName": "BRENNER LEON JR",
+    "ownerMailingAddress": "10217 SPRING MOSS AVE, CLERMONT, FL 34711",
+    "homesteaded": false,
+    "realtorName": "Kirsty Pitts",
+    "realtorBrokerage": "Olympus Executive Realty Inc",
+    "realtorPhone": "(407) 469-0090",
+    "purchaseDate": "2021-04-08",
+    "purchasePrice": 320000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5514,
+    "fairMarketValueOverride": 395000,
+    "comps": [
+      {
+        "address": "10435 CARLSON CIR",
+        "city": "CLERMONT",
+        "sqft": 1937,
+        "yearBuilt": 1998,
+        "salePrice": 435000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 225
+      },
+      {
+        "address": "9344 IVYWOOD ST",
+        "city": "CLERMONT",
+        "sqft": 2258,
+        "yearBuilt": 2016,
+        "salePrice": 540000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 239
+      },
+      {
+        "address": "10843 POINCIANA DR",
+        "city": "CLERMONT",
+        "sqft": 2140,
+        "yearBuilt": 1990,
+        "salePrice": 599900,
+        "saleDate": "2026-04",
+        "pricePerSqft": 280
+      },
+      {
+        "address": "11126 SCENIC VISTA DR",
+        "city": "CLERMONT",
+        "sqft": 2072,
+        "yearBuilt": 2011,
+        "salePrice": 510000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 246
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Clermont 34711 suburban school corridor",
+        "zonedAvg": "6.0 / 10",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lost Lake / Clermont Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High (Niche B+)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "Hidden Hills (Clermont 34711) — Spacious 1,972 SF single-family pool home with $32/mo HOA",
+        "amenities": [
+          "Private Backyard Swimming Pool",
+          "Ultra-Low HOA ($32/mo)",
+          "Quiet Established Clermont Hills Neighborhood",
+          "Rolling Hills & Lake Louisa State Park Nearby",
+          "Near US-27 & Clermont Dining Corridor"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27 (Grand Hwy)",
+          "exit": "South Clermont Corridor",
+          "distanceMi": 5.3,
+          "driveMins": 13
+        },
+        {
+          "name": "SR-50 (W Colonial Dr)",
+          "exit": "Clermont / Citrus Tower",
+          "distanceMi": 6.5,
+          "driveMins": 16
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 272 · SR-50",
+          "distanceMi": 8.9,
+          "driveMins": 19
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Kings Ridge",
+          "detail": "4351 S US-27",
+          "distanceMi": 4.9,
+          "driveMins": 11
+        },
+        {
+          "name": "ALDI",
+          "detail": "S US-27 / Clermont",
+          "distanceMi": 4.9,
+          "driveMins": 12
+        },
+        {
+          "name": "Publix at Citrus Tower",
+          "detail": "250 Citrus Tower Blvd",
+          "distanceMi": 5.8,
+          "driveMins": 14
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Nearly 2,000 SF Single-Family home with private backyard pool & $32/mo HOA in Clermont 34711 (117 DOM high-leverage!). Official LCPA deed verified: Apr 8, 2021 for $320,000 (~2.85% COVID rate → $2,193/mo assumed, saving $1,120/mo vs market!). Check Lake County Clerk for recorded FHA mortgage."
+  },
+  {
+    "id": "prop-17114-blessing",
+    "address": "17114 Blessing Dr",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34714",
+    "county": "Lake",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 390999,
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1852,
+    "yearBuilt": 2021,
+    "dom": 54,
+    "hoaMonthly": 203,
+    "mlsId": "L4965811",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/17114-Blessing-Dr-34714/home/45778600",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/811/genMid.L4965811_0.jpg",
+    "apn": "25-24-26-1930-000-13000",
+    "altKey": "3865197",
+    "ownerName": "ROBINSON SAMUEL G AND CERENE J",
+    "ownerMailingAddress": "59 BROCKLEY WAY, LONDON SE4 2LW,   0",
+    "homesteaded": false,
+    "realtorName": "Donna Williams",
+    "realtorBrokerage": "RE/MAX Experts",
+    "realtorPhone": "(863) 701-3663",
+    "purchaseDate": "2022-01-04",
+    "purchasePrice": 305900,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5203,
+    "fairMarketValueOverride": 358000,
+    "comps": [
+      {
+        "address": "17546 SILVER CREEK CT",
+        "city": "CLERMONT",
+        "sqft": 1670,
+        "yearBuilt": 1999,
+        "salePrice": 365000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 219
+      },
+      {
+        "address": "1530 RETREAT CIR",
+        "city": "CLERMONT",
+        "sqft": 1512,
+        "yearBuilt": 2020,
+        "salePrice": 298000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 197
+      },
+      {
+        "address": "17516 BLESSING DR",
+        "city": "CLERMONT",
+        "sqft": 1503,
+        "yearBuilt": 2007,
+        "salePrice": 290000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 193
+      },
+      {
+        "address": "17517 SILVER CREEK CT",
+        "city": "CLERMONT",
+        "sqft": 1670,
+        "yearBuilt": 1999,
+        "salePrice": 350000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 210
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Four Corners / South Clermont feeder pattern",
+        "zonedAvg": "5.7 / 10",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Sawgrass Bay Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Lake Pointe Academy",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High (Niche B+)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Hidden Forest at Silver Creek — Resort community with heated pool/spa, fitness center & private plunge pools",
+        "amenities": [
+          "Community Clubhouse, Heated Pool & Spa",
+          "Fitness Center, Game Room & Playground",
+          "Private Plunge Pool Layouts",
+          "Cagan Crossings Dining & Town Center (5 min)",
+          "Close to Disney / Horizon West / US-192"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "Four Corners / Cagan Crossings",
+          "distanceMi": 1.9,
+          "driveMins": 8
+        },
+        {
+          "name": "US-192 (W Irlo Bronson Hwy)",
+          "exit": "Four Corners Corridor",
+          "distanceMi": 4,
+          "driveMins": 11
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Walmart Supercenter",
+          "detail": "550 US-27 · Cagan Crossings",
+          "distanceMi": 2,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at Summer Bay",
+          "detail": "17445 US-192",
+          "distanceMi": 4,
+          "driveMins": 11
+        },
+        {
+          "name": "ALDI",
+          "detail": "17420 US-192",
+          "distanceMi": 4.1,
+          "driveMins": 12
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "54 DOM prime sweet spot! Official LCPA deed verified: Jan 4, 2022 for $305,900 (~3.25% COVID rate → $2,216/mo assumed!). Seller asking $391k vs. neighborhood Silver Creek/Blessing comps averaging ~$358k FMV (+$33k overpriced — room to negotiate gap down!). Verify FHA mortgage via Lake County Clerk."
+  },
+  {
+    "id": "prop-1305-sandstone",
+    "address": "1305 Sandstone Run",
+    "city": "Sanford",
+    "area": "Lake Mary",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 310000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1680,
+    "yearBuilt": 2005,
+    "dom": 207,
+    "hoaMonthly": 298,
+    "mlsId": "O6399145",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/1305-Sandstone-Run-32771/home/46328083",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/145/genMid.O6399145_0.jpg",
+    "apn": "33193052000001610",
+    "ownerName": "BECWAR, SHAWN P",
+    "ownerMailingAddress": "1305 SANDSTONE RUN, SANFORD, FL 32771",
+    "homesteaded": true,
+    "realtorName": "Sheri Malin",
+    "realtorBrokerage": "Redfin Corporation",
+    "realtorPhone": "(407) 603-5221",
+    "purchaseDate": "2020-07-15",
+    "purchasePrice": 239000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 3427,
+    "fairMarketValueOverride": 305000,
+    "comps": [
+      {
+        "address": "107 WOOD RIDGE TRL",
+        "city": "SANFORD",
+        "sqft": 1871,
+        "yearBuilt": 1997,
+        "salePrice": 390000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 208
+      },
+      {
+        "address": "103 KAYWOOD DR",
+        "city": "SANFORD",
+        "sqft": 1568,
+        "yearBuilt": 1985,
+        "salePrice": 420000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 268
+      },
+      {
+        "address": "150 GOLFSIDE CIR",
+        "city": "SANFORD",
+        "sqft": 1821,
+        "yearBuilt": 1998,
+        "salePrice": 355000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 195
+      },
+      {
+        "address": "107 BOULDER CT",
+        "city": "SANFORD",
+        "sqft": 1718,
+        "yearBuilt": 2001,
+        "salePrice": 410000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 239
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "Niche A (#1 Orlando Metro, Top 3 in FL); West Sanford / Lake Mary corridor",
+        "zonedAvg": "6.3 / 10",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Idyllwilde / Bentley Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford / Markham Woods Middle",
+            "rating": "9/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.8,
+        "grade": "A",
+        "summary": "Greystone (West Sanford / Lake Mary Border) — Gated townhomes next to Mike Kirby Park, I-4 & Rinehart dining",
+        "amenities": [
+          "Gated Community Entrance",
+          "Clubhouse, Swimming Pool & Fitness Center",
+          "Adjacent to Mike Kirby Park (Volleyball & Trails)",
+          "Seminole Towne Center & Rinehart Retail (4 min)",
+          "Lake Mary Colonial TownPark (~6 min)"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417 (Seminole Expressway)",
+          "exit": "Exit 54 · Rinehart Rd",
+          "distanceMi": 1.4,
+          "driveMins": 4
+        },
+        {
+          "name": "Interstate 4 (I-4)",
+          "exit": "Exit 101C · W SR-46",
+          "distanceMi": 1.7,
+          "driveMins": 4
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Walmart Supercenter",
+          "detail": "1601 Rinehart Rd",
+          "distanceMi": 1.5,
+          "driveMins": 5
+        },
+        {
+          "name": "Target (Grocery)",
+          "detail": "1201 WP Ball Blvd",
+          "distanceMi": 1.5,
+          "driveMins": 4
+        },
+        {
+          "name": "ALDI",
+          "detail": "4130 W State Rd 46",
+          "distanceMi": 1.6,
+          "driveMins": 4
+        },
+        {
+          "name": "Publix at Lake Forest",
+          "detail": "5240 W State Rd 46",
+          "distanceMi": 3.6,
+          "driveMins": 8
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "Gated Greystone right on the Lake Mary / West Sanford border (4 min to BOTH I-4 and SR-417!). Homesteaded individual owner bought Jul 2020 (~$239k → ~2.85% COVID rate, lowest monthly payment of the group at ~$1,896/mo; ~$2,540/mo blended with $40k cash + 2nd lien!). 207 DOM = highly motivated seller. Confirm exact Jul 2020 FHA mortgage via Seminole Clerk."
+  }
+]

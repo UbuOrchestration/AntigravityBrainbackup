@@ -39,13 +39,20 @@ const YEAR_FALLBACK_RATES = {
   2020: 2.90, 2021: 2.80, 2022: 5.05, 2023: 6.35, 2024: 6.20, 2025: 6.15, 2026: 6.25
 };
 
+// Convert Florida DOR Orange County PARCELNO (SS-TT-RR-SSSS-BB-LLL) to OCPA PID (RR-TT-SS-SSSS-BB-LLL)
+function dorToOcpaPid(apn) {
+  const clean = String(apn || '').replace(/[^0-9]/g, '');
+  if (clean.length !== 15) return clean;
+  return clean.slice(4, 6) + clean.slice(2, 4) + clean.slice(0, 2) + clean.slice(6);
+}
+
 // Central FL County millage & portal definitions
 const COUNTY_CONFIG = {
   Orange: {
     dorCode: 58,
     millageRate: 0.0178,
     assessorName: 'Orange County Property Appraiser (OCPA)',
-    assessorUrl: (apn) => `https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/${encodeURIComponent(String(apn || '').replace(/[^0-9]/g, ''))}`,
+    assessorUrl: (apn) => `https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/${encodeURIComponent(dorToOcpaPid(apn))}`,
     clerkName: 'Orange County Comptroller Official Records',
     clerkUrl: () => 'https://eaglerecorder.occompt.com/orangerecorder/'
   },
@@ -182,6 +189,10 @@ function computePropertyMetrics(prop, options = {}) {
   const equityGapAtFMV = Math.max(0, fairMarketValue - remainingBalance);
   const rawEquityGapAtFMV = fairMarketValue - remainingBalance; // can be negative if underwater!
 
+  // Prime COVID Era check (2020-01 through 2022-03 lowest historical rate window)
+  const ym = String(purchaseDate || '').slice(0, 7);
+  const isPrimeCovidEra = ym >= '2020-01' && ym <= '2022-03';
+
   // Taxes, HOA, Insurance
   const sellerCurrentAnnualTax = Number(prop.annualTax) || estimateFlHomesteadTax(purchasePrice || askingPrice, prop.county);
   const projectedAnnualTax = estimateFlHomesteadTax(Math.min(askingPrice, fairMarketValue), prop.county);
@@ -193,12 +204,19 @@ function computePropertyMetrics(prop, options = {}) {
   // Total Estimated Monthly Cost for Buyer assuming the mortgage
   const estimatedMonthlyCost = assumedMonthlyPI + monthlyMip + monthlyTax + monthlyHoa + monthlyInsurance;
 
+  // Optional 2nd Lien / HELOC Bridge calculation if Equity Gap @ FMV exceeds buyer's $40k cash budget
+  const cashBudget = Number(options.maxCashBudget) || 40000;
+  const bridgeLienAmount = Math.max(0, equityGapAtFMV - cashBudget);
+  const bridgeLienMonthly = bridgeLienAmount > 0 ? Math.round(calculateMonthlyPI(bridgeLienAmount, 8.25, 180)) : 0;
+  const blendedMonthlyWithBridge = estimatedMonthlyCost + bridgeLienMonthly;
+
   // Comparison: Brand-new 30-yr mortgage at today's market rate (5% down)
   const newLoanPrincipal = Math.round(askingPrice * 0.95);
   const newMarketPI = Math.round(calculateMonthlyPI(newLoanPrincipal, currentMarketRate, 360));
   const newMarketPmi = Math.round((newLoanPrincipal * 0.0055) / 12);
   const marketMonthlyCost = newMarketPI + newMarketPmi + monthlyTax + monthlyHoa + monthlyInsurance;
   const monthlySavingsVsMarket = marketMonthlyCost - estimatedMonthlyCost;
+  const blendedSavingsVsMarket = marketMonthlyCost - blendedMonthlyWithBridge;
 
   // Sweet-spot DOM & deal flags
   const dom = Number(prop.dom) || 0;
@@ -234,6 +252,12 @@ function computePropertyMetrics(prop, options = {}) {
       annualInsurance,
       monthlyInsurance,
       estimatedMonthlyCost,
+      cashBudget,
+      bridgeLienAmount,
+      bridgeLienMonthly,
+      blendedMonthlyWithBridge,
+      blendedSavingsVsMarket,
+      isPrimeCovidEra,
       currentMarketRate,
       marketMonthlyCost,
       monthlySavingsVsMarket,
