@@ -61,9 +61,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const sort = $('offers-sort').value;
     const noDd = $('offers-no-dd').checked;
     const q = (document.getElementById('global-search')?.value || '').toLowerCase();
-    const flOf = (o) => o.florida || 'Verify';
-    const flMatch = (o) => fl === 'ALL' || (fl === 'OK' && ['Yes', 'Verify'].includes(flOf(o))) ||
-      (fl === 'Excluded' && ['No', 'Restricted'].includes(flOf(o))) || flOf(o) === fl;
+    const isExpired = (o) => o.expires && daysUntil(o.expires) < 0;
+    const flOf = (o) => o.cooldown ? 'Cooldown' : (o.florida || 'Verify');
+    const flMatch = (o) => fl === 'ALL' || (fl === 'OK' && ['Yes', 'Verify'].includes(flOf(o)) && !isExpired(o)) ||
+      (fl === 'Excluded' && ['No', 'Restricted', 'Cooldown'].includes(flOf(o))) || flOf(o) === fl;
 
     let list = state.offers.filter(o =>
       flMatch(o) &&
@@ -77,16 +78,17 @@ document.addEventListener('DOMContentLoaded', () => {
       return (b.bonusAmount || 0) - (a.bonusAmount || 0);
     });
 
-    const cnt = (f) => state.offers.filter(o => (o.florida || 'Verify') === f).length;
+    const cnt = (f) => state.offers.filter(o => flOf(o) === f).length;
     const stale = state.offers.filter(o => (daysSince(o.lastChecked) ?? 999) > STALE_DAYS).length;
     $('offers-summary').innerHTML = summaryHtml([
       ['Florida: confirmed yes', cnt('Yes')], ['Florida: verify', cnt('Verify')],
-      ['Excluded (no / restricted)', cnt('No') + cnt('Restricted')], ['Needs re-verify', stale]]);
+      ['Excluded (no / restricted)', cnt('No') + cnt('Restricted') + cnt('Cooldown')], ['Needs re-verify', stale]]);
 
+    const cooldownLabel = (o) => { if (o.closeDate) { const d = new Date(o.closeDate + 'T00:00:00Z'); d.setUTCFullYear(d.getUTCFullYear() + (o.cooldownYears || 2)); return 'Cooldown until ' + d.toISOString().slice(0, 10); } return 'Cooldown: ' + (o.cooldownYears || 2) + ' yrs after closing'; };
     const flBadge = (o) => {
-      const f = o.florida || 'Verify';
-      const cls = { Yes: 'badge-green', Verify: 'badge-amber', No: 'badge-purple', Restricted: 'badge-purple' }[f] || 'badge-amber';
-      const label = { Yes: 'Florida OK', Verify: 'Florida: verify', No: 'Not in Florida', Restricted: 'Restricted membership' }[f] || f;
+      const f = flOf(o);
+      const cls = { Yes: 'badge-green', Verify: 'badge-amber', No: 'badge-purple', Restricted: 'badge-purple', Cooldown: 'badge-purple' }[f] || 'badge-amber';
+      const label = { Yes: 'Florida OK', Verify: 'Florida: verify', No: 'Not in Florida', Restricted: 'Restricted membership', Cooldown: cooldownLabel(o) }[f] || f;
       return `<span class="badge ${cls}">${label}</span>`;
     };
 

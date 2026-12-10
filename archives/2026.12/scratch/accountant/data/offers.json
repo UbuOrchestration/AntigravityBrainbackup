@@ -14,12 +14,15 @@
     "expires": "2027-01-27",
     "status": "Completed",
     "sourceUrl": "https://www.chase.com",
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
     "restrictions": "New customers; no prior bonus/account restrictions per terms",
-    "notes": "$400 bonus RECEIVED. Account being closed week of 2026-11-30 (owner decision). Chase may restrict re-bonus for a period after closing.",
+    "notes": "$400 bonus RECEIVED. Account closing soon; 2-year Chase checking-bonus cooldown starts at closing. Set the close date to compute the re-eligible date.",
     "bonusReceived": 400,
-    "receivedDate": "week of 2026-11-23"
+    "receivedDate": "week of 2026-11-23",
+    "cooldown": true,
+    "cooldownYears": 2,
+    "closeDate": ""
   },
   {
     "id": "offer-truist",
@@ -36,9 +39,9 @@
     "expires": "2027-02-02",
     "status": "Watching",
     "sourceUrl": "https://www.truist.com",
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
-    "restrictions": "Must use promo-code link",
+    "restrictions": "Must use promo code. Ineligible if you had a Truist personal checking account closed on/after 07/14/2025.",
     "notes": ""
   },
   {
@@ -77,10 +80,10 @@
     "expires": "2026-12-31",
     "status": "Watching",
     "sourceUrl": "https://www.regions.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
     "restrictions": "Must REGISTER for the offer online BEFORE opening (registration ends 12/31/2026; account must be opened by 1/31/2027)",
-    "notes": ""
+    "notes": "Registration closes 12/31/2026; account must be opened by 01/31/2027. Reports of regional codes in FL; confirm."
   },
   {
     "id": "offer-bmo",
@@ -97,10 +100,10 @@
     "expires": "2026-12-15",
     "status": "Watching",
     "sourceUrl": "https://www.bmo.com",
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
     "restrictions": "Florida is on BMO's eligible-state list; primary applicant must live in an eligible state",
-    "notes": "Reported to end 12/15/2026. Open soon if interested."
+    "notes": "Ends 12/15/2026 (5 days). FL eligible; $1,000+ DD each month for 6 months."
   },
   {
     "id": "offer-td",
@@ -108,16 +111,16 @@
     "product": "Beyond Checking / Complete Checking",
     "category": "Checking",
     "bonusAmount": 300,
-    "bonusLabel": "$300 Beyond / $200 Complete",
-    "requirement": "Beyond: ~$2,500 direct deposits within 60 days (each deposit $250+)",
+    "bonusLabel": "$200 Complete / $300 Beyond",
+    "requirement": "Complete: $500+ DD within 60 days (each deposit $250+). Beyond: $2,500+ DD within 60 days",
     "timeframe": "60 days",
     "directDepositRequired": true,
-    "minDeposit": 2500,
+    "minDeposit": 500,
     "monthlyFee": "Waivable",
-    "expires": "",
+    "expires": "2027-01-30",
     "status": "Watching",
     "sourceUrl": "https://www.td.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
     "restrictions": "STRICT: ineligible if you have EVER received a prior TD checking bonus, or have/closed TD checking within 12 months",
     "notes": ""
@@ -157,9 +160,9 @@
     "expires": "",
     "status": "Watching",
     "sourceUrl": "https://www.citi.com",
-    "lastChecked": "2026-10-14",
-    "florida": "Yes",
-    "restrictions": "New-to-bank funds required",
+    "lastChecked": "2026-12-10",
+    "florida": "Verify",
+    "restrictions": "Reported market limitations in Florida for standard Citi checking bonuses. Enter your FL ZIP on Citi's promo page to confirm before applying.",
     "notes": ""
   },
   {
@@ -197,9 +200,9 @@
     "expires": "2027-03-31",
     "status": "Watching",
     "sourceUrl": "https://www.53.com",
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
-    "restrictions": "No Fifth Third deposit account in the past 13 months",
+    "restrictions": "No Fifth Third checking account closed within the past 13 months. Use offer code.",
     "notes": ""
   },
   {
@@ -277,7 +280,7 @@
     "expires": "2027-01-15",
     "status": "Watching",
     "sourceUrl": "https://www.huntington.com",
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
     "restrictions": "Florida is listed in Huntington's eligible states. No Huntington checking in past 12 months; confirm your ZIP on the offer page.",
     "notes": "Florida eligibility now reported by two sources."
@@ -457,10 +460,13 @@
     "expires": "",
     "status": "Watching",
     "sourceUrl": "https://www.chase.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-12-10",
     "florida": "Yes",
     "restrictions": "Large new-money requirement",
-    "notes": "$1k/$2k/$3k at $150k/$250k/$500k tiers."
+    "notes": "$1k/$2k/$3k at $150k/$250k/$500k tiers.",
+    "cooldown": true,
+    "cooldownYears": 2,
+    "closeDate": ""
   },
   {
     "id": "offer-synovus",
@@ -497,7 +503,7 @@
     "expires": "2026-12-11",
     "status": "Watching",
     "sourceUrl": "https://www.key.com",
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-12-10",
     "florida": "No",
     "restrictions": "Offer limited to 15 states (AK, CO, CT, ID, IN, MA, ME, MI, NY, OH, OR, PA, UT, VT, WA). Florida is not included.",
     "notes": "Excluded from the Florida view."
@@ -585,7 +591,7 @@
   {
     "category": "Bundle",
     "status": "Watching",
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-12-10",
     "id": "offer-chase900",
     "institution": "Chase",
     "product": "Checking + Savings bundle",
@@ -600,7 +606,10 @@
     "florida": "Verify",
     "restrictions": "May be a tiered or targeted offer; confirm the exact tier and your eligibility.",
     "sourceUrl": "https://www.chase.com",
-    "notes": "Reported by an aggregator; terms not confirmed."
+    "notes": "Reported by an aggregator; terms not confirmed.",
+    "cooldown": true,
+    "cooldownYears": 2,
+    "closeDate": ""
   },
   {
     "category": "Premium",
@@ -640,5 +649,65 @@
     "restrictions": "Footprint states reportedly include FL; confirm for your ZIP. Top tiers need large balances.",
     "sourceUrl": "https://www.citizensbank.com",
     "notes": "Earlier I said Citizens was not in Florida. A newer aggregator lists FL; verify."
+  },
+  {
+    "category": "Checking",
+    "status": "Watching",
+    "lastChecked": "2026-12-10",
+    "id": "offer-usbank",
+    "institution": "U.S. Bank",
+    "product": "Smartly / Standard Checking",
+    "bonusAmount": 450,
+    "bonusLabel": "$250 / $350 / $450 tiers",
+    "requirement": "Direct deposits within 90 days: $2,000-4,999=$250, $5,000-7,999=$350, $8,000+=$450; enroll in online/mobile banking",
+    "timeframe": "90 days",
+    "directDepositRequired": true,
+    "minDeposit": 2000,
+    "monthlyFee": "$12 (waivable)",
+    "expires": "",
+    "florida": "Verify",
+    "restrictions": "Reported widely available, but U.S. Bank offers are footprint/targeting dependent; confirm for your FL ZIP. New customers only.",
+    "sourceUrl": "https://www.usbank.com",
+    "notes": "New this refresh. End date not found."
+  },
+  {
+    "category": "Checking",
+    "status": "Watching",
+    "lastChecked": "2026-12-10",
+    "id": "offer-santander",
+    "institution": "Santander Bank",
+    "product": "Simply Right / Select Checking",
+    "bonusAmount": 500,
+    "bonusLabel": "$300 / $500",
+    "requirement": "Promo code, open in a branch. $300: $2,000+ avg daily balance + 1 direct deposit in 90 days. $500: $5,000+ avg daily balance + direct deposit",
+    "timeframe": "90 days",
+    "directDepositRequired": true,
+    "minDeposit": 2000,
+    "monthlyFee": "Varies",
+    "expires": "2026-12-18",
+    "florida": "Yes",
+    "restrictions": "IN-BRANCH only with promo code; eligible states listed include FL. Ends 12/18/2026.",
+    "sourceUrl": "https://www.santanderbank.com",
+    "notes": "New this refresh. Ends in 8 days."
+  },
+  {
+    "category": "Checking",
+    "status": "Watching",
+    "lastChecked": "2026-12-10",
+    "id": "offer-ally",
+    "institution": "Ally Bank",
+    "product": "Spending Account",
+    "bonusAmount": 300,
+    "bonusLabel": "$300",
+    "requirement": "Fund within 30 days; $1,000+ direct deposit per month for 6 consecutive months (paid in installments); promo code",
+    "timeframe": "6 months",
+    "directDepositRequired": true,
+    "minDeposit": 1000,
+    "monthlyFee": "$0",
+    "expires": "2026-12-10",
+    "florida": "Yes",
+    "restrictions": "Nationwide online. Reported end date is TODAY (12/10/2026); may already be gone.",
+    "sourceUrl": "https://www.ally.com",
+    "notes": "New this refresh. Likely expiring/expired."
   }
 ]
