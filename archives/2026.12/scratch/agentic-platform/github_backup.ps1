@@ -84,7 +84,7 @@ Log-Message "Mirroring active scratch files to backup repository..."
 $srcScratch = "C:\Users\Ubu\.gemini\antigravity\scratch"
 $destScratch = "$backupRepoPath\scratch"
 
-& robocopy $srcScratch $destScratch /MIR /R:1 /W:1 /NFL /NDL /NJH /NJS /XD node_modules .git PortableGit /XF *.log *.env discord_config.json test_gemini.js *.wav *.mp4 *.bmp | Out-Null
+& robocopy $srcScratch $destScratch /MIR /R:1 /W:1 /NFL /NDL /NJH /NJS /XD node_modules .git PortableGit /XF *.log *.env discord_config.json test_gemini.js *.wav *.mp4 *.bmp *.exe | Out-Null
 $exitScratch = $LASTEXITCODE
 if ($exitScratch -ge 8) {
     Log-Message "❌ Error: Robocopy failed to mirror scratch files. Exit Code: $exitScratch"
@@ -106,7 +106,7 @@ Log-Message "Mirroring radiant-darwin project files..."
 $srcDarwin = "C:\Users\Ubu\Documents\antigravity\radiant-darwin"
 $destDarwin = "$backupRepoPath\radiant-darwin"
 
-& robocopy $srcDarwin $destDarwin /MIR /R:1 /W:1 /NFL /NDL /NJH /NJS /XD node_modules .git /XF *.log *.env *credentials.json *.wav *.mp4 *.bmp | Out-Null
+& robocopy $srcDarwin $destDarwin /MIR /R:1 /W:1 /NFL /NDL /NJH /NJS /XD node_modules .git /XF *.log *.env *credentials.json *.wav *.mp4 *.bmp *.exe inject_key.ts inject_token.ts | Out-Null
 $exitDarwin = $LASTEXITCODE
 if ($exitDarwin -ge 8) {
     Log-Message "❌ Error: Robocopy failed to mirror radiant-darwin project. Exit Code: $exitDarwin"
@@ -142,7 +142,7 @@ The previous month's backup is now frozen and will be preserved under its respec
 
 # Cleanup sensitive/unwanted files from the backup repo to prevent secret scans/bloat
 Log-Message "Purging sensitive files and transcripts from backup repository..."
-Get-ChildItem -Path $backupRepoPath -Recurse -Include *.log, *.env, .env, discord_config.json, *.jsonl, *credentials.json, test_gemini.js, *.wav, *.mp4, *.bmp -ErrorAction SilentlyContinue | Remove-Item -Force
+Get-ChildItem -Path $backupRepoPath -Recurse -Include *.log, *.env, .env, discord_config.json, *.jsonl, *credentials.json, test_gemini.js, *.wav, *.mp4, *.bmp, *.exe, inject_key.ts, inject_token.ts -ErrorAction SilentlyContinue | Remove-Item -Force
 
 # 4. Prune Archives Older than 180 days
 $archivesParent = "$backupRepoPath\archives"
@@ -191,18 +191,33 @@ Log-Message "Staging files in backup repository..."
 & $gitExe -C $backupRepoPath add -A
 
 $status = & $gitExe -C $backupRepoPath status --porcelain
-if ([string]::IsNullOrEmpty($status)) {
+$hasNewCommit = $false
+if (-not [string]::IsNullOrEmpty($status)) {
+    Log-Message "Committing changes..."
+    $dateStr = Get-Date -Format "yyyy-MM-dd HH:mm"
+    $commitResult = & $gitExe -C $backupRepoPath commit -m "Backup $dateStr" 2>&1
+    Log-Message "Commit Output: $commitResult"
+    $hasNewCommit = $true
+}
+
+$gitUrl = "https://${token}@github.com/UbuOrchestration/AntigravityBrainbackup.git"
+$localHead = (& $gitExe -C $backupRepoPath rev-parse HEAD 2>&1).Trim()
+$remoteLine = & $gitExe -c credential.helper= -C $backupRepoPath ls-remote $gitUrl refs/heads/main 2>&1
+$remoteHead = ""
+if ($LASTEXITCODE -eq 0 -and -not [string]::IsNullOrEmpty($remoteLine)) {
+    $remoteHead = (($remoteLine | Select-Object -First 1) -split "\s+")[0].Trim()
+}
+
+if (-not $hasNewCommit -and $localHead -eq $remoteHead -and -not [string]::IsNullOrEmpty($remoteHead)) {
     Log-Message "✅ Backup completed: No changes to push."
     exit 0
 }
 
-Log-Message "Committing changes..."
-$dateStr = Get-Date -Format "yyyy-MM-dd HH:mm"
-$commitResult = & $gitExe -C $backupRepoPath commit -m "Backup $dateStr" 2>&1
-Log-Message "Commit Output: $commitResult"
+if (-not $hasNewCommit) {
+    Log-Message "Detected unpushed local commit(s) (Local: $localHead vs Remote: $remoteHead). Retrying push..."
+}
 
 Log-Message "Pushing changes to GitHub..."
-$gitUrl = "https://${token}@github.com/UbuOrchestration/AntigravityBrainbackup.git"
 $pushResult = & $gitExe -c credential.helper= -C $backupRepoPath push $gitUrl main --force 2>&1
 Log-Message "Push Output: $pushResult"
 

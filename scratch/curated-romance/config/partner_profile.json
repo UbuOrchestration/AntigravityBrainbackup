@@ -69,24 +69,36 @@
     }
   ],
   "reminder_preferences": {
+    "standard_briefing_schedule": {
+      "status": "active",
+      "days": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "time": "17:30",
+      "timezone": "America/New_York",
+      "notes": "Partially paused from daily 10:00-12:00 randomized window; now runs Tuesdays and Thursdays at 5:30 PM"
+    },
     "daily_micro_gesture_window": {
+      "status": "paused",
       "start": "10:00",
       "end": "12:00",
       "timezone": "America/New_York"
     },
     "commute_window": {
+      "status": "paused",
       "time": "17:30",
       "days": "Monday-Friday",
       "focus": "Evening dinner triage, arms-free baby swap, and zero-demand decompression"
     },
     "weekend_festivities_digest": {
+      "status": "active",
       "time": "13:00",
       "day": "Friday",
       "focus": "Weekend Festivities: child-friendly and outdoor/adventurous events in Orlando area within 45 mins of 32825",
       "sources": ["Eventbrite Orlando Family/Outdoor Feeds", "Visit Orlando", "Central FL Community Staples"]
     },
     "weekend_date_planning_days": [
-      "Wednesday",
       "Thursday"
     ],
     "notification_channel": "Agentmail Email Briefing",

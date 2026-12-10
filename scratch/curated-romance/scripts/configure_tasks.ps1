@@ -1,19 +1,23 @@
 # configure_tasks.ps1
-# Registers a Windows Scheduled Task "CuratedRomanceDailyBriefing" to run daily at 10:00 AM
+# Registers Windows Scheduled Task "CuratedRomanceDailyBriefing" to send the standard briefing
+# every Tuesday and Thursday at 5:30 PM local time (DST-safe StartBoundary).
 
 $TaskName = "CuratedRomanceDailyBriefing"
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$PsScript = Join-Path $ScriptDir "daily_scheduler.ps1"
+$ProjectDir = Split-Path -Parent $ScriptDir
+$NodeScript = Join-Path $ProjectDir "engine\send_reminder.js"
 
-Write-Host "Registering Windows Scheduled Task '$TaskName' to trigger daily at 10:00 AM..."
+Write-Host "Registering Windows Scheduled Task '$TaskName' to trigger Tuesday & Thursday at 5:30 PM..."
 
-$Action = New-ScheduledTaskAction -Execute "powershell.exe" -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$PsScript`""
-$Trigger = New-ScheduledTaskTrigger -Daily -At "10:00AM"
+$Action = New-ScheduledTaskAction -Execute "node.exe" -Argument "`"$NodeScript`""
+$Trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Tuesday,Thursday -At "5:30PM"
+# Strip timezone offset so Windows runs at 5:30 PM local wall-clock time across DST changes
+$Trigger.StartBoundary = (Get-Date -Hour 17 -Minute 30 -Second 0).ToString("yyyy-MM-ddTHH:mm:ss")
 $Settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable
 
 try {
     Unregister-ScheduledTask -TaskName $TaskName -Confirm:$false -ErrorAction SilentlyContinue
-    Register-ScheduledTask -TaskName $TaskName -Action $Action -Trigger $Trigger -Settings $Settings -Description "Daily Curated Romance partner briefing for stay-at-home mom partner."
+    Register-ScheduledTask -TaskName $TaskName -Action $Action -Trigger $Trigger -Settings $Settings -Description "Curated Romance standard partner briefing on Tuesdays and Thursdays at 5:30 PM."
     Write-Host "Successfully registered scheduled task '$TaskName'."
 } catch {
     Write-Host "Failed to register scheduled task: $_"
