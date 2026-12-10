@@ -65,6 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (city !== 'ALL' && (p.area || p.city) !== city) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
       if (era === 'covid' && !c.isPrimeCovidEra) return false;
+      if (era === 'lowrate' && c.interestRate > 5.30) return false;
       if (c.estimatedMonthlyCost > maxMonthly) return false;
 
       const gap = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
@@ -300,6 +301,24 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${c.rawEquityGapAtFMV <= 0 ? '$0 (FMV ≤ Balance!)' : money(c.equityGapAtFMV)}
               </span>
             </div>
+            <div style="margin-top:0.65rem; padding:0.65rem 0.8rem; border-radius:8px; background:rgba(0,245,212,0.06); border:1px solid rgba(0,245,212,0.28); font-size:0.78rem;">
+              <div style="font-weight:700; color:var(--color-primary); margin-bottom:0.35rem;">
+                <i class="fa-solid fa-crosshairs"></i> $10k Cash Snipe Strategy (DOM / Repair Negotiation)
+              </div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; margin-bottom:0.2rem; color:var(--color-text-main);">
+                <span>Target Offer ($10k cash gap):</span>
+                <strong class="mono text-teal">${money(c.targetOffer10k)}</strong>
+              </div>
+              <div style="font-size:0.73rem; color:var(--color-text-muted); margin-bottom:0.35rem;">
+                ${c.negotiationDiscount10k === 0
+                  ? '<span class="text-green">Fits your $10k cash right at Asking Price ($0 discount needed)!</span>'
+                  : `Needs <strong class="${c.negotiationDiscount10kPct <= 8 ? 'text-green' : 'text-amber'}">${money(c.negotiationDiscount10k)} (${c.negotiationDiscount10kPct}%)</strong> off Ask via DOM/repairs`}
+              </div>
+              <div style="display:flex; justify-content:space-between; gap:0.5rem; color:var(--color-text-muted); border-top:1px solid rgba(255,255,255,0.08); padding-top:0.3rem;">
+                <span>Max Stretch Offer ($20k gap): <strong class="mono" style="color:#fff;">${money(c.targetOffer20k)}</strong></span>
+                <span>${c.negotiationDiscount20k === 0 ? '<strong class="text-green">Fits at Ask</strong>' : `−${money(c.negotiationDiscount20k)} (${c.negotiationDiscount20kPct}%)`}</span>
+              </div>
+            </div>
             ${p.orBook || p.clerkInstrument ? `
               <div class="stat-row">
                 <span class="k">County Clerk Deed / Mortgage Ref</span>
@@ -382,8 +401,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
             ${c.bridgeLienAmount > 0 ? `
               <div style="margin-top:0.55rem; padding:0.55rem 0.75rem; border-radius:8px; background:rgba(0,10,102,0.35); border:1px solid rgba(56,189,248,0.28); font-size:0.76rem; color:var(--color-text-muted);">
-                <strong style="color:#fff;"><i class="fa-solid fa-bridge text-teal"></i> $40k Cash + 2nd Lien Bridge Option:</strong>
-                Bring <strong>$40,000</strong> cash + <strong>${money(c.bridgeLienAmount)}</strong> 2nd lien (~8.25%/15yr = +${money(c.bridgeLienMonthly)}/mo) →
+                <strong style="color:#fff;"><i class="fa-solid fa-bridge text-teal"></i> $10k Cash + 2nd Lien Bridge (if paying FMV):</strong>
+                Bring <strong>$10,000</strong> cash + <strong>${money(c.bridgeLienAmount)}</strong> 2nd lien (~8.25%/15yr = +${money(c.bridgeLienMonthly)}/mo) →
                 Blended total <strong class="${c.blendedMonthlyWithBridge <= 3000 ? 'text-green' : 'text-amber'}">${money(c.blendedMonthlyWithBridge)}/mo</strong>
                 ${c.blendedSavingsVsMarket > 0 ? ` (still saves <strong>${money(c.blendedSavingsVsMarket)}/mo</strong> vs. new loan!)` : ''}
               </div>

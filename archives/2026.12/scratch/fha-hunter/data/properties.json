@@ -1,5 +1,1400 @@
 [
   {
+    "id": "prop-10083-eagle-creek",
+    "address": "10083 Eagle Creek Center Blvd",
+    "city": "Orlando",
+    "area": "Lake Nona",
+    "state": "FL",
+    "zip": "32832",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 355000,
+    "beds": 2,
+    "baths": 2.5,
+    "sqft": 1639,
+    "yearBuilt": 2014,
+    "dom": 114,
+    "hoaMonthly": 350,
+    "mlsId": "S5155790",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/10083-Eagle-Creek-Center-Blvd-32832/home/56334178",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/790/genMid.S5155790_0.jpg",
+    "apn": "312429230500830",
+    "altKey": "312429230500830",
+    "assessorUrl": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312429230500830",
+    "ownerName": "WOFFORD JAMES WILLARD III & WOFFORD FLORDELIZA YOUNG",
+    "ownerMailingAddress": "24 BLENHEIM CLOSE WEST ROW",
+    "homesteaded": false,
+    "realtorName": "Maria Zapata Sevilla",
+    "realtorBrokerage": "The Firm RE / Anchor Real Estate",
+    "realtorPhone": "(954) 675-2458",
+    "realtorEmail": "mariasevilla.fl@gmail.com",
+    "purchaseDate": "2022-03-21",
+    "purchasePrice": 375000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5401,
+    "comps": [
+      {
+        "address": "14044 MILLINGTON ST",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1353,
+        "yearBuilt": 2016,
+        "salePrice": 339100,
+        "saleDate": "2026-10",
+        "pricePerSqft": 251
+      },
+      {
+        "address": "9892 BUCKLOW HILL DR",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1708,
+        "yearBuilt": 2023,
+        "salePrice": 415000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 243
+      },
+      {
+        "address": "9999 EAGLE CREEK CENTER BLVD",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1639,
+        "yearBuilt": 2014,
+        "salePrice": 315000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 192
+      },
+      {
+        "address": "8410 KELSALL DR",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1676,
+        "yearBuilt": 2012,
+        "salePrice": 345000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 206
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "A-",
+        "districtNote": "Top-tier Lake Nona (32832) feeder: 9/10 Eagle Creek Elem, 9/10 Lake Nona Middle, 7/10 Lake Nona High",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Eagle Creek Elementary",
+            "rating": "9/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Lake Nona Middle",
+            "rating": "9/10"
+          },
+          {
+            "level": "High",
+            "name": "Lake Nona High",
+            "rating": "7/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 9.4,
+        "grade": "A+",
+        "summary": "Guard-Gated Eagle Creek Golf Community in Lake Nona (32832) — Championship golf, clubhouse & top OCPS schools",
+        "amenities": [
+          "24/7 Guard-Gated Golf Community",
+          "Resort Clubhouse, Pools & Tennis",
+          "9/10 Eagle Creek Elem & Lake Nona Mid",
+          "2-Car Garage + Versatile Loft",
+          "Lake Nona Medical City & Boxi Park"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 19 Lake Nona Blvd",
+          "distanceMi": 2.5,
+          "driveMins": 5
+        },
+        {
+          "name": "SR-528",
+          "exit": "Beachline Expy · Exit 13 Narcoossee Rd",
+          "distanceMi": 6.8,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Lake Nona Creekside",
+          "detail": "14185 Lake Nona Blvd",
+          "distanceMi": 1.5,
+          "driveMins": 3
+        },
+        {
+          "name": "Walmart Supercenter",
+          "detail": "11930 Narcoossee Rd",
+          "distanceMi": 2.4,
+          "driveMins": 5
+        },
+        {
+          "name": "Publix at Cornerstone at Lake Hart",
+          "detail": "10615 Narcoossee Rd",
+          "distanceMi": 4,
+          "driveMins": 8
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "PRIME COVID-ERA LAKE NONA SNIPE! Official OCPA deed verified: Mar 21, 2022 for $375,000 (~4.05% est. rate!). Out-of-country seller (UK mailing address) listed $20k BELOW purchase at $355k (114 DOM!). Equity Gap is only ~$19.5k — negotiating just 2.8% off ask ($345.2k) hits your exact $10k cash budget! Verify FHA mortgage via Orange County Comptroller."
+  },
+  {
+    "id": "prop-9421-randal-park",
+    "address": "9421 Randal Park Blvd",
+    "city": "Orlando",
+    "area": "Lake Nona",
+    "state": "FL",
+    "zip": "32832",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 369900,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1516,
+    "yearBuilt": 2021,
+    "dom": 137,
+    "hoaMonthly": 324,
+    "mlsId": "O6427735",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/9421-Randal-Park-Blvd-32832/home/171110956",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/735/genMid.O6427735_0.jpg",
+    "apn": "312405803001040",
+    "altKey": "312405803001040",
+    "assessorUrl": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312405803001040",
+    "ownerName": "WHYTE SHERENE C",
+    "ownerMailingAddress": "9421 RANDAL PARK BLVD, ORLANDO, FL, 32832",
+    "homesteaded": true,
+    "realtorName": "Ray Lopez",
+    "realtorBrokerage": "Keller Williams Advantage II Realty",
+    "realtorPhone": "(407) 697-8298",
+    "purchaseDate": "2021-08-19",
+    "purchasePrice": 337600,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "annualTax": 5337,
+    "comps": [
+      {
+        "address": "10520 BURROWS ST",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1779,
+        "yearBuilt": 2015,
+        "salePrice": 400000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 225
+      },
+      {
+        "address": "8650 VEDDER LN",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1549,
+        "yearBuilt": 2017,
+        "salePrice": 375000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 242
+      },
+      {
+        "address": "10235 CALA LILY TRL UNIT 35A",
+        "city": "Orlando",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1305,
+        "yearBuilt": 2006,
+        "salePrice": 242000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 185
+      },
+      {
+        "address": "9586 POPLAR RIDGE AVE",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1597,
+        "yearBuilt": 2021,
+        "salePrice": 365000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 229
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "A-",
+        "districtNote": "Elite Lake Nona (32832) feeder: 9/10 Sun Blaze Elem, 8/10 Innovation Middle, 7/10 Lake Nona High",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Sun Blaze Elementary",
+            "rating": "9/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Innovation Middle",
+            "rating": "8/10"
+          },
+          {
+            "level": "High",
+            "name": "Lake Nona High",
+            "rating": "7/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 9.3,
+        "grade": "A+",
+        "summary": "Randal Park / Randal Walk in Lake Nona (32832) — Newer 2021 master-planned community with resort pool & trails",
+        "amenities": [
+          "Randal Park Resort Pool & Clubhouse",
+          "9/10 Sun Blaze Elementary",
+          "Miles of Conservation Trails & Parks",
+          "SR-417 & SR-528 Direct Commute",
+          "Lake Nona Town Center & Boxi Park"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-528",
+          "exit": "Beachline Expy · Exit 13 Narcoossee Rd",
+          "distanceMi": 3.3,
+          "driveMins": 8
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 19 Lake Nona Blvd",
+          "distanceMi": 3.7,
+          "driveMins": 7
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Cornerstone at Lake Hart",
+          "detail": "10615 Narcoossee Rd",
+          "distanceMi": 2.1,
+          "driveMins": 7
+        },
+        {
+          "name": "Walmart Supercenter",
+          "detail": "11930 Narcoossee Rd",
+          "distanceMi": 4.1,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at Lake Nona Creekside",
+          "detail": "14185 Lake Nona Blvd",
+          "distanceMi": 5.2,
+          "driveMins": 9
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "ULTRA-LOW 2.68% PRIME COVID RATE IN LAKE NONA! Official OCPA deed verified: Aug 19, 2021 for $337,600 (~2.68% est. rate — Est. Monthly ONLY ~$2,378/mo, saving ~$870/mo vs. new loan!). Asking $369.9k vs. ~$333.8k FMV (+$36k over comps, 137 DOM!). Negotiating down to comps cuts Gap to ~$43.6k (even with $10k cash + 2nd lien bridge, blended total is ~$2,704/mo!). Verify FHA on Orange Comptroller."
+  },
+  {
+    "id": "prop-617-pinebranch",
+    "address": "617 Pinebranch Cir",
+    "city": "Winter Springs",
+    "area": "Winter Springs",
+    "state": "FL",
+    "zip": "32708",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 325000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1602,
+    "yearBuilt": 2005,
+    "dom": 133,
+    "hoaMonthly": 263,
+    "mlsId": "O6429343",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Springs/617-Pinebranch-Cir-32708/home/46329578",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/343/genMid.O6429343_0.jpg",
+    "apn": "04-21-31-507-0000-0670",
+    "altKey": "04213150700000670",
+    "assessorUrl": "https://parceldetails.scpafl.org/ParcelDetailInfo.aspx?PID=04213150700000670",
+    "orBook": "10257",
+    "orPage": "50",
+    "ownerName": "PATTERSON, MICHELLE",
+    "ownerMailingAddress": "PO BOX 7390  GREAT FALLS, MT 59406-7390",
+    "homesteaded": false,
+    "realtorName": "Michelle Sims",
+    "realtorBrokerage": "IAD Florida LLC",
+    "realtorPhone": "(407) 506-8899",
+    "purchaseDate": "2022-06-09",
+    "purchasePrice": 325500,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "72 CANTERBURY BELL DR OVIEDO FL 32765",
+        "city": "Winter Springs",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1568,
+        "yearBuilt": 2008,
+        "salePrice": 359000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 229
+      },
+      {
+        "address": "572 PINEBRANCH CIR WINTER SPRINGS FL 32708",
+        "city": "Winter Springs",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1564,
+        "yearBuilt": 2005,
+        "salePrice": 320000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 205
+      },
+      {
+        "address": "983 OAK DR OVIEDO FL 32765",
+        "city": "Winter Springs",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1361,
+        "yearBuilt": 1972,
+        "salePrice": 274000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 201
+      },
+      {
+        "address": "576 PINEBRANCH CIR WINTER SPRINGS FL 32708",
+        "city": "Winter Springs",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1602,
+        "yearBuilt": 2005,
+        "salePrice": 340000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 212
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County district — 9/10 Layer Elementary feeder in Winter Springs (32708)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Layer Elementary",
+            "rating": "9/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Indian Trails Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Springs High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.9,
+        "grade": "A",
+        "summary": "Gated Barclay Reserve in Winter Springs (32708) — Waterfront end-unit townhome minutes to Town Center & SR-417",
+        "amenities": [
+          "Gated Tree-Lined Community",
+          "Waterfront Pond & Fountain Views",
+          "New A/C (Jul 2025) & Appliances",
+          "A-Rated Seminole Schools (9/10 Elem)",
+          "Winter Springs Town Center & Cross Seminole Trail"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 44 SR-434",
+          "distanceMi": 3.2,
+          "driveMins": 6
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 94 · SR-434 Longwood",
+          "distanceMi": 11.7,
+          "driveMins": 22
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Winter Springs Town Center",
+          "detail": "1160 E SR-434",
+          "distanceMi": 3.7,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at Tuscawilla Bend",
+          "detail": "5655 Red Bug Lake Rd",
+          "distanceMi": 4.8,
+          "driveMins": 12
+        },
+        {
+          "name": "ALDI",
+          "detail": "1450 E Semoran Blvd · Casselberry",
+          "distanceMi": 8.6,
+          "driveMins": 19
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "SWEET-SPOT $2,712/MO WINTER SPRINGS SNIPE! Official SCPAFL deed verified: Jun 9, 2022 for $325,500 (~5.25% est. rate). Out-of-state seller (Montana mailing address), 133 DOM, listed below purchase at $325k (Gap ~$27.7k). Negotiating just 5.4% off ask ($307.3k) via 133 DOM hits your $10k cash budget! Verify FHA mortgage on Seminole County Clerk."
+  },
+  {
+    "id": "prop-2326-carrabelle",
+    "address": "2326 Carrabelle Way",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 308000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1575,
+    "yearBuilt": 2022,
+    "dom": 82,
+    "hoaMonthly": 250,
+    "mlsId": "O6443033",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/2326-Carrabelle-Way-32771/home/173783286",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/033/genMid.O6443033_0.jpg",
+    "apn": "33-19-31-518-0000-0990",
+    "altKey": "33193151800000990",
+    "assessorUrl": "https://parceldetails.scpafl.org/ParcelDetailInfo.aspx?PID=33193151800000990",
+    "orBook": "10233",
+    "orPage": "1554",
+    "ownerName": "TULLOCH, JACQUELINE V & WHATLEY, JOEL T",
+    "ownerMailingAddress": "3890 ROYAL AZALEA WAY  SANFORD, FL 32773-6559",
+    "homesteaded": false,
+    "realtorName": "Dana Gold",
+    "realtorBrokerage": "RE/MAX Assured",
+    "realtorPhone": "(407) 739-5900",
+    "purchaseDate": "2022-04-28",
+    "purchasePrice": 295200,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "fairMarketValueOverride": 308000,
+    "comps": [
+      {
+        "address": "2271 HOLLYBERRY WAY SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1575,
+        "yearBuilt": 2021,
+        "salePrice": 310000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 197
+      },
+      {
+        "address": "2033 TWIN FLOWER LN SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1510,
+        "yearBuilt": 2022,
+        "salePrice": 345000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 228
+      },
+      {
+        "address": "3842 SILVERSTREAM TER SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1516,
+        "yearBuilt": 2021,
+        "salePrice": 339300,
+        "saleDate": "2025-10",
+        "pricePerSqft": 224
+      },
+      {
+        "address": "3945 ANGOLA LN SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1516,
+        "yearBuilt": 2021,
+        "salePrice": 345000,
+        "saleDate": "2025-09",
+        "pricePerSqft": 228
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Public Schools — West Sanford / Lake Mary 32771 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 Choice / Bentley Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford Middle (Math/Sci Magnet)",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "The Landings at Riverbend (Sanford 32771) — Newer 2022 townhomes near Lake Mary, SR-417 & Riverwalk",
+        "amenities": [
+          "Newer 2022 Construction",
+          "Minutes to Lake Mary & I-4 / SR-417",
+          "Seminole Towne Center Retail",
+          "Sanford Riverwalk & Marina Nearby",
+          "Community Pool & Cabana"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 6,
+          "driveMins": 12
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 8.6,
+          "driveMins": 16
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln",
+          "distanceMi": 4,
+          "driveMins": 8
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 7.9,
+          "driveMins": 16
+        },
+        {
+          "name": "Publix at Lake Forest",
+          "detail": "5240 W SR-46",
+          "distanceMi": 9.6,
+          "driveMins": 17
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "SPRING 2022 ~4.75% RATE & $2,375/MO PAYMENT! Official SCPAFL deed verified: Apr 28, 2022 for $295,200 (~4.75% est. rate — saves ~$311/mo vs. new loan!). Absentee owner, 82 DOM, Gap @ Ask ~$41k. Negotiating 6.8%–10.1% off ask ($277k–$287k) hits $10k–$20k cash. Verify FHA mortgage on Seminole County Clerk."
+  },
+  {
+    "id": "prop-1514-muir",
+    "address": "1514 Muir Cir",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34711",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 324000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1569,
+    "yearBuilt": 2001,
+    "dom": 208,
+    "hoaMonthly": 33,
+    "mlsId": "O6406292",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/1514-Muir-Cir-34711/home/45885113",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/292/genMid.O6406292_0.jpg",
+    "apn": "202226197500002800",
+    "altKey": "3789915",
+    "assessorUrl": "https://www.lakecopropappr.com/property-details.aspx?AltKey=3789915",
+    "orBook": "6403",
+    "orPage": "2331",
+    "ownerName": "RALPH CHRISTOPHER T & DANIELLE L",
+    "ownerMailingAddress": "1514 MUIR CIR, CLERMONT, FL 34711",
+    "homesteaded": true,
+    "realtorName": "Freddie Crespo",
+    "realtorBrokerage": "Investor's Real Estate LLC",
+    "realtorPhone": "(407) 688-4355",
+    "realtorEmail": "investorsrealestatefl@gmail.com",
+    "purchaseDate": "2024-09-20",
+    "purchasePrice": 315000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "316 BRIMMING LAKE RD",
+        "city": "Clermont",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1414,
+        "yearBuilt": 2000,
+        "salePrice": 340000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 240
+      },
+      {
+        "address": "772 PINE LN",
+        "city": "Clermont",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1598,
+        "yearBuilt": 1956,
+        "salePrice": 375000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 235
+      },
+      {
+        "address": "2230 CALEDONIAN ST",
+        "city": "Clermont",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1677,
+        "yearBuilt": 2005,
+        "salePrice": 375000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 224
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Clermont 34711 suburban school corridor near Waterfront Park & SR-50",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Pine Ridge / Lost Lake Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High (Niche B+)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.7,
+        "grade": "A-",
+        "summary": "Heart of Clermont (34711) — Remodeled single-family home with ultra-low $33/mo HOA & 208 DOM leverage",
+        "amenities": [
+          "Ultra-Low HOA ($33/mo)",
+          "Remodeled Single-Story SFH",
+          "Clermont Waterfront Park & Trail",
+          "Rolling Hills Views",
+          "Minutes to SR-50, US-27 & Turnpike"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "Clermont Pkwy / SR-50 Interchange",
+          "distanceMi": 1.4,
+          "driveMins": 4
+        },
+        {
+          "name": "SR-50",
+          "exit": "W Colonial Dr · Clermont Corridor",
+          "distanceMi": 2.2,
+          "driveMins": 5
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 272 · SR-50 Clermont",
+          "distanceMi": 4.8,
+          "driveMins": 9
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Citrus Tower",
+          "detail": "250 Citrus Tower Blvd",
+          "distanceMi": 0.8,
+          "driveMins": 3
+        },
+        {
+          "name": "ALDI",
+          "detail": "1410 E Hwy 50",
+          "distanceMi": 2.1,
+          "driveMins": 6
+        },
+        {
+          "name": "Walmart Supercenter",
+          "detail": "1450 Johns Lake Rd",
+          "distanceMi": 2.8,
+          "driveMins": 7
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "208 DOM + $2,505/MO SINGLE-FAMILY CLERMONT SNIPE! Official LCPA deed verified: Sep 20, 2024 for $315,000 (~5.75% — lowest 2024 rate window!). Ultra-low $33/mo HOA, Gap @ Ask only ~$24k. On 208 DOM, negotiating just 4.3% off ask ($310k) hits your exact $10k cash budget! Verify FHA on Lake County Clerk."
+  },
+  {
+    "id": "prop-3664-sungrove",
+    "address": "3664 Sungrove Cir",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 360000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1510,
+    "yearBuilt": 2023,
+    "dom": 118,
+    "hoaMonthly": 141,
+    "mlsId": "TB8529870",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/3664-Sungrove-Cir-32771/home/182732009",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/870/genMid.TB8529870_0.jpg",
+    "apn": "33-19-31-522-0000-2020",
+    "altKey": "33193152200002020",
+    "assessorUrl": "https://parceldetails.scpafl.org/ParcelDetailInfo.aspx?PID=33193152200002020",
+    "orBook": "10448",
+    "orPage": "204",
+    "ownerName": "PEREZ-COLON, FELIX R & BAEZ PIZARRO, NATALIE A",
+    "ownerMailingAddress": "3664 SUNGROVE CIR  SANFORD, FL 32771-9152",
+    "homesteaded": false,
+    "realtorName": "Julio Torres",
+    "realtorBrokerage": "eXp Realty LLC",
+    "realtorPhone": "(910) 624-9755",
+    "realtorEmail": "julio.torres@exprealty.com",
+    "purchaseDate": "2023-05-25",
+    "purchasePrice": 345000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "2057 TWIN FLOWER LN SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1510,
+        "yearBuilt": 2023,
+        "salePrice": 355000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 235
+      },
+      {
+        "address": "2021 APALACHICOLA LN SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1815,
+        "yearBuilt": 2023,
+        "salePrice": 404400,
+        "saleDate": "2026-09",
+        "pricePerSqft": 223
+      },
+      {
+        "address": "3624 SUNGROVE CIR SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1510,
+        "yearBuilt": 2024,
+        "salePrice": 365000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 242
+      },
+      {
+        "address": "340 BELLA ROSA CIR SANFORD FL 32771",
+        "city": "Sanford",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1564,
+        "yearBuilt": 2011,
+        "salePrice": 350000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 224
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Public Schools — Gated Eastgrove community in Sanford 32771",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 Choice / Bentley Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford Middle (Magnet)",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "Gated Eastgrove (Sanford 32771) — Newer 2023 single-family home with low $141/mo HOA near Lake Mary & I-4",
+        "amenities": [
+          "Gated Newer 2023 Community",
+          "Low HOA ($141/mo)",
+          "Seller Offering Closing Cost Help",
+          "Quick I-4 & SR-417 Access",
+          "Near Lake Mary Dining & Shopping"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 6.3,
+          "driveMins": 13
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 8.9,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln",
+          "distanceMi": 4.3,
+          "driveMins": 10
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 8.2,
+          "driveMins": 17
+        },
+        {
+          "name": "Publix at Lake Forest",
+          "detail": "5240 W SR-46",
+          "distanceMi": 9.8,
+          "driveMins": 18
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "MOTIVATED SELLER OFFERING CLOSING COST ASSISTANCE (118 DOM, BACK ON MARKET)! Official SCPAFL deed verified: May 25, 2023 for $345,000 (2023 new build — ask Julio Torres if seller locked a builder FHA rate buydown in the 4s–5s!). Est. Monthly ~$2,854/mo, Gap @ FMV ~$29.6k. Negotiating 4.8%–7.6% off ask hits $10k–$20k cash!"
+  },
+  {
+    "id": "prop-1416-longville",
+    "address": "1416 Longville Cir",
+    "city": "Tavares",
+    "area": "Tavares",
+    "state": "FL",
+    "zip": "32778",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 325000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1906,
+    "yearBuilt": 2005,
+    "dom": 41,
+    "hoaMonthly": 50,
+    "mlsId": "V4951824",
+    "listingUrl": "https://www.redfin.com/FL/Tavares/1416-Longville-Cir-32778/home/45757704",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/824/genMid.V4951824_0.jpg",
+    "apn": "221926160000006700",
+    "altKey": "3827082",
+    "assessorUrl": "https://www.lakecopropappr.com/property-details.aspx?AltKey=3827082",
+    "orBook": "6288",
+    "orPage": "2401",
+    "ownerName": "TATAR JASON & MICHELLE",
+    "ownerMailingAddress": "1416 LONGVILLE CIR, TAVARES, FL 32778",
+    "homesteaded": true,
+    "realtorName": "Daniel Harvey",
+    "realtorBrokerage": "Coldwell Banker Realty",
+    "realtorPhone": "(689) 220-1532",
+    "realtorEmail": "daniel@thesellcentralteam.com",
+    "purchaseDate": "2024-01-08",
+    "purchasePrice": 322000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "4163 WALTHAM FOREST DR",
+        "city": "Tavares",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1810,
+        "yearBuilt": 2005,
+        "salePrice": 299000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 165
+      },
+      {
+        "address": "1324 KELLOGG DR",
+        "city": "Tavares",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1822,
+        "yearBuilt": 2005,
+        "salePrice": 325000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 178
+      },
+      {
+        "address": "2255 MERRY RD",
+        "city": "Tavares",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1772,
+        "yearBuilt": 2005,
+        "salePrice": 330000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 186
+      },
+      {
+        "address": "1523 LAKE VILLA DR",
+        "city": "Tavares",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1596,
+        "yearBuilt": 2004,
+        "salePrice": 300000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 188
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Tavares / Mount Dora corridor (Lake County Schools — near Lake Saunders & Mount Dora)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Tavares Elementary",
+            "rating": "4/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Tavares Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Tavares High",
+            "rating": "3/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.3,
+        "grade": "B+",
+        "summary": "The Pines at Lake Saunders (Tavares / Mount Dora border) — Spacious 1,906 SF single-family home with $50/mo HOA",
+        "amenities": [
+          "Spacious 1,906 SF SFH",
+          "Ultra-Low HOA ($50/mo)",
+          "Minutes to Historic Downtown Mount Dora",
+          "Harris Chain of Lakes & Seaplane Base",
+          "Publix & US-441 Retail Nearby"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-441",
+          "exit": "Burleigh Blvd · Tavares / Mount Dora",
+          "distanceMi": 2.8,
+          "driveMins": 7
+        },
+        {
+          "name": "SR-429",
+          "exit": "Wekiva Pkwy · Exit 43 SR-46 Mt Dora",
+          "distanceMi": 10.4,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Tavares Crossroads",
+          "detail": "2042 SR-19",
+          "distanceMi": 2.5,
+          "driveMins": 5
+        },
+        {
+          "name": "ALDI",
+          "detail": "17000 US-441 · Mount Dora",
+          "distanceMi": 3.8,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at Mount Dora Plaza",
+          "detail": "18955 US-441",
+          "distanceMi": 4.9,
+          "driveMins": 10
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "1,906 SF SINGLE-FAMILY FOR ~$2,611/MO + ONLY 3.2% OFF ASK FOR $10K CASH! Official LCPA deed verified: Jan 8, 2024 for $322,000 (41 DOM prime sweet spot). Gap @ Ask only ~$20.5k (Gap @ FMV ~$14.5k!). Ultra-low $50/mo HOA right on the Tavares/Mount Dora border. Verify FHA & exact rate with Daniel Harvey."
+  },
+  {
+    "id": "prop-2637-rowan",
+    "address": "2637 Rowan St",
+    "city": "Tavares",
+    "area": "Tavares",
+    "state": "FL",
+    "zip": "32778",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "askingPrice": 339000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1690,
+    "yearBuilt": 2021,
+    "dom": 77,
+    "hoaMonthly": 77,
+    "mlsId": "O6444174",
+    "listingUrl": "https://www.redfin.com/FL/Tavares/2637-Rowan-St-32778/home/178355632",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/174/genMid.O6444174_0.jpg",
+    "apn": "151926002000003300",
+    "altKey": "3927300",
+    "assessorUrl": "https://www.lakecopropappr.com/property-details.aspx?AltKey=3927300",
+    "orBook": "6075",
+    "orPage": "0899",
+    "ownerName": "REDA AZIZ JENNAL F AND REMON R FAYEZ AZIZ",
+    "ownerMailingAddress": "8871 NW 160TH TER, HIALEAH, FL 33018",
+    "homesteaded": true,
+    "realtorName": "Daisy Alvarez",
+    "realtorBrokerage": "Keller Williams Legacy Realty",
+    "realtorPhone": "(689) 343-4461",
+    "realtorEmail": "daisy.alvarez@kw.com",
+    "purchaseDate": "2022-12-30",
+    "purchasePrice": 335000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "1324 KELLOGG DR",
+        "city": "Tavares",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1822,
+        "yearBuilt": 2005,
+        "salePrice": 325000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 178
+      },
+      {
+        "address": "1409 KELLOGG DR",
+        "city": "Tavares",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1472,
+        "yearBuilt": 2005,
+        "salePrice": 295000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 200
+      },
+      {
+        "address": "3543 SALVIA CT",
+        "city": "Tavares",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 1876,
+        "yearBuilt": 2026,
+        "salePrice": 336500,
+        "saleDate": "2026-10",
+        "pricePerSqft": 179
+      },
+      {
+        "address": "1523 LAKE VILLA DR",
+        "city": "Tavares",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1596,
+        "yearBuilt": 2004,
+        "salePrice": 300000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 188
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Avalon Park of Tavares (Lake County Schools — 2021 build minutes to Mount Dora)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Tavares Elementary",
+            "rating": "4/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Tavares Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Tavares High",
+            "rating": "3/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.4,
+        "grade": "B+",
+        "summary": "Avalon Park of Tavares (32778) — Newer 2021 single-family community with $77/mo HOA near Mount Dora",
+        "amenities": [
+          "Newer 2021 Single-Family Build",
+          "Low HOA ($77/mo)",
+          "Minutes to Historic Mount Dora",
+          "Harris Chain of Lakes Boating",
+          "Easy US-441 & Wekiva Pkwy Access"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-441",
+          "exit": "Burleigh Blvd · Tavares / Mount Dora",
+          "distanceMi": 3.1,
+          "driveMins": 8
+        },
+        {
+          "name": "SR-429",
+          "exit": "Wekiva Pkwy · Exit 43 SR-46 Mt Dora",
+          "distanceMi": 10.6,
+          "driveMins": 19
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Tavares Crossroads",
+          "detail": "2042 SR-19",
+          "distanceMi": 2.2,
+          "driveMins": 5
+        },
+        {
+          "name": "ALDI",
+          "detail": "17000 US-441 · Mount Dora",
+          "distanceMi": 4,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at Mount Dora Plaza",
+          "detail": "18955 US-441",
+          "distanceMi": 5.1,
+          "driveMins": 11
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "OVERPRICED VS COMPS + ABSENTEE OWNER (77 DOM)! Official LCPA deed verified: Dec 30, 2022 for $335,000 (~5.95% est. rate). Owner lives in Hialeah, asking $339k vs. ~$312k neighborhood FMV (+$27k over comps!) — negotiating down to FMV virtually ELIMINATES the equity gap (~$1k gap, or just -5.3% off ask for $10k cash!). Est. Monthly ~$2,742/mo!"
+  },
+  {
+    "id": "prop-26715-bella-vista",
+    "address": "26715 Bella Vista Dr",
+    "city": "Howey In The Hills",
+    "area": "Howey-in-the-Hills",
+    "state": "FL",
+    "zip": "34737",
+    "county": "Lake",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "askingPrice": 349000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1580,
+    "yearBuilt": 2012,
+    "dom": 191,
+    "hoaMonthly": 275,
+    "mlsId": "O6412322",
+    "listingUrl": "https://www.redfin.com/FL/Howey-in-the-Hills/26715-Bella-Vista-Dr-34737/home/45837971",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/322/genMid.O6412322_0.jpg",
+    "apn": "222025007500002700",
+    "altKey": "3529642",
+    "assessorUrl": "https://www.lakecopropappr.com/property-details.aspx?AltKey=3529642",
+    "orBook": "6390",
+    "orPage": "1294",
+    "ownerName": "RAMIREZ ROSALES ROCIO",
+    "ownerMailingAddress": "10015 HUFSMITH KUYKENDAHL RD, TOMBALL, TX 77375",
+    "homesteaded": true,
+    "realtorName": "Yadira Bello",
+    "realtorBrokerage": "Coldwell Banker Realty",
+    "realtorPhone": "(407) 739-1768",
+    "purchaseDate": "2024-08-05",
+    "purchasePrice": 358000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "fairMarketValueOverride": 344000,
+    "comps": [
+      {
+        "address": "9512 SERRA CT",
+        "city": "Howey In The Hills",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1864,
+        "yearBuilt": 2004,
+        "salePrice": 515000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 276
+      },
+      {
+        "address": "802 CAMINO REAL BLVD",
+        "city": "Howey In The Hills",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1824,
+        "yearBuilt": 2000,
+        "salePrice": 245000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 134
+      },
+      {
+        "address": "708 SANTA CRUZ LN",
+        "city": "Howey In The Hills",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1330,
+        "yearBuilt": 1982,
+        "salePrice": 220000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 165
+      },
+      {
+        "address": "9513 SERRA CT",
+        "city": "Howey In The Hills",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1691,
+        "yearBuilt": 2001,
+        "salePrice": 408000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 241
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Howey-in-the-Hills (34737) — Upscale rolling hills & Mission Inn golf resort corridor (near Montverde Academy)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Tavares / Astatula Elementary",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Tavares Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Tavares High (Near Montverde Acad.)",
+            "rating": "3/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "Howey-in-the-Hills (34737) — Quiet rolling-hills townhome minutes from Mission Inn Resort & Club and Little Lake Harris",
+        "amenities": [
+          "Next to Mission Inn Golf Resort & Club",
+          "Scenic Rolling Hills & Lake Harris",
+          "Upscale Quiet Lakefront Town",
+          "Turnpike Exit 285 & SR-19 Commute",
+          "Near Historic Mount Dora & Clermont"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-19",
+          "exit": "N Palm Ave · Howey-in-the-Hills",
+          "distanceMi": 2.3,
+          "driveMins": 5
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 285 · US-27 / SR-19 Leesburg/Howey",
+          "distanceMi": 4.5,
+          "driveMins": 10
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Tavares Crossroads",
+          "detail": "2042 SR-19",
+          "distanceMi": 9,
+          "driveMins": 15
+        },
+        {
+          "name": "Publix at Minneola Hills",
+          "detail": "1155 N US-27 · Minneola",
+          "distanceMi": 13.2,
+          "driveMins": 22
+        },
+        {
+          "name": "Winn-Dixie",
+          "detail": "10099 US-441 · Leesburg",
+          "distanceMi": 15.2,
+          "driveMins": 26
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-10",
+    "notes": "FITS YOUR $10K CASH RIGHT AT ASKING PRICE ($0 DISCOUNT NEEDED, 191 DOM)! Official LCPA deed verified: Aug 5, 2024 for $358,000 (~5.95% est. rate — ask Yadira Bello if seller has an even lower rate!). Out-of-state Texas owner listed $9k BELOW purchase at $349k -> Gap @ Ask is ONLY ~$8,068!! Verify FHA mortgage on Lake County Clerk."
+  },
+  {
     "id": "prop-14445-chinese-elm",
     "address": "14445 Chinese Elm Dr",
     "city": "Orlando",

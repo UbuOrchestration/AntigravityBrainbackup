@@ -42,14 +42,18 @@
       <div class="filter-pill">
         <i class="fa-solid fa-location-dot"></i>
         <select id="filter-city" aria-label="City">
-          <option value="ALL">All 7 Target Areas</option>
-          <option value="Winter Park">Winter Park</option>
+          <option value="ALL">All Central FL Areas</option>
+          <option value="Lake Nona">Lake Nona</option>
+          <option value="Winter Springs">Winter Springs</option>
           <option value="Alafaya">Alafaya</option>
-          <option value="Sanford">Sanford</option>
-          <option value="Winter Garden">Winter Garden</option>
-          <option value="Oviedo">Oviedo</option>
           <option value="Clermont">Clermont</option>
           <option value="Lake Mary">Lake Mary</option>
+          <option value="Sanford">Sanford</option>
+          <option value="Tavares">Tavares</option>
+          <option value="Howey-in-the-Hills">Howey-in-the-Hills</option>
+          <option value="Winter Park">Winter Park</option>
+          <option value="Winter Garden">Winter Garden</option>
+          <option value="Oviedo">Oviedo</option>
         </select>
       </div>
 
@@ -74,10 +78,11 @@
       </div>
 
       <div class="filter-pill">
-        <span class="pill-tag">Era</span>
-        <select id="filter-era" aria-label="Purchase Era">
+        <span class="pill-tag">Rate</span>
+        <select id="filter-era" aria-label="Purchase Era / Rate">
           <option value="ALL" selected>All Years</option>
-          <option value="covid">2020–Mar 2022</option>
+          <option value="covid">COVID (2020–Mar '22)</option>
+          <option value="lowrate">Low Rate (≤ 5.25%)</option>
         </select>
       </div>
 
@@ -161,8 +166,8 @@
         <div class="criteria-chips">
           <span class="chip">FHA Only</span>
           <span class="chip">No Short Sales</span>
+          <span class="chip">$10k Cash Plan</span>
           <span class="chip">Gap ≤ $50k</span>
-          <span class="chip">2–3 bd / 1,500–2,100 SF</span>
           <span class="chip">HOA ≤ $350</span>
         </div>
       </div>
@@ -212,6 +217,8 @@
             <div class="form-group">
               <label>City *</label>
               <select id="add-city" required>
+                <option value="Lake Nona">Lake Nona</option>
+                <option value="Winter Springs">Winter Springs</option>
                 <option value="Sanford">Sanford</option>
                 <option value="Clermont">Clermont</option>
                 <option value="Oviedo">Oviedo</option>
@@ -219,6 +226,8 @@
                 <option value="Lake Mary">Lake Mary</option>
                 <option value="Winter Park">Winter Park</option>
                 <option value="Alafaya">Alafaya</option>
+                <option value="Tavares">Tavares</option>
+                <option value="Howey-in-the-Hills">Howey-in-the-Hills</option>
               </select>
             </div>
             <div class="form-group">

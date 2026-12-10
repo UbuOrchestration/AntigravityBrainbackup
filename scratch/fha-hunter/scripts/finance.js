@@ -184,10 +184,11 @@ function computePropertyMetrics(prop, options = {}) {
   const askVsFmv = askingPrice - fairMarketValue;
   const askVsFmvPct = fairMarketValue > 0 ? Number(((askVsFmv / fairMarketValue) * 100).toFixed(1)) : 0;
 
-  // Equity Gaps
+  // Equity Gaps (never assume paying above Asking Price if comps/FMV exceed Ask)
+  const effectiveOfferBasis = Math.min(askingPrice, fairMarketValue);
   const equityGapAtAsk = Math.max(0, askingPrice - remainingBalance);
-  const equityGapAtFMV = Math.max(0, fairMarketValue - remainingBalance);
-  const rawEquityGapAtFMV = fairMarketValue - remainingBalance; // can be negative if underwater!
+  const equityGapAtFMV = Math.max(0, effectiveOfferBasis - remainingBalance);
+  const rawEquityGapAtFMV = effectiveOfferBasis - remainingBalance; // can be negative if underwater!
 
   // Prime COVID Era check (2020-01 through 2022-03 lowest historical rate window)
   const ym = String(purchaseDate || '').slice(0, 7);
@@ -204,8 +205,17 @@ function computePropertyMetrics(prop, options = {}) {
   // Total Estimated Monthly Cost for Buyer assuming the mortgage
   const estimatedMonthlyCost = assumedMonthlyPI + monthlyMip + monthlyTax + monthlyHoa + monthlyInsurance;
 
-  // Optional 2nd Lien / HELOC Bridge calculation if Equity Gap @ FMV exceeds buyer's $40k cash budget
-  const cashBudget = Number(options.maxCashBudget) || 40000;
+  // Target Snipe Offer & Cash/Negotiation Plan ($10k cash on hand, $10k–$20k stretch via DOM/repair negotiation)
+  const cashBudget = Number(options.maxCashBudget) || 10000;
+  const maxStretchCash = 20000;
+  const targetOffer10k = remainingBalance + cashBudget;
+  const targetOffer20k = remainingBalance + maxStretchCash;
+  const negotiationDiscount10k = Math.max(0, askingPrice - targetOffer10k);
+  const negotiationDiscount10kPct = askingPrice > 0 ? Number(((negotiationDiscount10k / askingPrice) * 100).toFixed(1)) : 0;
+  const negotiationDiscount20k = Math.max(0, askingPrice - targetOffer20k);
+  const negotiationDiscount20kPct = askingPrice > 0 ? Number(((negotiationDiscount20k / askingPrice) * 100).toFixed(1)) : 0;
+
+  // Optional 2nd Lien / HELOC Bridge calculation if Equity Gap @ FMV exceeds buyer's $10k cash on hand
   const bridgeLienAmount = Math.max(0, equityGapAtFMV - cashBudget);
   const bridgeLienMonthly = bridgeLienAmount > 0 ? Math.round(calculateMonthlyPI(bridgeLienAmount, 8.25, 180)) : 0;
   const blendedMonthlyWithBridge = estimatedMonthlyCost + bridgeLienMonthly;
@@ -253,6 +263,13 @@ function computePropertyMetrics(prop, options = {}) {
       monthlyInsurance,
       estimatedMonthlyCost,
       cashBudget,
+      maxStretchCash,
+      targetOffer10k,
+      targetOffer20k,
+      negotiationDiscount10k,
+      negotiationDiscount10kPct,
+      negotiationDiscount20k,
+      negotiationDiscount20kPct,
       bridgeLienAmount,
       bridgeLienMonthly,
       blendedMonthlyWithBridge,
