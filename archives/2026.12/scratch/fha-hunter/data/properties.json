@@ -459,7 +459,7 @@
         }
       ]
     },
-    "status": "New Lead",
+    "status": "Passed",
     "lastChecked": "2026-12-10",
     "notes": "SWEET-SPOT $2,712/MO WINTER SPRINGS SNIPE! Official SCPAFL deed verified: Jun 9, 2022 for $325,500 (~5.25% est. rate). Out-of-state seller (Montana mailing address), 133 DOM, listed below purchase at $325k (Gap ~$27.7k). Negotiating just 5.4% off ask ($307.3k) via 133 DOM hits your $10k cash budget! Verify FHA mortgage on Seminole County Clerk."
   },
@@ -924,7 +924,9 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-10",
-    "notes": "MOTIVATED SELLER OFFERING CLOSING COST ASSISTANCE (118 DOM, BACK ON MARKET)! Official SCPAFL deed verified: May 25, 2023 for $345,000 (2023 new build — ask Julio Torres if seller locked a builder FHA rate buydown in the 4s–5s!). Est. Monthly ~$2,854/mo, Gap @ FMV ~$29.6k. Negotiating 4.8%–7.6% off ask hits $10k–$20k cash!"
+    "notes": "MOTIVATED SELLER OFFERING CLOSING COST ASSISTANCE (118 DOM, BACK ON MARKET)! Official SCPAFL deed verified: May 25, 2023 for $345,000 (2023 new build — ask Julio Torres if seller locked a builder FHA rate buydown in the 4s–5s!). Est. Monthly ~$2,854/mo, Gap @ FMV ~$29.6k. Negotiating 4.8%–7.6% off ask hits $10k–$20k cash!",
+    "verifiedInterestRate": 4.99,
+    "verifiedRemainingBalance": null
   },
   {
     "id": "prop-1416-longville",
