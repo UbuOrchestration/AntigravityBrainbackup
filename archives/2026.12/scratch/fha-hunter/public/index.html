@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FHA Assumption Radar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Minimalist Header (Icon-Only Brand Symbol + Compact Controls) -->
+  <header class="app-header">
+    <div class="brand-mark-wrap" id="brand-home" title="Reset Filters">
+      <!-- Minimalist Geometric Kannem Brand Symbol (No Text) -->
+      <svg class="brand-svg" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Brand Symbol">
+        <defs>
+          <linearGradient id="kannemTeal" x1="4" y1="4" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00f5d4"/>
+            <stop offset="55%" stop-color="#1ea8ff"/>
+            <stop offset="100%" stop-color="#000A66"/>
+          </linearGradient>
+          <linearGradient id="kannemInner" x1="12" y1="14" x2="32" y2="36" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.95"/>
+            <stop offset="100%" stop-color="#000A66" stop-opacity="0.65"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="40" height="40" rx="11" fill="#0d1424" stroke="url(#kannemTeal)" stroke-width="1.6"/>
+        <!-- Minimalist architectural roof chevron -->
+        <path d="M10.5 22.5L22 12L33.5 22.5" stroke="#00f5d4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Geometric key-pillar & assumption transfer notch -->
+        <path d="M15.5 23.5V31.5H20.5V26.5H23.5V31.5H28.5V23.5" stroke="url(#kannemInner)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="22" cy="19.2" r="2" fill="#00f5d4"/>
+      </svg>
+    </div>
+
+    <!-- Compact Live Filter Controls -->
+    <div class="header-filters">
+      <div class="filter-pill">
+        <i class="fa-solid fa-location-dot"></i>
+        <select id="filter-city" aria-label="City">
+          <option value="ALL">All 7 Target Areas</option>
+          <option value="Winter Park">Winter Park</option>
+          <option value="Alafaya">Alafaya</option>
+          <option value="Sanford">Sanford</option>
+          <option value="Winter Garden">Winter Garden</option>
+          <option value="Oviedo">Oviedo</option>
+          <option value="Clermont">Clermont</option>
+          <option value="Lake Mary">Lake Mary</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <i class="fa-solid fa-house"></i>
+        <select id="filter-type" aria-label="Property Type">
+          <option value="ALL">SFH / TH / Condo</option>
+          <option value="Single Family">Single Family</option>
+          <option value="Townhome">Townhome</option>
+          <option value="Condo">Condo</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">Max/Mo</span>
+        <select id="filter-max-monthly" aria-label="Max Monthly Cost">
+          <option value="2800">≤ $2,800</option>
+          <option value="3000" selected>≤ $3,000</option>
+          <option value="3250">≤ $3,250</option>
+          <option value="99999">Any</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">Gap ≤</span>
+        <select id="filter-max-gap" aria-label="Max Equity Gap">
+          <option value="15000">$15k</option>
+          <option value="25000">$25k</option>
+          <option value="35000">$35k</option>
+          <option value="40000" selected>$40k</option>
+          <option value="60000">$60k</option>
+          <option value="999999">Any</option>
+        </select>
+        <select id="filter-gap-basis" aria-label="Equity Gap Basis" class="sub-select" title="Evaluate equity gap against Fair Market Value or Asking Price">
+          <option value="fmv" selected>@ FMV</option>
+          <option value="ask">@ Ask</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">DOM</span>
+        <select id="filter-min-dom" aria-label="Min Days on Market">
+          <option value="0">Any</option>
+          <option value="30" selected>30+ d</option>
+          <option value="45">45+ d</option>
+          <option value="75">75+ d</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <i class="fa-solid fa-arrow-down-wide-short"></i>
+        <select id="filter-sort" aria-label="Sort Properties">
+          <option value="best_deal">Best FMV Gap</option>
+          <option value="monthly_asc">Lowest Monthly</option>
+          <option value="rate_asc">Lowest Rate</option>
+          <option value="dom_desc">Longest DOM</option>
+          <option value="overpriced">Most Overpriced vs FMV</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="btn-sync" title="Refresh & Recompute">
+        <i class="fa-solid fa-arrows-rotate"></i>
+      </button>
+      <button class="btn btn-primary" id="btn-open-add">
+        <i class="fa-solid fa-plus"></i> Add Home
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="dashboard-main">
+
+    <!-- Compact Criteria & Metrics Strip -->
+    <section class="metrics-strip">
+      <div class="metric-tile">
+        <span class="metric-label">Qualifying FHA Matches</span>
+        <span class="metric-value text-teal" id="kpi-count">0</span>
+        <span class="metric-sub" id="kpi-total-sub">of 0 tracked</span>
+      </div>
+      <div class="metric-tile">
+        <span class="metric-label">Avg Est. Monthly Cost</span>
+        <span class="metric-value" id="kpi-avg-monthly">$0</span>
+        <span class="metric-sub">Target $2,500–$2,800</span>
+      </div>
+      <div class="metric-tile">
+        <span class="metric-label">Avg Assumed Rate</span>
+        <span class="metric-value text-teal" id="kpi-avg-rate">0.00%</span>
+        <span class="metric-sub">vs ~6.65% market</span>
+      </div>
+      <div class="metric-tile">
+        <span class="metric-label">Best FMV Equity Gap</span>
+        <span class="metric-value text-green" id="kpi-best-gap">$0</span>
+        <span class="metric-sub">Negotiated to comps</span>
+      </div>
+      <div class="metric-tile search-tile">
+        <div class="search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-input" placeholder="Search address, city, APN, owner, realtor...">
+        </div>
+        <div class="criteria-chips">
+          <span class="chip">FHA Only</span>
+          <span class="chip">2–3 bd / 2–3 ba</span>
+          <span class="chip">1,500–2,100 SF</span>
+          <span class="chip">HOA ≤ $350</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qualifying Properties Grid -->
+    <section id="property-grid" class="property-grid">
+      <!-- Cards rendered dynamically by app.js -->
+    </section>
+
+    <!-- Empty State -->
+    <section id="empty-state" class="empty-state hidden">
+      <div class="empty-icon"><i class="fa-solid fa-house-circle-xmark"></i></div>
+      <h3>No properties match your active filters</h3>
+      <p>Try switching Equity Gap to <strong>@ FMV</strong>, widening the gap cap, or lowering the minimum DOM threshold.</p>
+      <button class="btn btn-outline" id="btn-reset-filters">Reset to Criteria Defaults</button>
+    </section>
+
+  </main>
+
+  <!-- DETAIL POPUP MODAL (Launched when Clicking Asking Price Button) -->
+  <div class="modal-backdrop" id="modal-detail" aria-hidden="true">
+    <div class="modal-dialog modal-detail-box" role="dialog" aria-modal="true">
+      <button class="modal-close-fab" id="btn-close-detail" aria-label="Close popup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="detail-content">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD / DOR LOOKUP MODAL -->
+  <div class="modal-backdrop" id="modal-add" aria-hidden="true">
+    <div class="modal-dialog modal-form-box" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-house-medical text-teal"></i> Add FHA Candidate</h3>
+        <button class="btn-icon" id="btn-close-add"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="form-add-property">
+        <div class="dor-lookup-banner">
+          <div class="form-row-3">
+            <div class="form-group">
+              <label>Street Address *</label>
+              <input type="text" id="add-address" placeholder="e.g. 409 Merry Brook Cir" required>
+            </div>
+            <div class="form-group">
+              <label>City *</label>
+              <select id="add-city" required>
+                <option value="Sanford">Sanford</option>
+                <option value="Clermont">Clermont</option>
+                <option value="Oviedo">Oviedo</option>
+                <option value="Winter Garden">Winter Garden</option>
+                <option value="Lake Mary">Lake Mary</option>
+                <option value="Winter Park">Winter Park</option>
+                <option value="Alafaya">Alafaya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>ZIP *</label>
+              <input type="text" id="add-zip" placeholder="32771" required>
+            </div>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-dor-autofill">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Pull Florida Assessor Data & Comps
+          </button>
+          <span id="dor-lookup-status" class="lookup-status"></span>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group">
+            <label>Asking Price ($) *</label>
+            <input type="number" id="add-price" required placeholder="355000">
+          </div>
+          <div class="form-group">
+            <label>Property Type</label>
+            <select id="add-type">
+              <option value="Single Family">Single Family</option>
+              <option value="Townhome">Townhome</option>
+              <option value="Condo">Condo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>County</label>
+            <select id="add-county">
+              <option value="Seminole">Seminole</option>
+              <option value="Orange">Orange</option>
+              <option value="Lake">Lake</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row-4">
+          <div class="form-group"><label>Beds</label><input type="number" id="add-beds" value="3" min="1" max="6"></div>
+          <div class="form-group"><label>Baths</label><input type="number" step="0.5" id="add-baths" value="2.5"></div>
+          <div class="form-group"><label>SqFt</label><input type="number" id="add-sqft" value="1800"></div>
+          <div class="form-group"><label>Year Built</label><input type="number" id="add-year" value="2018"></div>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group"><label>Days on Market</label><input type="number" id="add-dom" value="45"></div>
+          <div class="form-group"><label>HOA / Month ($)</label><input type="number" id="add-hoa" value="0"></div>
+          <div class="form-group"><label>APN (Parcel ID)</label><input type="text" id="add-apn" placeholder="From Assessor"></div>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group"><label>Purchase Date (YYYY-MM)</label><input type="text" id="add-purchase-date" placeholder="2021-08"></div>
+          <div class="form-group"><label>Purchase Price ($)</label><input type="number" id="add-purchase-price" placeholder="340000"></div>
+          <div class="form-group"><label>FHA Status</label>
+            <select id="add-fha-status">
+              <option value="Verified FHA">Verified FHA</option>
+              <option value="FHA Likely (Verify Clerk)">FHA Likely (Verify Clerk)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group"><label>Owner Name</label><input type="text" id="add-owner-name"></div>
+          <div class="form-group"><label>Owner Mailing / Contact</label><input type="text" id="add-owner-contact"></div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group"><label>Listing Realtor Name</label><input type="text" id="add-realtor-name"></div>
+          <div class="form-group"><label>Listing Realtor Phone</label><input type="text" id="add-realtor-phone"></div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group"><label>Listing URL</label><input type="url" id="add-listing-url" placeholder="https://www.redfin.com/..."></div>
+          <div class="form-group"><label>Photo URL</label><input type="url" id="add-photo-url" placeholder="https://..."></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="btn-cancel-add">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Property</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

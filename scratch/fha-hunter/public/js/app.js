@@ -1,0 +1,736 @@
+/* ==========================================================================
+   KANNEM FHA ASSUMPTION RADAR — FRONTEND CONTROLLER
+   ========================================================================== */
+
+document.addEventListener('DOMContentLoaded', () => {
+  let state = {
+    properties: [],
+    criteria: {},
+    activePropId: null,
+    draftComps: []
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const money = (n) => '$' + Math.round(Number(n || 0)).toLocaleString('en-US');
+  const signedMoney = (n) => {
+    const v = Math.round(Number(n || 0));
+    return (v >= 0 ? '+' : '-') + '$' + Math.abs(v).toLocaleString('en-US');
+  };
+  const safeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : '#';
+
+  // ---------------- INIT ----------------
+  initEventListeners();
+  loadProperties();
+
+  async function loadProperties() {
+    try {
+      const res = await fetch('/api/properties');
+      const data = await res.json();
+      state.properties = data.properties || [];
+      state.criteria = data.criteria || {};
+      renderDashboard();
+      if (state.activePropId) {
+        const updated = state.properties.find(p => p.id === state.activePropId);
+        if (updated) renderDetailModal(updated);
+      }
+    } catch (err) {
+      console.error('Failed to load properties:', err);
+    }
+  }
+
+  // ---------------- FILTERING & SORTING ----------------
+  function getFilteredProperties() {
+    const city = $('filter-city').value;
+    const type = $('filter-type').value;
+    const maxMonthly = Number($('filter-max-monthly').value);
+    const maxGap = Number($('filter-max-gap').value);
+    const gapBasis = $('filter-gap-basis').value; // 'fmv' or 'ask'
+    const minDom = Number($('filter-min-dom').value);
+    const sort = $('filter-sort').value;
+    const q = ($('search-input').value || '').trim().toLowerCase();
+
+    let list = state.properties.filter(p => {
+      const c = p.computed;
+      // Core criteria enforcement
+      if (p.beds < 2 || p.beds > 3) return false;
+      if (p.baths < 2 || p.baths > 3) return false;
+      if (p.sqft < 1500 || p.sqft > 2100) return false;
+      if ((p.hoaMonthly || 0) > 350) return false;
+      if (!String(p.loanType || 'FHA').toUpperCase().includes('FHA')) return false;
+
+      // Interactive controls
+      if (city !== 'ALL' && (p.area || p.city) !== city) return false;
+      if (type !== 'ALL' && p.propertyType !== type) return false;
+      if (c.estimatedMonthlyCost > maxMonthly) return false;
+
+      const gap = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
+      if (gap > maxGap) return false;
+      if ((p.dom || 0) < minDom) return false;
+
+      if (q) {
+        const hay = `${p.address} ${p.city} ${p.area} ${p.zip} ${p.county} ${p.apn} ${p.ownerName} ${p.realtorName} ${p.mlsId}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    list.sort((a, b) => {
+      if (sort === 'monthly_asc') return a.computed.estimatedMonthlyCost - b.computed.estimatedMonthlyCost;
+      if (sort === 'rate_asc') return a.computed.interestRate - b.computed.interestRate;
+      if (sort === 'dom_desc') return (b.dom || 0) - (a.dom || 0);
+      if (sort === 'overpriced') return b.computed.askVsFmv - a.computed.askVsFmv;
+      // default: best_deal (smallest FMV gap, then lowest monthly)
+      return (a.computed.equityGapAtFMV - b.computed.equityGapAtFMV) || (a.computed.estimatedMonthlyCost - b.computed.estimatedMonthlyCost);
+    });
+
+    return list;
+  }
+
+  // ---------------- RENDER DASHBOARD ----------------
+  function renderDashboard() {
+    const list = getFilteredProperties();
+    const gapBasis = $('filter-gap-basis').value;
+
+    // KPI Strip
+    $('kpi-count').textContent = list.length;
+    $('kpi-total-sub').textContent = `of ${state.properties.length} tracked FHA homes`;
+
+    if (list.length > 0) {
+      const avgMonthly = Math.round(list.reduce((s, p) => s + p.computed.estimatedMonthlyCost, 0) / list.length);
+      const avgRate = (list.reduce((s, p) => s + p.computed.interestRate, 0) / list.length).toFixed(2);
+      const bestGap = Math.min(...list.map(p => p.computed.equityGapAtFMV));
+      $('kpi-avg-monthly').textContent = money(avgMonthly) + '/mo';
+      $('kpi-avg-rate').textContent = `${avgRate}%`;
+      $('kpi-best-gap').textContent = bestGap === 0 ? '$0 (FMV Closes)' : money(bestGap);
+    } else {
+      $('kpi-avg-monthly').textContent = '—';
+      $('kpi-avg-rate').textContent = '—';
+      $('kpi-best-gap').textContent = '—';
+    }
+
+    const grid = $('property-grid');
+    const empty = $('empty-state');
+
+    if (list.length === 0) {
+      grid.innerHTML = '';
+      empty.classList.remove('hidden');
+      return;
+    }
+
+    empty.classList.add('hidden');
+    grid.innerHTML = list.map(p => renderPropertyCard(p, gapBasis)).join('');
+
+    // Wire asking price CTA buttons (and card clicks)
+    grid.querySelectorAll('.price-cta-btn, .card-media').forEach(el => {
+      el.addEventListener('click', () => {
+        const id = el.closest('.property-card').dataset.id;
+        const prop = state.properties.find(x => x.id === id);
+        if (prop) openDetailModal(prop);
+      });
+    });
+  }
+
+  function renderPropertyCard(p, gapBasis) {
+    const c = p.computed;
+    const isVerified = String(p.fhaStatus || '').toLowerCase().includes('verified');
+    const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
+    const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
+    const gapClass = gapVal <= 15000 ? 'text-green' : (gapVal <= 35000 ? 'text-teal' : 'text-amber');
+    const domBadgeClass = p.dom >= 75 ? 'badge-amber' : (p.dom >= 30 ? 'badge-green' : 'badge-dark');
+
+    return `
+      <article class="property-card" data-id="${esc(p.id)}">
+        <div class="card-media" style="cursor:pointer;" title="Click to inspect full FHA assumption breakdown">
+          <img src="${esc(p.photoUrl)}" alt="${esc(p.address)}" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80'">
+          <div class="card-media-overlay"></div>
+          <div class="media-badges-top">
+            <div class="badge-group">
+              <span class="badge ${isVerified ? 'badge-teal' : 'badge-blue'}">
+                <i class="fa-solid ${isVerified ? 'fa-shield-check' : 'fa-file-signature'}"></i>
+                ${esc(isVerified ? 'FHA Verified' : 'FHA Candidate')}
+              </span>
+              <span class="badge ${domBadgeClass}">
+                <i class="fa-regular fa-clock"></i> ${p.dom} DOM
+              </span>
+            </div>
+            ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
+          </div>
+          <div class="media-bottom-strip">
+            <span>${esc(p.propertyType)} • ${p.beds} bd / ${p.baths} ba • ${Number(p.sqft).toLocaleString()} SF</span>
+            <span>${p.hoaMonthly > 0 ? `HOA ${money(p.hoaMonthly)}/mo` : 'No HOA'}</span>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="card-address">
+            <h2>${esc(p.address)}</h2>
+            <p>${esc(p.city)}, FL ${esc(p.zip)} • ${esc(p.county)} County${p.area && p.area !== p.city ? ` (${esc(p.area)})` : ''}</p>
+          </div>
+
+          <div class="card-quick-metrics">
+            <div class="qm-item">
+              <span class="qm-label">Est. Monthly</span>
+              <span class="qm-val ${monthlyClass}">${money(c.estimatedMonthlyCost)}</span>
+            </div>
+            <div class="qm-item">
+              <span class="qm-label">${c.rateIsVerified ? 'FHA Rate' : 'Est. Rate'}</span>
+              <span class="qm-val text-teal">${c.interestRate.toFixed(2)}%</span>
+            </div>
+            <div class="qm-item">
+              <span class="qm-label">Gap ${gapBasis === 'ask' ? '@ Ask' : '@ FMV'}</span>
+              <span class="qm-val ${gapClass}">${gapVal === 0 ? '$0' : money(gapVal)}</span>
+            </div>
+          </div>
+
+          ${p.locationMetrics ? `
+            <div class="card-loc-strip">
+              <span class="loc-pill" title="School District Grade"><i class="fa-solid fa-graduation-cap"></i> District ${esc(p.locationMetrics.schoolDistrict?.districtGrade || 'N/A')}</span>
+              <span class="loc-pill" title="Lifestyle & Amenities Score"><i class="fa-solid fa-star"></i> Lifestyle ${esc(p.locationMetrics.lifestyle?.rating)}/10</span>
+              ${p.locationMetrics.highways?.[0] ? `<span class="loc-pill" title="Nearest Highway"><i class="fa-solid fa-road"></i> ${esc(p.locationMetrics.highways[0].name.split(' (')[0])} · ${p.locationMetrics.highways[0].distanceMi} mi</span>` : ''}
+              ${p.locationMetrics.groceries?.[0] ? `<span class="loc-pill" title="Nearest Grocery Store"><i class="fa-solid fa-cart-shopping"></i> ${esc(p.locationMetrics.groceries[0].name.split(' at ')[0])} · ${p.locationMetrics.groceries[0].distanceMi} mi</span>` : ''}
+            </div>
+          ` : ''}
+
+          <button class="price-cta-btn" type="button" aria-label="Inspect ${esc(p.address)} at asking price ${money(p.askingPrice)}">
+            <span class="price-cta-amount">${money(p.askingPrice)}</span>
+            <span class="price-cta-label">Analyze Assumption <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </button>
+        </div>
+      </article>
+    `;
+  }
+
+  // ---------------- DETAIL POPUP MODAL ----------------
+  function openDetailModal(p) {
+    state.activePropId = p.id;
+    renderDetailModal(p);
+    $('modal-detail').classList.add('show');
+    $('modal-detail').setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDetailModal() {
+    state.activePropId = null;
+    $('modal-detail').classList.remove('show');
+    $('modal-detail').setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  function renderDetailModal(p) {
+    const c = p.computed;
+    const comps = p.comps || [];
+    const monthlyStatusColor = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
+    const gapFmvClass = c.equityGapAtFMV <= 15000 ? 'text-green' : (c.equityGapAtFMV <= 40000 ? 'text-teal' : 'text-amber');
+    const gapAskClass = c.equityGapAtAsk <= 40000 ? 'text-teal' : 'text-amber';
+
+    $('detail-content').innerHTML = `
+      <!-- HERO -->
+      <div class="detail-hero">
+        <img class="detail-photo" src="${esc(p.photoUrl)}" alt="${esc(p.address)}"
+             onerror="this.src='https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80'">
+        <div class="detail-hero-info">
+          <div>
+            <div class="badge-group" style="margin-bottom:0.5rem;">
+              <span class="badge badge-teal"><i class="fa-solid fa-shield-halved"></i> ${esc(p.fhaStatus || 'FHA')}</span>
+              <span class="badge ${p.dom >= 75 ? 'badge-amber' : 'badge-green'}"><i class="fa-regular fa-clock"></i> ${p.dom} Days on Market (${esc(c.domZone)})</span>
+              <span class="badge badge-dark">${esc(p.propertyType)} • Built ${p.yearBuilt || 'N/A'}</span>
+            </div>
+            <h2 class="detail-title">${esc(p.address)}</h2>
+            <p class="detail-sub">${esc(p.city)}, FL ${esc(p.zip)} • ${esc(p.county)} County • ${p.beds} Bed / ${p.baths} Bath • ${Number(p.sqft).toLocaleString()} SqFt • MLS# ${esc(p.mlsId || 'N/A')}</p>
+          </div>
+
+          <div class="detail-links-bar">
+            <a class="btn btn-primary btn-sm" href="${esc(safeUrl(p.listingUrl))}" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-up-right-from-square"></i> Open Listing Page
+            </a>
+            <a class="btn btn-outline btn-sm" href="${esc(safeUrl(p.assessorUrl))}" target="_blank" rel="noopener noreferrer" title="${esc(p.assessorName)}">
+              <i class="fa-solid fa-landmark"></i> APN: <span class="mono">${esc(p.apn)}</span>
+            </a>
+            <a class="btn btn-ghost btn-sm" href="${esc(safeUrl(p.clerkUrl))}" target="_blank" rel="noopener noreferrer" title="${esc(p.clerkName)}">
+              <i class="fa-solid fa-file-contract"></i> Clerk Mortgage Records
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BODY -->
+      <div class="detail-body">
+
+        <!-- ROW 1: MORTGAGE & MONTHLY COST -->
+        <div class="detail-grid-2">
+          <!-- Assessor Purchase History & FHA Assumption -->
+          <div class="panel-card">
+            <div class="panel-title">
+              <span><i class="fa-solid fa-file-invoice-dollar"></i> Assessor History & FHA Mortgage</span>
+              <span class="badge badge-blue">${c.rateIsVerified ? 'Verified Terms' : 'Rate Estimated'}</span>
+            </div>
+
+            <div class="stat-row">
+              <span class="k">Assessor Purchase Date</span>
+              <span class="v">${esc(p.purchaseDate || 'N/A')}</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">Assessor Purchase Amount</span>
+              <span class="v">${money(p.purchasePrice)}</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">Est. Original FHA Loan (96.5% + UFMIP)</span>
+              <span class="v">${money(c.originalLoanAmount)}</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">${c.rateIsVerified ? 'Verified FHA Interest Rate' : 'Approx. Interest Rate (by Purchase Period)'}</span>
+              <span class="v text-teal">${c.interestRate.toFixed(3)}%</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">Est. Remaining Balance (${c.monthsElapsed} pmts made)</span>
+              <span class="v text-teal">${money(c.remainingBalance)}</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">Est. Equity Gap @ Asking (${money(p.askingPrice)})</span>
+              <span class="v ${gapAskClass}">${money(c.equityGapAtAsk)}</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">Est. Equity Gap @ Fair Market Value (${money(c.fairMarketValue)})</span>
+              <span class="v ${gapFmvClass}">
+                ${c.rawEquityGapAtFMV <= 0 ? '$0 (FMV ≤ Balance!)' : money(c.equityGapAtFMV)}
+              </span>
+            </div>
+            ${p.orBook || p.clerkInstrument ? `
+              <div class="stat-row">
+                <span class="k">County Clerk Deed / Mortgage Ref</span>
+                <span class="v">${p.clerkInstrument ? `Inst #${esc(p.clerkInstrument)}` : ''}${p.orBook ? ` Bk ${esc(p.orBook)} / Pg ${esc(p.orPage)}` : ''}</span>
+              </div>
+            ` : ''}
+
+            <!-- Inline Verification Override Form -->
+            <form class="verify-bar" id="form-verify-terms">
+              <div class="mini-field">
+                <label>Verified Rate (%)</label>
+                <input type="number" step="0.001" id="v-rate" value="${p.verifiedInterestRate || ''}" placeholder="${c.interestRate}">
+              </div>
+              <div class="mini-field">
+                <label>Verified Bal ($)</label>
+                <input type="number" id="v-bal" value="${p.verifiedRemainingBalance || ''}" placeholder="${c.remainingBalance}">
+              </div>
+              <div class="mini-field">
+                <label>FHA Status</label>
+                <select id="v-fha">
+                  <option value="Verified FHA" ${p.fhaStatus === 'Verified FHA' ? 'selected' : ''}>Verified FHA</option>
+                  <option value="FHA Confirmed via Listing" ${p.fhaStatus === 'FHA Confirmed via Listing' ? 'selected' : ''}>FHA Confirmed via Listing</option>
+                  <option value="FHA Likely (Verify Clerk)" ${p.fhaStatus === 'FHA Likely (Verify Clerk)' ? 'selected' : ''}>FHA Likely (Verify Clerk)</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-outline btn-sm">Update</button>
+            </form>
+          </div>
+
+          <!-- Estimated Monthly Cost for Me -->
+          <div class="panel-card highlight-teal">
+            <div class="panel-title">
+              <span><i class="fa-solid fa-calculator"></i> Estimated Monthly Cost for Me</span>
+              <span class="badge ${c.estimatedMonthlyCost <= 2800 ? 'badge-green' : (c.estimatedMonthlyCost <= 3000 ? 'badge-teal' : 'badge-amber')}">
+                ${c.estimatedMonthlyCost <= 2800 ? 'In Sweet Spot' : (c.estimatedMonthlyCost <= 3000 ? 'Under $3k Cap' : 'Over $3k Cap')}
+              </span>
+            </div>
+
+            <div class="stat-row">
+              <span class="k">Assumed Principal & Interest (${c.interestRate.toFixed(2)}%, ${c.yearsRemaining} yrs left)</span>
+              <span class="v">${money(c.assumedMonthlyPI)}/mo</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">FHA Monthly MIP (${c.mipRatePct}% annual HUD rate)</span>
+              <span class="v">${money(c.monthlyMip)}/mo</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">Est. Property Tax (${money(c.projectedAnnualTax)}/yr FL Homestead reset)</span>
+              <span class="v">${money(c.monthlyTax)}/mo</span>
+            </div>
+            <div class="stat-row">
+              <span class="k" style="font-size:0.74rem; opacity:0.8;">↳ Seller's Current Tax Roll: ${money(c.sellerCurrentAnnualTax)}/yr</span>
+              <span class="v" style="font-size:0.74rem; color:var(--color-text-dim);">${money(Math.round(c.sellerCurrentAnnualTax / 12))}/mo</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">HOA Fee</span>
+              <span class="v">${c.monthlyHoa > 0 ? money(c.monthlyHoa) + '/mo' : '$0/mo (No HOA)'}</span>
+            </div>
+            <div class="stat-row">
+              <span class="k">Est. Homeowners Insurance (${money(c.annualInsurance)}/yr Central FL)</span>
+              <span class="v">${money(c.monthlyInsurance)}/mo</span>
+            </div>
+
+            <div class="monthly-total-box">
+              <div>
+                <div style="font-size:0.74rem; text-transform:uppercase; letter-spacing:0.5px; color:var(--color-text-muted); font-weight:600;">Estimated Monthly Cost for Me</div>
+                <div style="font-size:0.74rem; color:var(--color-text-dim);">Assumed Mortgage + Tax + HOA + Insurance</div>
+              </div>
+              <div class="monthly-total-val ${monthlyStatusColor}">${money(c.estimatedMonthlyCost)}<span style="font-size:0.85rem; font-weight:500;">/mo</span></div>
+            </div>
+
+            <div class="savings-callout">
+              <i class="fa-solid fa-arrow-trend-down"></i>
+              <span>
+                Saves <strong>${money(Math.max(0, c.monthlySavingsVsMarket))}/mo</strong> vs. a new ${c.currentMarketRate}% loan (${money(c.marketMonthlyCost)}/mo)
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROW 2: FAIR MARKET EVALUATION & NEIGHBORHOOD COMPS -->
+        <div class="panel-card">
+          <div class="panel-title">
+            <span><i class="fa-solid fa-scale-balanced"></i> Fair Market Evaluation & Adjacent Neighborhood Comps</span>
+            <span class="badge ${c.askVsFmv > 0 ? 'badge-amber' : 'badge-green'}">
+              ${c.askVsFmv > 0 ? `Asking ${signedMoney(c.askVsFmv)} (${c.askVsFmvPct}%) Over FMV` : `Priced at/below FMV (${signedMoney(c.askVsFmv)})`}
+            </span>
+          </div>
+
+          <div class="fmv-banner">
+            <div class="fmv-box">
+              <div class="lbl">Asking Price</div>
+              <div class="num">${money(p.askingPrice)}</div>
+              <div style="font-size:0.72rem; color:var(--color-text-dim);">${Math.round(p.askingPrice / p.sqft)} / SF</div>
+            </div>
+            <div class="fmv-box" style="border-color:rgba(0,245,212,0.3);">
+              <div class="lbl text-teal">Fair Market Evaluation</div>
+              <div class="num text-teal">${money(c.fairMarketValue)}</div>
+              <div style="font-size:0.72rem; color:var(--color-text-dim);">Comps avg −1.5% rate-headwind adj.</div>
+            </div>
+            <div class="fmv-box">
+              <div class="lbl">Neighborhood Comp Avg</div>
+              <div class="num">${comps.length ? money(c.compAvgPrice) : 'N/A'}</div>
+              <div style="font-size:0.72rem; color:var(--color-text-dim);">${comps.length ? `${comps.length} similar homes • $${c.compAvgPsf}/SF` : 'Add comps'}</div>
+            </div>
+          </div>
+
+          ${comps.length ? `
+            <table class="comps-table">
+              <thead>
+                <tr>
+                  <th>Adjacent / Neighborhood Comp</th>
+                  <th>Specs</th>
+                  <th>Sale Date</th>
+                  <th>Sale Price</th>
+                  <th>$/SqFt</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${comps.map(cm => `
+                  <tr>
+                    <td><strong>${esc(cm.address)}</strong>${cm.city ? `, ${esc(cm.city)}` : ''}</td>
+                    <td class="text-muted">${cm.beds ? `${cm.beds}bd/${cm.baths}ba • ` : ''}${Number(cm.sqft).toLocaleString()} SF${cm.yearBuilt ? ` • ${cm.yearBuilt}` : ''}</td>
+                    <td class="mono text-muted">${esc(cm.saleDate)}</td>
+                    <td class="mono" style="font-weight:600;">${money(cm.salePrice)}</td>
+                    <td class="mono text-teal">$${cm.pricePerSqft || Math.round(cm.salePrice / (cm.sqft || 1))}/SF</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          ` : '<p class="text-muted" style="font-size:0.82rem;">No comparable neighborhood sales attached yet.</p>'}
+        </div>
+
+        <!-- ROW 3: SCHOOLS, LIFESTYLE & COMMUTE (HIGHWAYS + GROCERIES) -->
+        ${renderLocationMetricsSection(p.locationMetrics)}
+
+        <!-- ROW 4: OWNER & LISTING REALTOR CONTACTS + NOTES -->
+        <div class="panel-card">
+          <div class="panel-title">
+            <span><i class="fa-solid fa-address-book"></i> Owner Public Record & Listing Realtor</span>
+            <select id="detail-status-select" class="btn btn-ghost btn-sm" style="font-family:var(--font-main);">
+              ${['New Lead', 'Contacted Realtor', 'Verifying FHA Terms', 'Offer / Pitch Sent', 'Under Contract', 'Passed'].map(st =>
+                `<option value="${st}" ${p.status === st ? 'selected' : ''}>${st}</option>`
+              ).join('')}
+            </select>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-box">
+              <h4><i class="fa-solid fa-user"></i> Homeowner (County Assessor Record)</h4>
+              <div class="name">${esc(p.ownerName || 'Not listed on public roll')}</div>
+              <div class="meta"><strong>Mailing Address:</strong> ${esc(p.ownerMailingAddress || 'Same as property')}</div>
+              <div class="meta"><strong>Occupancy Signal:</strong> ${p.homesteaded ? '<span class="text-teal">Homesteaded (Owner-Occupied)</span>' : 'Non-Homestead / Verify Occupancy'}</div>
+              ${p.ownerContact ? `<div class="meta"><strong>Contact:</strong> ${esc(p.ownerContact)}</div>` : '<div class="meta" style="color:var(--color-text-dim);">Direct phone/email not on public tax roll — reach via listing realtor or mailing address.</div>'}
+            </div>
+
+            <div class="contact-box">
+              <h4><i class="fa-solid fa-id-badge"></i> Listing Realtor</h4>
+              <div class="name">${esc(p.realtorName || 'Verify on Listing Page')}</div>
+              ${p.realtorBrokerage ? `<div class="meta">${esc(p.realtorBrokerage)}</div>` : ''}
+              <div class="meta">
+                <strong>Phone:</strong>
+                ${p.realtorPhone ? `<a href="tel:${esc(p.realtorPhone.replace(/[^0-9+]/g, ''))}" class="mono">${esc(p.realtorPhone)}</a>` : '<span style="color:var(--color-text-dim);">See listing page</span>'}
+              </div>
+              ${p.realtorEmail ? `<div class="meta"><strong>Email:</strong> <a href="mailto:${esc(p.realtorEmail)}">${esc(p.realtorEmail)}</a></div>` : ''}
+            </div>
+          </div>
+
+          ${p.notes ? `
+            <div style="margin-top:0.85rem; padding:0.7rem 0.9rem; background:rgba(0,245,212,0.04); border-left:3px solid var(--color-primary); border-radius:6px; font-size:0.82rem; color:var(--color-text-muted);">
+              <strong style="color:#fff;">Deal Thesis / Notes:</strong> ${esc(p.notes)}
+            </div>
+          ` : ''}
+
+          <div style="margin-top:0.9rem; display:flex; justify-content:space-between; align-items:center;">
+            <span style="font-size:0.74rem; color:var(--color-text-dim);">Last verified: ${esc(p.lastChecked || 'Today')}</span>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-delete-prop" style="color:var(--color-danger);">
+              <i class="fa-solid fa-trash"></i> Remove Property
+            </button>
+          </div>
+        </div>
+
+      </div>
+    `;
+
+    // Wire verify terms update
+    $('form-verify-terms').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const rateVal = $('v-rate').value.trim();
+      const balVal = $('v-bal').value.trim();
+      const fhaVal = $('v-fha').value;
+      await fetch(`/api/properties/${p.id}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          verifiedInterestRate: rateVal ? parseFloat(rateVal) : null,
+          verifiedRemainingBalance: balVal ? parseInt(balVal, 10) : null,
+          fhaStatus: fhaVal
+        })
+      });
+      await loadProperties();
+    });
+
+    // Wire status change
+    $('detail-status-select').addEventListener('change', async (e) => {
+      await fetch(`/api/properties/${p.id}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ status: e.target.value })
+      });
+      await loadProperties();
+    });
+
+    // Wire delete
+    $('btn-delete-prop').addEventListener('click', async () => {
+      if (confirm(`Remove ${p.address} from your dashboard?`)) {
+        await fetch(`/api/properties/${p.id}`, { method: 'DELETE' });
+        closeDetailModal();
+        await loadProperties();
+      }
+    });
+  }
+
+  function renderLocationMetricsSection(loc) {
+    if (!loc) return '';
+    const sd = loc.schoolDistrict || {};
+    const lf = loc.lifestyle || {};
+    const hws = loc.highways || [];
+    const grocs = loc.groceries || [];
+
+    return `
+      <div class="panel-card">
+        <div class="panel-title">
+          <span><i class="fa-solid fa-map-location-dot"></i> Schools, Lifestyle & Commute Proximity</span>
+          <span class="badge badge-teal">Verified Local Intel</span>
+        </div>
+
+        <div class="loc-metrics-grid">
+          <!-- 1. School District Rating -->
+          <div class="loc-box">
+            <div class="loc-box-head">
+              <span class="loc-box-title"><i class="fa-solid fa-graduation-cap"></i> School District Rating</span>
+              <span class="grade-badge">${esc(sd.districtGrade || 'N/A')}</span>
+            </div>
+            <div style="font-weight:700; color:#fff; font-size:0.86rem;">${esc(sd.district || 'Local District')}</div>
+            ${sd.districtNote ? `<div style="font-size:0.75rem; color:var(--color-text-muted);">${esc(sd.districtNote)}</div>` : ''}
+            ${Array.isArray(sd.schools) && sd.schools.length ? `
+              <div class="school-list">
+                ${sd.schools.map(s => `
+                  <div class="school-row">
+                    <span><span class="school-level">${esc(s.level)}</span> ${esc(s.name)}</span>
+                    <span class="dist-tag">${esc(s.rating)}</span>
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+
+          <!-- 2. Lifestyle / Amenities Rating -->
+          <div class="loc-box">
+            <div class="loc-box-head">
+              <span class="loc-box-title"><i class="fa-solid fa-star"></i> Lifestyle & Amenities</span>
+              <span class="grade-badge">${esc(lf.rating)}/10 (${esc(lf.grade || '')})</span>
+            </div>
+            ${lf.summary ? `<div style="font-size:0.8rem; color:var(--color-text-main);">${esc(lf.summary)}</div>` : ''}
+            ${Array.isArray(lf.amenities) && lf.amenities.length ? `
+              <div class="amenity-tags">
+                ${lf.amenities.map(a => `<span class="amenity-tag">${esc(a)}</span>`).join('')}
+              </div>
+            ` : ''}
+          </div>
+
+          <!-- 3. Commute Distance to Nearest Highway(s) -->
+          <div class="loc-box">
+            <div class="loc-box-head">
+              <span class="loc-box-title"><i class="fa-solid fa-road"></i> Nearest Highway Commute</span>
+              ${hws[0] ? `<span class="badge badge-green">${hws[0].distanceMi} mi · ${hws[0].driveMins} min</span>` : ''}
+            </div>
+            <div class="commute-list">
+              ${hws.map(hw => `
+                <div class="commute-row">
+                  <div>
+                    <div style="font-weight:600; color:#fff;">${esc(hw.name)}</div>
+                    ${hw.exit ? `<div style="font-size:0.72rem; color:var(--color-text-dim);">${esc(hw.exit)}</div>` : ''}
+                  </div>
+                  <span class="dist-tag">${hw.distanceMi} mi · ${hw.driveMins} min</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- 4. Nearest Grocery Store(s) -->
+          <div class="loc-box">
+            <div class="loc-box-head">
+              <span class="loc-box-title"><i class="fa-solid fa-cart-shopping"></i> Nearest Grocery Stores</span>
+              ${grocs[0] ? `<span class="badge badge-blue">${grocs[0].distanceMi} mi · ${grocs[0].driveMins} min</span>` : ''}
+            </div>
+            <div class="commute-list">
+              ${grocs.map(g => `
+                <div class="commute-row">
+                  <div>
+                    <div style="font-weight:600; color:#fff;">${esc(g.name)}</div>
+                    ${g.detail ? `<div style="font-size:0.72rem; color:var(--color-text-dim);">${esc(g.detail)}</div>` : ''}
+                  </div>
+                  <span class="dist-tag">${g.distanceMi} mi · ${g.driveMins} min</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  // ---------------- ADD PROPERTY + LIVE FL DOR LOOKUP ----------------
+  function openAddModal() {
+    state.draftComps = [];
+    $('dor-lookup-status').textContent = '';
+    $('modal-add').classList.add('show');
+    $('modal-add').setAttribute('aria-hidden', 'false');
+  }
+
+  function closeAddModal() {
+    $('modal-add').classList.remove('show');
+    $('modal-add').setAttribute('aria-hidden', 'true');
+  }
+
+  async function runDorAutofill() {
+    const address = $('add-address').value.trim();
+    const zip = $('add-zip').value.trim();
+    const sqft = parseInt($('add-sqft').value, 10) || 1750;
+    if (!address || !zip) {
+      $('dor-lookup-status').textContent = 'Enter street address & ZIP first.';
+      return;
+    }
+    $('dor-lookup-status').textContent = 'Querying Florida DOR Assessor...';
+    try {
+      const r = await fetch('/api/dor/lookup', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ address, zip, sqft })
+      });
+      if (!r.ok) throw new Error('Parcel not found');
+      const d = await r.json();
+      if (d.apn) $('add-apn').value = d.apn;
+      if (d.county) $('add-county').value = d.county;
+      if (d.purchaseDate) $('add-purchase-date').value = d.purchaseDate;
+      if (d.purchasePrice) $('add-purchase-price').value = d.purchasePrice;
+      if (d.ownerName) $('add-owner-name').value = d.ownerName;
+      if (d.ownerMailingAddress) $('add-owner-contact').value = d.ownerMailingAddress;
+      state.draftComps = d.comps || [];
+      $('dor-lookup-status').textContent = `Found APN ${d.apn} + ${state.draftComps.length} neighborhood comps!`;
+    } catch (err) {
+      $('dor-lookup-status').textContent = 'Not found automatically — fill manually.';
+    }
+  }
+
+  // ---------------- EVENT LISTENERS ----------------
+  function initEventListeners() {
+    ['filter-city', 'filter-type', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
+      .forEach(id => $(id).addEventListener('change', renderDashboard));
+    $('search-input').addEventListener('input', renderDashboard);
+
+    $('btn-sync').addEventListener('click', loadProperties);
+    $('brand-home').addEventListener('click', resetFilters);
+    $('btn-reset-filters').addEventListener('click', resetFilters);
+
+    $('btn-close-detail').addEventListener('click', closeDetailModal);
+    $('modal-detail').addEventListener('click', (e) => { if (e.target === $('modal-detail')) closeDetailModal(); });
+
+    $('btn-open-add').addEventListener('click', openAddModal);
+    $('btn-close-add').addEventListener('click', closeAddModal);
+    $('btn-cancel-add').addEventListener('click', closeAddModal);
+    $('modal-add').addEventListener('click', (e) => { if (e.target === $('modal-add')) closeAddModal(); });
+
+    $('btn-dor-autofill').addEventListener('click', runDorAutofill);
+
+    $('form-add-property').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const city = $('add-city').value;
+      const payload = {
+        address: $('add-address').value.trim(),
+        city,
+        area: city,
+        zip: $('add-zip').value.trim(),
+        county: $('add-county').value,
+        askingPrice: parseInt($('add-price').value, 10),
+        propertyType: $('add-type').value,
+        beds: parseFloat($('add-beds').value),
+        baths: parseFloat($('add-baths').value),
+        sqft: parseInt($('add-sqft').value, 10),
+        yearBuilt: parseInt($('add-year').value, 10),
+        dom: parseInt($('add-dom').value, 10) || 30,
+        hoaMonthly: parseInt($('add-hoa').value, 10) || 0,
+        apn: $('add-apn').value.trim(),
+        purchaseDate: $('add-purchase-date').value.trim(),
+        purchasePrice: parseInt($('add-purchase-price').value, 10) || 0,
+        loanType: 'FHA',
+        fhaStatus: $('add-fha-status').value,
+        ownerName: $('add-owner-name').value.trim(),
+        ownerMailingAddress: $('add-owner-contact').value.trim(),
+        realtorName: $('add-realtor-name').value.trim(),
+        realtorPhone: $('add-realtor-phone').value.trim(),
+        listingUrl: $('add-listing-url').value.trim(),
+        photoUrl: $('add-photo-url').value.trim() || 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80',
+        comps: state.draftComps
+      };
+      await fetch('/api/properties', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      e.target.reset();
+      closeAddModal();
+      await loadProperties();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeDetailModal();
+        closeAddModal();
+      }
+    });
+  }
+
+  function resetFilters() {
+    $('filter-city').value = 'ALL';
+    $('filter-type').value = 'ALL';
+    $('filter-max-monthly').value = '3000';
+    $('filter-max-gap').value = '40000';
+    $('filter-gap-basis').value = 'fmv';
+    $('filter-min-dom').value = '30';
+    $('filter-sort').value = 'best_deal';
+    $('search-input').value = '';
+    renderDashboard();
+  }
+});

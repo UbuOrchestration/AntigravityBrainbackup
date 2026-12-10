@@ -44,13 +44,30 @@ document.addEventListener('DOMContentLoaded', () => {
     return `<span class="badge ${d <= 14 ? 'badge-amber' : 'badge-green'}">Ends in ${d}d (${esc(item.expires)})</span>`;
   }
 
+  // Direct promo link if the user saved one; otherwise a search scoped to the bank's own site.
+  function promoLink(item, kind) {
+    const saved = safeUrl(item.promoUrl);
+    if (saved) return { href: saved, direct: true };
+    let host = '';
+    try { host = new URL(safeUrl(item.sourceUrl)).hostname.replace(/^www\./, ''); } catch (e) { /* no site */ }
+    const name = kind === 'offers' ? (item.institution + ' ' + (item.product || '') + ' new customer checking bonus offer')
+      : (item.issuer + ' ' + item.card + ' credit card apply');
+    const q = (host ? 'site:' + host + ' ' : '') + name;
+    return { href: 'https://www.google.com/search?q=' + encodeURIComponent(q), direct: false };
+  }
+
   function actions(item, kind) {
     const url = safeUrl(item.sourceUrl);
-    return `<div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center; gap:.5rem; flex-wrap:wrap;">
-      <div style="display:flex; gap:.4rem;">
-        ${url ? `<a class="btn btn-sm btn-outline" href="${esc(url)}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Verify</a>` : ''}
-        <button class="btn btn-sm btn-outline btn-mark-checked" data-kind="${kind}" data-id="${esc(item.id)}" title="Mark as re-verified today"><i class="fa-solid fa-check"></i></button>
-        <button class="btn btn-sm btn-danger btn-del" data-kind="${kind}" data-id="${esc(item.id)}"><i class="fa-solid fa-trash"></i></button>
+    const promo = promoLink(item, kind);
+    return `<div style="margin-top:1rem; display:flex; flex-direction:column; gap:.5rem;">
+      <a class="btn btn-sm btn-primary" style="justify-content:center;" href="${esc(promo.href)}" target="_blank" rel="noopener noreferrer" title="${promo.direct ? 'Opens your saved promo page' : 'Opens a search scoped to the bank\'s site for its current promo page. Use the link icon to save the exact URL.'}"><i class="fa-solid fa-gift"></i> ${kind === 'offers' ? 'New Customer Offer' : 'View / Apply'}${promo.direct ? '' : ' <span style="opacity:.7; font-weight:400;">(find page)</span>'}</a>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:.5rem; flex-wrap:wrap;">
+        <div style="display:flex; gap:.4rem;">
+          ${url ? `<a class="btn btn-sm btn-outline" href="${esc(url)}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Site</a>` : ''}
+          <button class="btn btn-sm btn-outline btn-set-promo" data-kind="${kind}" data-id="${esc(item.id)}" title="Save the exact promo page URL"><i class="fa-solid fa-link"></i></button>
+          <button class="btn btn-sm btn-outline btn-mark-checked" data-kind="${kind}" data-id="${esc(item.id)}" title="Mark as re-verified today"><i class="fa-solid fa-check"></i></button>
+          <button class="btn btn-sm btn-danger btn-del" data-kind="${kind}" data-id="${esc(item.id)}"><i class="fa-solid fa-trash"></i></button>
+        </div>
       </div></div>`;
   }
 
@@ -228,6 +245,17 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', async (e) => {
     const del = e.target.closest('.btn-del');
     const chk = e.target.closest('.btn-mark-checked');
+    const setp = e.target.closest('.btn-set-promo');
+    if (setp) {
+      const list = setp.dataset.kind === 'offers' ? state.offers : state.credit;
+      const cur = (list.find(i => i.id === setp.dataset.id) || {}).promoUrl || '';
+      const v = prompt('Paste the exact promo page URL (https://...). Leave blank to clear:', cur);
+      if (v === null) return;
+      if (v.trim() && !safeUrl(v.trim())) { alert('URL must start with http:// or https://'); return; }
+      await api(`/api/${setp.dataset.kind}/${setp.dataset.id}`, 'PUT', { promoUrl: v.trim() });
+      load();
+      return;
+    }
     if (del && confirm('Remove this offer from the tracker?')) {
       await api(`/api/${del.dataset.kind}/${del.dataset.id}`, 'DELETE'); load();
     } else if (chk) {
