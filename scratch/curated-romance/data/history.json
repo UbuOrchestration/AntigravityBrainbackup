@@ -955,6 +955,25 @@
         "Boxi Park Open-Air Family Lawn (Lake Nona) (Saturday & Sunday, Dec 5 – Dec 6 (Opens 12:00 PM))",
         "Winter Park Farmers' Market (Saturday, Dec 5 (8:00 AM – 1:00 PM))"
       ]
+    },
+    {
+      "date": "2026-12-11T18:00:08.044Z",
+      "subjectWeekend": "Dec 11 – Dec 13, 2026",
+      "weekendDates": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "liveEvents": [
+        "2026 Orlando Korea Festival (Fri, Dec 11)",
+        "Lincoln Jesser @ CELINE ORLANDO ROOFTOP (Fri, Dec 11)",
+        "The Holiday Soulcial (Sat, Dec 12)"
+      ],
+      "staples": [
+        "Orlando Farmers Market at Lake Eola (Sunday, Dec 13 (10:00 AM – 3:00 PM))",
+        "Avalon Park Town Center Weekend Stroll (Saturday & Sunday Daytime)",
+        "Boxi Park Open-Air Family Lawn (Lake Nona) (Saturday & Sunday, Dec 12 – Dec 13 (Opens 12:00 PM))"
+      ]
     }
   ]
 }
