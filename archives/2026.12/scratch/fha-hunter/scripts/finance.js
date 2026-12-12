@@ -54,7 +54,7 @@ const COUNTY_CONFIG = {
     assessorName: 'Orange County Property Appraiser (OCPA)',
     assessorUrl: (apn) => `https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/${encodeURIComponent(dorToOcpaPid(apn))}`,
     clerkName: 'Orange County Comptroller Official Records',
-    clerkUrl: () => 'https://eaglerecorder.occompt.com/orangerecorder/'
+    clerkUrl: () => 'https://selfservice.or.occompt.com/ssweb/'
   },
   Seminole: {
     dorCode: 69,

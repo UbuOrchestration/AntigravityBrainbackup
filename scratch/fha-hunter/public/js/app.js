@@ -42,6 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---------------- FILTERING & SORTING ----------------
   function getFilteredProperties() {
     const city = $('filter-city').value;
+    const fhaFilter = $('filter-fha-status')?.value || 'ALL';
     const type = $('filter-type').value;
     const era = $('filter-era')?.value || 'ALL';
     const maxMonthly = Number($('filter-max-monthly').value);
@@ -63,8 +64,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Interactive controls
       if (city !== 'ALL' && (p.area || p.city) !== city) return false;
+      if (fhaFilter === 'verified' && !String(p.fhaStatus || '').toLowerCase().includes('verified')) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
       if (era === 'covid' && !c.isPrimeCovidEra) return false;
+      if (era === 'target35' && c.interestRate > 4.05) return false;
       if (era === 'lowrate' && c.interestRate > 5.30) return false;
       if (c.estimatedMonthlyCost > maxMonthly) return false;
 
@@ -80,6 +83,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     list.sort((a, b) => {
+      if (sort === 'verified_first') {
+        const va = String(a.fhaStatus || '').toLowerCase().includes('verified') ? 0 : 1;
+        const vb = String(b.fhaStatus || '').toLowerCase().includes('verified') ? 0 : 1;
+        if (va !== vb) return va - vb;
+        return (a.computed.equityGapAtFMV - b.computed.equityGapAtFMV) || (a.computed.interestRate - b.computed.interestRate);
+      }
       if (sort === 'monthly_asc') return a.computed.estimatedMonthlyCost - b.computed.estimatedMonthlyCost;
       if (sort === 'rate_asc') return a.computed.interestRate - b.computed.interestRate;
       if (sort === 'dom_desc') return (b.dom || 0) - (a.dom || 0);
@@ -151,9 +160,9 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="card-media-overlay"></div>
           <div class="media-badges-top">
             <div class="badge-group">
-              <span class="badge ${c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue'}">
-                <i class="fa-solid ${c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature'}"></i>
-                ${c.isPrimeCovidEra ? 'COVID Era Rate' : esc(isVerified ? 'FHA Verified' : 'FHA Candidate')}
+              <span class="badge ${isVerified ? 'badge-green' : (c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue')}">
+                <i class="fa-solid ${isVerified ? 'fa-shield-halved' : (c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature')}"></i>
+                ${isVerified ? 'Verified FHA' : (c.isPrimeCovidEra ? 'COVID Era (Verify)' : 'FHA Likely')}
               </span>
               <span class="badge ${domBadgeClass}">
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
@@ -689,7 +698,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------------- EVENT LISTENERS ----------------
   function initEventListeners() {
-    ['filter-city', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
+    ['filter-city', 'filter-fha-status', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
       .forEach(id => $(id)?.addEventListener('change', renderDashboard));
     $('search-input').addEventListener('input', renderDashboard);
 
@@ -757,13 +766,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function resetFilters() {
     $('filter-city').value = 'ALL';
+    if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';
     $('filter-type').value = 'ALL';
     if ($('filter-era')) $('filter-era').value = 'ALL';
     $('filter-max-monthly').value = '99999';
-    $('filter-max-gap').value = '50000';
+    $('filter-max-gap').value = '999999';
     $('filter-gap-basis').value = 'fmv';
-    $('filter-min-dom').value = '30';
-    $('filter-sort').value = 'best_deal';
+    $('filter-min-dom').value = '0';
+    $('filter-sort').value = 'verified_first';
     $('search-input').value = '';
     renderDashboard();
   }

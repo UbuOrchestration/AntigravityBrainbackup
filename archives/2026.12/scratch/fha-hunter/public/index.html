@@ -44,16 +44,25 @@
         <select id="filter-city" aria-label="City">
           <option value="ALL">All Central FL Areas</option>
           <option value="Lake Nona">Lake Nona</option>
-          <option value="Winter Springs">Winter Springs</option>
+          <option value="Apopka">Apopka</option>
+          <option value="Ocoee">Ocoee</option>
           <option value="Alafaya">Alafaya</option>
-          <option value="Clermont">Clermont</option>
-          <option value="Lake Mary">Lake Mary</option>
-          <option value="Sanford">Sanford</option>
-          <option value="Tavares">Tavares</option>
-          <option value="Howey-in-the-Hills">Howey-in-the-Hills</option>
-          <option value="Winter Park">Winter Park</option>
           <option value="Winter Garden">Winter Garden</option>
           <option value="Oviedo">Oviedo</option>
+          <option value="Winter Springs">Winter Springs</option>
+          <option value="Sanford">Sanford</option>
+          <option value="Lake Mary">Lake Mary</option>
+          <option value="Clermont">Clermont</option>
+          <option value="East Orlando">East Orlando</option>
+          <option value="Winter Park">Winter Park</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <i class="fa-solid fa-shield-halved"></i>
+        <select id="filter-fha-status" aria-label="FHA Verification">
+          <option value="ALL" selected>All FHA (20)</option>
+          <option value="verified">Verified FHA Only</option>
         </select>
       </div>
 
@@ -70,9 +79,9 @@
       <div class="filter-pill">
         <span class="pill-tag">Max/Mo</span>
         <select id="filter-max-monthly" aria-label="Max Monthly Cost">
+          <option value="2500">≤ $2,500</option>
           <option value="2800">≤ $2,800</option>
           <option value="3000">≤ $3,000</option>
-          <option value="3500">≤ $3,500</option>
           <option value="99999" selected>Any</option>
         </select>
       </div>
@@ -80,9 +89,9 @@
       <div class="filter-pill">
         <span class="pill-tag">Rate</span>
         <select id="filter-era" aria-label="Purchase Era / Rate">
-          <option value="ALL" selected>All Years</option>
+          <option value="ALL" selected>All (~3.7% Avg)</option>
+          <option value="target35">≤ 4.05% (~3.5%)</option>
           <option value="covid">COVID (2020–Mar '22)</option>
-          <option value="lowrate">Low Rate (≤ 5.25%)</option>
         </select>
       </div>
 
@@ -90,10 +99,10 @@
         <span class="pill-tag">Gap ≤</span>
         <select id="filter-max-gap" aria-label="Max Equity Gap">
           <option value="25000">$25k</option>
-          <option value="40000">$40k</option>
-          <option value="50000" selected>$50k</option>
-          <option value="75000">$75k</option>
-          <option value="999999">Any</option>
+          <option value="50000">$50k</option>
+          <option value="80000">$80k</option>
+          <option value="130000">$130k</option>
+          <option value="999999" selected>Any</option>
         </select>
         <select id="filter-gap-basis" aria-label="Equity Gap Basis" class="sub-select" title="Evaluate equity gap against Fair Market Value or Asking Price">
           <option value="fmv" selected>@ FMV</option>
@@ -104,19 +113,20 @@
       <div class="filter-pill">
         <span class="pill-tag">DOM</span>
         <select id="filter-min-dom" aria-label="Min Days on Market">
-          <option value="0">Any</option>
-          <option value="30" selected>30+ d</option>
-          <option value="45">45+ d</option>
-          <option value="75">75+ d</option>
+          <option value="0" selected>Any</option>
+          <option value="30">30+ d</option>
+          <option value="60">60+ d</option>
+          <option value="90">90+ d</option>
         </select>
       </div>
 
       <div class="filter-pill">
         <i class="fa-solid fa-arrow-down-wide-short"></i>
         <select id="filter-sort" aria-label="Sort Properties">
+          <option value="verified_first" selected>Verified FHA First</option>
           <option value="best_deal">Best FMV Gap</option>
-          <option value="monthly_asc">Lowest Monthly</option>
           <option value="rate_asc">Lowest Rate</option>
+          <option value="monthly_asc">Lowest Monthly</option>
           <option value="dom_desc">Longest DOM</option>
           <option value="overpriced">Most Overpriced vs FMV</option>
         </select>
@@ -218,6 +228,8 @@
               <label>City *</label>
               <select id="add-city" required>
                 <option value="Lake Nona">Lake Nona</option>
+                <option value="Apopka">Apopka</option>
+                <option value="Ocoee">Ocoee</option>
                 <option value="Winter Springs">Winter Springs</option>
                 <option value="Sanford">Sanford</option>
                 <option value="Clermont">Clermont</option>
@@ -226,8 +238,7 @@
                 <option value="Lake Mary">Lake Mary</option>
                 <option value="Winter Park">Winter Park</option>
                 <option value="Alafaya">Alafaya</option>
-                <option value="Tavares">Tavares</option>
-                <option value="Howey-in-the-Hills">Howey-in-the-Hills</option>
+                <option value="East Orlando">East Orlando</option>
               </select>
             </div>
             <div class="form-group">
