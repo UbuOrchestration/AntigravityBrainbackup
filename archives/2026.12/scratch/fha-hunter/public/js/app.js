@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
     properties: [],
     criteria: {},
     activePropId: null,
+    interestedOnly: false,
     draftComps: []
   };
 
@@ -63,6 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!String(p.loanType || 'FHA').toUpperCase().includes('FHA')) return false;
 
       // Interactive controls
+      if (state.interestedOnly && !p.interested) return false;
       if (city !== 'ALL' && (p.area || p.city) !== city) return false;
       if (fhaFilter === 'verified' && !String(p.fhaStatus || '').toLowerCase().includes('verified')) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
@@ -105,9 +107,18 @@ document.addEventListener('DOMContentLoaded', () => {
     const list = getFilteredProperties();
     const gapBasis = $('filter-gap-basis').value;
 
+    // Update Interested List pill count & active state
+    const interestedTotal = state.properties.filter(p => p.interested).length;
+    const intCountEl = $('interested-count');
+    const intBtnEl = $('btn-interested-filter');
+    if (intCountEl) intCountEl.textContent = interestedTotal;
+    if (intBtnEl) intBtnEl.classList.toggle('active', state.interestedOnly);
+
     // KPI Strip
     $('kpi-count').textContent = list.length;
-    $('kpi-total-sub').textContent = `of ${state.properties.length} tracked FHA homes`;
+    $('kpi-total-sub').textContent = state.interestedOnly
+      ? `in your Interested List (${interestedTotal} saved)`
+      : `of ${state.properties.length} tracked FHA homes`;
 
     if (list.length > 0) {
       const avgMonthly = Math.round(list.reduce((s, p) => s + p.computed.estimatedMonthlyCost, 0) / list.length);
@@ -127,12 +138,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (list.length === 0) {
       grid.innerHTML = '';
+      if (state.interestedOnly) {
+        empty.querySelector('h3').textContent = 'Your Interested List is empty';
+        empty.querySelector('p').innerHTML = 'Click the <strong><i class="fa-regular fa-heart"></i> heart button</strong> on any property photo to save homes here.';
+      } else {
+        empty.querySelector('h3').textContent = 'No properties match your active filters';
+        empty.querySelector('p').innerHTML = 'Try switching Equity Gap to <strong>@ FMV</strong>, widening the gap cap, or lowering the minimum DOM threshold.';
+      }
       empty.classList.remove('hidden');
       return;
     }
 
     empty.classList.add('hidden');
     grid.innerHTML = list.map(p => renderPropertyCard(p, gapBasis)).join('');
+
+    // Wire heart buttons on photos (stopPropagation so popup doesn't open)
+    grid.querySelectorAll('.heart-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.closest('.property-card').dataset.id;
+        toggleInterested(id);
+      });
+    });
 
     // Wire asking price CTA buttons (and card clicks)
     grid.querySelectorAll('.price-cta-btn, .card-media').forEach(el => {
@@ -144,6 +171,28 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  async function toggleInterested(propId) {
+    const prop = state.properties.find(x => x.id === propId);
+    if (!prop) return;
+    const nextVal = !Boolean(prop.interested);
+    // Optimistic update for instant response
+    prop.interested = nextVal;
+    renderDashboard();
+    if (state.activePropId === propId) renderDetailModal(prop);
+    try {
+      await fetch(`/api/properties/${propId}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ interested: nextVal })
+      });
+    } catch (err) {
+      console.error('Failed to save interested state:', err);
+      prop.interested = !nextVal;
+      renderDashboard();
+      if (state.activePropId === propId) renderDetailModal(prop);
+    }
+  }
+
   function renderPropertyCard(p, gapBasis) {
     const c = p.computed;
     const isVerified = String(p.fhaStatus || '').toLowerCase().includes('verified');
@@ -152,8 +201,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const gapClass = gapVal <= 15000 ? 'text-green' : (gapVal <= 35000 ? 'text-teal' : 'text-amber');
     const domBadgeClass = p.dom >= 75 ? 'badge-amber' : (p.dom >= 30 ? 'badge-green' : 'badge-dark');
 
+    const isInterested = Boolean(p.interested);
+
     return `
-      <article class="property-card" data-id="${esc(p.id)}">
+      <article class="property-card ${isInterested ? 'is-interested' : ''}" data-id="${esc(p.id)}">
         <div class="card-media" style="cursor:pointer;" title="Click to inspect full FHA assumption breakdown">
           <img src="${esc(p.photoUrl)}" alt="${esc(p.address)}" loading="lazy"
                onerror="this.src='https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80'">
@@ -168,7 +219,15 @@ document.addEventListener('DOMContentLoaded', () => {
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
               </span>
             </div>
-            ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
+            <div class="media-top-right">
+              ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
+              <button class="heart-btn ${isInterested ? 'is-interested' : ''}" type="button"
+                      aria-label="${isInterested ? 'Remove from Interested List' : 'Save to Interested List'}"
+                      aria-pressed="${isInterested}"
+                      title="${isInterested ? 'Saved in Interested List (click to remove)' : 'Save to Interested List'}">
+                <i class="${isInterested ? 'fa-solid' : 'fa-regular'} fa-heart"></i>
+              </button>
+            </div>
           </div>
           <div class="media-bottom-strip">
             <span>${esc(p.propertyType)} • ${p.beds} bd / ${p.baths} ba • ${Number(p.sqft).toLocaleString()} SF</span>
@@ -255,6 +314,9 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <div class="detail-links-bar">
+            <button type="button" class="btn btn-outline btn-sm btn-heart-detail ${p.interested ? 'is-interested' : ''}" id="btn-detail-heart">
+              <i class="${p.interested ? 'fa-solid' : 'fa-regular'} fa-heart"></i> ${p.interested ? 'Saved in Interested' : 'Save to Interested'}
+            </button>
             <a class="btn btn-primary btn-sm" href="${esc(safeUrl(p.listingUrl))}" target="_blank" rel="noopener noreferrer">
               <i class="fa-solid fa-up-right-from-square"></i> Open Listing Page
             </a>
@@ -524,6 +586,9 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `;
 
+    // Wire detail popup Heart button
+    $('btn-detail-heart')?.addEventListener('click', () => toggleInterested(p.id));
+
     // Wire verify terms update
     $('form-verify-terms').addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -702,6 +767,11 @@ document.addEventListener('DOMContentLoaded', () => {
       .forEach(id => $(id)?.addEventListener('change', renderDashboard));
     $('search-input').addEventListener('input', renderDashboard);
 
+    $('btn-interested-filter')?.addEventListener('click', () => {
+      state.interestedOnly = !state.interestedOnly;
+      renderDashboard();
+    });
+
     $('btn-sync').addEventListener('click', loadProperties);
     $('brand-home').addEventListener('click', resetFilters);
     $('btn-reset-filters').addEventListener('click', resetFilters);
@@ -765,6 +835,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function resetFilters() {
+    state.interestedOnly = false;
     $('filter-city').value = 'ALL';
     if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';
     $('filter-type').value = 'ALL';

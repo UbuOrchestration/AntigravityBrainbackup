@@ -419,6 +419,110 @@ body {
   border: 1px solid rgba(56, 189, 248, 0.45);
 }
 
+/* ================= HEART / INTERESTED BUTTONS ================= */
+.media-top-right {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.heart-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(13, 17, 26, 0.78);
+  color: #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.heart-btn:hover {
+  transform: scale(1.1);
+  border-color: rgba(255, 77, 109, 0.75);
+  color: #ff4d6d;
+  background: rgba(24, 16, 28, 0.92);
+}
+
+.heart-btn.is-interested {
+  background: rgba(255, 77, 109, 0.22);
+  border-color: rgba(255, 77, 109, 0.85);
+  color: #ff4d6d;
+  box-shadow: 0 0 14px rgba(255, 77, 109, 0.45);
+}
+
+.property-card.is-interested {
+  border-color: rgba(255, 77, 109, 0.42);
+}
+
+.btn-interested-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  background: var(--color-panel);
+  border: 1px solid var(--color-panel-border);
+  color: var(--color-text-main);
+  padding: 0.46rem 0.82rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+}
+
+.btn-interested-nav i {
+  color: #ff4d6d;
+}
+
+.btn-interested-nav:hover {
+  border-color: rgba(255, 77, 109, 0.65);
+  background: rgba(255, 77, 109, 0.1);
+}
+
+.btn-interested-nav.active {
+  background: rgba(255, 77, 109, 0.2);
+  border-color: #ff4d6d;
+  color: #fff;
+  box-shadow: 0 0 16px rgba(255, 77, 109, 0.35);
+}
+
+.interested-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: rgba(255, 77, 109, 0.25);
+  color: #ff8fa3;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.btn-interested-nav.active .interested-count {
+  background: #ff4d6d;
+  color: #fff;
+}
+
+.btn-heart-detail.is-interested {
+  background: rgba(255, 77, 109, 0.2);
+  border-color: rgba(255, 77, 109, 0.75);
+  color: #ff8fa3;
+}
+
+.btn-heart-detail.is-interested i {
+  color: #ff4d6d;
+}
+
 .badge-green {
   background: rgba(16, 185, 129, 0.22);
   color: #4ade80;
