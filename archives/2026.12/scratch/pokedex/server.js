@@ -282,7 +282,10 @@ app.post('/api/ebay/search', async (req, res) => {
     const result = await searchActiveEbay120d(query, {
       windowDays: Number(req.body?.windowDays) || 120,
       limit: Number(req.body?.limit) || 50,
-      excludeGraded: Boolean(req.body?.excludeGraded)
+      excludeGraded: Boolean(req.body?.excludeGraded),
+      mustContain: req.body?.mustContain,
+      mustExclude: req.body?.mustExclude,
+      maxReasonablePrice: req.body?.maxReasonablePrice
     });
     res.json(result);
   } catch (err) {
@@ -308,7 +311,23 @@ app.post('/api/cards/:id/refresh-ebay', async (req, res) => {
     ].filter(Boolean);
     const query = String(req.body?.customQuery || queryParts.join(' '));
 
-    const result = await searchActiveEbay120d(query, { windowDays: 120, excludeGraded: true });
+    const mustContain = [card.name.split(' ')[0]];
+    const mustExclude = ['japanese', 'jpn'];
+    if (/reverse/i.test(card.finish || '')) {
+      mustContain.push('reverse');
+    } else if (/holo/i.test(card.finish || '')) {
+      mustExclude.push('reverse');
+    }
+    if (/unlimited/i.test(card.edition || '')) {
+      mustExclude.push('1st edition', 'first edition', 'shadowless');
+    }
+
+    const result = await searchActiveEbay120d(query, {
+      windowDays: 120,
+      excludeGraded: true,
+      mustContain,
+      mustExclude
+    });
     if (result.activeAvgPrice !== null) {
       card.ebay120d.activeAvgPrice = result.activeAvgPrice;
       card.ebay120d.activeMinPrice = result.activeMinPrice;

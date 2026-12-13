@@ -1,0 +1,235 @@
+[
+  {
+    "id": "slowbro-14-112-rev",
+    "name": "Slowbro",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "14/112",
+    "finish": "Reverse Holo",
+    "edition": "Poké Ball Stamp",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/slowbro-14-112-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/MeEAAeSwhZRrD1zG/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/800957428396?_skw=Pokemon+Slowbro+14%2F112+FireRed+LeafGreen+Reverse+Holo&hash=itemba7cc872ac:g:MeEAAeSwhZRrD1zG",
+      "confirmed": true,
+      "fetchedAt": "2026-12-13T04:05:03.420Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 198.12,
+      "activeMinPrice": 109.99,
+      "activeMaxPrice": 279.99,
+      "activeSampleSize": 8,
+      "activeSource": "eBay Browse API (Active <= 120d, n=8)",
+      "soldAvgPrice": 112.75,
+      "soldMinPrice": 85,
+      "soldMaxPrice": 155,
+      "soldSampleSize": 14,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-13T04:05:03.421Z"
+    },
+    "platforms": {
+      "ebaySold120d": 112.75,
+      "ebayActive120d": 198.12,
+      "priceChartingRaw": 112.75,
+      "tcgplayerMarket": 139.5
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 112.75,
+        "lowPrice": 85,
+        "highPrice": 155
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": 157,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": 212,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 297,
+            "pop": 24,
+            "note": "Combined FRLG #14 pop tracking",
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 412,
+            "pop": 51,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 550,
+            "pop": 127,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 1926.05,
+            "pop": 55,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": 265,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / Pikawiz / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-13T04:05:03.479Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "ebaySold120d": 112.75,
+        "ebayActive120d": 198.12,
+        "tcgplayerMarket": 139.5,
+        "priceChartingRaw": 112.75
+      }
+    ],
+    "notes": "Yuka Morii artwork. EX FireRed & LeafGreen Poké Ball Reverse Holo pattern.",
+    "createdAt": "2026-12-13T04:05:03.479Z",
+    "updatedAt": "2026-12-13T04:05:03.479Z"
+  }
+]

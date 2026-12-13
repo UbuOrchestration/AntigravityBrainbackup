@@ -80,6 +80,9 @@ async function searchActiveEbay120d(query, options = {}) {
   const windowDays = Number(options.windowDays) || 120;
   const limit = Math.min(Number(options.limit) || 50, 100);
   const excludeGraded = Boolean(options.excludeGraded);
+  const mustContain = Array.isArray(options.mustContain) ? options.mustContain.map(s => String(s).toLowerCase()).filter(Boolean) : [];
+  const mustExclude = Array.isArray(options.mustExclude) ? options.mustExclude.map(s => String(s).toLowerCase()).filter(Boolean) : [];
+  const maxReasonablePrice = Number(options.maxReasonablePrice) || 2500;
   const token = await getAppAccessToken();
 
   const params = new URLSearchParams({
@@ -110,8 +113,11 @@ async function searchActiveEbay120d(query, options = {}) {
   const filtered = [];
   for (const item of rawItems) {
     const title = item.title || '';
+    const titleLower = title.toLowerCase();
     if (EXCLUDE_REGEX.test(title)) continue;
     if (excludeGraded && /\b(PSA|BGS|CGC|SGC|ACE|TAG)\s*\d+(\.\d)?\b/i.test(title)) continue;
+    if (mustContain.some(tok => !titleLower.includes(tok))) continue;
+    if (mustExclude.some(tok => titleLower.includes(tok))) continue;
 
     // Filter by itemCreationDate <= 120 days when present
     if (item.itemCreationDate) {
@@ -124,6 +130,7 @@ async function searchActiveEbay120d(query, options = {}) {
     if (!Number.isFinite(priceVal) || priceVal <= 0) continue;
 
     const totalPrice = Math.round((priceVal + (Number.isFinite(shippingVal) ? shippingVal : 0)) * 100) / 100;
+    if (totalPrice > maxReasonablePrice) continue;
     const highResImage = item.image?.imageUrl
       ? item.image.imageUrl.replace(/s-l\d+\./i, 's-l1600.')
       : null;
