@@ -99,7 +99,7 @@ async function loadHealth() {
   }
 }
 
-async function loadPortfolio() {
+async function loadPortfolio(syncRoute = true) {
   const res = await fetch('/api/portfolio');
   const data = await res.json();
   state.portfolio = data.summary;
@@ -112,22 +112,28 @@ async function loadPortfolio() {
   renderPortfolioBreakdownChart();
   renderCardsGrid();
 
-  // Handle deep-link hash if present
-  handleHashRoute();
+  if (syncRoute) {
+    handleHashRoute();
+  }
 }
 
 async function loadCardDetail(cardId) {
-  const res = await fetch(`/api/cards/${encodeURIComponent(cardId)}`);
-  if (!res.ok) {
-    showToast('Card not found.');
-    navigateHome();
-    return;
+  // Use cached card first for instant, flicker-free view switch, then sync quietly if needed
+  const cached = state.cards.find(c => c.id === cardId);
+  let card = cached;
+  if (!card) {
+    const res = await fetch(`/api/cards/${encodeURIComponent(cardId)}`);
+    if (!res.ok) {
+      showToast('Card not found.');
+      navigateHome();
+      return;
+    }
+    card = await res.json();
   }
-  const card = await res.json();
+
   state.activeCardId = card.id;
   state.activeCard = card;
 
-  // Pick a sensible default grade (10 if data exists, else highest grade with price, else 10)
   const ga = card.computed?.gradeAnalytics || {};
   const firstPopulated = GRADE_KEYS.find(g => {
     const entry = ga[g];
@@ -136,6 +142,15 @@ async function loadCardDetail(cardId) {
   state.selectedGrade = firstPopulated || '10';
 
   renderCardDetailView();
+
+  // Switch views only AFTER detail DOM is fully populated (prevents stale/blank flash)
+  document.getElementById('portfolio-view').classList.add('hidden');
+  document.getElementById('detail-view').classList.remove('hidden');
+  document.getElementById('header-search-wrap').classList.add('hidden');
+  document.getElementById('filter-set-wrap').classList.add('hidden');
+  document.getElementById('filter-finish-wrap').classList.add('hidden');
+  document.getElementById('filter-sort-wrap').classList.add('hidden');
+  window.scrollTo(0, 0);
 }
 
 // ================= NAVIGATION =================
@@ -155,7 +170,7 @@ function navigateHome() {
   document.getElementById('filter-set-wrap').classList.remove('hidden');
   document.getElementById('filter-finish-wrap').classList.remove('hidden');
   document.getElementById('filter-sort-wrap').classList.remove('hidden');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo(0, 0);
 }
 
 function handleHashRoute() {
@@ -163,12 +178,6 @@ function handleHashRoute() {
   if (hash.startsWith('#card/')) {
     const id = decodeURIComponent(hash.slice(6));
     if (id) {
-      document.getElementById('portfolio-view').classList.add('hidden');
-      document.getElementById('detail-view').classList.remove('hidden');
-      document.getElementById('header-search-wrap').classList.add('hidden');
-      document.getElementById('filter-set-wrap').classList.add('hidden');
-      document.getElementById('filter-finish-wrap').classList.add('hidden');
-      document.getElementById('filter-sort-wrap').classList.add('hidden');
       loadCardDetail(id);
       return;
     }
@@ -300,6 +309,9 @@ function renderPortfolioMovementChart() {
       ]
     },
     options: {
+      animation: false,
+      animations: { colors: false, x: false, y: false },
+      transitions: { active: { animation: { duration: 0 } } },
       responsive: true,
       maintainAspectRatio: false,
       interaction: { mode: 'index', intersect: false },
@@ -381,6 +393,8 @@ function renderPortfolioBreakdownChart() {
         ]
       },
       options: {
+        animation: false,
+        transitions: { active: { animation: { duration: 0 } } },
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
@@ -427,6 +441,8 @@ function renderPortfolioBreakdownChart() {
         ]
       },
       options: {
+        animation: false,
+        transitions: { active: { animation: { duration: 0 } } },
         indexAxis: 'y',
         responsive: true,
         maintainAspectRatio: false,
@@ -518,7 +534,7 @@ function renderCardsGrid() {
             <span class="pill-badge edition">${escapeHtml(card.edition || 'Unlimited')}</span>
           </div>
           ${imgSrc
-            ? `<img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(card.name)}" loading="lazy" />`
+            ? `<img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(card.name)}" decoding="async" />`
             : `<div class="no-img"><i class="fa-regular fa-image fa-2x"></i><span>No Photo</span></div>`
           }
         </div>
@@ -662,7 +678,6 @@ function renderCardDetailView() {
   renderGraderSplitView();
   renderGradeMatrixTable();
   renderCardHistoryChart();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function renderGradeButtons() {
@@ -909,6 +924,8 @@ function renderSplitChart(labels, prices, pops) {
     type: 'bar',
     data: { labels, datasets },
     options: {
+      animation: false,
+      transitions: { active: { animation: { duration: 0 } } },
       responsive: true,
       maintainAspectRatio: false,
       plugins: {
@@ -963,7 +980,6 @@ function renderGradeMatrixTable() {
       renderGradeButtons();
       renderGraderSplitView();
       renderGradeMatrixTable();
-      document.getElementById('grader-split-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
   });
 }
@@ -1029,6 +1045,9 @@ function renderCardHistoryChart() {
       ]
     },
     options: {
+      animation: false,
+      animations: { colors: false, x: false, y: false },
+      transitions: { active: { animation: { duration: 0 } } },
       responsive: true,
       maintainAspectRatio: false,
       interaction: { mode: 'index', intersect: false },
@@ -1123,10 +1142,9 @@ function initEvents() {
     renderPortfolioBreakdownChart();
   });
 
-  // Back button from sub-dashboard
+  // Back button from sub-dashboard (no full reload/DOM rebuild flash)
   document.getElementById('btn-back-portfolio').addEventListener('click', () => {
     navigateHome();
-    loadPortfolio();
   });
 
   // Refresh eBay 120d Active Listings live
@@ -1169,6 +1187,11 @@ function initEvents() {
 
 // ================= BOOT =================
 document.addEventListener('DOMContentLoaded', () => {
+  if (window.Chart) {
+    Chart.defaults.animation = false;
+    Chart.defaults.animations = false;
+    Chart.defaults.transitions.active.animation.duration = 0;
+  }
   initEvents();
   loadHealth();
   loadPortfolio();

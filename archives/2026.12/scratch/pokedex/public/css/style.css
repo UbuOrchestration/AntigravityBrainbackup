@@ -49,6 +49,10 @@
   padding: 0;
 }
 
+html {
+  overflow-y: scroll;
+}
+
 body {
   background-color: var(--color-bg);
   color: var(--color-text-main);
@@ -56,12 +60,6 @@ body {
   font-size: 14px;
   line-height: 1.5;
   min-height: 100vh;
-  background-image:
-    radial-gradient(circle at 0% 0%, rgba(0, 245, 212, 0.06) 0%, transparent 45%),
-    radial-gradient(circle at 100% 0%, rgba(0, 10, 102, 0.28) 0%, transparent 52%),
-    linear-gradient(to right, rgba(0, 245, 212, 0.02) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(0, 245, 212, 0.02) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
 }
 
 ::-webkit-scrollbar { width: 8px; height: 8px; }
@@ -81,16 +79,14 @@ body {
 
 /* ================= HEADER ================= */
 .app-header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 100;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
   padding: 0.7rem 1.5rem;
-  background: rgba(13, 18, 29, 0.94);
-  backdrop-filter: blur(12px);
+  background: #0d121d;
   border-bottom: 1px solid var(--color-panel-border);
 }
 
@@ -103,12 +99,10 @@ body {
   padding: 0;
   cursor: pointer;
   flex-shrink: 0;
-  transition: transform var(--transition), filter var(--transition);
 }
 
 .brand-mark-btn:hover {
-  transform: scale(1.06);
-  filter: drop-shadow(0 0 10px rgba(0, 245, 212, 0.35));
+  opacity: 0.9;
 }
 
 .brand-svg {
@@ -251,12 +245,11 @@ body {
 }
 
 .panel {
-  background: var(--color-panel);
+  background: var(--color-panel-solid);
   border: 1px solid var(--color-panel-border);
   border-radius: var(--radius-lg);
   padding: 1.25rem;
-  box-shadow: var(--shadow-card);
-  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
 }
 
 .panel-header {
@@ -295,11 +288,11 @@ body {
 }
 
 .kpi-card {
-  background: var(--color-panel);
+  background: var(--color-panel-solid);
   border: 1px solid var(--color-panel-border);
   border-radius: var(--radius-md);
   padding: 1rem 1.1rem;
-  box-shadow: var(--shadow-card);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
@@ -397,6 +390,8 @@ body {
   position: relative;
   height: 270px;
   width: 100%;
+  overflow: hidden;
+  contain: strict;
 }
 
 .chart-empty-overlay {
@@ -441,7 +436,7 @@ body {
   padding: 5px 10px;
   border-radius: 6px;
   cursor: pointer;
-  transition: all var(--transition);
+  transition: background-color 0.12s ease, color 0.12s ease;
 }
 
 .tf-btn:hover {
@@ -490,20 +485,18 @@ body {
 }
 
 .poke-card {
-  background: var(--color-panel);
+  background: var(--color-panel-solid);
   border: 1px solid var(--color-panel-border);
   border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: var(--shadow-card);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
   display: flex;
   flex-direction: column;
-  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+  transition: border-color 0.12s ease;
 }
 
 .poke-card:hover {
-  transform: translateY(-3px);
   border-color: var(--color-panel-border-strong);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), 0 0 16px rgba(0, 245, 212, 0.08);
 }
 
 .poke-card-media {
@@ -652,18 +645,16 @@ body {
   font-weight: 600;
   cursor: pointer;
   border: none;
-  transition: all var(--transition);
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--color-primary), #00c4ab);
+  background: var(--color-primary);
   color: #06131a;
 }
 
 .btn-primary:hover {
-  filter: brightness(1.08);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(0, 245, 212, 0.25);
+  background: var(--color-primary-hover);
 }
 
 .btn-inspect {
@@ -677,7 +668,6 @@ body {
 .btn-inspect:hover {
   background: var(--color-primary);
   color: #06131a;
-  box-shadow: 0 6px 18px rgba(0, 245, 212, 0.28);
 }
 
 .btn-outline {
@@ -978,19 +968,17 @@ body {
   border-radius: 10px;
   color: var(--color-text-main);
   cursor: pointer;
-  transition: all var(--transition);
+  transition: background-color 0.12s ease, border-color 0.12s ease;
 }
 
 .grade-btn:hover {
   border-color: var(--color-accent-blue);
   background: var(--color-panel-elevated);
-  transform: translateY(-1px);
 }
 
 .grade-btn.active {
-  background: linear-gradient(145deg, rgba(0, 245, 212, 0.2), rgba(0, 10, 102, 0.5));
+  background: rgba(0, 245, 212, 0.16);
   border-color: var(--color-primary);
-  box-shadow: 0 0 18px rgba(0, 245, 212, 0.2);
 }
 
 .gb-grade {
@@ -1185,6 +1173,8 @@ body {
 .split-chart-wrap {
   position: relative;
   height: 205px;
+  overflow: hidden;
+  contain: strict;
 }
 
 /* ================= DATA TABLE ================= */
@@ -1243,8 +1233,7 @@ body {
   position: fixed;
   inset: 0;
   z-index: 999;
-  background: rgba(5, 8, 16, 0.88);
-  backdrop-filter: blur(6px);
+  background: rgba(5, 8, 16, 0.92);
   display: flex;
   align-items: center;
   justify-content: center;
