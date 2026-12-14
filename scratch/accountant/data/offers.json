@@ -14,7 +14,7 @@
     "expires": "2027-01-27",
     "status": "Completed",
     "sourceUrl": "https://www.chase.com",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "New customers; no prior bonus/account restrictions per terms",
     "notes": "$400 bonus RECEIVED. Account closing soon; 2-year Chase checking-bonus cooldown starts at closing. Set the close date to compute the re-eligible date.",
@@ -39,7 +39,7 @@
     "expires": "2027-02-02",
     "status": "Watching",
     "sourceUrl": "https://www.truist.com",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "Must use promo code. Ineligible if you had a Truist personal checking account closed on/after 07/14/2025.",
     "notes": ""
@@ -100,10 +100,10 @@
     "expires": "2026-12-15",
     "status": "Watching",
     "sourceUrl": "https://www.bmo.com",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "Florida is on BMO's eligible-state list; primary applicant must live in an eligible state",
-    "notes": "Ends 12/15/2026 (5 days). FL eligible; $1,000+ DD each month for 6 months."
+    "notes": "ENDS 12/15/2026 (tomorrow). FL eligible; $1,000+ DD each month for 6 months."
   },
   {
     "id": "offer-td",
@@ -120,7 +120,7 @@
     "expires": "2027-01-30",
     "status": "Watching",
     "sourceUrl": "https://www.td.com",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "STRICT: ineligible if you have EVER received a prior TD checking bonus, or have/closed TD checking within 12 months",
     "notes": ""
@@ -180,7 +180,7 @@
     "expires": "2027-01-07",
     "status": "Watching",
     "sourceUrl": "https://www.pnc.com",
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "Ineligible if you have PNC consumer checking, closed one in the past 12 months, or got a PNC bonus in the past 24 months.",
     "notes": "A $700 tier is NOT in the public offer I found; $700-$800 appears only on targeted mailers. Confirm your $700 offer and its promo code/expiry in writing."
@@ -200,10 +200,10 @@
     "expires": "2027-03-31",
     "status": "Watching",
     "sourceUrl": "https://www.53.com",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "No Fifth Third checking account closed within the past 13 months. Use offer code.",
-    "notes": ""
+    "notes": "Fifth Third's own page: ends 03/31/2027. One aggregator lists 01/04/2027 for the $300 tier; plan around the earlier date until confirmed."
   },
   {
     "id": "offer-flagstar",
@@ -280,7 +280,7 @@
     "expires": "2027-01-15",
     "status": "Watching",
     "sourceUrl": "https://www.huntington.com",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "Florida is listed in Huntington's eligible states. No Huntington checking in past 12 months; confirm your ZIP on the offer page.",
     "notes": "Florida eligibility now reported by two sources."
@@ -300,10 +300,10 @@
     "expires": "",
     "status": "Watching",
     "sourceUrl": "https://www.sofi.com",
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-12-14",
     "florida": "Yes",
     "restrictions": "Online bank, nationwide",
-    "notes": "Ongoing; tier $50 for $1k-4,999 DD, $400 for $5k+ DD in 25 days."
+    "notes": "Sources conflict on end date (late 12/2026 vs 12/31/2027). Confirm before relying on it. $50 for $1k-4,999 DD; $400 for $5k+ DD in 25 days."
   },
   {
     "id": "offer-chime",
@@ -653,7 +653,7 @@
   {
     "category": "Checking",
     "status": "Watching",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "id": "offer-usbank",
     "institution": "U.S. Bank",
     "product": "Smartly / Standard Checking",
@@ -673,7 +673,7 @@
   {
     "category": "Checking",
     "status": "Watching",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "id": "offer-santander",
     "institution": "Santander Bank",
     "product": "Simply Right / Select Checking",
@@ -688,12 +688,12 @@
     "florida": "Yes",
     "restrictions": "IN-BRANCH only with promo code; eligible states listed include FL. Ends 12/18/2026.",
     "sourceUrl": "https://www.santanderbank.com",
-    "notes": "New this refresh. Ends in 8 days."
+    "notes": "Ends 12/18/2026 (4 days). In-branch with promo code."
   },
   {
     "category": "Checking",
     "status": "Watching",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-14",
     "id": "offer-ally",
     "institution": "Ally Bank",
     "product": "Spending Account",
@@ -708,6 +708,26 @@
     "florida": "Yes",
     "restrictions": "Nationwide online. Reported end date is TODAY (12/10/2026); may already be gone.",
     "sourceUrl": "https://www.ally.com",
-    "notes": "New this refresh. Likely expiring/expired."
+    "notes": "Reported end date 12/10/2026 has passed; likely gone."
+  },
+  {
+    "category": "Premium",
+    "status": "Watching",
+    "lastChecked": "2026-12-14",
+    "id": "offer-hsbc",
+    "institution": "HSBC",
+    "product": "Premier Checking",
+    "bonusAmount": 1500,
+    "bonusLabel": "Tiered, up to ~$1,000-$1,500",
+    "requirement": "Tiered by new-money deposit; large balances; details not confirmed",
+    "timeframe": "Varies",
+    "directDepositRequired": false,
+    "minDeposit": 0,
+    "monthlyFee": "High unless balance requirement met",
+    "expires": "2026-12-31",
+    "florida": "Verify",
+    "restrictions": "Premier tier requires a large balance/relationship. Confirm Florida branch availability and terms.",
+    "sourceUrl": "https://www.us.hsbc.com",
+    "notes": "New this refresh. Reported end 12/31/2026."
   }
 ]
