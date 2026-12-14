@@ -153,7 +153,8 @@
     "status": "Passed",
     "lastChecked": "2026-12-14",
     "notes": "SWEET-SPOT $2,712/MO WINTER SPRINGS SNIPE! Official SCPAFL deed verified: Jun 9, 2022 for $325,500 (~5.25% est. rate). Out-of-state seller (Montana mailing address), 133 DOM, listed below purchase at $325k (Gap ~$27.7k). Negotiating just 5.4% off ask ($307.3k) via 133 DOM hits your $10k cash budget! Verify FHA mortgage on Seminole County Clerk.",
-    "interested": true
+    "interested": true,
+    "batch": "Round 1"
   },
   {
     "id": "prop-2326-carrabelle",
@@ -312,7 +313,8 @@
     "notes": "VERIFIED 3.85% ASSUMABLE FHA LOAN (CONFIRMED VIA UMEPROJECTS)! Official SCPAFL deed: Apr 28, 2022 for $295,200. Verified balance $260,409 -> Est. Monthly ONLY ~$2,196/mo (blended w/ $10k cash + bridge ONLY ~$2,516/mo!). Absentee owner, 85 DOM, Gap ~$47.6k — prime snipe!",
     "verifiedInterestRate": 3.85,
     "verifiedRemainingBalance": 260409,
-    "interested": true
+    "interested": true,
+    "batch": "Round 1"
   },
   {
     "id": "prop-13303-moss-park-ridge",
@@ -470,7 +472,8 @@
     "status": "New Lead",
     "lastChecked": "2026-12-14",
     "notes": "VERIFIED 3.18% FHA LOAN IN AFFLUENT LAKE NONA (CONFIRMED VIA UMEPROJECTS)! Official OCPA deed: May 19, 2021 for $316,000. Verified balance ~$273,711 -> Est. Monthly ONLY ~$2,321/mo! Listed via flat-fee broker (Beycome) for 95 DOM — strong room to negotiate directly with seller!",
-    "interested": true
+    "interested": true,
+    "batch": "Round 1"
   },
   {
     "id": "prop-2559-sedge-grass-way",
@@ -625,7 +628,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "MLS CONFIRMED 4.125% ASSUMABLE MORTGAGE + TINY ~$13K GAP (119 DOM)! Bought Sep 2025 @ $337k, asking $338.9k -> Est. Monthly ONLY ~$2,470/mo! Verify with Christopher Coburn whether the assumable loan is FHA (vs VA) and confirm exact balance!"
+    "notes": "MLS CONFIRMED 4.125% ASSUMABLE MORTGAGE + TINY ~$13K GAP (119 DOM)! Bought Sep 2025 @ $337k, asking $338.9k -> Est. Monthly ONLY ~$2,470/mo! Verify with Christopher Coburn whether the assumable loan is FHA (vs VA) and confirm exact balance!",
+    "batch": "Round 1"
   },
   {
     "id": "prop-1105-eagle-run-way",
@@ -779,7 +783,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "TEXTBOOK \"BOUGHT TOO HIGH AT A GREAT RATE\"! Official OCPA deed: May 10, 2022 for $450,000 (~4.95% rate) — now listed $20,000 BELOW purchase at $430k (121 DOM)! Gap @ Ask ONLY ~$21.2k (-2.6% hits $10k cash!). Verify FHA on Orange Comptroller."
+    "notes": "TEXTBOOK \"BOUGHT TOO HIGH AT A GREAT RATE\"! Official OCPA deed: May 10, 2022 for $450,000 (~4.95% rate) — now listed $20,000 BELOW purchase at $430k (121 DOM)! Gap @ Ask ONLY ~$21.2k (-2.6% hits $10k cash!). Verify FHA on Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-4931-tellson-pl",
@@ -933,7 +938,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "BOUGHT HIGH IN MAY 2022 + NO HOA (135 DOM)! Official OCPA deed: May 16, 2022 for $426,900 (~4.95%), asking $432.5k (+$5.6k over purchase). Gap @ Ask ~$44.6k in highly desirable Belle Isle / Conway 32812. Verify FHA via Orange Comptroller."
+    "notes": "BOUGHT HIGH IN MAY 2022 + NO HOA (135 DOM)! Official OCPA deed: May 16, 2022 for $426,900 (~4.95%), asking $432.5k (+$5.6k over purchase). Gap @ Ask ~$44.6k in highly desirable Belle Isle / Conway 32812. Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-4542-flagg-st",
@@ -1087,7 +1093,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "BOUGHT MAY 2022 (~4.95%) + NO HOA (89 DOM)! Official OCPA deed: May 20, 2022 for $400,000, asking $425k in prime Belle Isle / Conway 32812. Verify FHA mortgage on Orange Comptroller."
+    "notes": "BOUGHT MAY 2022 (~4.95%) + NO HOA (89 DOM)! Official OCPA deed: May 20, 2022 for $400,000, asking $425k in prime Belle Isle / Conway 32812. Verify FHA mortgage on Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-14170-sunriver-ave",
@@ -1241,7 +1248,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "158 DOM IN TOP-RATED 32828 (BOUGHT AUG 2022 @ $390K)! Sitting over 5 months at $450k — strong room to negotiate down toward comps/purchase price! Verify FHA via Orange Comptroller."
+    "notes": "158 DOM IN TOP-RATED 32828 (BOUGHT AUG 2022 @ $390K)! Sitting over 5 months at $450k — strong room to negotiate down toward comps/purchase price! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-10083-eagle-creek",
@@ -1396,7 +1404,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "PRIME COVID-ERA LAKE NONA SNIPE! Official OCPA deed verified: Mar 21, 2022 for $375,000 (~4.05% est. rate!). Out-of-country seller (UK mailing address) listed $20k BELOW purchase at $355k (114 DOM!). Equity Gap is only ~$19.5k — negotiating just 2.8% off ask ($345.2k) hits your exact $10k cash budget! Verify FHA mortgage via Orange County Comptroller."
+    "notes": "PRIME COVID-ERA LAKE NONA SNIPE! Official OCPA deed verified: Mar 21, 2022 for $375,000 (~4.05% est. rate!). Out-of-country seller (UK mailing address) listed $20k BELOW purchase at $355k (114 DOM!). Equity Gap is only ~$19.5k — negotiating just 2.8% off ask ($345.2k) hits your exact $10k cash budget! Verify FHA mortgage via Orange County Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-14445-chinese-elm",
@@ -1539,7 +1548,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "Avalon Park 32828 townhome! Official OCPA deed verified: Jun 30, 2022 for $382,371 — listed $13.4k BELOW purchase at $369k (111 DOM, Gap @ Ask only $19.7k!). Top-tier Avalon Elem/Mid (9/10) + Timber Creek High (7/10). Verify FHA mortgage via Orange County Comptroller."
+    "notes": "Avalon Park 32828 townhome! Official OCPA deed verified: Jun 30, 2022 for $382,371 — listed $13.4k BELOW purchase at $369k (111 DOM, Gap @ Ask only $19.7k!). Top-tier Avalon Elem/Mid (9/10) + Timber Creek High (7/10). Verify FHA mortgage via Orange County Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-5356-hayloft",
@@ -1696,7 +1706,8 @@
     "status": "New Lead",
     "lastChecked": "2026-12-14",
     "notes": "VERIFIED FHA AT 4.625% (CONFIRMED IN BOTH STELLAR MLS & UMEPROJECTS)! Built 2024, Official OCPA deed: Dec 13, 2024 for $385,000. Remaining balance ~$366,866 -> Equity Gap ONLY ~$21,034 at Ask (106 DOM!). Negotiating just ~2.9% off ask ($376.9k) hits your exact $10k cash budget! No CDD fee!",
-    "interested": false
+    "interested": false,
+    "batch": "Round 1"
   },
   {
     "id": "prop-2727-ramsey-dr",
@@ -1850,7 +1861,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "316 DAYS ON MARKET + NO HOA + MAR 2022 (~4.05%)! Official OCPA deed: Mar 21, 2022 for $385,000 — sitting nearly a full year at $430k! Huge room to negotiate price down toward purchase/balance. Verify FHA via Orange Comptroller."
+    "notes": "316 DAYS ON MARKET + NO HOA + MAR 2022 (~4.05%)! Official OCPA deed: Mar 21, 2022 for $385,000 — sitting nearly a full year at $430k! Huge room to negotiate price down toward purchase/balance. Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-2286-chatham-place-dr",
@@ -2004,7 +2016,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "BOUGHT MAY 2022 (~4.95%) + 124 DOM! Official OCPA deed: May 20, 2022 for $339,000, asking $365k (Est. Monthly ~$2,820/mo). Sitting 124 days on market — negotiate down toward comps to shrink the equity gap! Verify FHA via Orange Comptroller."
+    "notes": "BOUGHT MAY 2022 (~4.95%) + 124 DOM! Official OCPA deed: May 20, 2022 for $339,000, asking $365k (Est. Monthly ~$2,820/mo). Sitting 124 days on market — negotiate down toward comps to shrink the equity gap! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-9538-poplar-ridge-ave",
@@ -2158,7 +2171,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "DIRECT FSBO IN LAKE NONA + 272 DOM + JAN 2022 (~3.25%)! Official OCPA deed: Jan 28, 2022 for $366,800. Est. Monthly ONLY ~$2,418/mo (saves ~$923/mo!). Direct-to-owner negotiation skips ~$24k in commissions! Verify FHA directly with owner."
+    "notes": "DIRECT FSBO IN LAKE NONA + 272 DOM + JAN 2022 (~3.25%)! Official OCPA deed: Jan 28, 2022 for $366,800. Est. Monthly ONLY ~$2,418/mo (saves ~$923/mo!). Direct-to-owner negotiation skips ~$24k in commissions! Verify FHA directly with owner.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-2829-adelaide-ct",
@@ -2312,7 +2326,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "PRIME NOV 2021 COVID RATE (~2.90%) & SMALLER GAP! Official OCPA deed: Nov 12, 2021 for $300,000, asking $325k (+$25k over purchase, 89 DOM). Est. Monthly ONLY ~$2,203/mo (saves ~$730/mo vs. new loan!). Verify FHA via Orange Comptroller."
+    "notes": "PRIME NOV 2021 COVID RATE (~2.90%) & SMALLER GAP! Official OCPA deed: Nov 12, 2021 for $300,000, asking $325k (+$25k over purchase, 89 DOM). Est. Monthly ONLY ~$2,203/mo (saves ~$730/mo vs. new loan!). Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-1044-nin-st",
@@ -2468,7 +2483,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "VERIFIED 5.00% FHA LOAN (CONFIRMED VIA UMEPROJECTS) + 214 DOM!! Official OCPA deed: May 31, 2022 for $435,000, asking $439,990 (+$5k over purchase) after 214 days on market! Verified balance $370,030 — strong price-drop negotiation candidate!"
+    "notes": "VERIFIED 5.00% FHA LOAN (CONFIRMED VIA UMEPROJECTS) + 214 DOM!! Official OCPA deed: May 31, 2022 for $435,000, asking $439,990 (+$5k over purchase) after 214 days on market! Verified balance $370,030 — strong price-drop negotiation candidate!",
+    "batch": "Round 1"
   },
   {
     "id": "prop-428-ruth-st",
@@ -2615,7 +2631,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "VERIFIED 2.77% ASSUMABLE FHA LOAN IN AFFLUENT LONGWOOD 32779 (CONFIRMED VIA UMEPROJECTS)! Refinanced into a 2.77% FHA mortgage (verified balance $294,862) -> Est. Monthly ONLY ~$2,261/mo! NO HOA, 2017 roof, 2021 windows, sitting 125 DOM!"
+    "notes": "VERIFIED 2.77% ASSUMABLE FHA LOAN IN AFFLUENT LONGWOOD 32779 (CONFIRMED VIA UMEPROJECTS)! Refinanced into a 2.77% FHA mortgage (verified balance $294,862) -> Est. Monthly ONLY ~$2,261/mo! NO HOA, 2017 roof, 2021 windows, sitting 125 DOM!",
+    "batch": "Round 1"
   },
   {
     "id": "prop-2081-emerald-springs-dr",
@@ -2769,7 +2786,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "BOUGHT HIGH IN JAN 2022 AT ~3.25% COVID RATE! Official OCPA deed: Jan 24, 2022 for $409,500, fresh listing (7 DOM) asking $435k (+$25.5k over purchase) — saves ~$837/mo vs. a new loan! Verify FHA via Orange Comptroller."
+    "notes": "BOUGHT HIGH IN JAN 2022 AT ~3.25% COVID RATE! Official OCPA deed: Jan 24, 2022 for $409,500, fresh listing (7 DOM) asking $435k (+$25.5k over purchase) — saves ~$837/mo vs. a new loan! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-2039-inge-ct",
@@ -2923,7 +2941,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "JAN 2022 ~3.25% COVID RATE + $25 HOA (74 DOM)! Official OCPA deed: Jan 6, 2022 for $325,000, asking $365k vs lower comps (Est. Monthly ~$2,305/mo, saving ~$794/mo!). Verify FHA via Orange Comptroller."
+    "notes": "JAN 2022 ~3.25% COVID RATE + $25 HOA (74 DOM)! Official OCPA deed: Jan 6, 2022 for $325,000, asking $365k vs lower comps (Est. Monthly ~$2,305/mo, saving ~$794/mo!). Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-10239-highline-crest-st",
@@ -3077,7 +3096,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "PRIME 2.70% COVID ERA IN LAKE NONA + 164 DOM! Official OCPA deed: Jul 28, 2021 for $302,500, asking $345k after 164 days on market! Est. Monthly ONLY ~$2,217/mo (saves ~$865/mo!). Verify FHA via Orange Comptroller."
+    "notes": "PRIME 2.70% COVID ERA IN LAKE NONA + 164 DOM! Official OCPA deed: Jul 28, 2021 for $302,500, asking $345k after 164 days on market! Est. Monthly ONLY ~$2,217/mo (saves ~$865/mo!). Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-14342-tambourine-dr",
@@ -3231,7 +3251,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "HUNTER'S CREEK PRIME ~2.70% COVID ERA (46 DOM)! Official OCPA deed: Jul 9, 2021 for $390,000, asking $425k (+$35k over purchase) — saves ~$987/mo vs. a new loan! Verify FHA via Orange Comptroller."
+    "notes": "HUNTER'S CREEK PRIME ~2.70% COVID ERA (46 DOM)! Official OCPA deed: Jul 9, 2021 for $390,000, asking $425k (+$35k over purchase) — saves ~$987/mo vs. a new loan! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-9875-pecan-hickory-way",
@@ -3385,7 +3406,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "AFFLUENT LAKE NONA SINGLE-FAMILY AT ~2.95% COVID RATE (68 DOM)! Official OCPA deed: Dec 28, 2021 for $399,000, asking $459k -> Est. Monthly ~$2,874/mo (saves ~$1,112/mo vs. a new loan!). Verify FHA via Orange Comptroller."
+    "notes": "AFFLUENT LAKE NONA SINGLE-FAMILY AT ~2.95% COVID RATE (68 DOM)! Official OCPA deed: Dec 28, 2021 for $399,000, asking $459k -> Est. Monthly ~$2,874/mo (saves ~$1,112/mo vs. a new loan!). Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-4737-dunbarton-dr",
@@ -3539,7 +3561,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "MAY 2022 PURCHASE (~4.95%) + $8/MO HOA (77 DOM)! Official OCPA deed: May 17, 2022 for $356,000, asking $410k — negotiate down to FMV comps! Verify FHA via Orange Comptroller."
+    "notes": "MAY 2022 PURCHASE (~4.95%) + $8/MO HOA (77 DOM)! Official OCPA deed: May 17, 2022 for $356,000, asking $410k — negotiate down to FMV comps! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-1502-page-ave",
@@ -3693,7 +3716,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "293 DAYS ON MARKET IN PRIME CONWAY/SODO 32806! Official OCPA deed: Jan 31, 2022 for $385,000 (~3.25% COVID rate!). Est. Monthly ~$2,684/mo (saves ~$900/mo!). Nearly 10 months on market = prime low-ball assumption pitch! Verify FHA via Orange Comptroller."
+    "notes": "293 DAYS ON MARKET IN PRIME CONWAY/SODO 32806! Official OCPA deed: Jan 31, 2022 for $385,000 (~3.25% COVID rate!). Est. Monthly ~$2,684/mo (saves ~$900/mo!). Nearly 10 months on market = prime low-ball assumption pitch! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-2853-adelaide-ct",
@@ -3847,7 +3871,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "FRESH LISTING (8 DOM) AT ~2.90% COVID RATE! Official OCPA deed: Mar 9, 2021 for $242,500, asking $310k -> Est. Monthly ONLY ~$1,904/mo! Verify FHA via Orange Comptroller."
+    "notes": "FRESH LISTING (8 DOM) AT ~2.90% COVID RATE! Official OCPA deed: Mar 9, 2021 for $242,500, asking $310k -> Est. Monthly ONLY ~$1,904/mo! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-15613-willow-arbor-cir",
@@ -4003,7 +4028,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "VERIFIED 3.65% ASSUMABLE FHA LOAN (CONFIRMED VIA UMEPROJECTS, 140 DOM)! Official OCPA deed: Nov 22, 2019 for $255,500, verified balance $214,561 -> Est. Monthly ONLY ~$2,131/mo!"
+    "notes": "VERIFIED 3.65% ASSUMABLE FHA LOAN (CONFIRMED VIA UMEPROJECTS, 140 DOM)! Official OCPA deed: Nov 22, 2019 for $255,500, verified balance $214,561 -> Est. Monthly ONLY ~$2,131/mo!",
+    "batch": "Round 1"
   },
   {
     "id": "prop-10004-red-eagle-dr",
@@ -4157,7 +4183,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "JUL 2020 ~2.85% COVID RATE (28 DOM)! Official OCPA deed: Jul 15, 2020 for $280,900, asking $340k -> Est. Monthly ONLY ~$2,057/mo (saves ~$915/mo!). Verify FHA via Orange Comptroller."
+    "notes": "JUL 2020 ~2.85% COVID RATE (28 DOM)! Official OCPA deed: Jul 15, 2020 for $280,900, asking $340k -> Est. Monthly ONLY ~$2,057/mo (saves ~$915/mo!). Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-9457-randal-park-blvd",
@@ -4311,7 +4338,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "LAKE NONA / RANDAL PARK AT ~3.20% COVID RATE (127 DOM)! Official OCPA deed: Mar 18, 2020 for $278,800, asking $339.9k -> Est. Monthly ONLY ~$2,168/mo! Verify FHA via Orange Comptroller."
+    "notes": "LAKE NONA / RANDAL PARK AT ~3.20% COVID RATE (127 DOM)! Official OCPA deed: Mar 18, 2020 for $278,800, asking $339.9k -> Est. Monthly ONLY ~$2,168/mo! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-302-muscogee-ln",
@@ -4465,7 +4493,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "MAY 2020 ~3.00% COVID RATE (75 DOM)! Official OCPA deed: May 27, 2020 for $269,500, asking $335k -> Est. Monthly ONLY ~$2,027/mo (saves ~$914/mo!). Verify FHA via Orange Comptroller."
+    "notes": "MAY 2020 ~3.00% COVID RATE (75 DOM)! Official OCPA deed: May 27, 2020 for $269,500, asking $335k -> Est. Monthly ONLY ~$2,027/mo (saves ~$914/mo!). Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-214-w-15th-st",
@@ -4621,7 +4650,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "VERIFIED 2.65% ASSUMABLE FHA LOAN + NO HOA (CONFIRMED VIA UMEPROJECTS, 115 DOM)! Official OCPA deed: Feb 4, 2021 for $210,000, verified balance $179,544 -> Est. Monthly ONLY ~$1,382/mo (even with $10k cash + bridge, blended total is ~$2,280/mo!)."
+    "notes": "VERIFIED 2.65% ASSUMABLE FHA LOAN + NO HOA (CONFIRMED VIA UMEPROJECTS, 115 DOM)! Official OCPA deed: Feb 4, 2021 for $210,000, verified balance $179,544 -> Est. Monthly ONLY ~$1,382/mo (even with $10k cash + bridge, blended total is ~$2,280/mo!).",
+    "batch": "Round 1"
   },
   {
     "id": "prop-725-fortanini-cir",
@@ -4775,7 +4805,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "FRESH LISTING (10 DOM) AT ~3.45% ERA RATE! Official OCPA deed: Nov 18, 2019 for $195,000, asking $282.5k -> Est. Monthly ONLY ~$1,710/mo! Verify FHA via Orange Comptroller."
+    "notes": "FRESH LISTING (10 DOM) AT ~3.45% ERA RATE! Official OCPA deed: Nov 18, 2019 for $195,000, asking $282.5k -> Est. Monthly ONLY ~$1,710/mo! Verify FHA via Orange Comptroller.",
+    "batch": "Round 1"
   },
   {
     "id": "prop-2805-econ-landing-blvd",
@@ -4931,6 +4962,2880 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "BRAND-NEW LISTING (1 DOM) WITH VERIFIED 3.89% FHA LOAN (CONFIRMED VIA UMEPROJECTS)! Verified balance $214,338 -> Est. Monthly ONLY ~$2,143/mo! Jump on it early before competing buyers catch the assumable FHA rate!"
+    "notes": "BRAND-NEW LISTING (1 DOM) WITH VERIFIED 3.89% FHA LOAN (CONFIRMED VIA UMEPROJECTS)! Verified balance $214,338 -> Est. Monthly ONLY ~$2,143/mo! Jump on it early before competing buyers catch the assumable FHA rate!",
+    "batch": "Round 1"
+  },
+  {
+    "id": "prop-635-belgrove-st",
+    "batch": "Round 2",
+    "address": "635 Belgrove St",
+    "city": "Debary",
+    "area": "DeBary",
+    "state": "FL",
+    "zip": "32713",
+    "county": "Volusia",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 282000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1548,
+    "yearBuilt": 2022,
+    "dom": 87,
+    "hoaMonthly": 114,
+    "mlsId": "NS1089295",
+    "listingUrl": "https://www.redfin.com/FL/Debary/635-Belgrove-St-32713/home/177635611",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/295/genMid.NS1089295_0.jpg",
+    "apn": "900802000670",
+    "altKey": "8010098",
+    "ownerName": "JOHNSON SHARON REBECCA",
+    "ownerMailingAddress": "635 BELGROVE ST, DEBARY, FL, 32713",
+    "homesteaded": true,
+    "realtorName": "Rhee Carter",
+    "realtorBrokerage": "Local Living Realty Group",
+    "realtorPhone": "(386) 451-7568",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 304175,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 5.25,
+    "verifiedRemainingBalance": 271585,
+    "comps": [
+      {
+        "address": "730 RIVINGTON AVE",
+        "city": "DEBARY",
+        "sqft": 1974,
+        "yearBuilt": 2022,
+        "salePrice": 330000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 167
+      },
+      {
+        "address": "714 ABITA ALY",
+        "city": "DEBARY",
+        "sqft": 1784,
+        "yearBuilt": 2025,
+        "salePrice": 370100,
+        "saleDate": "2025-12",
+        "pricePerSqft": 207
+      },
+      {
+        "address": "133 MOSS DR",
+        "city": "DEBARY",
+        "sqft": 1023,
+        "yearBuilt": 1988,
+        "salePrice": 200000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 196
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Volusia County Schools",
+        "districtGrade": "B",
+        "districtNote": "DeBary / Southwest Volusia (32713) — 7/10 DeBary Elementary & University High",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "DeBary Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "River Springs Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "University High (Orange City)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "DeBary (32713) — 5 min north of Sanford/Lake Mary near SunRail with $114 HOA & ONLY $10.4k gap!",
+        "amenities": [
+          "VERIFIED FHA at 5.25%",
+          "TINY $10,415 Equity Gap!",
+          "Est. Monthly ONLY ~$2,180/mo",
+          "DeBary SunRail & I-4 Exit 108"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-17/92",
+          "exit": "Charles R Beall Blvd · DeBary SunRail",
+          "distanceMi": 2.3,
+          "driveMins": 6
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 108 · Dirksen Dr / DeBary",
+          "distanceMi": 8.9,
+          "driveMins": 16
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Winn-Dixie",
+          "detail": "2 N Charles Richard Beall Blvd · DeBary",
+          "distanceMi": 4.1,
+          "driveMins": 11
+        },
+        {
+          "name": "Publix at DeBary",
+          "detail": "2564 Enterprise Rd · Orange City/DeBary",
+          "distanceMi": 5.5,
+          "driveMins": 11
+        },
+        {
+          "name": "Publix at Lake Forest (Sanford)",
+          "detail": "5240 W SR-46 · Sanford",
+          "distanceMi": 5.9,
+          "driveMins": 12
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "ROUND 2 HEADLINER — VERIFIED 5.25% FHA WITH ONLY $10,415 EQUITY GAP (87 DOM)! Fits your ~$10k cash practically right at Asking Price ($282k vs $271.6k verified balance)! Low $114/mo HOA just across the river from Lake Mary/Sanford!"
+  },
+  {
+    "id": "prop-4561-gadwall-dr",
+    "batch": "Round 2",
+    "address": "4561 Gadwall Dr",
+    "city": "Kissimmee",
+    "area": "Kissimmee N",
+    "state": "FL",
+    "zip": "34744",
+    "county": "Osceola",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 385000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1501,
+    "yearBuilt": 2019,
+    "dom": 33,
+    "hoaMonthly": 67,
+    "mlsId": "O6456693",
+    "listingUrl": "https://www.redfin.com/FL/Kissimmee/4561-Gadwall-Dr-34744/home/168023039",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/693/genMid.O6456693_0.jpg",
+    "apn": "062531449700010860",
+    "altKey": "",
+    "ownerName": "REBOYRAS-RIVERA ANDRES MANUEL",
+    "ownerMailingAddress": "4561 GADWALL DR, KISSIMMEE, FL, 34744",
+    "homesteaded": true,
+    "realtorName": "William Grim, III",
+    "realtorBrokerage": "RE/MAX Assured",
+    "realtorPhone": "(407) 314-9784",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 415871,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 5.3,
+    "verifiedRemainingBalance": 371313,
+    "comps": [
+      {
+        "address": "4485 SMALL CREEK RD",
+        "city": "KISSIMMEE",
+        "sqft": 1736,
+        "yearBuilt": 2025,
+        "salePrice": 385000,
+        "saleDate": "2025-03",
+        "pricePerSqft": 222
+      },
+      {
+        "address": "4489 SMALL CREEK RD",
+        "city": "KISSIMMEE",
+        "sqft": 1736,
+        "yearBuilt": 2025,
+        "salePrice": 350000,
+        "saleDate": "2025-03",
+        "pricePerSqft": 202
+      },
+      {
+        "address": "4501 SMALL CREEK RD",
+        "city": "KISSIMMEE",
+        "sqft": 1830,
+        "yearBuilt": 2024,
+        "salePrice": 368700,
+        "saleDate": "2025-01",
+        "pricePerSqft": 201
+      },
+      {
+        "address": "10087 PEARSON AVE",
+        "city": "Orlando",
+        "sqft": 1580,
+        "yearBuilt": 2024,
+        "salePrice": 445000,
+        "saleDate": "2025-03",
+        "pricePerSqft": 282
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "North Kissimmee / Kindred (34744) — modern master-planned corridor just south of Lake Nona",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Partin Settlement / Neptune Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Neptune Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Gateway / Tohopekaliga High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "North Kissimmee / Lake Nona South (34744) — Single-family home with $67 HOA & ONLY $13.7k gap!",
+        "amenities": [
+          "VERIFIED FHA at 5.30%",
+          "TINY $13,687 Equity Gap!",
+          "Ultra-Low HOA ($67/mo)",
+          "Turnpike & SR-417 Access"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 14 Landstar/Boggy Creek",
+          "distanceMi": 9.9,
+          "driveMins": 17
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 Kissimmee/St. Cloud",
+          "distanceMi": 11.7,
+          "driveMins": 21
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Boggy Creek Marketplace",
+          "detail": "2625 Simpson Rd · Kissimmee",
+          "distanceMi": 8.6,
+          "driveMins": 15
+        },
+        {
+          "name": "Publix at Partin Settlement",
+          "detail": "2340 Fortune Rd · Kissimmee",
+          "distanceMi": 9.5,
+          "driveMins": 17
+        },
+        {
+          "name": "ALDI",
+          "detail": "2150 E Irlo Bronson Mem Hwy",
+          "distanceMi": 11.3,
+          "driveMins": 20
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "ROUND 2 HEADLINER — VERIFIED 5.30% FHA WITH ONLY $13,687 EQUITY GAP (33 DOM)! Verified balance $371,313 vs $385k ask — negotiating just 1% off ask hits your exact $10k cash budget! Low $67/mo HOA!"
+  },
+  {
+    "id": "prop-1725-hernando-ave",
+    "batch": "Round 2",
+    "address": "1725 Hernando Ave",
+    "city": "Deltona",
+    "area": "Deltona / DeBary",
+    "state": "FL",
+    "zip": "32725",
+    "county": "Volusia",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 350000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1932,
+    "yearBuilt": 2005,
+    "dom": 67,
+    "hoaMonthly": 0,
+    "mlsId": "V4951722",
+    "listingUrl": "https://www.redfin.com/FL/Deltona/1725-Hernando-Ave-32725/home/64558921",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/722/genMid.V4951722_0.jpg",
+    "apn": "813016040040",
+    "altKey": "2694238",
+    "ownerName": "EDWARDS SEBASTIAN D",
+    "ownerMailingAddress": "1725 HERNANDO AVE, DELTONA, FL, 32725",
+    "homesteaded": true,
+    "realtorName": "Christopher Leon",
+    "realtorBrokerage": "RE/MAX Signature",
+    "realtorPhone": "(386) 270-4835",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 339410,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 4.75,
+    "verifiedRemainingBalance": 303045,
+    "comps": [
+      {
+        "address": "1457 DAYSTAR LN",
+        "city": "DELTONA",
+        "sqft": 2465,
+        "yearBuilt": 2014,
+        "salePrice": 439000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 178
+      },
+      {
+        "address": "1572 DARLINGTON AVE",
+        "city": "DELTONA",
+        "sqft": 1792,
+        "yearBuilt": 1982,
+        "salePrice": 330000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 184
+      },
+      {
+        "address": "1631 HANOVER AVE",
+        "city": "DELTONA",
+        "sqft": 2327,
+        "yearBuilt": 2025,
+        "salePrice": 377400,
+        "saleDate": "2025-12",
+        "pricePerSqft": 162
+      },
+      {
+        "address": "1653 HUNTINGTON ST",
+        "city": "DELTONA",
+        "sqft": 1748,
+        "yearBuilt": 2000,
+        "salePrice": 328800,
+        "saleDate": "2025-12",
+        "pricePerSqft": 188
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Volusia County Schools",
+        "districtGrade": "B-",
+        "districtNote": "Deltona / DeBary corridor (32725) — minutes to I-4, Lake Monroe & SunRail",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Timbercrest / Enterprise Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Galaxy / Heritage Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "Pine Ridge / University High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.4,
+        "grade": "B+",
+        "summary": "Deltona / DeBary Border (32725) — Spacious 1,932 SF NO HOA single-family home at 4.75% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 4.75%",
+          "NO HOA ($0/mo)",
+          "Spacious 1,932 SF SFH",
+          "Gap ~$46.9k · 67 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "I-4",
+          "exit": "Exit 111A · Saxon Blvd / Deltona",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 108 · Dirksen Dr / DeBary",
+          "distanceMi": 6.3,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Deltona Landings",
+          "detail": "915 Doyle Rd · Deltona",
+          "distanceMi": 2.9,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Saxon Crossing",
+          "detail": "2100 Saxon Blvd · Deltona",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "ALDI",
+          "detail": "2450 Enterprise Rd · Orange City",
+          "distanceMi": 5.5,
+          "driveMins": 11
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 4.75% ASSUMABLE FHA LOAN + NO HOA (67 DOM)! Verified balance $303,045 vs $350k ask -> Gap ~$46.9k (Est. Monthly ~$2,400/mo!). Spacious 1,932 SF single-family home near I-4 & DeBary."
+  },
+  {
+    "id": "prop-329-winged-elm-dr",
+    "batch": "Round 2",
+    "address": "329 Winged Elm Dr",
+    "city": "Debary",
+    "area": "DeBary",
+    "state": "FL",
+    "zip": "32713",
+    "county": "Volusia",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 379000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1742,
+    "yearBuilt": 2020,
+    "dom": 252,
+    "hoaMonthly": 60,
+    "mlsId": "O6396144",
+    "listingUrl": "https://www.redfin.com/FL/Debary/329-Winged-Elm-Dr-32713/home/174149147",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/144/genMid.O6396144_0.jpg",
+    "apn": "900424001250",
+    "altKey": "8007989",
+    "ownerName": "BABCOCK CHESTER EUGENE",
+    "ownerMailingAddress": "329 WINGED ELM DR, DEBARY, FL, 32713",
+    "homesteaded": true,
+    "realtorName": "Catherine Tirado",
+    "realtorBrokerage": "First Advantage Management LLC",
+    "realtorPhone": "(407) 272-4684",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 335974,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 5.23,
+    "verifiedRemainingBalance": 299977,
+    "comps": [
+      {
+        "address": "130 LAURIANNE RD",
+        "city": "DEBARY",
+        "sqft": 2045,
+        "yearBuilt": 1989,
+        "salePrice": 500000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 244
+      },
+      {
+        "address": "370 SWEETWATER SPRINGS ST",
+        "city": "DEBARY",
+        "sqft": 1554,
+        "yearBuilt": 2004,
+        "salePrice": 372000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 239
+      },
+      {
+        "address": "238 PALMETTO SPRINGS ST",
+        "city": "DEBARY",
+        "sqft": 1670,
+        "yearBuilt": 2003,
+        "salePrice": 340000,
+        "saleDate": "2026-01",
+        "pricePerSqft": 204
+      },
+      {
+        "address": "304 SABAL SPRINGS CT",
+        "city": "DEBARY",
+        "sqft": 2088,
+        "yearBuilt": 2000,
+        "salePrice": 430000,
+        "saleDate": "2026-01",
+        "pricePerSqft": 206
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Volusia County Schools",
+        "districtGrade": "B",
+        "districtNote": "DeBary / Southwest Volusia (32713) — 7/10 DeBary Elementary & University High",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "DeBary Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "River Springs Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "University High (Orange City)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "DeBary (32713) — Single-family home with $60 HOA sitting 252 DOM right near Sanford/Lake Mary!",
+        "amenities": [
+          "VERIFIED FHA at 5.23%",
+          "252 DOM Extreme Leverage",
+          "Ultra-Low HOA ($60/mo)",
+          "7/10 DeBary Elem · SunRail"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-17/92",
+          "exit": "Charles R Beall Blvd · DeBary SunRail",
+          "distanceMi": 1,
+          "driveMins": 4
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 108 · Dirksen Dr / DeBary",
+          "distanceMi": 7.6,
+          "driveMins": 15
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Winn-Dixie",
+          "detail": "2 N Charles Richard Beall Blvd · DeBary",
+          "distanceMi": 2.1,
+          "driveMins": 7
+        },
+        {
+          "name": "Publix at DeBary",
+          "detail": "2564 Enterprise Rd · Orange City/DeBary",
+          "distanceMi": 4.2,
+          "driveMins": 10
+        },
+        {
+          "name": "Publix at Lake Forest (Sanford)",
+          "detail": "5240 W SR-46 · Sanford",
+          "distanceMi": 6.9,
+          "driveMins": 14
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 5.23% FHA + 252 DAYS ON MARKET! Sitting over 8 months at $379k (verified balance $299,977) — massive negotiation leverage in desirable DeBary 32713 with $60 HOA!"
+  },
+  {
+    "id": "prop-2564-blowing-breeze-ave",
+    "batch": "Round 2",
+    "address": "2564 Blowing Breeze Ave",
+    "city": "Kissimmee",
+    "area": "Kissimmee N",
+    "state": "FL",
+    "zip": "34744",
+    "county": "Osceola",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 345000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1602,
+    "yearBuilt": 2021,
+    "dom": 41,
+    "hoaMonthly": 154,
+    "mlsId": "S5160683",
+    "listingUrl": "https://www.redfin.com/FL/Kissimmee/2564-Blowing-Breeze-Ave-34744/home/170042757",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/683/genMid.S5160683_0.jpg",
+    "apn": "052630534200013150",
+    "altKey": "",
+    "ownerName": "VECCHIONE DELGADO VICTOR MANUE",
+    "ownerMailingAddress": "2564 BLOWING BREEZE AVE, KISSIMMEE, FL, 34744",
+    "homesteaded": true,
+    "realtorName": "Constantino Trimarchi",
+    "realtorBrokerage": "Trimarchi Realty Corp",
+    "realtorPhone": "(407) 709-3426",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 294383,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 3,
+    "verifiedRemainingBalance": 262842,
+    "comps": [
+      {
+        "address": "1872 TOHOQUA BLVD",
+        "city": "KISSIMMEE",
+        "sqft": 1907,
+        "yearBuilt": 2023,
+        "salePrice": 359900,
+        "saleDate": "2026-05",
+        "pricePerSqft": 189
+      },
+      {
+        "address": "2517 SPRING TUNE ALY",
+        "city": "KISSIMMEE",
+        "sqft": 2062,
+        "yearBuilt": 2025,
+        "salePrice": 391900,
+        "saleDate": "2025-12",
+        "pricePerSqft": 190
+      },
+      {
+        "address": "2509 SPRING TUNE ALY",
+        "city": "KISSIMMEE",
+        "sqft": 2062,
+        "yearBuilt": 2025,
+        "salePrice": 389700,
+        "saleDate": "2025-12",
+        "pricePerSqft": 189
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "North Kissimmee / Kindred (34744) — modern master-planned corridor just south of Lake Nona",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Partin Settlement / Neptune Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Neptune Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Gateway / Tohopekaliga High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "North Kissimmee / Lake Nona South (34744) — Modern townhome with VERIFIED 3.00% FHA & $154 HOA!",
+        "amenities": [
+          "VERIFIED FHA at 3.00%!",
+          "Low HOA ($154/mo)",
+          "Est. Monthly ONLY ~$1,960/mo",
+          "41 DOM Sweet Spot"
+        ]
+      },
+      "highways": [
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 Kissimmee/St. Cloud",
+          "distanceMi": 2.8,
+          "driveMins": 7
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 14 Landstar/Boggy Creek",
+          "distanceMi": 11.2,
+          "driveMins": 20
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Partin Settlement",
+          "detail": "2340 Fortune Rd · Kissimmee",
+          "distanceMi": 4.8,
+          "driveMins": 12
+        },
+        {
+          "name": "ALDI",
+          "detail": "2150 E Irlo Bronson Mem Hwy",
+          "distanceMi": 4.9,
+          "driveMins": 12
+        },
+        {
+          "name": "Publix at Boggy Creek Marketplace",
+          "detail": "2625 Simpson Rd · Kissimmee",
+          "distanceMi": 7.3,
+          "driveMins": 16
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 3.00% ASSUMABLE FHA LOAN (41 DOM)! Verified balance $262,842 -> Est. Monthly ONLY ~$1,960/mo (saves ~$920/mo vs. new loan!) with low $154 HOA!"
+  },
+  {
+    "id": "prop-1571-dawnview-way",
+    "batch": "Round 2",
+    "address": "1571 Dawnview Way",
+    "city": "Kindred",
+    "area": "Kissimmee N",
+    "state": "FL",
+    "zip": "34744",
+    "county": "Osceola",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 299900,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1870,
+    "yearBuilt": 2020,
+    "dom": 38,
+    "hoaMonthly": 108,
+    "mlsId": "O6455334",
+    "listingUrl": "https://www.redfin.com/FL/Kindred/1571-Dawnview-Way-34744/home/173835014",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/334/genMid.O6455334_0.jpg",
+    "apn": "362529363500016150",
+    "altKey": "",
+    "ownerName": "PADILLA NUNEZ JOSE ANTONIO",
+    "ownerMailingAddress": "1571 DAWNVIEW WAY, KISSIMMEE, FL, 34744",
+    "homesteaded": true,
+    "realtorName": "Chris Creegan",
+    "realtorBrokerage": "Creegan Group",
+    "realtorPhone": "(407) 509-2159",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 240381,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.5,
+    "verifiedRemainingBalance": 214626,
+    "comps": [
+      {
+        "address": "1975 CACUTTA WAY",
+        "city": "KISSIMMEE",
+        "sqft": 2127,
+        "yearBuilt": 2022,
+        "salePrice": 401000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 189
+      },
+      {
+        "address": "1596 PARK SIDE AVE",
+        "city": "KISSIMMEE",
+        "sqft": 2127,
+        "yearBuilt": 2021,
+        "salePrice": 385000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 181
+      },
+      {
+        "address": "1922 FOUNTAINS DR",
+        "city": "KISSIMMEE",
+        "sqft": 1953,
+        "yearBuilt": 2020,
+        "salePrice": 360000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 184
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "North Kissimmee / Kindred (34744) — modern master-planned corridor just south of Lake Nona",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Partin Settlement / Neptune Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Neptune Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Gateway / Tohopekaliga High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.8,
+        "grade": "A-",
+        "summary": "Kindred Master-Planned Community (34744) — Resort pool, fitness, trails, $108 HOA & 2.50% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.50%!!",
+          "Master-Planned Kindred Resort",
+          "Low HOA ($108/mo) · 1,870 SF",
+          "Est. Monthly ONLY ~$1,580/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 Kissimmee/St. Cloud",
+          "distanceMi": 1.4,
+          "driveMins": 4
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 14 Landstar/Boggy Creek",
+          "distanceMi": 9.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Partin Settlement",
+          "detail": "2340 Fortune Rd · Kissimmee",
+          "distanceMi": 3.4,
+          "driveMins": 9
+        },
+        {
+          "name": "ALDI",
+          "detail": "2150 E Irlo Bronson Mem Hwy",
+          "distanceMi": 3.5,
+          "driveMins": 9
+        },
+        {
+          "name": "Publix at Boggy Creek Marketplace",
+          "detail": "2625 Simpson Rd · Kissimmee",
+          "distanceMi": 5.9,
+          "driveMins": 14
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "ROCK-BOTTOM VERIFIED 2.50% ASSUMABLE FHA LOAN IN MASTER-PLANNED KINDRED! Spacious 1,870 SF townhome, $108 HOA, verified balance $214,626 -> Est. Monthly ONLY ~$1,580/mo (even with $10k cash + 2nd lien bridge, blended is ~$2,320/mo!)."
+  },
+  {
+    "id": "prop-946-picasso-ave",
+    "batch": "Round 2",
+    "address": "946 Picasso Ave",
+    "city": "Deltona",
+    "area": "Deltona / DeBary",
+    "state": "FL",
+    "zip": "32725",
+    "county": "Volusia",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 289900,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1600,
+    "yearBuilt": 2020,
+    "dom": 33,
+    "hoaMonthly": 0,
+    "mlsId": "A4712790",
+    "listingUrl": "https://www.redfin.com/FL/Deltona/946-Picasso-Ave-32725/home/64557409",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/790/genMid.A4712790_0.jpg",
+    "apn": "813011450170",
+    "altKey": "2677805",
+    "ownerName": "OSTENDORF CHRISTINE MARIE",
+    "ownerMailingAddress": "946 PICASSO AVE, DELTONA, FL, 32725",
+    "homesteaded": true,
+    "realtorName": "Scott Fader",
+    "realtorBrokerage": "Joseph Walter Realty LLC",
+    "realtorPhone": "(248) 294-7848",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 219748,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.67,
+    "verifiedRemainingBalance": 196204,
+    "comps": [
+      {
+        "address": "881 GOLDCOAST DR",
+        "city": "DELTONA",
+        "sqft": 1888,
+        "yearBuilt": 2003,
+        "salePrice": 335000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 177
+      },
+      {
+        "address": "887 PICASSO AVE",
+        "city": "DELTONA",
+        "sqft": 1316,
+        "yearBuilt": 1980,
+        "salePrice": 265000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 201
+      },
+      {
+        "address": "1491 PROVIDENCE BLVD",
+        "city": "DELTONA",
+        "sqft": 1170,
+        "yearBuilt": 1967,
+        "salePrice": 215000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 184
+      },
+      {
+        "address": "1419 BIRWOOD ST",
+        "city": "DELTONA",
+        "sqft": 1836,
+        "yearBuilt": 2025,
+        "salePrice": 380000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 207
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Volusia County Schools",
+        "districtGrade": "B-",
+        "districtNote": "Deltona / DeBary corridor (32725) — minutes to I-4, Lake Monroe & SunRail",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Timbercrest / Enterprise Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Galaxy / Heritage Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "Pine Ridge / University High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.3,
+        "grade": "B+",
+        "summary": "Deltona / DeBary Corridor (32725) — NO HOA single-family home with VERIFIED 2.67% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.67%!",
+          "NO HOA ($0/mo)",
+          "Est. Monthly ONLY ~$1,460/mo",
+          "33 DOM · Under $290k Ask"
+        ]
+      },
+      "highways": [
+        {
+          "name": "I-4",
+          "exit": "Exit 111A · Saxon Blvd / Deltona",
+          "distanceMi": 4,
+          "driveMins": 8
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 108 · Dirksen Dr / DeBary",
+          "distanceMi": 5.8,
+          "driveMins": 10
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Deltona Landings",
+          "detail": "915 Doyle Rd · Deltona",
+          "distanceMi": 1.3,
+          "driveMins": 4
+        },
+        {
+          "name": "Publix at Saxon Crossing",
+          "detail": "2100 Saxon Blvd · Deltona",
+          "distanceMi": 2.7,
+          "driveMins": 6
+        },
+        {
+          "name": "ALDI",
+          "detail": "2450 Enterprise Rd · Orange City",
+          "distanceMi": 5,
+          "driveMins": 10
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.67% ASSUMABLE FHA LOAN + NO HOA (33 DOM)! Verified balance $196,204 -> Est. Monthly ONLY ~$1,460/mo (blended w/ $10k cash + bridge ONLY ~$2,270/mo!)."
+  },
+  {
+    "id": "prop-1779-red-canyon-dr",
+    "batch": "Round 2",
+    "address": "1779 Red Canyon Dr",
+    "city": "Kindred",
+    "area": "Kissimmee N",
+    "state": "FL",
+    "zip": "34744",
+    "county": "Osceola",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 309990,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1624,
+    "yearBuilt": 2021,
+    "dom": 322,
+    "hoaMonthly": 94,
+    "mlsId": "S5142388",
+    "listingUrl": "https://www.redfin.com/FL/Kindred/1779-Red-Canyon-Dr-34744/home/170050868",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/388/genMid.S5142388_0.jpg",
+    "apn": "362529362900011030",
+    "altKey": "",
+    "ownerName": "ZAMORA PETIT ALFREDO RAMON",
+    "ownerMailingAddress": "1779 RED CANYON DR, KISSIMMEE, FL, 34744",
+    "homesteaded": true,
+    "realtorName": "Luceyda Rodriguez Otero",
+    "realtorBrokerage": "Agent Trust Realty Corp",
+    "realtorPhone": "(407) 301-8394",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 239434,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.7,
+    "verifiedRemainingBalance": 213780,
+    "comps": [
+      {
+        "address": "1874 KATZ CROSSING DR",
+        "city": "KISSIMMEE",
+        "sqft": 2079,
+        "yearBuilt": 2019,
+        "salePrice": 327500,
+        "saleDate": "2026-06",
+        "pricePerSqft": 158
+      },
+      {
+        "address": "1797 RED CANYON DR",
+        "city": "KISSIMMEE",
+        "sqft": 2079,
+        "yearBuilt": 2021,
+        "salePrice": 315000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 152
+      },
+      {
+        "address": "1759 COPINGER TER",
+        "city": "KISSIMMEE",
+        "sqft": 2127,
+        "yearBuilt": 2021,
+        "salePrice": 400000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 188
+      },
+      {
+        "address": "1454 RIVERBOAT DR",
+        "city": "KISSIMMEE",
+        "sqft": 2127,
+        "yearBuilt": 2021,
+        "salePrice": 387000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 182
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "North Kissimmee / Kindred (34744) — modern master-planned corridor just south of Lake Nona",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Partin Settlement / Neptune Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Neptune Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Gateway / Tohopekaliga High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.8,
+        "grade": "A-",
+        "summary": "Kindred Master-Planned Community (34744) — $94 HOA, VERIFIED 2.70% FHA & 322 DOM!",
+        "amenities": [
+          "VERIFIED FHA at 2.70%!",
+          "322 DOM Extreme Leverage",
+          "Ultra-Low HOA ($94/mo)",
+          "Est. Monthly ONLY ~$1,600/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 Kissimmee/St. Cloud",
+          "distanceMi": 1.7,
+          "driveMins": 6
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 14 Landstar/Boggy Creek",
+          "distanceMi": 10.1,
+          "driveMins": 19
+        }
+      ],
+      "groceries": [
+        {
+          "name": "ALDI",
+          "detail": "2150 E Irlo Bronson Mem Hwy",
+          "distanceMi": 3.6,
+          "driveMins": 10
+        },
+        {
+          "name": "Publix at Partin Settlement",
+          "detail": "2340 Fortune Rd · Kissimmee",
+          "distanceMi": 3.8,
+          "driveMins": 11
+        },
+        {
+          "name": "Publix at Boggy Creek Marketplace",
+          "detail": "2625 Simpson Rd · Kissimmee",
+          "distanceMi": 6.3,
+          "driveMins": 15
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.70% FHA + 322 DAYS ON MARKET IN KINDRED! Sitting nearly 11 months at $309.9k (verified balance $213,780) -> Est. Monthly ONLY ~$1,600/mo! Huge negotiation room to compress the equity gap!"
+  },
+  {
+    "id": "prop-2933-fieldwood-cir",
+    "batch": "Round 2",
+    "address": "2933 Fieldwood Cir",
+    "city": "Saint Cloud",
+    "area": "St. Cloud",
+    "state": "FL",
+    "zip": "34772",
+    "county": "Osceola",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 325000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1884,
+    "yearBuilt": 2021,
+    "dom": 132,
+    "hoaMonthly": 107,
+    "mlsId": "S5154577",
+    "listingUrl": "https://www.redfin.com/FL/Saint-Cloud/2933-Fieldwood-Cir-34772/home/170047932",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/577/genMid.S5154577_0.jpg",
+    "apn": "192631016400011390",
+    "altKey": "",
+    "ownerName": "RAMOS EDRIS",
+    "ownerMailingAddress": "2933 FIELDWOOD CIR, SAINT CLOUD, FL, 34772",
+    "homesteaded": true,
+    "realtorName": "Maria Albaladejo",
+    "realtorBrokerage": "La Rosa Realty Kissimmee",
+    "realtorPhone": "(407) 721-4146",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 251984,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.84,
+    "verifiedRemainingBalance": 224986,
+    "comps": [
+      {
+        "address": "2811 PARKFIELD RD",
+        "city": "SAINT CLOUD",
+        "sqft": 2537,
+        "yearBuilt": 2020,
+        "salePrice": 290100,
+        "saleDate": "2026-05",
+        "pricePerSqft": 114
+      },
+      {
+        "address": "2887 PARKFIELD RD",
+        "city": "SAINT CLOUD",
+        "sqft": 2350,
+        "yearBuilt": 2019,
+        "salePrice": 395000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 168
+      },
+      {
+        "address": "2813 MOSSHIRE CIR",
+        "city": "SAINT CLOUD",
+        "sqft": 2160,
+        "yearBuilt": 2018,
+        "salePrice": 350000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 162
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "St. Cloud / Narcoossee (34771/34772) — top Osceola Lake Nona South corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Narcoossee / Hickory Tree Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Narcoossee / St. Cloud Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Harmony / St. Cloud High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "St. Cloud (34772) — Spacious 1,884 SF townhome with $107 HOA, 132 DOM & VERIFIED 2.84% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.84%!",
+          "Spacious 1,884 SF · $107 HOA",
+          "132 DOM High Leverage",
+          "Est. Monthly ONLY ~$1,740/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 St. Cloud",
+          "distanceMi": 10.2,
+          "driveMins": 20
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 19 Lake Nona / Narcoossee",
+          "distanceMi": 13.8,
+          "driveMins": 26
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Crosslands / Narcoossee",
+          "detail": "1951 S Narcoossee Rd · St. Cloud",
+          "distanceMi": 4.9,
+          "driveMins": 11
+        },
+        {
+          "name": "Publix at St. Cloud Commons",
+          "detail": "4401 13th St · St. Cloud",
+          "distanceMi": 7,
+          "driveMins": 14
+        },
+        {
+          "name": "ALDI",
+          "detail": "4515 13th St · St. Cloud",
+          "distanceMi": 7.4,
+          "driveMins": 16
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.84% ASSUMABLE FHA LOAN IN ST. CLOUD (132 DOM)! Verified balance $224,986 -> Est. Monthly ONLY ~$1,740/mo (blended w/ $10k cash + bridge ~$2,620/mo!)."
+  },
+  {
+    "id": "prop-2023-piedmont-ln",
+    "batch": "Round 2",
+    "address": "2023 Piedmont Ln",
+    "city": "Kissimmee",
+    "area": "Kissimmee N",
+    "state": "FL",
+    "zip": "34744",
+    "county": "Osceola",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 264999,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1512,
+    "yearBuilt": 2007,
+    "dom": 1,
+    "hoaMonthly": 284,
+    "mlsId": "O6463116",
+    "listingUrl": "https://www.redfin.com/FL/Kissimmee/2023-Piedmont-Ln-34744/home/46493759",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/116/genMid.O6463116_0.jpg",
+    "apn": "252529253500010960",
+    "altKey": "139840",
+    "ownerName": "SERRET URBANO",
+    "ownerMailingAddress": "600 NORTHERN WAY APT 603, WINTER SPRINGS, FL, 32708",
+    "homesteaded": false,
+    "realtorName": "Kasey Borders",
+    "realtorBrokerage": "Borders Realty Group",
+    "realtorPhone": "(407) 955-2145",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 176035,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.72,
+    "verifiedRemainingBalance": 157174,
+    "comps": [
+      {
+        "address": "651 CORNERSTONE DR",
+        "city": "KISSIMMEE",
+        "sqft": 1408,
+        "yearBuilt": 2007,
+        "salePrice": 262500,
+        "saleDate": "2026-04",
+        "pricePerSqft": 186
+      },
+      {
+        "address": "2031 PIEDMONT LN",
+        "city": "KISSIMMEE",
+        "sqft": 1763,
+        "yearBuilt": 2007,
+        "salePrice": 283000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 161
+      },
+      {
+        "address": "603 ELMHURST CT",
+        "city": "KISSIMMEE",
+        "sqft": 1537,
+        "yearBuilt": 2007,
+        "salePrice": 269900,
+        "saleDate": "2026-01",
+        "pricePerSqft": 176
+      },
+      {
+        "address": "627 CORNERSTONE DR",
+        "city": "KISSIMMEE",
+        "sqft": 1408,
+        "yearBuilt": 2007,
+        "salePrice": 250000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 178
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "North Kissimmee / Kindred (34744) — modern master-planned corridor just south of Lake Nona",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Partin Settlement / Neptune Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Neptune Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Gateway / Tohopekaliga High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.4,
+        "grade": "B+",
+        "summary": "North Kissimmee (34744) — Brand-new 1-DOM listing priced at $264,999 with VERIFIED 2.72% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.72%!",
+          "Brand-New Listing (1 DOM)",
+          "Low Price ($264,999)",
+          "Est. Monthly ONLY ~$1,490/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 Kissimmee/St. Cloud",
+          "distanceMi": 2.2,
+          "driveMins": 5
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 14 Landstar/Boggy Creek",
+          "distanceMi": 8.7,
+          "driveMins": 14
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Partin Settlement",
+          "detail": "2340 Fortune Rd · Kissimmee",
+          "distanceMi": 1.8,
+          "driveMins": 5
+        },
+        {
+          "name": "ALDI",
+          "detail": "2150 E Irlo Bronson Mem Hwy",
+          "distanceMi": 1.8,
+          "driveMins": 5
+        },
+        {
+          "name": "Publix at Boggy Creek Marketplace",
+          "detail": "2625 Simpson Rd · Kissimmee",
+          "distanceMi": 4.2,
+          "driveMins": 9
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "BRAND-NEW 1-DOM LISTING WITH VERIFIED 2.72% FHA! Verified balance $157,174 -> Est. Monthly ONLY ~$1,490/mo! Move early before other assumption buyers spot it."
+  },
+  {
+    "id": "prop-1961-benevento-st",
+    "batch": "Round 2",
+    "address": "1961 Benevento St",
+    "city": "Saint Cloud",
+    "area": "St. Cloud / Lake Nona S",
+    "state": "FL",
+    "zip": "34771",
+    "county": "Osceola",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 374900,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1677,
+    "yearBuilt": 2018,
+    "dom": 46,
+    "hoaMonthly": 105,
+    "mlsId": "O6453534",
+    "listingUrl": "https://www.redfin.com/FL/Saint-Cloud/1961-Benevento-St-34771/home/162359597",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/534/genMid.O6453534_0.jpg",
+    "apn": "162531501400010930",
+    "altKey": "",
+    "ownerName": "RAHMAN HANNANA",
+    "ownerMailingAddress": "1961 BENEVENTO ST, SAINT CLOUD, FL, 34771",
+    "homesteaded": true,
+    "realtorName": "Rafael Casallas, PA",
+    "realtorBrokerage": "Empire Network Realty",
+    "realtorPhone": "(407) 538-0056",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 278995,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.77,
+    "verifiedRemainingBalance": 249103,
+    "comps": [
+      {
+        "address": "2087 STILLWOOD WAY",
+        "city": "SAINT CLOUD",
+        "sqft": 1943,
+        "yearBuilt": 2018,
+        "salePrice": 303000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 156
+      },
+      {
+        "address": "5318 PAVIA DR",
+        "city": "SAINT CLOUD",
+        "sqft": 1797,
+        "yearBuilt": 2021,
+        "salePrice": 365000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 203
+      },
+      {
+        "address": "1822 COLUMBUS PATH",
+        "city": "SAINT CLOUD",
+        "sqft": 2082,
+        "yearBuilt": 2025,
+        "salePrice": 467000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 224
+      },
+      {
+        "address": "1888 COLUMBUS PATH",
+        "city": "SAINT CLOUD",
+        "sqft": 2094,
+        "yearBuilt": 2025,
+        "salePrice": 476300,
+        "saleDate": "2025-09",
+        "pricePerSqft": 227
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "St. Cloud / Narcoossee (34771/34772) — top Osceola Lake Nona South corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Narcoossee / Hickory Tree Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Narcoossee / St. Cloud Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Harmony / St. Cloud High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.8,
+        "grade": "A-",
+        "summary": "St. Cloud / Narcoossee Corridor (34771) — Minutes south of Lake Nona with $105 HOA & 2.77% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.77%!",
+          "Narcoossee / Lake Nona South",
+          "Low HOA ($105/mo) · SFH",
+          "Est. Monthly ONLY ~$1,950/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 19 Lake Nona / Narcoossee",
+          "distanceMi": 7.4,
+          "driveMins": 16
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 St. Cloud",
+          "distanceMi": 13.5,
+          "driveMins": 26
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Crosslands / Narcoossee",
+          "detail": "1951 S Narcoossee Rd · St. Cloud",
+          "distanceMi": 3.4,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at St. Cloud Commons",
+          "detail": "4401 13th St · St. Cloud",
+          "distanceMi": 10.2,
+          "driveMins": 20
+        },
+        {
+          "name": "ALDI",
+          "detail": "4515 13th St · St. Cloud",
+          "distanceMi": 11.1,
+          "driveMins": 23
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.77% FHA IN DESIRABLE NARCOOSSEE / ST. CLOUD 34771 (46 DOM)! Single-family home minutes below Lake Nona Medical City. Verified balance $249,103 -> Est. Monthly ONLY ~$1,950/mo!"
+  },
+  {
+    "id": "prop-1515-southbury-dr",
+    "batch": "Round 2",
+    "address": "1515 Southbury Dr",
+    "city": "Kindred",
+    "area": "Kissimmee N",
+    "state": "FL",
+    "zip": "34744",
+    "county": "Osceola",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 325990,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1624,
+    "yearBuilt": 2020,
+    "dom": 49,
+    "hoaMonthly": 99,
+    "mlsId": "S5159345",
+    "listingUrl": "https://www.redfin.com/FL/Kindred/1515-Southbury-Dr-34744/home/173834913",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/345/genMid.S5159345_0.jpg",
+    "apn": "362529363500015140",
+    "altKey": "",
+    "ownerName": "ARIAS JOSE R",
+    "ownerMailingAddress": "1515 SOUTHBURY DR, KISSIMMEE, FL, 34744",
+    "homesteaded": true,
+    "realtorName": "Ramses Gonzalez",
+    "realtorBrokerage": "Maktub Realty",
+    "realtorPhone": "(321) 947-7225",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 221807,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.96,
+    "verifiedRemainingBalance": 198042,
+    "comps": [
+      {
+        "address": "1874 KATZ CROSSING DR",
+        "city": "KISSIMMEE",
+        "sqft": 2079,
+        "yearBuilt": 2019,
+        "salePrice": 327500,
+        "saleDate": "2026-06",
+        "pricePerSqft": 158
+      },
+      {
+        "address": "1797 RED CANYON DR",
+        "city": "KISSIMMEE",
+        "sqft": 2079,
+        "yearBuilt": 2021,
+        "salePrice": 315000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 152
+      },
+      {
+        "address": "1825 ECHO VALLEY ST",
+        "city": "KISSIMMEE",
+        "sqft": 1878,
+        "yearBuilt": 2024,
+        "salePrice": 385000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 205
+      },
+      {
+        "address": "1453 RYLEE ROCK WAY",
+        "city": "KISSIMMEE",
+        "sqft": 1844,
+        "yearBuilt": 2016,
+        "salePrice": 270000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 146
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "School District of Osceola County",
+        "districtGrade": "B",
+        "districtNote": "North Kissimmee / Kindred (34744) — modern master-planned corridor just south of Lake Nona",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Partin Settlement / Neptune Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Neptune Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Gateway / Tohopekaliga High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.8,
+        "grade": "A-",
+        "summary": "Kindred Master-Planned Community (34744) — Resort amenities, $99 HOA & VERIFIED 2.96% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.96%!",
+          "Ultra-Low HOA ($99/mo)",
+          "Master-Planned Kindred Resort",
+          "Est. Monthly ONLY ~$1,600/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 244 · US-192 Kissimmee/St. Cloud",
+          "distanceMi": 1.4,
+          "driveMins": 5
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 14 Landstar/Boggy Creek",
+          "distanceMi": 9.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Partin Settlement",
+          "detail": "2340 Fortune Rd · Kissimmee",
+          "distanceMi": 3.5,
+          "driveMins": 10
+        },
+        {
+          "name": "ALDI",
+          "detail": "2150 E Irlo Bronson Mem Hwy",
+          "distanceMi": 3.5,
+          "driveMins": 9
+        },
+        {
+          "name": "Publix at Boggy Creek Marketplace",
+          "detail": "2625 Simpson Rd · Kissimmee",
+          "distanceMi": 5.9,
+          "driveMins": 14
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.96% ASSUMABLE FHA IN KINDRED (49 DOM)! Ultra-low $99 HOA, verified balance $198,042 -> Est. Monthly ONLY ~$1,600/mo!"
+  },
+  {
+    "id": "prop-2521-stockton-dr",
+    "batch": "Round 2",
+    "address": "2521 Stockton Dr",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 284900,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1687,
+    "yearBuilt": 2006,
+    "dom": 58,
+    "hoaMonthly": 345,
+    "mlsId": "O6449909",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/2521-Stockton-Dr-32771/home/46332150",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/909/genMid.O6449909_0.jpg",
+    "apn": "2819305RZ00000380",
+    "altKey": "",
+    "ownerName": "MUSGRAY, JOEL B",
+    "ownerMailingAddress": "2521 STOCKTON DR, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Ahmad Karain",
+    "realtorBrokerage": "Central FL Realty",
+    "realtorPhone": "(321) 505-8511",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 197048,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.99,
+    "verifiedRemainingBalance": 175936,
+    "comps": [
+      {
+        "address": "1950 STOCKTON DR",
+        "city": "SANFORD",
+        "sqft": 1138,
+        "yearBuilt": 2006,
+        "salePrice": 215000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 189
+      },
+      {
+        "address": "1271 PEPPERDINE LN",
+        "city": "SANFORD",
+        "sqft": 1138,
+        "yearBuilt": 2007,
+        "salePrice": 218500,
+        "saleDate": "2026-05",
+        "pricePerSqft": 192
+      },
+      {
+        "address": "1130 PURDUE LN",
+        "city": "SANFORD",
+        "sqft": 1138,
+        "yearBuilt": 2006,
+        "salePrice": 238500,
+        "saleDate": "2026-04",
+        "pricePerSqft": 210
+      },
+      {
+        "address": "1131 PURDUE LN",
+        "city": "SANFORD",
+        "sqft": 1138,
+        "yearBuilt": 2008,
+        "salePrice": 232000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 204
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Public Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 Choice / Wilson Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford Middle (Magnet)",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "West Sanford (32771) — A-rated Seminole County townhome at $284.9k with VERIFIED 2.99% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.99%!",
+          "A-Rated Seminole Schools",
+          "Under $285k Ask · 58 DOM",
+          "Est. Monthly ONLY ~$1,720/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 2.2,
+          "driveMins": 6
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 3.1,
+          "driveMins": 7
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 0,
+          "driveMins": 2
+        },
+        {
+          "name": "Publix at Lake Forest",
+          "detail": "5240 W SR-46",
+          "distanceMi": 3.5,
+          "driveMins": 8
+        },
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln",
+          "distanceMi": 4.1,
+          "driveMins": 9
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.99% ASSUMABLE FHA IN SANFORD 32771 (58 DOM)! Verified balance $175,936 -> Est. Monthly ONLY ~$1,720/mo (even with $10k cash + bridge, blended is ~$2,640/mo!)."
+  },
+  {
+    "id": "prop-1664-peterson-pl",
+    "batch": "Round 2",
+    "address": "1664 Peterson Pl",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32773",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 320000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1653,
+    "yearBuilt": 2014,
+    "dom": 107,
+    "hoaMonthly": 284,
+    "mlsId": "O6435802",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/1664-Peterson-Pl-32773/home/46337931",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/802/genMid.O6435802_0.jpg",
+    "apn": "11203052100000100",
+    "altKey": "",
+    "ownerName": "GONZALEZ, RAUL M & MARCOS, JOA",
+    "ownerMailingAddress": "1664 PETERSON PL, SANFORD, FL, 32773",
+    "homesteaded": true,
+    "realtorName": "Frank Benevento",
+    "realtorBrokerage": "Coldwell Banker Realty",
+    "realtorPhone": "(407) 492-5153",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 225777,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.81,
+    "verifiedRemainingBalance": 201587,
+    "comps": [
+      {
+        "address": "205 LOCH LOW DR",
+        "city": "SANFORD",
+        "sqft": 1986,
+        "yearBuilt": 1975,
+        "salePrice": 360000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 181
+      },
+      {
+        "address": "2140 ROOKERY LN",
+        "city": "SANFORD",
+        "sqft": 1648,
+        "yearBuilt": 2013,
+        "salePrice": 312000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 189
+      },
+      {
+        "address": "1884 PETERSON PL",
+        "city": "SANFORD",
+        "sqft": 1669,
+        "yearBuilt": 2008,
+        "salePrice": 325000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 195
+      },
+      {
+        "address": "236 PINE WINDS DR",
+        "city": "SANFORD",
+        "sqft": 1386,
+        "yearBuilt": 1973,
+        "salePrice": 334500,
+        "saleDate": "2026-03",
+        "pricePerSqft": 241
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Public Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 Choice / Wilson Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford Middle (Magnet)",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32773) — A-rated Seminole County townhome with 107 DOM & VERIFIED 2.81% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 2.81%!",
+          "107 DOM High Leverage",
+          "A-Rated Seminole Schools",
+          "Est. Monthly ONLY ~$1,830/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 3.4,
+          "driveMins": 9
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 6,
+          "driveMins": 14
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln",
+          "distanceMi": 3.7,
+          "driveMins": 8
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 6.3,
+          "driveMins": 13
+        },
+        {
+          "name": "Publix at Lake Forest",
+          "detail": "5240 W SR-46",
+          "distanceMi": 6.9,
+          "driveMins": 14
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.81% ASSUMABLE FHA IN SANFORD (107 DOM)! Verified balance $201,587 -> Est. Monthly ONLY ~$1,830/mo!"
+  },
+  {
+    "id": "prop-502-boat-key-way",
+    "batch": "Round 2",
+    "address": "502 Boat Key Way",
+    "city": "Groveland",
+    "area": "Groveland",
+    "state": "FL",
+    "zip": "34736",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 370000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1786,
+    "yearBuilt": 2008,
+    "dom": 11,
+    "hoaMonthly": 170,
+    "mlsId": "O6460493",
+    "listingUrl": "https://www.redfin.com/FL/Groveland/502-Boat-Key-Way-34736/home/45779703",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/493/genMid.O6460493_0.jpg",
+    "apn": "22-22-25-0010-000-23100",
+    "altKey": "3870156",
+    "ownerName": "COUNCIL ALONNA",
+    "ownerMailingAddress": "502 BOAT KEY WAY, GROVELAND, FL, 34736",
+    "homesteaded": true,
+    "realtorName": "Kristi Rujano",
+    "realtorBrokerage": "Orlando Regional Realty",
+    "realtorPhone": "(407) 405-5574",
+    "purchaseDate": "2020-07-09",
+    "purchasePrice": 242000,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 4.75,
+    "verifiedRemainingBalance": 258664,
+    "comps": [
+      {
+        "address": "14747 GREEN VALLEY BLVD",
+        "city": "Groveland",
+        "sqft": 2082,
+        "yearBuilt": 1991,
+        "salePrice": 387000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 186
+      },
+      {
+        "address": "106 CABRILLO DR",
+        "city": "Groveland",
+        "sqft": 1970,
+        "yearBuilt": 2007,
+        "salePrice": 340000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 173
+      },
+      {
+        "address": "611 TIGER BAY CT",
+        "city": "Groveland",
+        "sqft": 1629,
+        "yearBuilt": 2014,
+        "salePrice": 269000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 165
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B-",
+        "districtNote": "Groveland / West Clermont (34736) — Lake County rolling hills corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Groveland Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Gray Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "South Lake High",
+            "rating": "3/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "Gated Waterfront Groveland (34736) — 1,786 SF waterfront SFH with MLS + UMe VERIFIED 4.75% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 4.75% (MLS+UMe!)",
+          "Gated Waterfront Lot",
+          "Fresh Listing (11 DOM)",
+          "Est. Monthly ~$2,410/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-50",
+          "exit": "W Colonial Dr · Groveland/Clermont",
+          "distanceMi": 3.7,
+          "driveMins": 6
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 278 · Hancock Rd / Minneola",
+          "distanceMi": 17.8,
+          "driveMins": 25
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Groveland",
+          "detail": "7975 SR-50 · Groveland",
+          "distanceMi": 2.8,
+          "driveMins": 6
+        },
+        {
+          "name": "ALDI",
+          "detail": "1410 E Hwy 50 · Clermont",
+          "distanceMi": 3.5,
+          "driveMins": 7
+        },
+        {
+          "name": "Publix at Minneola Hills",
+          "detail": "1155 N US-27 · Minneola",
+          "distanceMi": 6.4,
+          "driveMins": 14
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "MLS + UMEPROJECTS VERIFIED 4.75% ASSUMABLE FHA WATERFRONT HOME (11 DOM)! Listing explicitly advertises $258k balance at 4.75% in a gated waterfront community!"
+  },
+  {
+    "id": "prop-4313-abaco-dr",
+    "batch": "Round 2",
+    "address": "4313 Abaco Dr",
+    "city": "Tavares",
+    "area": "Tavares",
+    "state": "FL",
+    "zip": "32778",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 278000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1629,
+    "yearBuilt": 2016,
+    "dom": 19,
+    "hoaMonthly": 70,
+    "mlsId": "O6457460",
+    "listingUrl": "https://www.redfin.com/FL/Tavares/4313-Abaco-Dr-32778/home/45769478",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/460/genMid.O6457460_0.jpg",
+    "apn": "25-19-25-0183-000-19900",
+    "altKey": "3854652",
+    "ownerName": "EAKRIGHT CHRISTINE E",
+    "ownerMailingAddress": "4313 ABACO DR, TAVARES, FL, 32778",
+    "homesteaded": true,
+    "realtorName": "Jessica Brown",
+    "realtorBrokerage": "Mark Spain Real Estate",
+    "realtorPhone": "(689) 202-3394",
+    "purchaseDate": "2016-09-30",
+    "purchasePrice": 198900,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 3.43,
+    "verifiedRemainingBalance": 150394,
+    "comps": [
+      {
+        "address": "3109 MANATEE RD",
+        "city": "Tavares",
+        "sqft": 1248,
+        "yearBuilt": 1993,
+        "salePrice": 215000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 172
+      },
+      {
+        "address": "31834 BLANTON LN",
+        "city": "Tavares",
+        "sqft": 1142,
+        "yearBuilt": 1975,
+        "salePrice": 245000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 215
+      },
+      {
+        "address": "4467 MANICA DR",
+        "city": "Tavares",
+        "sqft": 1624,
+        "yearBuilt": 2015,
+        "salePrice": 327000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 201
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Tavares / Mount Dora corridor (32778) — Harris Chain of Lakes",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Tavares Elementary",
+            "rating": "4/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Tavares Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Tavares High",
+            "rating": "3/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.3,
+        "grade": "B+",
+        "summary": "Tavares / Mount Dora Corridor (32778) — $278k SFH with $70 HOA & VERIFIED 3.43% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 3.43%!",
+          "Low Price ($278k) · $70 HOA",
+          "19 DOM Fresh Opportunity",
+          "Est. Monthly ONLY ~$1,370/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-441",
+          "exit": "Burleigh Blvd · Tavares / Mount Dora",
+          "distanceMi": 6.4,
+          "driveMins": 15
+        },
+        {
+          "name": "SR-429",
+          "exit": "Wekiva Pkwy · Exit 43 SR-46 Mt Dora",
+          "distanceMi": 14.8,
+          "driveMins": 27
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Tavares Crossroads",
+          "detail": "2042 SR-19 · Tavares",
+          "distanceMi": 3.6,
+          "driveMins": 9
+        },
+        {
+          "name": "ALDI",
+          "detail": "17000 US-441 · Mount Dora",
+          "distanceMi": 8.2,
+          "driveMins": 17
+        },
+        {
+          "name": "Publix at Mount Dora Plaza",
+          "detail": "18955 US-441 · Mount Dora",
+          "distanceMi": 9.2,
+          "driveMins": 19
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 3.43% ASSUMABLE FHA LOAN FOR $278K (19 DOM)! Verified balance $150,394 -> Est. Monthly ONLY ~$1,370/mo (blended w/ $10k cash + bridge ~$2,470/mo!)."
+  },
+  {
+    "id": "prop-4340-looking-glass-pl",
+    "batch": "Round 2",
+    "address": "4340 Looking Glass Pl",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 369000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1516,
+    "yearBuilt": 2019,
+    "dom": 78,
+    "hoaMonthly": 91,
+    "mlsId": "V4951503",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/4340-Looking-Glass-Pl-32771/home/148371675",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/503/genMid.V4951503_0.jpg",
+    "apn": "3319315VH00001530",
+    "altKey": "",
+    "ownerName": "WOODS, DONNA M & HOOD, JOSIE L",
+    "ownerMailingAddress": "4340 LOOKING GLASS PL, SANFORD, FL, 32771",
+    "homesteaded": true,
+    "realtorName": "Terrie White",
+    "realtorBrokerage": "Greene Realty of Florida",
+    "realtorPhone": "(386) 956-9110",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 239808,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 3.33,
+    "verifiedRemainingBalance": 214114,
+    "comps": [
+      {
+        "address": "2649 BULLION LOOP",
+        "city": "SANFORD",
+        "sqft": 1711,
+        "yearBuilt": 2009,
+        "salePrice": 390000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 228
+      },
+      {
+        "address": "2592 BULLION LOOP",
+        "city": "SANFORD",
+        "sqft": 1440,
+        "yearBuilt": 2007,
+        "salePrice": 350000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 243
+      },
+      {
+        "address": "2416 MONTE CRISTO WAY",
+        "city": "SANFORD",
+        "sqft": 1711,
+        "yearBuilt": 2007,
+        "salePrice": 359900,
+        "saleDate": "2025-12",
+        "pricePerSqft": 210
+      },
+      {
+        "address": "4511 BLUE ROCK DR",
+        "city": "SANFORD",
+        "sqft": 1516,
+        "yearBuilt": 2021,
+        "salePrice": 355000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 234
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Public Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 Choice / Wilson Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford Middle (Magnet)",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "West Sanford (32771) — Single-family home in A-rated Seminole County with $91 HOA & 3.33% FHA!",
+        "amenities": [
+          "VERIFIED FHA at 3.33%!",
+          "Low HOA ($91/mo) · SFH",
+          "78 DOM High Leverage",
+          "Est. Monthly ONLY ~$1,850/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 6.4,
+          "driveMins": 12
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 9,
+          "driveMins": 16
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln",
+          "distanceMi": 4.5,
+          "driveMins": 8
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 8.3,
+          "driveMins": 16
+        },
+        {
+          "name": "Publix at Lake Forest",
+          "detail": "5240 W SR-46",
+          "distanceMi": 10,
+          "driveMins": 17
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 3.33% ASSUMABLE FHA IN WEST SANFORD 32771 (78 DOM)! Verified balance $214,114 -> Est. Monthly ONLY ~$1,850/mo!"
+  },
+  {
+    "id": "prop-956-yellowbird-ave",
+    "batch": "Round 2",
+    "address": "956 Yellowbird Ave",
+    "city": "Deltona",
+    "area": "Deltona / DeBary",
+    "state": "FL",
+    "zip": "32725",
+    "county": "Volusia",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 327102,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1795,
+    "yearBuilt": 1993,
+    "dom": 74,
+    "hoaMonthly": 0,
+    "mlsId": "TB8553891",
+    "listingUrl": "https://www.redfin.com/FL/Deltona/956-Yellowbird-Ave-32725/home/64553540",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/891/genMid.TB8553891_0.jpg",
+    "apn": "813007180170",
+    "altKey": "2633867",
+    "ownerName": "DAUPHIN MARIE MICHELLE",
+    "ownerMailingAddress": "956 YELLOWBIRD AVE, DELTONA, FL, 32725",
+    "homesteaded": true,
+    "realtorName": "Kesny LEDARIUS",
+    "realtorBrokerage": "Impact Realty Tampa Bay",
+    "realtorPhone": "(941) 567-8188",
+    "purchaseDate": "2021-06-01",
+    "purchasePrice": 220013,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA",
+    "verifiedInterestRate": 2.81,
+    "verifiedRemainingBalance": 196440,
+    "comps": [
+      {
+        "address": "866 MCKENNY AVE",
+        "city": "DELTONA",
+        "sqft": 1516,
+        "yearBuilt": 1979,
+        "salePrice": 278000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 183
+      },
+      {
+        "address": "900 YELLOWBIRD AVE",
+        "city": "DELTONA",
+        "sqft": 1359,
+        "yearBuilt": 1985,
+        "salePrice": 306000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 225
+      },
+      {
+        "address": "861 SHENANDOAH AVE",
+        "city": "DELTONA",
+        "sqft": 1430,
+        "yearBuilt": 1986,
+        "salePrice": 296000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 207
+      },
+      {
+        "address": "980 BUTTERCUP TER",
+        "city": "DELTONA",
+        "sqft": 1859,
+        "yearBuilt": 1984,
+        "salePrice": 310000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 167
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Volusia County Schools",
+        "districtGrade": "B-",
+        "districtNote": "Deltona / DeBary corridor (32725) — minutes to I-4, Lake Monroe & SunRail",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Timbercrest / Enterprise Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Galaxy / Heritage Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "Pine Ridge / University High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.3,
+        "grade": "B+",
+        "summary": "Deltona / DeBary (32725) — Spacious 1,795 SF NO HOA SFH with VERIFIED 2.81% FHA (74 DOM)!",
+        "amenities": [
+          "VERIFIED FHA at 2.81%!",
+          "NO HOA ($0/mo) · 1,795 SF",
+          "74 DOM High Leverage",
+          "Est. Monthly ONLY ~$1,540/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "I-4",
+          "exit": "Exit 111A · Saxon Blvd / Deltona",
+          "distanceMi": 4.2,
+          "driveMins": 9
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 108 · Dirksen Dr / DeBary",
+          "distanceMi": 6,
+          "driveMins": 11
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Deltona Landings",
+          "detail": "915 Doyle Rd · Deltona",
+          "distanceMi": 0.9,
+          "driveMins": 3
+        },
+        {
+          "name": "Publix at Saxon Crossing",
+          "detail": "2100 Saxon Blvd · Deltona",
+          "distanceMi": 2.9,
+          "driveMins": 6
+        },
+        {
+          "name": "ALDI",
+          "detail": "2450 Enterprise Rd · Orange City",
+          "distanceMi": 5.2,
+          "driveMins": 11
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "VERIFIED 2.81% ASSUMABLE FHA + NO HOA (74 DOM)! Verified balance $196,440 -> Est. Monthly ONLY ~$1,540/mo!"
+  },
+  {
+    "id": "prop-10227-andover-point-cir",
+    "batch": "Round 2",
+    "address": "10227 Andover Point Cir",
+    "city": "Orlando",
+    "area": "Alafaya",
+    "state": "FL",
+    "zip": "32825",
+    "county": "Orange",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 395000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1658,
+    "yearBuilt": 2003,
+    "dom": 72,
+    "hoaMonthly": 35,
+    "mlsId": "O6447000",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/10227-Andover-Point-Cir-32825/home/46968812",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/000/genMid.O6447000_0.jpg",
+    "apn": "082331034700200",
+    "altKey": "312308034700200",
+    "ownerName": "LIM DAVID",
+    "ownerMailingAddress": "10227 ANDOVER POINT CIR, ORLANDO, FLORIDA, 32825",
+    "homesteaded": true,
+    "realtorName": "Ye Kang",
+    "realtorBrokerage": "Hana One Realty, LLC",
+    "realtorPhone": "(321) 279-1059",
+    "purchaseDate": "2021-04-08",
+    "purchasePrice": 306500,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "3030 HOLLAND DR",
+        "city": "Orlando",
+        "sqft": 1934,
+        "yearBuilt": 1999,
+        "salePrice": 365000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 189
+      },
+      {
+        "address": "3131 DENHAM CT",
+        "city": "Orlando",
+        "sqft": 1989,
+        "yearBuilt": 1992,
+        "salePrice": 468000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 235
+      },
+      {
+        "address": "9880 TIVOLI CHASE DR",
+        "city": "Orlando",
+        "sqft": 1806,
+        "yearBuilt": 2004,
+        "salePrice": 425000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 235
+      },
+      {
+        "address": "2840 WHITE ISLE LN",
+        "city": "Orlando",
+        "sqft": 1862,
+        "yearBuilt": 2016,
+        "salePrice": 339000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 182
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B",
+        "districtNote": "Alafaya / East Orlando (32825) — minutes to SR-408 & Waterford Lakes",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Cypress Springs / Andover Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Legacy Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "University High",
+            "rating": "4/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "Andover Cay / Alafaya (32825) — Single-family home with $35 HOA & Apr 2021 ~2.85% COVID rate!",
+        "amenities": [
+          "Apr 2021 ~2.85% COVID Rate",
+          "Ultra-Low HOA ($35/mo)",
+          "72 DOM High Leverage",
+          "Est. Monthly ONLY ~$2,172/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 33 Curry Ford",
+          "distanceMi": 4.9,
+          "driveMins": 10
+        },
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 5.2,
+          "driveMins": 11
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Rio Pinar Plaza",
+          "detail": "409 S Chickasaw Trail",
+          "distanceMi": 4.3,
+          "driveMins": 9
+        },
+        {
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd",
+          "distanceMi": 4.6,
+          "driveMins": 9
+        },
+        {
+          "name": "ALDI",
+          "detail": "12001 E Colonial Dr",
+          "distanceMi": 6.1,
+          "driveMins": 12
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "APR 2021 ~2.85% COVID RATE IN ALAFAYA 32825 (72 DOM)! Official OCPA deed: Apr 8, 2021 for $306,500, ultra-low $35/mo HOA -> Est. Monthly ONLY ~$2,172/mo! Verify FHA on Orange Comptroller."
+  },
+  {
+    "id": "prop-1000-honey-blossom-dr",
+    "batch": "Round 2",
+    "address": "1000 Honey Blossom Dr",
+    "city": "Orlando",
+    "area": "Lake Nona",
+    "state": "FL",
+    "zip": "32824",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 322900,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1872,
+    "yearBuilt": 2007,
+    "dom": 31,
+    "hoaMonthly": 303,
+    "mlsId": "O6456988",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/1000-Honey-Blossom-Dr-32824/home/46663898",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/988/genMid.O6456988_0.jpg",
+    "apn": "192430760105890",
+    "altKey": "302419760105890",
+    "ownerName": "MYLONAS GEORGE",
+    "ownerMailingAddress": "PO BOX 5064, ASTORIA, NEW YORK, 11105",
+    "homesteaded": false,
+    "realtorName": "Francisco Orchilles",
+    "realtorBrokerage": "Lakeside Realty Windermere Inc.",
+    "realtorPhone": "(407) 925-4552",
+    "purchaseDate": "2019-10-22",
+    "purchasePrice": 227500,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "707 CALIFORNIA WOODS CT",
+        "city": "Orlando",
+        "sqft": 1521,
+        "yearBuilt": 1983,
+        "salePrice": 275000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 181
+      },
+      {
+        "address": "12890 MONTANA WOODS LN",
+        "city": "Orlando",
+        "sqft": 1803,
+        "yearBuilt": 1984,
+        "salePrice": 253000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 140
+      },
+      {
+        "address": "12432 TURTLE GRASS DR",
+        "city": "Orlando",
+        "sqft": 1685,
+        "yearBuilt": 2019,
+        "salePrice": 330000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 196
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B",
+        "districtNote": "South Lake Nona / Meadow Woods (32824) — near SR-417 & Medical City",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Wyndham Lakes Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "South Creek Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "Cypress Creek / Lake Nona High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "South Lake Nona (32824) — Spacious 1,872 SF townhome at Oct 2019 ~3.45% rate (31 DOM)!",
+        "amenities": [
+          "~3.45% Rate Window",
+          "Spacious 1,872 SF · $322.9k",
+          "Est. Monthly ONLY ~$1,928/mo",
+          "Minutes to SR-417 & Lake Nona"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 17 Boggy Creek Rd",
+          "distanceMi": 6,
+          "driveMins": 16
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 249 · Osceola Pkwy",
+          "distanceMi": 6.5,
+          "driveMins": 17
+        }
+      ],
+      "groceries": [
+        {
+          "name": "ALDI",
+          "detail": "13824 Landstar Blvd",
+          "distanceMi": 3.9,
+          "driveMins": 12
+        },
+        {
+          "name": "Publix at Meadow Woods",
+          "detail": "13850 Landstar Blvd",
+          "distanceMi": 8.7,
+          "driveMins": 18
+        },
+        {
+          "name": "Publix at Lake Nona Plaza",
+          "detail": "13900 Narcoossee Rd",
+          "distanceMi": 11.5,
+          "driveMins": 22
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-14",
+    "notes": "SPACIOUS 1,872 SF SOUTH LAKE NONA TOWNHOME AT ~3.45% RATE (31 DOM)! Official OCPA deed: Oct 22, 2019 for $227,500 -> Est. Monthly ONLY ~$1,928/mo! Verify FHA on Orange Comptroller."
   }
 ]

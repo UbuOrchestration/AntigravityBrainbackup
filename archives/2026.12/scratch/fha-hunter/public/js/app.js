@@ -42,6 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------------- FILTERING & SORTING ----------------
   function getFilteredProperties() {
+    const batch = $('filter-batch')?.value || 'ALL';
     const city = $('filter-city').value;
     const fhaFilter = $('filter-fha-status')?.value || 'ALL';
     const type = $('filter-type').value;
@@ -65,6 +66,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Interactive controls
       if (state.interestedOnly && !p.interested) return false;
+      const pBatch = p.batch || 'Round 1';
+      if (batch !== 'ALL' && pBatch !== batch) return false;
       if (city !== 'ALL' && (p.area || p.city) !== city) return false;
       if (fhaFilter === 'verified' && !String(p.fhaStatus || '').toLowerCase().includes('verified')) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
@@ -218,6 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <span class="badge ${domBadgeClass}">
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
               </span>
+              ${p.batch === 'Round 2' ? '<span class="badge badge-teal" title="Round 2 Entry">R2</span>' : ''}
             </div>
             <div class="media-top-right">
               ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
@@ -763,7 +767,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------------- EVENT LISTENERS ----------------
   function initEventListeners() {
-    ['filter-city', 'filter-fha-status', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
+    ['filter-batch', 'filter-city', 'filter-fha-status', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
       .forEach(id => $(id)?.addEventListener('change', renderDashboard));
     $('search-input').addEventListener('input', renderDashboard);
 
@@ -836,6 +840,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function resetFilters() {
     state.interestedOnly = false;
+    if ($('filter-batch')) $('filter-batch').value = 'ALL';
     $('filter-city').value = 'ALL';
     if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';
     $('filter-type').value = 'ALL';

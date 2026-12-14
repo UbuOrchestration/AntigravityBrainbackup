@@ -73,6 +73,24 @@ const COUNTY_CONFIG = {
       : `https://www.lakecopropappr.com/property-search.aspx`,
     clerkName: 'Lake County Clerk Official Records',
     clerkUrl: () => 'https://officialrecords.lakecountyclerk.org/'
+  },
+  Osceola: {
+    dorCode: 59,
+    millageRate: 0.0172,
+    assessorName: 'Osceola County Property Appraiser (OCPA-FL)',
+    assessorUrl: (apn) => `https://ira.property-appraiser.org/PropertySearch/?Parcel=${encodeURIComponent(String(apn || '').replace(/[^0-9A-Za-z-]/g, ''))}`,
+    clerkName: 'Osceola County Clerk Official Records',
+    clerkUrl: () => 'https://officialrecords.osceolaclerk.org/'
+  },
+  Volusia: {
+    dorCode: 74,
+    millageRate: 0.0176,
+    assessorName: 'Volusia County Property Appraiser (VCPA)',
+    assessorUrl: (apn, altKey) => altKey
+      ? `https://vcpa.vcgov.org/parcel/summary/?altkey=${encodeURIComponent(altKey)}`
+      : `https://vcpa.vcgov.org/search/real-property`,
+    clerkName: 'Volusia County Clerk Official Records',
+    clerkUrl: () => 'https://app02.clerk.org/or_m/'
   }
 };
 
