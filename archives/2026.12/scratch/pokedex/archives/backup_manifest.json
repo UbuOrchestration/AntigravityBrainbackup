@@ -1,5 +1,309 @@
 [
   {
+    "id": "backup-2026-12-14T04-47-22-145Z",
+    "timestamp": "2026-12-14T04:47:22.148Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-145Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-131Z",
+    "timestamp": "2026-12-14T04:47:22.133Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-131Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-116Z",
+    "timestamp": "2026-12-14T04:47:22.118Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-116Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-101Z",
+    "timestamp": "2026-12-14T04:47:22.104Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-101Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-088Z",
+    "timestamp": "2026-12-14T04:47:22.090Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-088Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-072Z",
+    "timestamp": "2026-12-14T04:47:22.074Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-072Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-057Z",
+    "timestamp": "2026-12-14T04:47:22.059Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-057Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-042Z",
+    "timestamp": "2026-12-14T04:47:22.044Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-042Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-027Z",
+    "timestamp": "2026-12-14T04:47:22.030Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-027Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-22-009Z",
+    "timestamp": "2026-12-14T04:47:22.012Z",
+    "formattedDate": "12/13/2026, 11:47:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-22-009Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-21-993Z",
+    "timestamp": "2026-12-14T04:47:21.995Z",
+    "formattedDate": "12/13/2026, 11:47:21 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-21-993Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-47-21-973Z",
+    "timestamp": "2026-12-14T04:47:21.977Z",
+    "formattedDate": "12/13/2026, 11:47:21 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-47-21-973Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-473Z",
+    "timestamp": "2026-12-14T04:27:23.475Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-473Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-460Z",
+    "timestamp": "2026-12-14T04:27:23.462Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-460Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-444Z",
+    "timestamp": "2026-12-14T04:27:23.446Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-444Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-428Z",
+    "timestamp": "2026-12-14T04:27:23.430Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-428Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-413Z",
+    "timestamp": "2026-12-14T04:27:23.415Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-413Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-399Z",
+    "timestamp": "2026-12-14T04:27:23.401Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-399Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-385Z",
+    "timestamp": "2026-12-14T04:27:23.388Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-385Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-373Z",
+    "timestamp": "2026-12-14T04:27:23.375Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-373Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-360Z",
+    "timestamp": "2026-12-14T04:27:23.362Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-360Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-347Z",
+    "timestamp": "2026-12-14T04:27:23.349Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-347Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-329Z",
+    "timestamp": "2026-12-14T04:27:23.332Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-329Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-27-23-313Z",
+    "timestamp": "2026-12-14T04:27:23.316Z",
+    "formattedDate": "12/13/2026, 11:27:23 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-27-23-313Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-471Z",
+    "timestamp": "2026-12-14T04:08:33.474Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-471Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-457Z",
+    "timestamp": "2026-12-14T04:08:33.459Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-457Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-444Z",
+    "timestamp": "2026-12-14T04:08:33.448Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-444Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-433Z",
+    "timestamp": "2026-12-14T04:08:33.435Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-433Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-420Z",
+    "timestamp": "2026-12-14T04:08:33.422Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-420Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-408Z",
+    "timestamp": "2026-12-14T04:08:33.410Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-408Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-395Z",
+    "timestamp": "2026-12-14T04:08:33.398Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-395Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-381Z",
+    "timestamp": "2026-12-14T04:08:33.383Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-381Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-366Z",
+    "timestamp": "2026-12-14T04:08:33.368Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-366Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-08-33-352Z",
+    "timestamp": "2026-12-14T04:08:33.355Z",
+    "formattedDate": "12/13/2026, 11:08:33 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-08-33-352Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-02-05-905Z",
+    "timestamp": "2026-12-14T04:02:05.907Z",
+    "formattedDate": "12/13/2026, 11:02:05 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-02-05-905Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-02-05-889Z",
+    "timestamp": "2026-12-14T04:02:05.891Z",
+    "formattedDate": "12/13/2026, 11:02:05 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-02-05-889Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-02-05-874Z",
+    "timestamp": "2026-12-14T04:02:05.876Z",
+    "formattedDate": "12/13/2026, 11:02:05 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-02-05-874Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
+    "id": "backup-2026-12-14T04-02-05-853Z",
+    "timestamp": "2026-12-14T04:02:05.855Z",
+    "formattedDate": "12/13/2026, 11:02:05 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-14T04-02-05-853Z",
+    "status": "SUCCESS",
+    "filesCount": 1
+  },
+  {
     "id": "backup-2026-12-14T03-57-34-991Z",
     "timestamp": "2026-12-14T03:57:34.994Z",
     "formattedDate": "12/13/2026, 10:57:34 PM",
@@ -492,150 +796,6 @@
     "timestamp": "2026-12-13T15:22:40.726Z",
     "formattedDate": "12/13/2026, 10:22:40 AM",
     "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-22-40-724Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-607Z",
-    "timestamp": "2026-12-13T15:21:11.609Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-607Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-598Z",
-    "timestamp": "2026-12-13T15:21:11.600Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-598Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-588Z",
-    "timestamp": "2026-12-13T15:21:11.591Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-588Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-579Z",
-    "timestamp": "2026-12-13T15:21:11.581Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-579Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-570Z",
-    "timestamp": "2026-12-13T15:21:11.572Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-570Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-561Z",
-    "timestamp": "2026-12-13T15:21:11.564Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-561Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-551Z",
-    "timestamp": "2026-12-13T15:21:11.553Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-551Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T15-21-11-541Z",
-    "timestamp": "2026-12-13T15:21:11.544Z",
-    "formattedDate": "12/13/2026, 10:21:11 AM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T15-21-11-541Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-589Z",
-    "timestamp": "2026-12-13T04:05:03.591Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-589Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-581Z",
-    "timestamp": "2026-12-13T04:05:03.583Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-581Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-573Z",
-    "timestamp": "2026-12-13T04:05:03.575Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-573Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-564Z",
-    "timestamp": "2026-12-13T04:05:03.566Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-564Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-556Z",
-    "timestamp": "2026-12-13T04:05:03.558Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-556Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-548Z",
-    "timestamp": "2026-12-13T04:05:03.550Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-548Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-540Z",
-    "timestamp": "2026-12-13T04:05:03.542Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-540Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-531Z",
-    "timestamp": "2026-12-13T04:05:03.534Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-531Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-521Z",
-    "timestamp": "2026-12-13T04:05:03.523Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-521Z",
-    "status": "SUCCESS",
-    "filesCount": 1
-  },
-  {
-    "id": "backup-2026-12-13T04-05-03-480Z",
-    "timestamp": "2026-12-13T04:05:03.483Z",
-    "formattedDate": "12/12/2026, 11:05:03 PM",
-    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\pokedex\\archives\\backup-2026-12-13T04-05-03-480Z",
     "status": "SUCCESS",
     "filesCount": 1
   }
