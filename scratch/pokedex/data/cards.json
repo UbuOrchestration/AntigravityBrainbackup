@@ -1406,7 +1406,7 @@
     "finish": "Reverse Holo",
     "edition": "EX Reverse Holo",
     "language": "English",
-    "quantity": 1,
+    "quantity": 2,
     "estimatedCondition": "Raw",
     "costBasis": 0,
     "image": {
@@ -1628,7 +1628,7 @@
     ],
     "notes": "Under 100 graded by PSA. Only profitable to grade if PSA 9 or 10 candidate.",
     "createdAt": "2026-12-13T04:05:03.563Z",
-    "updatedAt": "2026-12-13T04:05:03.563Z"
+    "updatedAt": "2026-12-14T14:51:51.335Z"
   },
   {
     "id": "cubone-103-165-rev",
@@ -3736,7 +3736,7 @@
     "finish": "Reverse Holo",
     "edition": "Energy Foil Rev Holo",
     "language": "English",
-    "quantity": 1,
+    "quantity": 2,
     "estimatedCondition": "Raw",
     "costBasis": 0,
     "image": {
@@ -3958,7 +3958,7 @@
     ],
     "notes": "Yuka Morii artwork. EX FRLG Uncommon Reverse Holo (Energy-symbol art foil, no Poké Ball stamp).",
     "createdAt": "2026-12-13T15:21:11.606Z",
-    "updatedAt": "2026-12-13T15:21:11.606Z"
+    "updatedAt": "2026-12-14T14:51:51.355Z"
   },
   {
     "id": "butterfree-2-112-rev",
@@ -12357,7 +12357,7 @@
     "finish": "Reverse Holo",
     "edition": "EX Reverse Holo",
     "language": "English",
-    "quantity": 1,
+    "quantity": 2,
     "estimatedCondition": "Raw",
     "costBasis": 0,
     "image": {
@@ -12579,7 +12579,7 @@
     ],
     "notes": "EX Team Magma vs Team Aqua Reverse Holo Rare. Worth grading at PSA 9+.",
     "createdAt": "2026-12-14T03:10:05.655Z",
-    "updatedAt": "2026-12-14T03:10:05.655Z"
+    "updatedAt": "2026-12-14T14:51:51.375Z"
   },
   {
     "id": "team-aquas-electrike-52-95-rev",
@@ -36812,5 +36812,4199 @@
     "notes": "EX Hidden Legends Reverse Holo Stadium Trainer. Loses or breaks even through PSA 9 — sell raw.",
     "createdAt": "2026-12-14T08:14:28.764Z",
     "updatedAt": "2026-12-14T08:14:28.764Z"
+  },
+  {
+    "id": "sableye-10-100-holo",
+    "name": "Sableye",
+    "set": "EX Sandstorm",
+    "year": 2003,
+    "cardNumber": "10/100",
+    "finish": "Holo",
+    "edition": "e-Reader Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/sableye-10-100-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/OHMAAeSw8Q9rD5F6/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/820424523562?_skw=Pokemon+Sableye+10%2F100+Sandstorm+Holo&hash=itembf051cbf2a:g:OHMAAeSw8Q9rD5F6",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 128.27,
+      "activeMinPrice": 34.99,
+      "activeMaxPrice": 200,
+      "activeSampleSize": 16,
+      "activeSource": "eBay Browse API (Active <= 120d, n=16)",
+      "soldAvgPrice": 130,
+      "soldMinPrice": 100,
+      "soldMaxPrice": 170,
+      "soldSampleSize": 12,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 130,
+      "ebayActive120d": 128.27,
+      "priceChartingRaw": 130,
+      "tcgplayerMarket": 118
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 130,
+        "lowPrice": 100,
+        "highPrice": 170
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 175,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 305,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 1100,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 2500,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 130,
+        "ebayActive120d": 128.27,
+        "tcgplayerMarket": 118,
+        "priceChartingRaw": 130
+      }
+    ],
+    "notes": "EX Sandstorm e-Reader Holo Rare (Hajime Kusajima art). $100+ raw standout. PSA 7 baseline (~$175) nets +$20 over raw; PSA 8 (~$305) clears +$150 over raw.",
+    "createdAt": "2026-12-14T14:51:50.978Z",
+    "updatedAt": "2026-12-14T14:51:50.978Z"
+  },
+  {
+    "id": "dratini-52-109-rev",
+    "name": "Dratini",
+    "set": "EX Team Rocket Returns",
+    "year": 2004,
+    "cardNumber": "52/109",
+    "finish": "Reverse Holo",
+    "edition": "Set Stamped",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/dratini-52-109-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/dZAAAeSw-FFrDIV5/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/327483820616?_skw=Pokemon+Dratini+52%2F109+Team+Rocket+Returns+Reverse+Holo&hash=item4c3f8e8a48:g:dZAAAeSw-FFrDIV5",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 194.32,
+      "activeMinPrice": 115,
+      "activeMaxPrice": 263.3,
+      "activeSampleSize": 4,
+      "activeSource": "eBay Browse API (Active <= 120d, n=4)",
+      "soldAvgPrice": 115,
+      "soldMinPrice": 83,
+      "soldMaxPrice": 180,
+      "soldSampleSize": 9,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 115,
+      "ebayActive120d": 194.32,
+      "priceChartingRaw": 115,
+      "tcgplayerMarket": 198.99
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 115,
+        "lowPrice": 83,
+        "highPrice": 180
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 182,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 193,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 240,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 115,
+        "ebayActive120d": 194.32,
+        "tcgplayerMarket": 198.99,
+        "priceChartingRaw": 115
+      }
+    ],
+    "notes": "EX Team Rocket Returns Stamped Reverse Holo (Sachiko Adachi art). $100+ raw standout; eBay active excludes verified mislabeled $3.50 non-holo. Clears +$42 over raw at PSA 7.",
+    "createdAt": "2026-12-14T14:51:50.996Z",
+    "updatedAt": "2026-12-14T14:51:50.996Z"
+  },
+  {
+    "id": "wooper-81-109-rev",
+    "name": "Wooper",
+    "set": "EX Team Rocket Returns",
+    "year": 2004,
+    "cardNumber": "81/109",
+    "finish": "Reverse Holo",
+    "edition": "Set Stamped",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/wooper-81-109-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/-9YAAeSwfB9rHHyO/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/960300797448?_skw=Pokemon+Wooper+81%2F109+Team+Rocket+Returns+Reverse+Holo&hash=itemdf96634e08:g:-9YAAeSwfB9rHHyO",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 211.25,
+      "activeMinPrice": 195,
+      "activeMaxPrice": 250,
+      "activeSampleSize": 4,
+      "activeSource": "eBay Browse API (Active <= 120d, n=4)",
+      "soldAvgPrice": 105,
+      "soldMinPrice": 94,
+      "soldMaxPrice": 116,
+      "soldSampleSize": 8,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 105,
+      "ebayActive120d": 211.25,
+      "priceChartingRaw": 105,
+      "tcgplayerMarket": 116.55
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 105,
+        "lowPrice": 94,
+        "highPrice": 116
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 215,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 375,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 1500,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 105,
+        "ebayActive120d": 211.25,
+        "tcgplayerMarket": 116.55,
+        "priceChartingRaw": 105
+      }
+    ],
+    "notes": "EX Team Rocket Returns Stamped Reverse Holo (Kouki Saitou art). $100+ raw standout. Clears +$85 over raw even at PSA 7; strong 7+ grading candidate.",
+    "createdAt": "2026-12-14T14:51:51.016Z",
+    "updatedAt": "2026-12-14T14:51:51.016Z"
+  },
+  {
+    "id": "omanyte-60-92-rev",
+    "name": "Omanyte",
+    "set": "EX Legend Maker",
+    "year": 2006,
+    "cardNumber": "60/92",
+    "finish": "Reverse Holo",
+    "edition": "Set Stamped",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/omanyte-60-92-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/~LMAAeSwJhhqJdR2/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/407224413017?_skw=Pokemon+Omanyte+60%2F92+Legend+Maker+Reverse+Holo&hash=item5ed0776b59:g:~LMAAeSwJhhqJdR2",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 85.65,
+      "activeMinPrice": 22,
+      "activeMaxPrice": 148.31,
+      "activeSampleSize": 10,
+      "activeSource": "eBay Browse API (Active <= 120d, n=10)",
+      "soldAvgPrice": 90,
+      "soldMinPrice": 70,
+      "soldMaxPrice": 140,
+      "soldSampleSize": 9,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 90,
+      "ebayActive120d": 85.65,
+      "priceChartingRaw": 90,
+      "tcgplayerMarket": 169.16
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 90,
+        "lowPrice": 70,
+        "highPrice": 140
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 340,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 90,
+        "ebayActive120d": 85.65,
+        "tcgplayerMarket": 169.16,
+        "priceChartingRaw": 90
+      }
+    ],
+    "notes": "EX Legend Maker Stamped Reverse Holo (Kenkichi Toyama art). $70+ raw standout with scarce PSA 7/9 pop — sell raw unless clean 8+ candidate.",
+    "createdAt": "2026-12-14T14:51:51.033Z",
+    "updatedAt": "2026-12-14T14:51:51.033Z"
+  },
+  {
+    "id": "dark-donphan-3-105-holo",
+    "name": "Dark Donphan",
+    "set": "Neo Destiny",
+    "year": 2002,
+    "cardNumber": "3/105",
+    "finish": "Holo",
+    "edition": "Unlimited",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/dark-donphan-3-105-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/bGQAAeSwk~xrGLq2/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/940155296472?_skw=Pokemon+Dark+Donphan+3%2F105+Neo+Destiny+Unlimited+Holo&hash=itemdae59f5ad8:g:bGQAAeSwk~xrGLq2",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 54.88,
+      "activeMinPrice": 25,
+      "activeMaxPrice": 199.99,
+      "activeSampleSize": 18,
+      "activeSource": "eBay Browse API (Active <= 120d, n=18)",
+      "soldAvgPrice": 48,
+      "soldMinPrice": 35,
+      "soldMaxPrice": 65,
+      "soldSampleSize": 16,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 48,
+      "ebayActive120d": 54.88,
+      "priceChartingRaw": 48,
+      "tcgplayerMarket": 62.96
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 48,
+        "lowPrice": 35,
+        "highPrice": 65
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 50,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 160,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 490,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 2000,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 48,
+        "ebayActive120d": 54.88,
+        "tcgplayerMarket": 62.96,
+        "priceChartingRaw": 48
+      }
+    ],
+    "notes": "Neo Destiny Unlimited Holo Rare. PSA 7 ($50) loses -$23 vs selling raw after fee — sell raw unless clean 8+.",
+    "createdAt": "2026-12-14T14:51:51.053Z",
+    "updatedAt": "2026-12-14T14:51:51.053Z"
+  },
+  {
+    "id": "weepinbell-51-112-rev",
+    "name": "Weepinbell",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "51/112",
+    "finish": "Reverse Holo",
+    "edition": "Energy Foil Rev Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/weepinbell-51-112-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/wmcAAeSwi9prH5Lp/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/307334188398?_skw=Pokemon+Weepinbell+51%2F112+FireRed+LeafGreen+Reverse+Holo&hash=item478e8b8d6e:g:wmcAAeSwi9prH5Lp",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 69.25,
+      "activeMinPrice": 26.99,
+      "activeMaxPrice": 95.98,
+      "activeSampleSize": 12,
+      "activeSource": "eBay Browse API (Active <= 120d, n=12)",
+      "soldAvgPrice": 42,
+      "soldMinPrice": 30,
+      "soldMaxPrice": 65,
+      "soldSampleSize": 9,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 42,
+      "ebayActive120d": 69.25,
+      "priceChartingRaw": 42,
+      "tcgplayerMarket": 60
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 42,
+        "lowPrice": 30,
+        "highPrice": 65
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 14,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 67,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 150,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 42,
+        "ebayActive120d": 69.25,
+        "tcgplayerMarket": 60,
+        "priceChartingRaw": 42
+      }
+    ],
+    "notes": "EX FireRed & LeafGreen Energy Foil Reverse Holo Uncommon (Tomokazu Komiya art). Even PSA 9 barely breaks even vs raw — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.069Z",
+    "updatedAt": "2026-12-14T14:51:51.069Z"
+  },
+  {
+    "id": "flaaffy-56-115-rev",
+    "name": "Flaaffy",
+    "set": "EX Unseen Forces",
+    "year": 2005,
+    "cardNumber": "56/115",
+    "finish": "Reverse Holo",
+    "edition": "Set Stamped",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/flaaffy-56-115-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/bfoAAeSwuwNrBF1q/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/227627912109?_skw=Pokemon+Flaaffy+56%2F115+Unseen+Forces+Reverse+Holo&hash=item34ffae4bad:g:bfoAAeSwuwNrBF1q",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 61.78,
+      "activeMinPrice": 25,
+      "activeMaxPrice": 120,
+      "activeSampleSize": 8,
+      "activeSource": "eBay Browse API (Active <= 120d, n=8)",
+      "soldAvgPrice": 40,
+      "soldMinPrice": 25,
+      "soldMaxPrice": 60,
+      "soldSampleSize": 8,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 40,
+      "ebayActive120d": 61.78,
+      "priceChartingRaw": 40,
+      "tcgplayerMarket": 74.99
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 40,
+        "lowPrice": 25,
+        "highPrice": 60
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 43,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 40,
+        "ebayActive120d": 61.78,
+        "tcgplayerMarket": 74.99,
+        "priceChartingRaw": 40
+      }
+    ],
+    "notes": "EX Unseen Forces Stamped Reverse Holo (Kyoko Umemoto art). TCG NM clears $70 watch threshold ($74.99), but graded comps trail raw — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.086Z",
+    "updatedAt": "2026-12-14T14:51:51.086Z"
+  },
+  {
+    "id": "metapod-39-112-rev",
+    "name": "Metapod",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "39/112",
+    "finish": "Reverse Holo",
+    "edition": "Energy Foil Rev Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/metapod-39-112-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/qxoAAeSwZPtqvBCo/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/820187181045?_skw=Pokemon+Metapod+39%2F112+FireRed+LeafGreen+Reverse+Holo&hash=itembef6f72ff5:g:qxoAAeSwZPtqvBCo",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 44.56,
+      "activeMinPrice": 19.95,
+      "activeMaxPrice": 75,
+      "activeSampleSize": 7,
+      "activeSource": "eBay Browse API (Active <= 120d, n=7)",
+      "soldAvgPrice": 38,
+      "soldMinPrice": 28,
+      "soldMaxPrice": 45,
+      "soldSampleSize": 8,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 38,
+      "ebayActive120d": 44.56,
+      "priceChartingRaw": 38,
+      "tcgplayerMarket": 35.32
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 38,
+        "lowPrice": 28,
+        "highPrice": 45
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 37,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 70,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 38,
+        "ebayActive120d": 44.56,
+        "tcgplayerMarket": 35.32,
+        "priceChartingRaw": 38
+      }
+    ],
+    "notes": "EX FireRed & LeafGreen Energy Foil Reverse Holo Uncommon. Loses money through PSA 9 — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.104Z",
+    "updatedAt": "2026-12-14T14:51:51.104Z"
+  },
+  {
+    "id": "dewgong-3-112-holo",
+    "name": "Dewgong",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "3/112",
+    "finish": "Holo",
+    "edition": "Standard Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/dewgong-3-112-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/qXgAAeSwFstrD3uy/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/168899177324?_skw=Pokemon+Dewgong+3%2F112+FireRed+LeafGreen+Holo&hash=item27532ceb6c:g:qXgAAeSwFstrD3uy",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 44.29,
+      "activeMinPrice": 20,
+      "activeMaxPrice": 120,
+      "activeSampleSize": 18,
+      "activeSource": "eBay Browse API (Active <= 120d, n=18)",
+      "soldAvgPrice": 34,
+      "soldMinPrice": 20,
+      "soldMaxPrice": 55,
+      "soldSampleSize": 12,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 34,
+      "ebayActive120d": 44.29,
+      "priceChartingRaw": 34,
+      "tcgplayerMarket": 40.75
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 34,
+        "lowPrice": 20,
+        "highPrice": 55
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 22,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 32,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 50,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 200,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 34,
+        "ebayActive120d": 44.29,
+        "tcgplayerMarket": 40.75,
+        "priceChartingRaw": 34
+      }
+    ],
+    "notes": "EX FireRed & LeafGreen Standard Holo Rare (no Poké Ball stamp). Loses money through PSA 9 — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.122Z",
+    "updatedAt": "2026-12-14T14:51:51.122Z"
+  },
+  {
+    "id": "vaporeon-6-17-holo",
+    "name": "Vaporeon",
+    "set": "POP Series 3",
+    "year": 2006,
+    "cardNumber": "6/17",
+    "finish": "Holo",
+    "edition": "Cosmos Holo Promo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/vaporeon-6-17-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/ZSIAAeSwaD9rHr4P/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/137913058420?_skw=Pokemon+Vaporeon+6%2F17+POP+Series+3+Holo&hash=item201c424474:g:ZSIAAeSwaD9rHr4P",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 28.8,
+      "activeMinPrice": 6.49,
+      "activeMaxPrice": 99.99,
+      "activeSampleSize": 31,
+      "activeSource": "eBay Browse API (Active <= 120d, n=31)",
+      "soldAvgPrice": 32,
+      "soldMinPrice": 20,
+      "soldMaxPrice": 45,
+      "soldSampleSize": 16,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 32,
+      "ebayActive120d": 28.8,
+      "priceChartingRaw": 32,
+      "tcgplayerMarket": 38.02
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 32,
+        "lowPrice": 20,
+        "highPrice": 45
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 52.5,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 110,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 640,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 32,
+        "ebayActive120d": 28.8,
+        "tcgplayerMarket": 38.02,
+        "priceChartingRaw": 32
+      }
+    ],
+    "notes": "POP Series 3 Cosmos Holo Promo. Verified PriceCharting PSA 7 (~$50-$55) loses -$4.50 vs raw after $25 fee — sell raw unless clean 8+ candidate.",
+    "createdAt": "2026-12-14T14:51:51.139Z",
+    "updatedAt": "2026-12-14T14:51:51.139Z"
+  },
+  {
+    "id": "crobat-3-101-holo",
+    "name": "Crobat",
+    "set": "EX Hidden Legends",
+    "year": 2004,
+    "cardNumber": "3/101",
+    "finish": "Holo",
+    "edition": "Standard Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/crobat-3-101-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/xLgAAeSwIG5quxfC/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/227543840930?_skw=Pokemon+Crobat+3%2F101+Hidden+Legends+Holo&hash=item34faab78a2:g:xLgAAeSwIG5quxfC",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 33,
+      "activeMinPrice": 7.5,
+      "activeMaxPrice": 140,
+      "activeSampleSize": 26,
+      "activeSource": "eBay Browse API (Active <= 120d, n=26)",
+      "soldAvgPrice": 28,
+      "soldMinPrice": 20,
+      "soldMaxPrice": 35,
+      "soldSampleSize": 14,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 28,
+      "ebayActive120d": 33,
+      "priceChartingRaw": 28,
+      "tcgplayerMarket": 28.3
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 28,
+        "lowPrice": 20,
+        "highPrice": 35
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 27,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 65,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 250,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 28,
+        "ebayActive120d": 33,
+        "tcgplayerMarket": 28.3,
+        "priceChartingRaw": 28
+      }
+    ],
+    "notes": "EX Hidden Legends Standard Holo Rare. PSA 7 sells below raw — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.158Z",
+    "updatedAt": "2026-12-14T14:51:51.158Z"
+  },
+  {
+    "id": "sceptile-4-17-holo",
+    "name": "Sceptile",
+    "set": "POP Series 1",
+    "year": 2004,
+    "cardNumber": "4/17",
+    "finish": "Holo",
+    "edition": "Cosmos Holo Promo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/sceptile-4-17-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/Q-oAAeSwaO5rC4XZ/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/880160780434?_skw=Pokemon+Sceptile+4%2F17+POP+Series+1+Holo&hash=itemccedabb092:g:Q-oAAeSwaO5rC4XZ",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 28.86,
+      "activeMinPrice": 4.99,
+      "activeMaxPrice": 85,
+      "activeSampleSize": 24,
+      "activeSource": "eBay Browse API (Active <= 120d, n=24)",
+      "soldAvgPrice": 26,
+      "soldMinPrice": 18,
+      "soldMaxPrice": 40,
+      "soldSampleSize": 15,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 26,
+      "ebayActive120d": 28.86,
+      "priceChartingRaw": 26,
+      "tcgplayerMarket": 37.69
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 26,
+        "lowPrice": 18,
+        "highPrice": 40
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 114,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 125,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 358,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 26,
+        "ebayActive120d": 28.86,
+        "tcgplayerMarket": 37.69,
+        "priceChartingRaw": 26
+      }
+    ],
+    "notes": "POP Series 1 Cosmos Holo Promo. Only clears grading fee at PSA 8+ — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.178Z",
+    "updatedAt": "2026-12-14T14:51:51.178Z"
+  },
+  {
+    "id": "aerodactyl-1-62-holo",
+    "name": "Aerodactyl",
+    "set": "Fossil",
+    "year": 1999,
+    "cardNumber": "1/62",
+    "finish": "Holo",
+    "edition": "Unlimited",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/aerodactyl-1-62-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/gZUAAeSwpTFrHGXH/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/128246424024?_skw=Pokemon+Aerodactyl+1%2F62+Fossil+Unlimited+Holo&hash=item1ddc1521d8:g:gZUAAeSwpTFrHGXH",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 21.64,
+      "activeMinPrice": 9,
+      "activeMaxPrice": 60,
+      "activeSampleSize": 36,
+      "activeSource": "eBay Browse API (Active <= 120d, n=36)",
+      "soldAvgPrice": 22,
+      "soldMinPrice": 15,
+      "soldMaxPrice": 35,
+      "soldSampleSize": 22,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 22,
+      "ebayActive120d": 21.64,
+      "priceChartingRaw": 22,
+      "tcgplayerMarket": 37.73
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 22,
+        "lowPrice": 15,
+        "highPrice": 35
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": 35,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": 42,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 70,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 105,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 150,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 400,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 22,
+        "ebayActive120d": 21.64,
+        "tcgplayerMarket": 37.73,
+        "priceChartingRaw": 22
+      }
+    ],
+    "notes": "Fossil Unlimited Holo Rare (no Prerelease stamp). PSA 5-6 loses/breaks even vs raw; PSA 7 clears +$23 — sell raw unless clean 7+.",
+    "createdAt": "2026-12-14T14:51:51.200Z",
+    "updatedAt": "2026-12-14T14:51:51.200Z"
+  },
+  {
+    "id": "team-aquas-corphish-26-95-rev",
+    "name": "Team Aqua's Corphish",
+    "set": "EX Team Magma vs Team Aqua",
+    "year": 2004,
+    "cardNumber": "26/95",
+    "finish": "Reverse Holo",
+    "edition": "EX Reverse Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/team-aquas-corphish-26-95-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/mLkAAeSwEJdrHyma/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/237246762343?_skw=Pokemon+Team+Aqua+Corphish+26%2F95+Reverse+Holo&hash=item373d024d67:g:mLkAAeSwEJdrHyma",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 16.51,
+      "activeMinPrice": 6.8,
+      "activeMaxPrice": 66,
+      "activeSampleSize": 11,
+      "activeSource": "eBay Browse API (Active <= 120d, n=11)",
+      "soldAvgPrice": 16,
+      "soldMinPrice": 10,
+      "soldMaxPrice": 21,
+      "soldSampleSize": 9,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 16,
+      "ebayActive120d": 16.51,
+      "priceChartingRaw": 16,
+      "tcgplayerMarket": 20.65
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 16,
+        "lowPrice": 10,
+        "highPrice": 21
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 487,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 16,
+        "ebayActive120d": 16.51,
+        "tcgplayerMarket": 20.65,
+        "priceChartingRaw": 16
+      }
+    ],
+    "notes": "EX Team Magma vs Team Aqua Reverse Holo Uncommon. Sparse PSA 7-9 pop — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.221Z",
+    "updatedAt": "2026-12-14T14:51:51.221Z"
+  },
+  {
+    "id": "medicham-10-101-holo",
+    "name": "Medicham",
+    "set": "EX Hidden Legends",
+    "year": 2004,
+    "cardNumber": "10/101",
+    "finish": "Holo",
+    "edition": "Standard Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/medicham-10-101-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/I74AAeSwrH1rDaqz/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/307310580231?_skw=Pokemon+Medicham+10%2F101+Hidden+Legends+Holo&hash=item478d235207:g:I74AAeSwrH1rDaqz&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7m0SOAtl9Jlut4DCuNsIRwJp%2FzVM41BWBnkOgQsWNPOHa5WeewICqntnAmbvRzyVFG2nq55WvIqISFB4nH%2BWdsII%2BfFz8ROVFua3XmkNQj5tyLk809QshOYPr2KzklqcjCmooLSxCQP72MATGx7RZSYqHDm8SHf8s5Z0W8YibLnyrho6m1YinnY4XBptcbMgfbiB%2FA9asr5KmpDhOCjtuzanJLvXuDVYSnzhkIKWgGSbu3fGdxQAO%2B19bLd2Lv6WkiASvkF12%2FkL9XrF2cDJIi1nKUfi4OCqrnTR1ZPs9S7njP%2FfxNvKkpEnFhY9wyiXQQky0Slf1uGgzyCBNPdkl2%2F",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 22.6,
+      "activeMinPrice": 7.49,
+      "activeMaxPrice": 70,
+      "activeSampleSize": 8,
+      "activeSource": "eBay Browse API (Active <= 120d, n=8)",
+      "soldAvgPrice": 15,
+      "soldMinPrice": 11,
+      "soldMaxPrice": 25,
+      "soldSampleSize": 10,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 15,
+      "ebayActive120d": 22.6,
+      "priceChartingRaw": 15,
+      "tcgplayerMarket": 11.8
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 15,
+        "lowPrice": 11,
+        "highPrice": 25
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 23,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 75,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 180,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 400,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 15,
+        "ebayActive120d": 22.6,
+        "tcgplayerMarket": 11.8,
+        "priceChartingRaw": 15
+      }
+    ],
+    "notes": "EX Hidden Legends Standard Holo Rare. PSA 7 loses -$17 vs selling raw — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.243Z",
+    "updatedAt": "2026-12-14T14:51:51.243Z"
+  },
+  {
+    "id": "hariyama-8-109-holo",
+    "name": "Hariyama",
+    "set": "EX Ruby & Sapphire",
+    "year": 2003,
+    "cardNumber": "8/109",
+    "finish": "Holo",
+    "edition": "Standard Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/hariyama-8-109-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/Q8IAAeSwoDFrHgiU/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/407429965132?_skw=Pokemon+Hariyama+8%2F109+Ruby+Sapphire+Holo&hash=item5edcb7e54c:g:Q8IAAeSwoDFrHgiU",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 14.03,
+      "activeMinPrice": 5.99,
+      "activeMaxPrice": 25.78,
+      "activeSampleSize": 15,
+      "activeSource": "eBay Browse API (Active <= 120d, n=15)",
+      "soldAvgPrice": 15,
+      "soldMinPrice": 10,
+      "soldMaxPrice": 20,
+      "soldSampleSize": 12,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 15,
+      "ebayActive120d": 14.03,
+      "priceChartingRaw": 15,
+      "tcgplayerMarket": 18.69
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 15,
+        "lowPrice": 10,
+        "highPrice": 20
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 27,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 44,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 107,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 1138,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 15,
+        "ebayActive120d": 14.03,
+        "tcgplayerMarket": 18.69,
+        "priceChartingRaw": 15
+      }
+    ],
+    "notes": "EX Ruby & Sapphire Standard Holo Rare. PSA 7 loses -$13 vs selling raw — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.262Z",
+    "updatedAt": "2026-12-14T14:51:51.262Z"
+  },
+  {
+    "id": "heal-energy-94-107-rev",
+    "name": "Heal Energy",
+    "set": "EX Deoxys",
+    "year": 2005,
+    "cardNumber": "94/107",
+    "finish": "Reverse Holo",
+    "edition": "Set Stamped",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/heal-energy-94-107-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/rlUAAeSwdFlqtY30/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/880102284896?_skw=Pokemon+Heal+Energy+94%2F107+Deoxys+Reverse+Holo&hash=itemccea2f1e60:g:rlUAAeSwdFlqtY30",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 17.18,
+      "activeMinPrice": 9.5,
+      "activeMaxPrice": 34.78,
+      "activeSampleSize": 10,
+      "activeSource": "eBay Browse API (Active <= 120d, n=10)",
+      "soldAvgPrice": 10,
+      "soldMinPrice": 7,
+      "soldMaxPrice": 14.5,
+      "soldSampleSize": 9,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 10,
+      "ebayActive120d": 17.18,
+      "priceChartingRaw": 10,
+      "tcgplayerMarket": 9.5
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 10,
+        "lowPrice": 7,
+        "highPrice": 14.5
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 15.5,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 15.5,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 40,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 237,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 10,
+        "ebayActive120d": 17.18,
+        "tcgplayerMarket": 9.5,
+        "priceChartingRaw": 10
+      }
+    ],
+    "notes": "EX Deoxys Stamped Reverse Holo Special Energy. Loses money through PSA 8 — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.281Z",
+    "updatedAt": "2026-12-14T14:51:51.281Z"
+  },
+  {
+    "id": "prof-oaks-research-98-112-rev",
+    "name": "Professor Oak's Research",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "98/112",
+    "finish": "Reverse Holo",
+    "edition": "Energy Foil Rev Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/prof-oaks-research-98-112-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/El8AAeSwJmNrDMxS/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/117549801919?_skw=Pokemon+Professor+Oak+Research+98%2F112+FireRed+LeafGreen+Reverse+Holo&hash=item1b5e83a1bf:g:El8AAeSwJmNrDMxS",
+      "confirmed": true,
+      "fetchedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 8.98,
+      "activeMinPrice": 4.98,
+      "activeMaxPrice": 10.98,
+      "activeSampleSize": 4,
+      "activeSource": "eBay Browse API (Active <= 120d, n=4)",
+      "soldAvgPrice": 5,
+      "soldMinPrice": 2,
+      "soldMaxPrice": 6,
+      "soldSampleSize": 8,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-14T14:51:50.860Z"
+    },
+    "platforms": {
+      "ebaySold120d": 5,
+      "ebayActive120d": 8.98,
+      "priceChartingRaw": 5,
+      "tcgplayerMarket": 5.71
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 5,
+        "lowPrice": 2,
+        "highPrice": 6
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 17,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 44,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-14T14:51:50.860Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-14",
+        "ebaySold120d": 5,
+        "ebayActive120d": 8.98,
+        "tcgplayerMarket": 5.71,
+        "priceChartingRaw": 5
+      }
+    ],
+    "notes": "EX FireRed & LeafGreen Energy Foil Reverse Holo Supporter Trainer. Loses money through PSA 9 — sell raw.",
+    "createdAt": "2026-12-14T14:51:51.307Z",
+    "updatedAt": "2026-12-14T14:51:51.307Z"
   }
 ]
