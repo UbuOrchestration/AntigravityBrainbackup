@@ -1,0 +1,31 @@
+{
+  "cities": [
+    "Winter Park",
+    "Alafaya",
+    "Sanford",
+    "Winter Garden",
+    "Oviedo",
+    "Clermont",
+    "Lake Mary"
+  ],
+  "propertyTypes": [
+    "Single Family",
+    "Townhome",
+    "Condo"
+  ],
+  "minBeds": 2,
+  "maxBeds": 3,
+  "minBaths": 2,
+  "maxBaths": 3,
+  "minSqft": 1500,
+  "maxSqft": 2100,
+  "maxHoa": 350,
+  "maxMonthlyCost": 3000,
+  "targetMonthlyLow": 2500,
+  "targetMonthlyHigh": 2800,
+  "maxEquityGap": 40000,
+  "equityGapBasis": "fmv",
+  "minDom": 30,
+  "fhaOnly": true,
+  "currentMarketRate": 6.65
+}
