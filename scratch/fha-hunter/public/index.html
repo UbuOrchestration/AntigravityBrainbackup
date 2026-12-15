@@ -42,42 +42,34 @@
       <div class="filter-pill">
         <i class="fa-solid fa-layer-group"></i>
         <select id="filter-batch" aria-label="Entry Batch">
-          <option value="ALL" selected>All Rounds</option>
-          <option value="Round 2">Round 2 Entries</option>
-          <option value="Round 1">Round 1 (Original)</option>
+          <option value="Round 3 Snipes" selected>Round 3 Snipes (≤$40k Gap)</option>
+          <option value="Tabled Favorites">Tabled Favorites (Saved)</option>
+          <option value="ALL">All Tracked Homes</option>
         </select>
       </div>
 
       <div class="filter-pill">
         <i class="fa-solid fa-location-dot"></i>
         <select id="filter-city" aria-label="City">
-          <option value="ALL">All Central FL Areas</option>
-          <option value="Lake Nona">Lake Nona</option>
-          <option value="Alafaya">Alafaya</option>
-          <option value="Apopka">Apopka</option>
-          <option value="Ocoee">Ocoee</option>
-          <option value="Belle Isle">Belle Isle</option>
-          <option value="Conway">Conway</option>
-          <option value="Windermere">Windermere</option>
-          <option value="Hunters Creek">Hunters Creek</option>
-          <option value="MetroWest">MetroWest</option>
-          <option value="East Orlando">East Orlando</option>
-          <option value="Winter Springs">Winter Springs</option>
-          <option value="Longwood">Longwood</option>
-          <option value="Sanford">Sanford</option>
-          <option value="DeBary">DeBary</option>
-          <option value="Deltona / DeBary">Deltona / DeBary</option>
-          <option value="St. Cloud">St. Cloud</option>
-          <option value="St. Cloud / Lake Nona S">St. Cloud / Lake Nona S</option>
-          <option value="Kissimmee N">Kissimmee N</option>
-          <option value="Minneola">Minneola</option>
-          <option value="Groveland">Groveland</option>
-          <option value="Tavares">Tavares</option>
+          <option value="ALL">All Core Orlando Areas</option>
           <option value="Winter Park">Winter Park</option>
-          <option value="Winter Garden">Winter Garden</option>
+          <option value="Maitland">Maitland</option>
           <option value="Oviedo">Oviedo</option>
+          <option value="Winter Springs">Winter Springs</option>
+          <option value="Alafaya">Alafaya</option>
+          <option value="East Orlando / UCF">East Orlando / UCF</option>
+          <option value="Conway / Lee Vista">Conway / Lee Vista</option>
           <option value="Lake Mary">Lake Mary</option>
+          <option value="Longwood">Longwood</option>
+          <option value="Altamonte Springs">Altamonte Springs</option>
+          <option value="Casselberry">Casselberry</option>
+          <option value="Sanford">Sanford</option>
+          <option value="Winter Garden">Winter Garden</option>
+          <option value="Ocoee">Ocoee</option>
           <option value="Clermont">Clermont</option>
+          <option value="Minneola">Minneola</option>
+          <option value="Lake Nona">Lake Nona</option>
+          <option value="Hunters Creek">Hunters Creek</option>
         </select>
       </div>
 
@@ -121,10 +113,10 @@
       <div class="filter-pill">
         <span class="pill-tag">Gap ≤</span>
         <select id="filter-max-gap" aria-label="Max Equity Gap">
+          <option value="20000">$20k</option>
           <option value="30000">$30k</option>
+          <option value="40000">$40k</option>
           <option value="50000">$50k</option>
-          <option value="80000">$80k</option>
-          <option value="120000">$120k</option>
           <option value="999999" selected>Any</option>
         </select>
         <select id="filter-gap-basis" aria-label="Equity Gap Basis" class="sub-select" title="Evaluate equity gap against Fair Market Value or Asking Price">

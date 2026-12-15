@@ -171,33 +171,137 @@ function computePropertyMetrics(prop, options = {}) {
   const purchasePrice = Number(prop.purchasePrice) || 0;
   const purchaseDate = prop.purchaseDate || '';
 
-  // Original loan amount: use recorded mortgage if verified, else standard FHA 3.5% down + 1.75% UFMIP
-  const originalLoanAmount = Number(prop.originalLoanAmount) || Math.round(purchasePrice * 0.965 * 1.0175);
+  // Original loan amount: use recorded mortgage if verified, else standard FHA 3.5% down + 1.75% UFMIP,
+  // or fall back to verified remaining balance if purchase deed price isn't on file (e.g., refinanced FHA loan)
+  const verifiedBal = Number(prop.verifiedRemainingBalance) || 0;
+  const originalLoanAmount = Number(prop.originalLoanAmount)
+    || (purchasePrice > 0 ? Math.round(purchasePrice * 0.965 * 1.0175) : 0)
+    || verifiedBal;
   const interestRate = Number(prop.verifiedInterestRate) || Number(prop.estimatedInterestRate) || estimateFhaRate(purchaseDate);
   const rateIsVerified = Boolean(prop.verifiedInterestRate);
 
-  const monthsElapsed = monthsBetween(purchaseDate, asOfDate);
+  const monthsElapsed = purchaseDate ? monthsBetween(purchaseDate, asOfDate) : (verifiedBal > 0 ? 24 : 0);
   const monthsRemaining = Math.max(1, 360 - monthsElapsed);
-  const assumedMonthlyPI = Math.round(calculateMonthlyPI(originalLoanAmount, interestRate, 360));
-  const remainingBalance = Number(prop.verifiedRemainingBalance) || Math.round(calculateRemainingBalance(originalLoanAmount, interestRate, monthsElapsed, 360));
+  const remainingBalance = verifiedBal || Math.round(calculateRemainingBalance(originalLoanAmount, interestRate, monthsElapsed, 360));
+  const assumedMonthlyPI = purchasePrice > 0 || Number(prop.originalLoanAmount) > 0
+    ? Math.round(calculateMonthlyPI(originalLoanAmount, interestRate, 360))
+    : Math.round(calculateMonthlyPI(remainingBalance, interestRate, monthsRemaining));
 
   // HUD FHA Annual MIP rate (0.55% on/after 2023-03-20, 0.85% before)
   const mipRate = (purchaseDate >= '2023-03-20') ? 0.0055 : 0.0085;
   const monthlyMip = Math.round((remainingBalance * mipRate) / 12);
 
-  // Fair Market Value from comps (with gentle -1.5% rising-rate market adjustment if comps are older)
+  // Fair Market Value v2: Conservative Downward-Trend & Feature-Matched Comp Engine
+  // Adjusts each confirmed adjacent sale for Sq.Ft., Beds/Baths, Garage, Waterfront, and Central FL downward price trend
   const comps = Array.isArray(prop.comps) ? prop.comps : [];
   let compAvgPrice = 0;
   let compAvgPsf = 0;
+  let compMedianAdjusted = 0;
+  let compWeightedAdjusted = 0;
+  let avgCompAgeMonths = 0;
+  let avgTimeAdjPct = 0;
+  let featureMatchedCount = 0;
+  const adjustedComps = [];
+
+  const subjBeds = Number(prop.beds) || 0;
+  const subjBaths = Number(prop.baths) || 0;
+  const subjGarage = prop.garageSpaces != null ? Number(prop.garageSpaces) : null;
+  const subjWaterfront = typeof prop.waterfront === 'boolean' ? prop.waterfront : null;
+
   if (comps.length > 0) {
     compAvgPrice = Math.round(comps.reduce((s, c) => s + (Number(c.salePrice) || 0), 0) / comps.length);
     const psfs = comps.filter(c => c.sqft > 0).map(c => c.salePrice / c.sqft);
     compAvgPsf = psfs.length ? Math.round(psfs.reduce((a, b) => a + b, 0) / psfs.length) : 0;
+
+    let totalWeight = 0;
+    let weightedSum = 0;
+    let ageSum = 0;
+    let timeAdjSum = 0;
+
+    for (const c of comps) {
+      const cPrice = Number(c.salePrice) || 0;
+      const cSqft = Number(c.sqft) || Number(prop.sqft) || 1;
+      if (cPrice <= 0) continue;
+
+      // 1. Normalize to subject Sq.Ft. (exact floorplans within 8% anchor tighter to actual sale price)
+      const sqftRatio = (prop.sqft && cSqft) ? (prop.sqft / cSqft) : 1;
+      const psfNormalized = (cPrice / cSqft) * (prop.sqft || cSqft);
+      const baseValue = (Math.abs(1 - sqftRatio) <= 0.08)
+        ? (cPrice * 0.45 + psfNormalized * 0.55)
+        : (cPrice * 0.25 + psfNormalized * 0.75);
+
+      // 2. Feature comparability adjustments (beds, baths, garage, waterfront)
+      let featureAdj = 0;
+      let hasFeatures = false;
+      if (subjBeds && c.beds != null) {
+        featureAdj += Math.max(-12000, Math.min(12000, (subjBeds - Number(c.beds)) * 6000));
+        hasFeatures = true;
+      }
+      if (subjBaths && c.baths != null) {
+        featureAdj += Math.max(-10000, Math.min(10000, (subjBaths - Number(c.baths)) * 5000));
+        hasFeatures = true;
+      }
+      if (subjGarage != null && c.garageSpaces != null) {
+        featureAdj += Math.max(-12000, Math.min(12000, (subjGarage - Number(c.garageSpaces)) * 7500));
+        hasFeatures = true;
+      }
+      if (subjWaterfront != null && typeof c.waterfront === 'boolean') {
+        featureAdj += ((subjWaterfront ? 1 : 0) - (c.waterfront ? 1 : 0)) * 12000;
+        hasFeatures = true;
+      }
+      if (hasFeatures) featureMatchedCount++;
+
+      // 3. Downward-trend time adjustment (-0.35%/mo beyond 3 months = -4.2%/yr annualized, max -10%)
+      const ageMonths = c.saleDate ? monthsBetween(c.saleDate, asOfDate) : 12;
+      const timeAdjPct = ageMonths > 3 ? -Math.min(0.10, (ageMonths - 3) * 0.0035) : 0;
+      const adjustedVal = Math.round((baseValue + featureAdj) * (1 + timeAdjPct));
+
+      // 4. Recency weight (favor confirmed sales in past 6-12 months)
+      const weight = ageMonths <= 6 ? 3.0 : (ageMonths <= 12 ? 2.0 : (ageMonths <= 18 ? 1.0 : 0.5));
+      totalWeight += weight;
+      weightedSum += adjustedVal * weight;
+      ageSum += ageMonths;
+      timeAdjSum += timeAdjPct * 100;
+
+      adjustedComps.push({
+        address: c.address,
+        salePrice: cPrice,
+        saleDate: c.saleDate,
+        ageMonths,
+        featureAdj: Math.round(featureAdj),
+        timeAdjPct: Number((timeAdjPct * 100).toFixed(1)),
+        adjustedValue: adjustedVal,
+        weight
+      });
+    }
+
+    if (adjustedComps.length > 0) {
+      compWeightedAdjusted = Math.round(weightedSum / totalWeight);
+      const sortedVals = adjustedComps.map(x => x.adjustedValue).sort((a, b) => a - b);
+      const mid = Math.floor(sortedVals.length / 2);
+      compMedianAdjusted = sortedVals.length % 2 === 1
+        ? sortedVals[mid]
+        : Math.round((sortedVals[mid - 1] + sortedVals[mid]) / 2);
+      avgCompAgeMonths = Number((ageSum / adjustedComps.length).toFixed(1));
+      avgTimeAdjPct = Number((timeAdjSum / adjustedComps.length).toFixed(1));
+    }
   }
-  // Blend comp average price & SqFt-adjusted comp value, factoring current high-rate buyer resistance
-  const sqftImpliedVal = (compAvgPsf > 0 && prop.sqft > 0) ? Math.round(compAvgPsf * prop.sqft) : compAvgPrice;
-  const rawFmv = comps.length > 0 ? Math.round((compAvgPrice * 0.45) + (sqftImpliedVal * 0.55)) : (Number(prop.fairMarketValue) || askingPrice);
-  const fairMarketValue = Number(prop.fairMarketValueOverride) || Math.round(rawFmv * 0.985); // 1.5% rate-headwind adjustment
+
+  // Conservative Buyer-Protective FMV: lower of recency-weighted mean & median, minus 2.5% active downward-trend headwind
+  const conservativeBase = adjustedComps.length > 0
+    ? Math.min(compWeightedAdjusted, compMedianAdjusted)
+    : (Number(prop.fairMarketValue) || askingPrice);
+  const fairMarketValue = Number(prop.fairMarketValueOverride) || Math.round(conservativeBase * 0.975);
+  const fmvMethodology = {
+    model: 'Conservative Downward-Trend v2',
+    compMedianAdjusted,
+    compWeightedAdjusted,
+    avgCompAgeMonths,
+    avgTimeAdjPct,
+    buyerMarketDiscountPct: -2.5,
+    featureMatchedCount,
+    adjustedComps
+  };
 
   const askVsFmv = askingPrice - fairMarketValue;
   const askVsFmvPct = fairMarketValue > 0 ? Number(((askVsFmv / fairMarketValue) * 100).toFixed(1)) : 0;
@@ -299,6 +403,7 @@ function computePropertyMetrics(prop, options = {}) {
       compAvgPrice,
       compAvgPsf,
       fairMarketValue,
+      fmvMethodology,
       askVsFmv,
       askVsFmvPct,
       equityGapAtAsk,

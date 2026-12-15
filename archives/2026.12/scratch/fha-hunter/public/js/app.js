@@ -65,9 +65,12 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!String(p.loanType || 'FHA').toUpperCase().includes('FHA')) return false;
 
       // Interactive controls
-      if (state.interestedOnly && !p.interested) return false;
-      const pBatch = p.batch || 'Round 1';
-      if (batch !== 'ALL' && pBatch !== batch) return false;
+      if (state.interestedOnly) {
+        if (!p.interested) return false;
+      } else {
+        const pBatch = p.batch || 'Round 3 Snipes';
+        if (batch !== 'ALL' && pBatch !== batch) return false;
+      }
       if (city !== 'ALL' && (p.area || p.city) !== city) return false;
       if (fhaFilter === 'verified' && !String(p.fhaStatus || '').toLowerCase().includes('verified')) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
@@ -221,7 +224,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <span class="badge ${domBadgeClass}">
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
               </span>
-              ${p.batch === 'Round 2' ? '<span class="badge badge-teal" title="Round 2 Entry">R2</span>' : ''}
+              ${p.batch === 'Round 3 Snipes' ? '<span class="badge badge-teal" title="Round 3 Snipe (≤$40k Gap & ≤$350k)">SNIPE</span>' : (p.batch === 'Tabled Favorites' ? '<span class="badge badge-dark" title="Saved Favorite (Tabled)">FAV</span>' : '')}
             </div>
             <div class="media-top-right">
               ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
@@ -501,9 +504,9 @@ document.addEventListener('DOMContentLoaded', () => {
               <div style="font-size:0.72rem; color:var(--color-text-dim);">${Math.round(p.askingPrice / p.sqft)} / SF</div>
             </div>
             <div class="fmv-box" style="border-color:rgba(0,245,212,0.3);">
-              <div class="lbl text-teal">Fair Market Evaluation</div>
+              <div class="lbl text-teal">Conservative Fair Market Value</div>
               <div class="num text-teal">${money(c.fairMarketValue)}</div>
-              <div style="font-size:0.72rem; color:var(--color-text-dim);">Comps avg −1.5% rate-headwind adj.</div>
+              <div style="font-size:0.72rem; color:var(--color-text-dim);">${c.fmvMethodology ? `Lower of Median/Weighted Adj. (${c.fmvMethodology.avgTimeAdjPct}% trend, ${c.fmvMethodology.buyerMarketDiscountPct}% buyer-mkt)` : 'Downward-trend adjusted FMV'}</div>
             </div>
             <div class="fmv-box">
               <div class="lbl">Neighborhood Comp Avg</div>
@@ -517,22 +520,28 @@ document.addEventListener('DOMContentLoaded', () => {
               <thead>
                 <tr>
                   <th>Adjacent / Neighborhood Comp</th>
-                  <th>Specs</th>
+                  <th>Specs & Features</th>
                   <th>Sale Date</th>
                   <th>Sale Price</th>
-                  <th>$/SqFt</th>
+                  <th>Adj. Value</th>
                 </tr>
               </thead>
               <tbody>
-                ${comps.map(cm => `
+                ${comps.map((cm, idx) => {
+                  const adj = c.fmvMethodology?.adjustedComps?.[idx];
+                  const featTags = [
+                    cm.garageSpaces ? `${cm.garageSpaces}-Car Gar` : '',
+                    cm.waterfront ? 'Waterfront' : ''
+                  ].filter(Boolean).join(' • ');
+                  return `
                   <tr>
                     <td><strong>${esc(cm.address)}</strong>${cm.city ? `, ${esc(cm.city)}` : ''}</td>
-                    <td class="text-muted">${cm.beds ? `${cm.beds}bd/${cm.baths}ba • ` : ''}${Number(cm.sqft).toLocaleString()} SF${cm.yearBuilt ? ` • ${cm.yearBuilt}` : ''}</td>
-                    <td class="mono text-muted">${esc(cm.saleDate)}</td>
-                    <td class="mono" style="font-weight:600;">${money(cm.salePrice)}</td>
-                    <td class="mono text-teal">$${cm.pricePerSqft || Math.round(cm.salePrice / (cm.sqft || 1))}/SF</td>
+                    <td class="text-muted">${cm.beds ? `${cm.beds}bd/${cm.baths}ba • ` : ''}${Number(cm.sqft).toLocaleString()} SF${cm.yearBuilt ? ` • ${cm.yearBuilt}` : ''}${featTags ? `<br><span style="font-size:0.7rem;color:var(--color-teal);">${esc(featTags)}</span>` : ''}</td>
+                    <td class="mono text-muted">${esc(cm.saleDate)}${adj && adj.timeAdjPct < 0 ? `<br><span style="font-size:0.68rem;color:var(--color-warning);">${adj.timeAdjPct}% trend</span>` : ''}</td>
+                    <td class="mono" style="font-weight:600;">${money(cm.salePrice)}<br><span style="font-size:0.68rem;color:var(--color-text-dim);">$${cm.pricePerSqft || Math.round(cm.salePrice / (cm.sqft || 1))}/SF</span></td>
+                    <td class="mono text-teal" style="font-weight:600;">${adj ? money(adj.adjustedValue) : money(cm.salePrice)}</td>
                   </tr>
-                `).join('')}
+                `;}).join('')}
               </tbody>
             </table>
           ` : '<p class="text-muted" style="font-size:0.82rem;">No comparable neighborhood sales attached yet.</p>'}
@@ -840,7 +849,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function resetFilters() {
     state.interestedOnly = false;
-    if ($('filter-batch')) $('filter-batch').value = 'ALL';
+    if ($('filter-batch')) $('filter-batch').value = 'Round 3 Snipes';
     $('filter-city').value = 'ALL';
     if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';
     $('filter-type').value = 'ALL';
