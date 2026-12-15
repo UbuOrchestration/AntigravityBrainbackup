@@ -945,154 +945,6 @@
     "notes": "VERIFIED FHA + NO HOA + $285k BALANCE (70 DOM)! Verified remaining balance $285,201 vs. Conservative FMV $256.7k ($0 gap at FMV; note verified rate is 7.22%, so only makes sense as a zero-down/low-cash assumption or refinance play — check if seller offers concessions!)."
   },
   {
-    "id": "prop-2675-river-landing-dr",
-    "batch": "Round 3 Snipes",
-    "address": "2675 River Landing Dr",
-    "city": "Sanford",
-    "area": "Sanford",
-    "state": "FL",
-    "zip": "32771",
-    "county": "Seminole",
-    "propertyType": "Townhome",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 358900,
-    "beds": 3,
-    "baths": 3,
-    "sqft": 1752,
-    "yearBuilt": 2012,
-    "waterfront": false,
-    "dom": 115,
-    "hoaMonthly": 348,
-    "mlsId": "O6434699",
-    "listingUrl": "https://www.redfin.com/FL/Sanford/2675-River-Landing-Dr-32771/home/46345612",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/699/genMid.O6434699_0.jpg",
-    "apn": "2619305SY00000580",
-    "altKey": null,
-    "ownerName": "SILVA, STEPHANIE & JOSEPH, WAS",
-    "ownerMailingAddress": "2675 RIVER LANDING DR, SANFORD, FL, 32771",
-    "homesteaded": true,
-    "realtorName": "Elenice Pereira",
-    "realtorBrokerage": "WRA Business & Real Estate",
-    "realtorPhone": "(561) 929-9611",
-    "purchaseDate": "2024-01-15",
-    "purchasePrice": 0,
-    "loanType": "FHA",
-    "fhaStatus": "Verified FHA",
-    "verifiedInterestRate": 6.67,
-    "verifiedRemainingBalance": 330982,
-    "comps": [
-      {
-        "address": "2646 RIVER LANDING DR",
-        "city": "SANFORD",
-        "sqft": 1642,
-        "yearBuilt": 2013,
-        "salePrice": 310000,
-        "saleDate": "2026-05",
-        "pricePerSqft": 189
-      },
-      {
-        "address": "511 BURTON LN",
-        "city": "SANFORD",
-        "sqft": 1436,
-        "yearBuilt": 1968,
-        "salePrice": 310000,
-        "saleDate": "2026-03",
-        "pricePerSqft": 216
-      },
-      {
-        "address": "2640 RIVER LANDING DR",
-        "city": "SANFORD",
-        "sqft": 1708,
-        "yearBuilt": 2013,
-        "salePrice": 340000,
-        "saleDate": "2025-12",
-        "pricePerSqft": 199
-      },
-      {
-        "address": "2663 RIVER LANDING DR",
-        "city": "SANFORD",
-        "sqft": 1575,
-        "yearBuilt": 2013,
-        "salePrice": 297800,
-        "saleDate": "2025-10",
-        "pricePerSqft": 189
-      }
-    ],
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Seminole County Public Schools (SCPS)",
-        "districtGrade": "A",
-        "districtNote": "A-rated Seminole County Schools — Zoned for 8/10 Markham Woods Middle School",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Idyllwilde / Wilson Elem",
-            "rating": "6/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Markham Woods Middle",
-            "rating": "8/10"
-          },
-          {
-            "level": "High",
-            "name": "Seminole High (IB Program)",
-            "rating": "5/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 8.6,
-        "grade": "A-",
-        "summary": "West Sanford / Lake Mary Border (32771) — A-rated Seminole Schools, 115 DOM & VERIFIED FHA ($331k bal)!",
-        "amenities": [
-          "VERIFIED FHA (UMeProjects)",
-          "A-Rated Seminole Schools",
-          "115 DOM High Leverage",
-          "Gap @ FMV: $0 (Bal $331k)"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-417",
-          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
-          "distanceMi": 4.1,
-          "driveMins": 9
-        },
-        {
-          "name": "I-4",
-          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
-          "distanceMi": 4.7,
-          "driveMins": 10
-        }
-      ],
-      "groceries": [
-        {
-          "name": "Target",
-          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
-          "distanceMi": 3.5,
-          "driveMins": 8
-        },
-        {
-          "name": "Publix at Sanford Marketplace",
-          "detail": "870 Village Oak Ln · Sanford",
-          "distanceMi": 4,
-          "driveMins": 9
-        },
-        {
-          "name": "Publix at Lake Forest",
-          "detail": "5240 W SR-46 · Sanford",
-          "distanceMi": 5,
-          "driveMins": 11
-        }
-      ]
-    },
-    "status": "New Lead",
-    "lastChecked": "2026-12-14",
-    "notes": "VERIFIED FHA IN A-RATED SEMINOLE COUNTY (115 DOM)! Verified balance $330,982 vs. Conservative same-street River Landing Dr FMV $317.3k = $0 gap at FMV! Note verified rate is 6.67% — confirm exact terms with Elenice Pereira (561) 929-9611."
-  },
-  {
     "id": "prop-520-e-magnolia-ave",
     "batch": "Round 3 Snipes",
     "address": "520 E Magnolia Ave",
@@ -1398,7 +1250,7 @@
     "county": "Orange",
     "propertyType": "Single Family",
     "isShortSale": false,
-    "interested": false,
+    "interested": true,
     "askingPrice": 355000,
     "beds": 3,
     "baths": 2.5,
@@ -1552,7 +1404,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "notes": "BOUGHT-HIGH ALAFAYA SFH ($22 HOA, 31 DOM)! Official OCPA deed: Feb 21, 2024 for $359,900 -> already listed below purchase at $355k (Conservative FMV $340.3k = $0 gap!). Verify FHA & rate with Sandra Velasquez (407) 718-6244."
   },
   {
@@ -1566,7 +1418,7 @@
     "county": "Orange",
     "propertyType": "Townhome",
     "isShortSale": false,
-    "interested": false,
+    "interested": true,
     "askingPrice": 355000,
     "beds": 3,
     "baths": 2.5,
@@ -1720,7 +1572,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "notes": "FRESH LISTING $19K UNDER MAY 2023 PURCHASE! Official OCPA deed: May 13, 2023 for $374,300 -> listed at $355,000 (Conservative same-subdivision FMV $340.3k = $0 gap!). Ask Michael Wathen (407) 205-7660 if FHA + builder rate buydown!"
   },
   {
@@ -1898,7 +1750,7 @@
     "county": "Orange",
     "propertyType": "Townhome",
     "isShortSale": false,
-    "interested": false,
+    "interested": true,
     "askingPrice": 369000,
     "beds": 3,
     "baths": 2.5,
@@ -2048,7 +1900,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-15",
     "notes": "A-RATED ALAFAYA 198-DOM SNIPE! Official OCPA deed: Feb 6, 2023 for $373,800 -> sitting 6+ months at $369k (Est. Bal ~$348k -> ≤ $21k gap!). Confirm FHA & any builder rate buydown with The Wilkins Way LLC."
   },
   {
