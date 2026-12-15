@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
 
@@ -47,6 +47,19 @@
         <circle cx="24" cy="26.5" r="1.7" fill="#00f5d4"/>
       </svg>
     </button>
+
+    <!-- Primary View Switcher -->
+    <nav class="header-nav" aria-label="Dashboard Views">
+      <button class="nav-tab active" id="nav-portfolio" data-route="home">
+        <i class="fa-solid fa-table-cells-large"></i>
+        <span>Portfolio</span>
+      </button>
+      <button class="nav-tab" id="nav-grading" data-route="grading">
+        <i class="fa-solid fa-award"></i>
+        <span>Grading Pull List</span>
+        <span class="nav-count-badge mono" id="nav-pull-count">0</span>
+      </button>
+    </nav>
 
     <!-- Instant Pokémon Name Search Bar -->
     <div class="search-wrap" id="header-search-wrap">
@@ -443,6 +456,172 @@
 
     </section>
 
+    <!-- ==================== VIEW 3: GRADING STRATEGY & PULL-LIST SUB-PAGE ==================== -->
+    <section id="grading-view" class="view-section hidden">
+
+      <div class="detail-topbar">
+        <div class="grading-page-head">
+          <button class="btn btn-ghost" id="btn-grading-back">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Back to Portfolio</span>
+          </button>
+          <div>
+            <h1 class="grading-page-title">Grading Strategy &amp; Pull List</h1>
+            <p class="panel-subtitle">2026 fee-adjusted ROI across PSA, CGC, BGS, and TAG — highlighting exactly which cards in your collection to pull for grading vs. sell raw</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grading Action KPI Strip -->
+      <div class="kpi-grid kpi-grid-4">
+        <div class="kpi-card kpi-highlight">
+          <div class="kpi-top">
+            <span class="kpi-label">Pull to Grade <span class="basis-tag">GRADE 7+</span></span>
+            <i class="fa-solid fa-circle-check kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono text-teal" id="gh-kpi-pull-count">0</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-pull-copies">0 copies profitable at PSA/CGC 7</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Inspect for Clean 8+</span>
+            <i class="fa-solid fa-magnifying-glass-chart kpi-icon" style="color:#f59e0b;"></i>
+          </div>
+          <div class="kpi-value mono" style="color:#f59e0b;" id="gh-kpi-watch-count">0</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-watch-copies">Grade 7 thin/loss; 8+ nets +$75+</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Sell-Raw Traps ($70+)</span>
+            <i class="fa-solid fa-triangle-exclamation kpi-icon" style="color:#ef4444;"></i>
+          </div>
+          <div class="kpi-value mono" style="color:#ef4444;" id="gh-kpi-trap-count">0</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-trap-sub">Valuable raw cards that lose money at 7–8</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Pull-List Net Uplift</span>
+            <i class="fa-solid fa-arrow-trend-up kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono text-green" id="gh-kpi-uplift-7">+$0.00</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-uplift-8">At Grade 7 (Grade 8: +$0.00)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2026 Grading Hub Cost, Upcharge & Market Share Comparison -->
+      <div class="panel hub-overview-panel">
+        <div class="panel-header compact">
+          <div>
+            <h2 class="panel-title">2026 Grading Hub Landscape (Market Share, Fees &amp; Vintage Liquidity)</h2>
+            <p class="panel-subtitle">PSA still leads vintage resale payout despite 2026 fee hikes &amp; upcharges; CGC wins on speed/cost; TAG eliminates upcharges but lacks EX-era liquidity</p>
+          </div>
+          <span class="window-badge mono">2026 TIERS</span>
+        </div>
+        <div class="hub-reference-strip" style="margin-bottom:0;">
+          <div class="hub-ref-card hub-psa">
+            <div class="hub-ref-top"><span class="hub-ref-name">PSA</span><span class="pill-badge mono">~72% Share</span></div>
+            <div class="hub-ref-meta mono">Value $39.99 (≤$500, ~95d)<br>Std $59.99 (≤$1k) • Pri $79.99 (≤$1.5k)<br>Exp $199 (≤$2.5k) • Super $349 (≤$5k)</div>
+            <div class="hub-ref-note">Strict upcharges • Highest vintage EX/e-Reader resale payout</div>
+          </div>
+          <div class="hub-ref-card hub-cgc">
+            <div class="hub-ref-top"><span class="hub-ref-name">CGC</span><span class="pill-badge mono">~18% Share</span></div>
+            <div class="hub-ref-meta mono">Bulk $17 (25+, ≤$500, ~150d)<br>Econ $20 (≤$1k, ~90d)<br>Std $55 (≤$3k, ~10d) • Exp $100 (≤$10k)</div>
+            <div class="hub-ref-note">Fastest-growing TCG hub • Vintage 7–9 usually ~20–35% below PSA</div>
+          </div>
+          <div class="hub-ref-card hub-bgs">
+            <div class="hub-ref-top"><span class="hub-ref-name">BGS (Beckett)</span><span class="pill-badge mono">~3% Share</span></div>
+            <div class="hub-ref-meta mono">Base $14.95–$17.95 (often paused)<br>Std w/ Subs $34.95 (often paused)<br>Express $79.95 (~15d) • Pri $124.95</div>
+            <div class="hub-ref-note">Subgrades + Black Label 10 • Vintage 8–9 trails PSA ~10–25%</div>
+          </div>
+          <div class="hub-ref-card hub-tag">
+            <div class="hub-ref-top"><span class="hub-ref-name">TAG</span><span class="pill-badge mono">~2% Share</span></div>
+            <div class="hub-ref-meta mono">Value $29.95 (10+) • Base $39.95 (5+)<br>Standard DIG $59.95 (~45d)<br>Priority $79.95 • Express $149.95</div>
+            <div class="hub-ref-note">Zero mandatory upcharges + AI DIG • Sparse EX-era buyer pool</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual Comparison Charts -->
+      <div class="charts-grid">
+        <div class="panel chart-panel chart-wide">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Your Flagship Cards: 4-Hub Net Profit vs. Selling Raw</h2>
+              <p class="panel-subtitle" id="gh-hub-chart-subtitle">Net gain/loss over raw after real 2026 hub fees (PSA vs. CGC vs. BGS vs. TAG)</p>
+            </div>
+            <div class="timeframe-pills" id="gh-grade-selector">
+              <button class="tf-btn active" data-gh-grade="7">Grade 7</button>
+              <button class="tf-btn" data-gh-grade="8">Grade 8</button>
+              <button class="tf-btn" data-gh-grade="9">Grade 9</button>
+              <button class="tf-btn" data-gh-grade="10">Grade 10</button>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap chart-tall">
+            <canvas id="gh-hub-compare-chart"></canvas>
+          </div>
+        </div>
+
+        <div class="panel chart-panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">2026 Grading Fee Staircase</h2>
+              <p class="panel-subtitle">Fee + upcharge jump by card's final graded value</p>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap chart-tall">
+            <canvas id="gh-fee-curve-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actionable Grading Pull-List Table -->
+      <div class="panel pull-list-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Cards to Pull for Grading (Action Board)</h2>
+            <p class="panel-subtitle">Click any card row to open its full 4-hub Grading Split &amp; Population breakdown</p>
+          </div>
+          <div class="timeframe-pills" id="gh-tier-filter">
+            <button class="tf-btn active" data-tier="pull">Pull Now (7+)</button>
+            <button class="tf-btn" data-tier="watch">Inspect 8+</button>
+            <button class="tf-btn" data-tier="trap">Sell-Raw Traps</button>
+            <button class="tf-btn" data-tier="all">All Actionable</button>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table pull-list-table">
+            <thead>
+              <tr>
+                <th>Card</th>
+                <th>Verdict</th>
+                <th>Best Hub</th>
+                <th>Raw Sold</th>
+                <th>Grade 7 Net (-Fee)</th>
+                <th>Grade 8 Net (-Fee)</th>
+                <th>Grade 9 / 10</th>
+                <th>PSA Pop / Gem%</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="gh-pull-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
   </main>
 
   <!-- Image Lightbox Modal -->
@@ -457,6 +636,6 @@
   <div id="toast" class="toast hidden"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-  <script src="js/app.js?v=3"></script>
+  <script src="js/app.js?v=4"></script>
 </body>
 </html>

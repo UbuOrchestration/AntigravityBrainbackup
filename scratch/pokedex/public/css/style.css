@@ -1351,9 +1351,178 @@ body {
   font-size: 0.85rem;
 }
 
+/* Header View Navigation Tabs */
+.header-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-panel-border);
+  border-radius: 10px;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.nav-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--color-text-muted);
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.42rem 0.78rem;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+}
+
+.nav-tab:hover {
+  color: var(--color-text-main);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.nav-tab.active {
+  background: rgba(0, 245, 212, 0.15);
+  border-color: rgba(0, 245, 212, 0.35);
+  color: var(--color-primary);
+}
+
+.nav-count-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(0, 245, 212, 0.18);
+  color: var(--color-primary);
+}
+
+/* Grading Strategy & Pull-List Sub-Page */
+.grading-page-head {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+}
+
+.grading-page-title {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.kpi-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.hub-overview-panel {
+  margin-bottom: 1.25rem;
+}
+
+.chart-canvas-wrap.chart-tall {
+  height: 300px;
+}
+
+.pull-list-panel {
+  margin-top: 0.25rem;
+}
+
+.pull-list-table td:not(:first-child) {
+  white-space: nowrap;
+}
+
+.pull-list-table .pill-badge {
+  white-space: nowrap;
+}
+
+.pl-card-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 220px;
+}
+
+.pl-thumb {
+  width: 38px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 5px;
+  background: #090d16;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+}
+
+.pl-card-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--color-text-main);
+}
+
+.pl-card-sub {
+  font-size: 0.72rem;
+  color: var(--color-text-dim);
+  margin-top: 2px;
+}
+
+.verdict-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.71rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.verdict-pull {
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.42);
+  color: #34d399;
+}
+
+.verdict-watch {
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(245, 158, 11, 0.42);
+  color: #fbbf24;
+}
+
+.verdict-trap {
+  background: rgba(239, 68, 68, 0.16);
+  border: 1px solid rgba(239, 68, 68, 0.42);
+  color: #f87171;
+}
+
+.hub-rec-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  white-space: nowrap;
+}
+
+.hub-rec-psa { border-color: rgba(239, 68, 68, 0.5); color: #fca5a5; background: rgba(239, 68, 68, 0.12); }
+.hub-rec-cgc { border-color: rgba(30, 168, 255, 0.5); color: #7dd3fc; background: rgba(30, 168, 255, 0.12); }
+.hub-rec-raw { border-color: rgba(148, 163, 184, 0.35); color: #cbd5e1; background: rgba(148, 163, 184, 0.08); }
+
+.pl-alt-line {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--color-text-dim);
+  margin-top: 2px;
+}
+
 /* ================= RESPONSIVE ================= */
 @media (max-width: 1180px) {
   .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kpi-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .charts-grid { grid-template-columns: 1fr; }
   .detail-hero-grid { grid-template-columns: 1fr; }
   .split-analytics-grid { grid-template-columns: 1fr; }
@@ -1365,6 +1534,7 @@ body {
   .app-header { padding: 0.7rem 1rem; flex-wrap: wrap; }
   .search-wrap { order: 3; max-width: 100%; flex-basis: 100%; }
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpi-grid-4 { grid-template-columns: 1fr; }
   .ebay-metrics-grid { grid-template-columns: 1fr; }
   .platform-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hub-reference-strip { grid-template-columns: 1fr; }

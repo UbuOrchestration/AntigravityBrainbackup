@@ -17,11 +17,16 @@ const state = {
   activeCardId: null,
   activeCard: null,
   selectedGrade: '10',
+  lastView: 'home',
+  gradingHubGrade: '7',
+  gradingTierFilter: 'pull',
   charts: {
     portfolioMovement: null,
     portfolioBreakdown: null,
     gradeSplit: null,
-    cardHistory: null
+    cardHistory: null,
+    ghHubCompare: null,
+    ghFeeCurve: null
   }
 };
 
@@ -111,6 +116,7 @@ async function loadPortfolio(syncRoute = true) {
   renderPortfolioMovementChart();
   renderPortfolioBreakdownChart();
   renderCardsGrid();
+  updateNavPullBadge();
 
   if (syncRoute) {
     handleHashRoute();
@@ -150,17 +156,46 @@ async function loadCardDetail(cardId) {
 
   // Switch views only AFTER detail DOM is fully populated (prevents stale/blank flash)
   document.getElementById('portfolio-view').classList.add('hidden');
+  document.getElementById('grading-view').classList.add('hidden');
   document.getElementById('detail-view').classList.remove('hidden');
   document.getElementById('header-search-wrap').classList.add('hidden');
   document.getElementById('filter-set-wrap').classList.add('hidden');
   document.getElementById('filter-finish-wrap').classList.add('hidden');
   document.getElementById('filter-sort-wrap').classList.add('hidden');
+  document.getElementById('nav-portfolio').classList.toggle('active', state.lastView === 'home');
+  document.getElementById('nav-grading').classList.toggle('active', state.lastView === 'grading');
+  const backSpan = document.querySelector('#btn-back-portfolio span');
+  if (backSpan) {
+    backSpan.textContent = state.lastView === 'grading' ? 'Back to Grading Pull List' : 'Back to Portfolio';
+  }
   window.scrollTo(0, 0);
 }
 
 // ================= NAVIGATION =================
-function navigateToCard(cardId) {
+function navigateToCard(cardId, fromView = null) {
+  if (fromView) state.lastView = fromView;
   window.location.hash = `#card/${encodeURIComponent(cardId)}`;
+}
+
+function navigateToGrading() {
+  window.location.hash = '#grading';
+}
+
+function showGradingView() {
+  state.activeCardId = null;
+  state.activeCard = null;
+  state.lastView = 'grading';
+  renderGradingStrategyPage();
+  document.getElementById('portfolio-view').classList.add('hidden');
+  document.getElementById('detail-view').classList.add('hidden');
+  document.getElementById('grading-view').classList.remove('hidden');
+  document.getElementById('header-search-wrap').classList.add('hidden');
+  document.getElementById('filter-set-wrap').classList.add('hidden');
+  document.getElementById('filter-finish-wrap').classList.add('hidden');
+  document.getElementById('filter-sort-wrap').classList.add('hidden');
+  document.getElementById('nav-portfolio').classList.remove('active');
+  document.getElementById('nav-grading').classList.add('active');
+  window.scrollTo(0, 0);
 }
 
 function navigateHome() {
@@ -169,17 +204,25 @@ function navigateHome() {
   }
   state.activeCardId = null;
   state.activeCard = null;
+  state.lastView = 'home';
   document.getElementById('detail-view').classList.add('hidden');
+  document.getElementById('grading-view').classList.add('hidden');
   document.getElementById('portfolio-view').classList.remove('hidden');
   document.getElementById('header-search-wrap').classList.remove('hidden');
   document.getElementById('filter-set-wrap').classList.remove('hidden');
   document.getElementById('filter-finish-wrap').classList.remove('hidden');
   document.getElementById('filter-sort-wrap').classList.remove('hidden');
+  document.getElementById('nav-portfolio').classList.add('active');
+  document.getElementById('nav-grading').classList.remove('active');
   window.scrollTo(0, 0);
 }
 
 function handleHashRoute() {
   const hash = window.location.hash || '';
+  if (hash === '#grading') {
+    showGradingView();
+    return;
+  }
   if (hash.startsWith('#card/')) {
     const id = decodeURIComponent(hash.slice(6));
     if (id) {
@@ -578,7 +621,7 @@ function renderCardsGrid() {
   }).join('');
 
   grid.querySelectorAll('.poke-card[data-card-id]').forEach(cardEl => {
-    cardEl.addEventListener('click', () => navigateToCard(cardEl.dataset.cardId));
+    cardEl.addEventListener('click', () => navigateToCard(cardEl.dataset.cardId, 'home'));
   });
 }
 
@@ -1100,6 +1143,357 @@ function renderCardHistoryChart() {
   });
 }
 
+// ================= GRADING STRATEGY & PULL-LIST SUB-PAGE =================
+function classifyGradingCards() {
+  const pull = [];
+  const watch = [];
+  const trap = [];
+
+  for (const c of state.cards) {
+    const isDmg = /damag|dmg/i.test(c.estimatedCondition || '');
+    if (isDmg) continue;
+
+    const qty = Math.max(1, Number(c.quantity) || 1);
+    const raw = c.ebay120d?.soldAvgPrice ?? c.computed?.refValue ?? 0;
+    const ga = c.computed?.gradeAnalytics || {};
+    const g7 = ga['7']?.graders || {};
+    const g8 = ga['8']?.graders || {};
+    const g9 = ga['9']?.graders || {};
+    const g10 = ga['10']?.graders || {};
+
+    const psa7 = g7.PSA?.netVsRaw ?? null;
+    const cgc7 = g7.CGC?.netVsRaw ?? null;
+    const tag7 = g7.TAG?.netVsRaw ?? null;
+    const vals7 = [psa7, cgc7].filter(v => v !== null);
+    const best7 = vals7.length ? Math.max(...vals7) : null;
+
+    const psa8 = g8.PSA?.netVsRaw ?? null;
+    const cgc8 = g8.CGC?.netVsRaw ?? null;
+    const bgs8 = g8.BGS?.netVsRaw ?? null;
+    const tag8 = g8.TAG?.netVsRaw ?? null;
+    const vals8 = [psa8, cgc8, bgs8].filter(v => v !== null);
+    const best8 = vals8.length ? Math.max(...vals8) : null;
+
+    const totalPsaPop = c.grading?.totalPopByGrader?.PSA ?? null;
+    const pop10 = g10.PSA?.pop ?? null;
+    const gemRate = (totalPsaPop && pop10 !== null) ? ((pop10 / totalPsaPop) * 100).toFixed(1) : null;
+
+    let bestHub = 'PSA';
+    let bestHubCss = 'hub-rec-psa';
+    if (cgc7 !== null && psa7 !== null && cgc7 > psa7) {
+      bestHub = 'CGC (7–8) / PSA (9+)';
+      bestHubCss = 'hub-rec-cgc';
+    }
+
+    const row = {
+      card: c,
+      qty,
+      raw,
+      psa7,
+      cgc7,
+      tag7,
+      best7,
+      psa8,
+      cgc8,
+      bgs8,
+      tag8,
+      best8,
+      psa9Price: g9.PSA?.price ?? null,
+      psa10Price: g10.PSA?.price ?? null,
+      totalPsaPop,
+      pop10,
+      gemRate,
+      bestHub,
+      bestHubCss
+    };
+
+    if (best7 !== null && best7 >= 40) {
+      row.tier = 'pull';
+      pull.push(row);
+    } else if (best8 !== null && best8 >= 75) {
+      row.tier = 'watch';
+      watch.push(row);
+    } else if (raw >= 70) {
+      row.tier = 'trap';
+      row.bestHub = 'Sell Raw';
+      row.bestHubCss = 'hub-rec-raw';
+      trap.push(row);
+    }
+  }
+
+  pull.sort((a, b) => (b.best7 * b.qty) - (a.best7 * a.qty));
+  watch.sort((a, b) => (b.best8 || 0) - (a.best8 || 0));
+  trap.sort((a, b) => b.raw - a.raw);
+
+  return { pull, watch, trap };
+}
+
+function updateNavPullBadge() {
+  const badge = document.getElementById('nav-pull-count');
+  if (!badge) return;
+  const { pull } = classifyGradingCards();
+  badge.textContent = String(pull.length);
+}
+
+function renderGradingStrategyPage() {
+  const { pull, watch, trap } = classifyGradingCards();
+
+  const pullCopies = pull.reduce((s, r) => s + r.qty, 0);
+  const watchCopies = watch.reduce((s, r) => s + r.qty, 0);
+  const uplift7 = pull.reduce((s, r) => s + ((r.best7 || 0) * r.qty), 0);
+  const uplift8 = pull.reduce((s, r) => s + ((r.best8 || 0) * r.qty), 0);
+
+  document.getElementById('gh-kpi-pull-count').textContent = String(pull.length);
+  document.getElementById('gh-kpi-pull-copies').textContent = `${pullCopies} total ${pullCopies === 1 ? 'copy' : 'copies'} profitable at Grade 7`;
+  document.getElementById('gh-kpi-watch-count').textContent = String(watch.length);
+  document.getElementById('gh-kpi-watch-copies').textContent = `${watchCopies} ${watchCopies === 1 ? 'copy' : 'copies'} — pull only if clean 8+`;
+  document.getElementById('gh-kpi-trap-count').textContent = String(trap.length);
+  document.getElementById('gh-kpi-trap-sub').textContent = `$70+ raw cards where Grade 7–8 loses/trails`;
+  document.getElementById('gh-kpi-uplift-7').textContent = fmtSignedMoney(uplift7);
+  document.getElementById('gh-kpi-uplift-8').textContent = `At Grade 7 (At Grade 8: ${fmtSignedMoney(uplift8)})`;
+
+  renderGhHubCompareChart();
+  renderGhFeeCurveChart();
+  renderGhPullTable({ pull, watch, trap });
+}
+
+function renderGhHubCompareChart() {
+  const canvas = document.getElementById('gh-hub-compare-chart');
+  if (!canvas) return;
+
+  if (state.charts.ghHubCompare) {
+    state.charts.ghHubCompare.destroy();
+    state.charts.ghHubCompare = null;
+  }
+
+  const gKey = state.gradingHubGrade || '7';
+  const subEl = document.getElementById('gh-hub-chart-subtitle');
+  if (subEl) {
+    subEl.textContent = `Grade ${gKey}: Net profit/loss vs. selling raw after 2026 hub fees (PSA vs. CGC vs. BGS vs. TAG)`;
+  }
+
+  // Pick top 10 flagship valuable cards (prioritizing cards with multi-hub or Grade 7+ pull status)
+  const candidates = state.cards
+    .filter(c => !/damag|dmg/i.test(c.estimatedCondition || ''))
+    .map(c => {
+      const g = c.computed?.gradeAnalytics?.[gKey]?.graders || {};
+      const multiCount = ['PSA', 'CGC', 'BGS', 'TAG'].filter(h => g[h]?.netVsRaw !== null && g[h]?.netVsRaw !== undefined).length;
+      const raw = c.ebay120d?.soldAvgPrice || 0;
+      return { c, g, multiCount, raw };
+    })
+    .filter(x => x.multiCount > 0 && (x.raw >= 95 || x.multiCount >= 2))
+    .sort((a, b) => (b.multiCount - a.multiCount) || (b.raw - a.raw))
+    .slice(0, 10);
+
+  const labels = candidates.map(x => `${x.c.name.replace(/Team Magma's |Team Aqua's /g, '')} ${x.c.cardNumber}`);
+  const psaData = candidates.map(x => x.g.PSA?.netVsRaw ?? null);
+  const cgcData = candidates.map(x => x.g.CGC?.netVsRaw ?? null);
+  const bgsData = candidates.map(x => x.g.BGS?.netVsRaw ?? null);
+  const tagData = candidates.map(x => x.g.TAG?.netVsRaw ?? null);
+
+  state.charts.ghHubCompare = new Chart(canvas.getContext('2d'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        { label: `PSA ${gKey} Net`, data: psaData, backgroundColor: 'rgba(239, 68, 68, 0.82)', borderRadius: 5 },
+        { label: `CGC ${gKey} Net`, data: cgcData, backgroundColor: 'rgba(30, 168, 255, 0.82)', borderRadius: 5 },
+        { label: `BGS ${gKey} Net`, data: bgsData, backgroundColor: 'rgba(245, 158, 11, 0.82)', borderRadius: 5 },
+        { label: `TAG ${gKey} Net`, data: tagData, backgroundColor: 'rgba(168, 85, 247, 0.82)', borderRadius: 5 }
+      ]
+    },
+    options: {
+      animation: false,
+      animations: { colors: false, x: false, y: false },
+      transitions: { active: { animation: { duration: 0 } } },
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: {
+          position: 'bottom',
+          labels: { color: '#cbd5e1', font: { family: 'Inter', size: 11 }, boxWidth: 12 }
+        },
+        tooltip: {
+          backgroundColor: '#0b1224',
+          borderColor: 'rgba(0, 245, 212, 0.35)',
+          borderWidth: 1,
+          callbacks: {
+            label: ctx => ctx.parsed.y === null ? ` ${ctx.dataset.label}: No verified comp` : ` ${ctx.dataset.label}: ${fmtSignedMoney(ctx.parsed.y)} vs. raw`
+          }
+        }
+      },
+      scales: {
+        x: {
+          ticks: { color: '#cbd5e1', font: { family: 'Inter', size: 10 }, maxRotation: 25 },
+          grid: { display: false }
+        },
+        y: {
+          ticks: { color: '#94a3b8', font: { family: 'Fira Code', size: 10 }, callback: v => fmtCompactMoney(v) },
+          grid: { color: ctx => ctx.tick.value === 0 ? 'rgba(0, 245, 212, 0.45)' : 'rgba(255,255,255,0.05)' }
+        }
+      }
+    }
+  });
+}
+
+function renderGhFeeCurveChart() {
+  const canvas = document.getElementById('gh-fee-curve-chart');
+  if (!canvas) return;
+
+  if (state.charts.ghFeeCurve) {
+    state.charts.ghFeeCurve.destroy();
+    state.charts.ghFeeCurve = null;
+  }
+
+  state.charts.ghFeeCurve = new Chart(canvas.getContext('2d'), {
+    type: 'line',
+    data: {
+      labels: ['$250', '$500', '$1,000', '$1,500', '$2,500', '$5,000'],
+      datasets: [
+        {
+          label: 'PSA (Upcharges)',
+          data: [39.99, 39.99, 59.99, 79.99, 199, 349],
+          borderColor: '#ef4444',
+          backgroundColor: 'rgba(239, 68, 68, 0.12)',
+          borderWidth: 2.5,
+          tension: 0.1,
+          pointRadius: 4
+        },
+        {
+          label: 'BGS (Express/Pri)',
+          data: [34.95, 34.95, 79.95, 79.95, 79.95, 124.95],
+          borderColor: '#f59e0b',
+          borderWidth: 2,
+          tension: 0.1,
+          pointRadius: 3.5
+        },
+        {
+          label: 'TAG (No Upcharge)',
+          data: [39.95, 39.95, 59.95, 79.95, 149.95, 149.95],
+          borderColor: '#a855f7',
+          borderDash: [5, 4],
+          borderWidth: 2,
+          tension: 0.1,
+          pointRadius: 3.5
+        },
+        {
+          label: 'CGC (Econ/Std/Exp)',
+          data: [20, 20, 20, 55, 55, 100],
+          borderColor: '#1ea8ff',
+          borderWidth: 2.5,
+          tension: 0.1,
+          pointRadius: 4
+        }
+      ]
+    },
+    options: {
+      animation: false,
+      animations: { colors: false, x: false, y: false },
+      transitions: { active: { animation: { duration: 0 } } },
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: {
+          position: 'bottom',
+          labels: { color: '#cbd5e1', font: { family: 'Inter', size: 11 }, boxWidth: 12 }
+        },
+        tooltip: {
+          backgroundColor: '#0b1224',
+          borderColor: 'rgba(0, 245, 212, 0.35)',
+          borderWidth: 1,
+          callbacks: {
+            label: ctx => ` ${ctx.dataset.label}: ${fmtMoney(ctx.parsed.y)}`
+          }
+        }
+      },
+      scales: {
+        x: {
+          ticks: { color: '#94a3b8', font: { family: 'Fira Code', size: 10 } },
+          grid: { color: 'rgba(255,255,255,0.04)' }
+        },
+        y: {
+          ticks: { color: '#94a3b8', font: { family: 'Fira Code', size: 10 }, callback: v => `$${v}` },
+          grid: { color: 'rgba(255,255,255,0.05)' }
+        }
+      }
+    }
+  });
+}
+
+function renderGhPullTable(groups) {
+  const tbody = document.getElementById('gh-pull-table-body');
+  if (!tbody) return;
+
+  const tier = state.gradingTierFilter || 'pull';
+  let rows = [];
+  if (tier === 'pull') rows = groups.pull;
+  else if (tier === 'watch') rows = groups.watch;
+  else if (tier === 'trap') rows = groups.trap;
+  else rows = [...groups.pull, ...groups.watch, ...groups.trap];
+
+  if (rows.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="9" style="text-align:center;padding:2rem;color:var(--color-text-dim);">No cards match this grading tier yet.</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = rows.map(r => {
+    const c = r.card;
+    const imgSrc = c.image?.localPath || c.image?.sourceUrl || '';
+    const verdictHtml = r.tier === 'pull'
+      ? '<span class="verdict-pill verdict-pull"><i class="fa-solid fa-check"></i> PULL (7+)</span>'
+      : r.tier === 'watch'
+        ? '<span class="verdict-pill verdict-watch"><i class="fa-solid fa-eye"></i> INSPECT 8+</span>'
+        : '<span class="verdict-pill verdict-trap"><i class="fa-solid fa-ban"></i> SELL RAW</span>';
+
+    const g7Main = r.psa7 !== null ? `<span class="${r.psa7 >= 0 ? 'text-green' : 'text-danger'}">PSA ${fmtSignedMoney(r.psa7)}</span>` : '—';
+    const g7Alts = [
+      r.cgc7 !== null ? `CGC ${fmtSignedMoney(r.cgc7)}` : null,
+      r.tag7 !== null ? `TAG ${fmtSignedMoney(r.tag7)}` : null
+    ].filter(Boolean).join(' • ');
+
+    const g8Main = r.psa8 !== null ? `<span class="${r.psa8 >= 0 ? 'text-green' : 'text-danger'}">PSA ${fmtSignedMoney(r.psa8)}</span>` : '—';
+    const g8Alts = [
+      r.cgc8 !== null ? `CGC ${fmtSignedMoney(r.cgc8)}` : null,
+      r.bgs8 !== null ? `BGS ${fmtSignedMoney(r.bgs8)}` : null,
+      r.tag8 !== null ? `TAG ${fmtSignedMoney(r.tag8)}` : null
+    ].filter(Boolean).join(' • ');
+
+    const popCell = r.totalPsaPop
+      ? `<span>${fmtPop(r.totalPsaPop)} total</span>${r.gemRate ? `<span class="pl-alt-line">10s: ${r.pop10} (${r.gemRate}%)</span>` : ''}`
+      : (r.pop10 !== null ? `<span>10s: ${fmtPop(r.pop10)}</span>` : '<span class="text-dim">—</span>');
+
+    return `
+      <tr data-pull-card-id="${escapeHtml(c.id)}">
+        <td>
+          <div class="pl-card-cell">
+            ${imgSrc ? `<img class="pl-thumb" src="${escapeHtml(imgSrc)}" alt="${escapeHtml(c.name)}" decoding="async" />` : ''}
+            <div>
+              <div class="pl-card-name">${escapeHtml(c.name)} ${r.qty > 1 ? `<span class="pill-badge mono" style="margin-left:4px;">x${r.qty}</span>` : ''}</div>
+              <div class="pl-card-sub">${escapeHtml(c.set)} • #${escapeHtml(c.cardNumber)} • ${escapeHtml(c.finish)}</div>
+            </div>
+          </div>
+        </td>
+        <td>${verdictHtml}</td>
+        <td><span class="hub-rec-badge ${r.bestHubCss} mono">${escapeHtml(r.bestHub)}</span></td>
+        <td class="mono" style="font-weight:700;">${fmtMoney(r.raw)}</td>
+        <td class="mono">${g7Main}${g7Alts ? `<span class="pl-alt-line">${escapeHtml(g7Alts)}</span>` : ''}</td>
+        <td class="mono">${g8Main}${g8Alts ? `<span class="pl-alt-line">${escapeHtml(g8Alts)}</span>` : ''}</td>
+        <td class="mono">
+          <span>9: ${fmtCompactMoney(r.psa9Price)}</span>
+          <span class="pl-alt-line">10: ${fmtCompactMoney(r.psa10Price)}</span>
+        </td>
+        <td class="mono">${popCell}</td>
+        <td style="text-align:right;"><span class="pill-badge holo">4-Hub →</span></td>
+      </tr>
+    `;
+  }).join('');
+
+  tbody.querySelectorAll('tr[data-pull-card-id]').forEach(tr => {
+    tr.addEventListener('click', () => navigateToCard(tr.dataset.pullCardId, 'grading'));
+  });
+}
+
 // ================= EVENT BINDINGS =================
 function initEvents() {
   // Brand logo resets filters & navigates home
@@ -1165,9 +1559,38 @@ function initEvents() {
     renderPortfolioBreakdownChart();
   });
 
-  // Back button from sub-dashboard (no full reload/DOM rebuild flash)
+  // Header View Navigation Tabs
+  document.getElementById('nav-portfolio').addEventListener('click', () => navigateHome());
+  document.getElementById('nav-grading').addEventListener('click', () => navigateToGrading());
+  document.getElementById('btn-grading-back').addEventListener('click', () => navigateHome());
+
+  // Grading Strategy Sub-Page Grade Selector (Chart A)
+  document.getElementById('gh-grade-selector').addEventListener('click', e => {
+    const btn = e.target.closest('.tf-btn');
+    if (!btn) return;
+    document.querySelectorAll('#gh-grade-selector .tf-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    state.gradingHubGrade = btn.dataset.ghGrade;
+    renderGhHubCompareChart();
+  });
+
+  // Grading Strategy Sub-Page Pull-List Tier Filter
+  document.getElementById('gh-tier-filter').addEventListener('click', e => {
+    const btn = e.target.closest('.tf-btn');
+    if (!btn) return;
+    document.querySelectorAll('#gh-tier-filter .tf-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    state.gradingTierFilter = btn.dataset.tier;
+    renderGhPullTable(classifyGradingCards());
+  });
+
+  // Back button from sub-dashboard (returns to Grading Pull List if opened from there)
   document.getElementById('btn-back-portfolio').addEventListener('click', () => {
-    navigateHome();
+    if (state.lastView === 'grading') {
+      navigateToGrading();
+    } else {
+      navigateHome();
+    }
   });
 
   // Refresh eBay 120d Active Listings live
