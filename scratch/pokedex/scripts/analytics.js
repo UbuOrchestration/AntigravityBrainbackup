@@ -4,8 +4,39 @@
  * $0 cost-basis valuation, and overall portfolio price movement timelines.
  */
 
-const GRADERS = ['PSA', 'BGS', 'CGC'];
+const GRADERS = ['PSA', 'CGC', 'BGS', 'TAG'];
 const GRADE_ORDER = ['4', '5', '6', '7', '8', '9', '9.5', '10'];
+
+// 2026 Grading Hub Cost Tiers (Declared Value / Coverage Aware)
+function estimateHubFee(grader, declaredValue) {
+  const val = typeof declaredValue === 'number' && declaredValue > 0 ? declaredValue : 100;
+  switch (grader) {
+    case 'PSA':
+      if (val <= 500) return { fee: 39.99, tier: 'Value (≤$500, ~95d)' };
+      if (val <= 1000) return { fee: 59.99, tier: 'Standard (≤$1k, ~75d)' };
+      if (val <= 1500) return { fee: 79.99, tier: 'Priority (≤$1.5k, ~55d)' };
+      if (val <= 2500) return { fee: 199.0, tier: 'Express (≤$2.5k, ~25d)' };
+      if (val <= 5000) return { fee: 349.0, tier: 'Super Exp (≤$5k, ~12d)' };
+      return { fee: 599.0, tier: 'Premier (≤$10k, ~8d)' };
+    case 'CGC':
+      if (val <= 1000) return { fee: 20.0, tier: 'Economy (≤$1k, ~90d; Bulk $17)' };
+      if (val <= 3000) return { fee: 55.0, tier: 'Standard (≤$3k, ~10d)' };
+      if (val <= 10000) return { fee: 100.0, tier: 'Express (≤$10k, ~5d)' };
+      return { fee: 300.0, tier: 'WalkThrough (~2d)' };
+    case 'BGS':
+      if (val <= 500) return { fee: 34.95, tier: 'Standard w/ Subs (~45d*)' };
+      if (val <= 2500) return { fee: 79.95, tier: 'Express w/ Subs (~15d)' };
+      return { fee: 124.95, tier: 'Priority w/ Subs (~5d)' };
+    case 'TAG':
+      // TAG charges zero mandatory value upcharges; tiers reflect coverage & DIG report level
+      if (val <= 500) return { fee: 39.95, tier: 'Base (No Upcharge, ~60d)' };
+      if (val <= 1000) return { fee: 59.95, tier: 'Standard DIG (No Upcharge, ~45d)' };
+      if (val <= 1500) return { fee: 79.95, tier: 'Priority (No Upcharge, ~30d)' };
+      return { fee: 149.95, tier: 'Express (No Upcharge, ~10d)' };
+    default:
+      return { fee: 25.0, tier: 'Standard' };
+  }
+}
 
 function round2(n) {
   if (typeof n !== 'number' || Number.isNaN(n)) return null;
@@ -56,8 +87,11 @@ function computeGraderComparisons(gradeObj, rawPrice, feeMap, totalPopByGrader) 
       ? round2((e.pop / graderTotalPop) * 100)
       : null;
 
-    const fee = typeof feeMap?.[g] === 'number' ? feeMap[g] : 20;
+    const refForFee = e.price !== null ? e.price : (typeof rawPrice === 'number' ? rawPrice : 100);
+    const tierInfo = estimateHubFee(g, refForFee);
+    const fee = tierInfo.fee;
     e.gradingFee = fee;
+    e.feeTier = tierInfo.tier;
     if (e.price !== null && typeof rawPrice === 'number') {
       e.netVsRaw = round2(e.price - rawPrice - fee);
       e.netProfitAtZeroBasis = round2(e.price - fee);
@@ -65,6 +99,13 @@ function computeGraderComparisons(gradeObj, rawPrice, feeMap, totalPopByGrader) 
       e.netVsRaw = null;
       e.netProfitAtZeroBasis = e.price !== null ? round2(e.price - fee) : null;
     }
+  }
+
+  const psaFeeRef = entries.PSA?.gradingFee ?? null;
+  for (const g of GRADERS) {
+    entries[g].feeDiffVsPSA = (psaFeeRef !== null && entries[g].gradingFee !== null)
+      ? round2(entries[g].gradingFee - psaFeeRef)
+      : null;
   }
 
   const validPrices = GRADERS
@@ -90,14 +131,18 @@ function computeGraderComparisons(gradeObj, rawPrice, feeMap, totalPopByGrader) 
   }
 
   const pairs = [
-    ['PSA', 'BGS'],
     ['PSA', 'CGC'],
-    ['BGS', 'CGC']
+    ['PSA', 'BGS'],
+    ['PSA', 'TAG'],
+    ['CGC', 'BGS'],
+    ['CGC', 'TAG'],
+    ['BGS', 'TAG']
   ].map(([left, right]) => {
     const lp = entries[left].price;
     const rp = entries[right].price;
     const diff = (lp !== null && rp !== null) ? round2(lp - rp) : null;
     const diffPct = (lp !== null && rp !== null) ? pctDiff(lp, rp) : null;
+    const feeDiff = round2((entries[left].gradingFee || 0) - (entries[right].gradingFee || 0));
     return {
       pair: `${left} vs ${right}`,
       left,
@@ -105,7 +150,8 @@ function computeGraderComparisons(gradeObj, rawPrice, feeMap, totalPopByGrader) 
       leftPrice: lp,
       rightPrice: rp,
       diffDollars: diff,
-      diffPct
+      diffPct,
+      feeDiff
     };
   });
 
@@ -154,7 +200,7 @@ function computeCardAnalytics(card) {
 
   // Grading matrix computations
   const gradesMap = card?.grading?.grades || {};
-  const feeMap = card?.grading?.gradingFeeEstimate || { PSA: 25, BGS: 22, CGC: 15 };
+  const feeMap = card?.grading?.gradingFeeEstimate || { PSA: 39.99, CGC: 20, BGS: 79.95, TAG: 39.95 };
   const totalPopByGrader = card?.grading?.totalPopByGrader || {};
   const rawPrice = card?.grading?.raw?.avgPrice ?? soldAvg ?? refValue;
 

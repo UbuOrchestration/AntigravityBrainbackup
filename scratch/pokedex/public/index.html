@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 
@@ -338,10 +338,34 @@
       <div class="panel grading-section">
         <div class="panel-header">
           <div>
-            <h2 class="panel-title">Grading Spreads &amp; Population Breakdown</h2>
-            <p class="panel-subtitle">Select any grade button below to split pricing, population, and exact price differences between PSA, BGS, and CGC</p>
+            <h2 class="panel-title">Grading Hub Comparison &amp; Population Breakdown</h2>
+            <p class="panel-subtitle">Select any grade button below to compare recent sales, 2026 grading fees, population counts, and net ROI across PSA, CGC, BGS, and TAG</p>
           </div>
-          <span class="pop-source-tag mono text-dim" id="detail-pop-source">PSA / BGS / CGC Pop Reports</span>
+          <span class="pop-source-tag mono text-dim" id="detail-pop-source">PSA / CGC / BGS / TAG Pop Reports</span>
+        </div>
+
+        <!-- 2026 Grading Hub Cost & Market Share Reference Strip -->
+        <div class="hub-reference-strip" id="hub-reference-strip">
+          <div class="hub-ref-card hub-psa">
+            <div class="hub-ref-top"><span class="hub-ref-name">PSA</span><span class="pill-badge mono">~72% Share</span></div>
+            <div class="hub-ref-meta mono">Value $39.99 (≤$500) • Std $59.99 (≤$1k) • Exp $199 (≤$2.5k)</div>
+            <div class="hub-ref-note">Upcharges on high grades • Highest vintage resale liquidity</div>
+          </div>
+          <div class="hub-ref-card hub-cgc">
+            <div class="hub-ref-top"><span class="hub-ref-name">CGC</span><span class="pill-badge mono">~18% Share</span></div>
+            <div class="hub-ref-meta mono">Bulk $17 • Econ $20 (≤$1k) • Std $55 (≤$3k, 10d)</div>
+            <div class="hub-ref-note">Fastest-growing TCG hub • Vintage ~20–35% below PSA</div>
+          </div>
+          <div class="hub-ref-card hub-bgs">
+            <div class="hub-ref-top"><span class="hub-ref-name">BGS (Beckett)</span><span class="pill-badge mono">~3% Share</span></div>
+            <div class="hub-ref-meta mono">Std $34.95* • Express $79.95 (15d) • Priority $124.95</div>
+            <div class="hub-ref-note">Subgrades + Black Label • Lower tiers frequently paused</div>
+          </div>
+          <div class="hub-ref-card hub-tag">
+            <div class="hub-ref-top"><span class="hub-ref-name">TAG</span><span class="pill-badge mono">~2% Share</span></div>
+            <div class="hub-ref-meta mono">Value $29.95 • Base $39.95 • Std DIG $59.95 • Exp $149.95</div>
+            <div class="hub-ref-note">Zero upcharges + AI 1000-pt DIG • Sparse vintage pop</div>
+          </div>
         </div>
 
         <!-- Grade Selector Buttons -->
@@ -352,18 +376,18 @@
           <div class="split-header">
             <div class="split-title-wrap">
               <span class="selected-grade-pill mono" id="split-grade-badge">GRADE 10</span>
-              <h3 class="split-heading" id="split-heading">Grader Split: PSA vs. BGS vs. CGC</h3>
+              <h3 class="split-heading" id="split-heading">Grader Split: PSA vs. CGC vs. BGS vs. TAG</h3>
             </div>
             <div class="split-summary-chips" id="split-summary-chips"></div>
           </div>
 
-          <!-- 3 Grader Cards: PSA | BGS | CGC -->
+          <!-- 4 Grader Cards: PSA | CGC | BGS | TAG -->
           <div class="graders-cards-grid" id="graders-cards-grid"></div>
 
           <!-- Pairwise Price Differences + Visual Split Chart -->
           <div class="split-analytics-grid">
             <div class="pairwise-box">
-              <h4 class="sub-panel-title">Price Differences Between Graders</h4>
+              <h4 class="sub-panel-title">Price &amp; Fee Differences Between Graders</h4>
               <div class="pairwise-list" id="pairwise-diffs-list"></div>
             </div>
             <div class="split-chart-box">
@@ -378,7 +402,7 @@
         <!-- Full All-Grades Matrix Table -->
         <div class="matrix-section">
           <div class="matrix-header">
-            <h4 class="sub-panel-title">Complete Grade &amp; Population Matrix (Click any row to inspect grader split)</h4>
+            <h4 class="sub-panel-title">Complete Grade &amp; Population Matrix (Click any row to inspect 4-hub split)</h4>
           </div>
           <div class="table-scroll">
             <table class="data-table" id="grade-matrix-table">
@@ -386,8 +410,9 @@
                 <tr>
                   <th>Grade</th>
                   <th>PSA Price / Pop</th>
-                  <th>BGS Price / Pop</th>
                   <th>CGC Price / Pop</th>
+                  <th>BGS Price / Pop</th>
+                  <th>TAG Price / Pop</th>
                   <th>Total Grade Pop</th>
                   <th>Grader Spread (Hi–Lo)</th>
                   <th></th>
@@ -432,6 +457,6 @@
   <div id="toast" class="toast hidden"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-  <script src="js/app.js?v=2"></script>
+  <script src="js/app.js?v=3"></script>
 </body>
 </html>

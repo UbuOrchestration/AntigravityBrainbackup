@@ -137,7 +137,12 @@ async function loadCardDetail(cardId) {
   const ga = card.computed?.gradeAnalytics || {};
   const firstPopulated = GRADE_KEYS.find(g => {
     const entry = ga[g];
-    return entry && (entry.graders.PSA.price !== null || entry.graders.BGS.price !== null || entry.graders.CGC.price !== null);
+    return entry && (
+      entry.graders.PSA?.price !== null ||
+      entry.graders.CGC?.price !== null ||
+      entry.graders.BGS?.price !== null ||
+      entry.graders.TAG?.price !== null
+    );
   });
   state.selectedGrade = firstPopulated || '10';
 
@@ -572,8 +577,8 @@ function renderCardsGrid() {
     `;
   }).join('');
 
-  grid.querySelectorAll('[data-inspect-id]').forEach(btn => {
-    btn.addEventListener('click', () => navigateToCard(btn.dataset.inspectId));
+  grid.querySelectorAll('.poke-card[data-card-id]').forEach(cardEl => {
+    cardEl.addEventListener('click', () => navigateToCard(cardEl.dataset.cardId));
   });
 }
 
@@ -802,10 +807,10 @@ function renderGraderSplitView() {
     return;
   }
 
-  // Standard Graded Split View (PSA vs. BGS vs. CGC for selected Grade)
+  // Standard Graded Split View (PSA vs. CGC vs. BGS vs. TAG for selected Grade)
   const info = c.computed.gradeAnalytics?.[gKey];
   badge.textContent = `GRADE ${gKey}`;
-  heading.textContent = `Grader Split for Grade ${gKey}: PSA vs. BGS vs. CGC`;
+  heading.textContent = `Grader Split for Grade ${gKey}: PSA vs. CGC vs. BGS vs. TAG`;
 
   const spreadText = info?.spreadDollars !== null && info?.spreadDollars !== undefined
     ? `${fmtMoney(info.spreadDollars)} (${fmtSignedPct(info.spreadPct)})`
@@ -818,21 +823,30 @@ function renderGraderSplitView() {
 
   const graderMeta = [
     { key: 'PSA', title: 'PSA', css: 'grader-psa' },
+    { key: 'CGC', title: 'CGC', css: 'grader-cgc' },
     { key: 'BGS', title: 'BGS (Beckett)', css: 'grader-bgs' },
-    { key: 'CGC', title: 'CGC', css: 'grader-cgc' }
+    { key: 'TAG', title: 'TAG', css: 'grader-tag' }
   ];
 
   cardsGrid.innerHTML = graderMeta.map(m => {
     const g = info?.graders?.[m.key] || {};
     const isTop = info?.highestGrader?.grader === m.key && g.price !== null;
     const netClass = g.netVsRaw > 0 ? 'text-green' : g.netVsRaw < 0 ? 'text-danger' : 'text-muted';
+    const feeDiffText = (m.key !== 'PSA' && g.feeDiffVsPSA !== null && g.feeDiffVsPSA !== undefined)
+      ? (g.feeDiffVsPSA < 0 ? `Saves ${fmtMoney(Math.abs(g.feeDiffVsPSA))} vs PSA` : g.feeDiffVsPSA > 0 ? `+${fmtMoney(g.feeDiffVsPSA)} vs PSA` : 'Same fee as PSA')
+      : '2026 Tier Fee';
     return `
       <div class="grader-card ${m.css}">
         <div class="gc-head">
           <span class="gc-name">${m.title} ${escapeHtml(gKey)}</span>
-          ${isTop ? '<span class="pill-badge holo">TOP VALUE</span>' : `<span class="pill-badge mono">Fee ~$${g.gradingFee ?? 20}</span>`}
+          ${isTop ? '<span class="pill-badge holo">TOP VALUE</span>' : `<span class="pill-badge mono">Fee ${fmtMoney(g.gradingFee)}</span>`}
         </div>
         <div class="gc-price mono">${fmtMoney(g.price)}</div>
+        <div class="gc-fee-bar mono">
+          <span>Fee: ${fmtMoney(g.gradingFee)}</span>
+          <span class="${g.feeDiffVsPSA < 0 ? 'text-green' : 'text-dim'}">${escapeHtml(feeDiffText)}</span>
+        </div>
+        <div class="gc-tier-line">${escapeHtml(g.feeTier || '')}</div>
         <div class="gc-stats">
           <div>
             <div class="gc-stat-label">Grade Pop</div>
@@ -856,13 +870,20 @@ function renderGraderSplitView() {
     `;
   }).join('');
 
-  pairList.innerHTML = (info?.pairwiseDiffs || []).map(p => {
+  // Show PSA-anchor comparisons plus any other populated pairs
+  const allPairs = info?.pairwiseDiffs || [];
+  const visiblePairs = allPairs.filter(p => p.left === 'PSA' || (p.leftPrice !== null && p.rightPrice !== null));
+
+  pairList.innerHTML = visiblePairs.map(p => {
     const cls = p.diffDollars > 0 ? 'text-green' : p.diffDollars < 0 ? 'text-danger' : 'text-muted';
+    const feeLine = p.feeDiff !== null && p.feeDiff !== undefined
+      ? ` • Fee diff: ${fmtSignedMoney(p.feeDiff)}`
+      : '';
     return `
       <div class="pair-row">
         <div>
           <div class="pair-label">${escapeHtml(p.pair)} (Grade ${escapeHtml(gKey)})</div>
-          <div class="pair-sub mono">${escapeHtml(p.left)}: ${fmtMoney(p.leftPrice)} vs ${escapeHtml(p.right)}: ${fmtMoney(p.rightPrice)}</div>
+          <div class="pair-sub mono">${escapeHtml(p.left)}: ${fmtMoney(p.leftPrice)} vs ${escapeHtml(p.right)}: ${fmtMoney(p.rightPrice)}${escapeHtml(feeLine)}</div>
         </div>
         <div class="pair-diff mono ${cls}">
           ${fmtSignedMoney(p.diffDollars)}<br/>
@@ -873,9 +894,9 @@ function renderGraderSplitView() {
   }).join('');
 
   renderSplitChart(
-    ['PSA', 'BGS', 'CGC'],
-    ['PSA', 'BGS', 'CGC'].map(k => info?.graders?.[k]?.price || 0),
-    ['PSA', 'BGS', 'CGC'].map(k => info?.graders?.[k]?.pop || 0)
+    ['PSA', 'CGC', 'BGS', 'TAG'],
+    ['PSA', 'CGC', 'BGS', 'TAG'].map(k => info?.graders?.[k]?.price || 0),
+    ['PSA', 'CGC', 'BGS', 'TAG'].map(k => info?.graders?.[k]?.pop || 0)
   );
 }
 
@@ -885,7 +906,7 @@ function renderSplitChart(labels, prices, pops) {
     {
       label: 'Price ($)',
       data: prices,
-      backgroundColor: ['rgba(239, 68, 68, 0.78)', 'rgba(245, 158, 11, 0.78)', 'rgba(30, 168, 255, 0.78)', 'rgba(0, 245, 212, 0.78)'],
+      backgroundColor: ['rgba(239, 68, 68, 0.78)', 'rgba(30, 168, 255, 0.78)', 'rgba(245, 158, 11, 0.78)', 'rgba(168, 85, 247, 0.78)'],
       borderRadius: 6,
       yAxisID: 'y'
     }
@@ -957,16 +978,18 @@ function renderGradeMatrixTable() {
   tbody.innerHTML = GRADE_KEYS.map(g => {
     const info = ga[g] || {};
     const psa = info.graders?.PSA || {};
-    const bgs = info.graders?.BGS || {};
     const cgc = info.graders?.CGC || {};
+    const bgs = info.graders?.BGS || {};
+    const tag = info.graders?.TAG || {};
     const isSel = state.selectedGrade === g;
 
     return `
       <tr class="${isSel ? 'selected-row' : ''}" data-matrix-grade="${escapeHtml(g)}">
         <td class="mono" style="font-weight:700;color:var(--color-primary);">Grade ${escapeHtml(g)}</td>
         <td class="mono"><span class="cell-price">${fmtMoney(psa.price)}</span><span class="cell-pop">Pop ${fmtPop(psa.pop)}</span></td>
-        <td class="mono"><span class="cell-price">${fmtMoney(bgs.price)}</span><span class="cell-pop">Pop ${fmtPop(bgs.pop)}</span></td>
         <td class="mono"><span class="cell-price">${fmtMoney(cgc.price)}</span><span class="cell-pop">Pop ${fmtPop(cgc.pop)}</span></td>
+        <td class="mono"><span class="cell-price">${fmtMoney(bgs.price)}</span><span class="cell-pop">Pop ${fmtPop(bgs.pop)}</span></td>
+        <td class="mono"><span class="cell-price">${fmtMoney(tag.price)}</span><span class="cell-pop">Pop ${fmtPop(tag.pop)}</span></td>
         <td class="mono">${fmtPop(info.totalGradePop || 0)}</td>
         <td class="mono">${info.spreadDollars != null ? `${fmtMoney(info.spreadDollars)} (${fmtSignedPct(info.spreadPct)})` : '—'}</td>
         <td style="text-align:right;"><span class="pill-badge ${isSel ? 'holo' : ''}">${isSel ? 'Viewing' : 'Split →'}</span></td>
