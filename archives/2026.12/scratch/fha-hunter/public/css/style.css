@@ -1181,3 +1181,12 @@ body {
   .app-header { flex-wrap: wrap; }
   .contact-grid, .fmv-banner, .form-row-2, .form-row-3, .form-row-4 { grid-template-columns: 1fr; }
 }
+
+/* Confirmed FHA Assumable (Explicit MLS Remarks) Highlight Badge */
+.badge-confirmed-fha {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.92), rgba(0, 245, 212, 0.85));
+  color: #031512;
+  border: 1px solid rgba(0, 245, 212, 0.9);
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(0, 245, 212, 0.35);
+}

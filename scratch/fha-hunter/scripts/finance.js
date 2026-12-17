@@ -171,19 +171,19 @@ function computePropertyMetrics(prop, options = {}) {
   const purchasePrice = Number(prop.purchasePrice) || 0;
   const purchaseDate = prop.purchaseDate || '';
 
-  // Original loan amount: use recorded mortgage if verified, else standard FHA 3.5% down + 1.75% UFMIP,
-  // or fall back to verified remaining balance if purchase deed price isn't on file (e.g., refinanced FHA loan)
+  // Original loan amount: use recorded mortgage if verified, else standard FHA 3.5% down + 1.75% UFMIP.
+  // If verifiedRemainingBalance exceeds deed-based original loan (e.g., owner refinanced!), anchor to verifiedRemainingBalance!
   const verifiedBal = Number(prop.verifiedRemainingBalance) || 0;
-  const originalLoanAmount = Number(prop.originalLoanAmount)
-    || (purchasePrice > 0 ? Math.round(purchasePrice * 0.965 * 1.0175) : 0)
-    || verifiedBal;
+  const deedOrigLoan = purchasePrice > 0 ? Math.round(purchasePrice * 0.965 * 1.0175) : 0;
+  const isRefinanced = verifiedBal > 0 && deedOrigLoan > 0 && verifiedBal > deedOrigLoan * 1.02;
+  const originalLoanAmount = Number(prop.originalLoanAmount) || (isRefinanced ? verifiedBal : (deedOrigLoan || verifiedBal));
   const interestRate = Number(prop.verifiedInterestRate) || Number(prop.estimatedInterestRate) || estimateFhaRate(purchaseDate);
   const rateIsVerified = Boolean(prop.verifiedInterestRate);
 
-  const monthsElapsed = purchaseDate ? monthsBetween(purchaseDate, asOfDate) : (verifiedBal > 0 ? 24 : 0);
+  const monthsElapsed = isRefinanced ? 24 : (purchaseDate ? monthsBetween(purchaseDate, asOfDate) : (verifiedBal > 0 ? 24 : 0));
   const monthsRemaining = Math.max(1, 360 - monthsElapsed);
   const remainingBalance = verifiedBal || Math.round(calculateRemainingBalance(originalLoanAmount, interestRate, monthsElapsed, 360));
-  const assumedMonthlyPI = purchasePrice > 0 || Number(prop.originalLoanAmount) > 0
+  const assumedMonthlyPI = (!isRefinanced && (purchasePrice > 0 || Number(prop.originalLoanAmount) > 0))
     ? Math.round(calculateMonthlyPI(originalLoanAmount, interestRate, 360))
     : Math.round(calculateMonthlyPI(remainingBalance, interestRate, monthsRemaining));
 

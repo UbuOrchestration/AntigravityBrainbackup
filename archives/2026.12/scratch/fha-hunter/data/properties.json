@@ -1,7 +1,306 @@
 [
   {
+    "id": "prop-1314-scarlet-oak-loop",
+    "batch": "Snipe List",
+    "address": "1314 Scarlet Oak Loop",
+    "city": "Winter Garden",
+    "area": "Winter Garden",
+    "state": "FL",
+    "zip": "34787",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 359900,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1689,
+    "yearBuilt": 2013,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 1,
+    "hoaMonthly": 290,
+    "mlsId": "O6463599",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Garden/1314-Scarlet-Oak-Loop-34787/home/46677112",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/599/genMid.O6463599_0.jpg",
+    "apn": "272228889501100",
+    "altKey": "272228889501100",
+    "ownerName": "HULL SCOTT ALLEN & CARCAISE ALLISON BETH",
+    "ownerMailingAddress": "1314 SCARLET OAK LOOP, WINTER GARDEN, FL, 34787",
+    "homesteaded": true,
+    "realtorName": "Carlos German",
+    "realtorBrokerage": "eXp Realty LLC",
+    "realtorPhone": "(407) 378-4555",
+    "purchaseDate": "2022-09-30",
+    "purchasePrice": 362000,
+    "annualTax": 4124,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "1432 SCARLET OAK LOOP",
+        "city": "Winter Garden",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1704,
+        "yearBuilt": 2013,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 380000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 223
+      },
+      {
+        "address": "1424 SCARLET OAK LOOP",
+        "city": "Winter Garden",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1737,
+        "yearBuilt": 2013,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 375000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 216
+      },
+      {
+        "address": "1437 SCARLET OAK LOOP",
+        "city": "Winter Garden",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1684,
+        "yearBuilt": 2014,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 337500,
+        "saleDate": "2026-07",
+        "pricePerSqft": 200
+      },
+      {
+        "address": "1420 SCARLET OAK LOOP",
+        "city": "Winter Garden",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1562,
+        "yearBuilt": 2013,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 275000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 176
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "BRAND-NEW 1-DOM WINTER GARDEN SNIPE (AUTO-DISCOVERED 2026-12-17)! Ask $359,900 vs. Conservative FMV $340,119, Est. Bal ~$334.2k -> ONLY $5,879 equity gap! Contact Carlos German (eXp Realty LLC) at (407) 378-4555 to confirm FHA loan & exact rate.",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Winter Garden (34787) — Horizon West / West Orange corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "SunRidge / Whispering Oak Elem",
+            "rating": "8/10"
+          },
+          {
+            "level": "Mid",
+            "name": "SunRidge Middle",
+            "rating": "8/10"
+          },
+          {
+            "level": "High",
+            "name": "West Orange High",
+            "rating": "7/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 9.1,
+        "grade": "A",
+        "summary": "Winter Garden (34787) — Fresh 1-DOM townhome in A-rated West Orange corridor with ONLY $5,879 gap at Conservative FMV!",
+        "amenities": [
+          "Brand-New 1-DOM Listing!",
+          "A-Rated Winter Garden Schools (8/10)",
+          "Gap @ FMV ONLY $5,879!",
+          "Minutes to SR-429 & Winter Garden Village"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 19 Stoneybrook West / Winter Garden",
+          "distanceMi": 2.1,
+          "driveMins": 5
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 272 · SR-50 Winter Garden",
+          "distanceMi": 3.4,
+          "driveMins": 7
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Stoneybrook West",
+          "detail": "15502 Stoneybrook West Pkwy · Winter Garden",
+          "distanceMi": 1.8,
+          "driveMins": 5
+        },
+        {
+          "name": "Target",
+          "detail": "3343 Daniels Rd · Winter Garden Village",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-15703-markham-dr",
+    "batch": "Snipe List",
+    "address": "15703 Markham Dr",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34714",
+    "county": "Lake",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 360000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1724,
+    "yearBuilt": 2004,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 1,
+    "hoaMonthly": 64,
+    "mlsId": "G5121409",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/15703-Markham-Dr-34714/home/45750537",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/409/genMid.G5121409_0.jpg",
+    "apn": "152426130200005900",
+    "altKey": "3819027",
+    "ownerName": "LOZANO DEL VILLAR RAFAEL A",
+    "ownerMailingAddress": "312 CAMBRIDGE PL, BRANDON, FL, 33511",
+    "homesteaded": false,
+    "realtorName": "Listing Agent (La Rosa Realty LLC)",
+    "realtorBrokerage": "La Rosa Realty LLC",
+    "realtorPhone": "(321) 939-3748",
+    "purchaseDate": "2023-03-06",
+    "purchasePrice": 345000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "2803 BROOK HOLLOW RD",
+        "city": "Clermont",
+        "sqft": 1710,
+        "yearBuilt": 2001,
+        "salePrice": 400000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 234
+      },
+      {
+        "address": "15733 BAY VISTA DR",
+        "city": "Clermont",
+        "sqft": 1928,
+        "yearBuilt": 2000,
+        "salePrice": 321000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 166
+      },
+      {
+        "address": "3045 MERLOT WAY",
+        "city": "Clermont",
+        "sqft": 1673,
+        "yearBuilt": 2004,
+        "salePrice": 320000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 191
+      },
+      {
+        "address": "2831 WILSHIRE RD",
+        "city": "Clermont",
+        "sqft": 1704,
+        "yearBuilt": 2001,
+        "salePrice": 300000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 176
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "BRAND-NEW 1-DOM CLERMONT SFH SNIPE (AUTO-DISCOVERED 2026-12-17)! Mission Park gated community, $64 HOA, Est. Bal ~$322k (under your $330k limit!) vs. Conservative FMV $305.8k = $0 gap & ~$2,885/mo! Contact La Rosa Realty LLC at (321) 939-3748 to confirm FHA & rate.",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "Mission Park / Clermont (34714) — gated community on US-27 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Sawgrass Bay Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Mission Park, Clermont (34714) — Fresh 1-DOM single-family home with $64 HOA, $322k balance (under $330k!) & $0 gap at FMV!",
+        "amenities": [
+          "Brand-New 1-DOM Listing!",
+          "Bal $322k (Under $330k Limit!)",
+          "Ultra-Low HOA ($64/mo) · SFH",
+          "Gap @ FMV: $0 · Est. ~$2,885/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Mission Park / Clermont",
+          "distanceMi": 0.9,
+          "driveMins": 3
+        },
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 15 New Independence Pkwy",
+          "distanceMi": 6.4,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Summer Bay",
+          "detail": "17445 US-192 · Clermont",
+          "distanceMi": 2.8,
+          "driveMins": 6
+        },
+        {
+          "name": "ALDI",
+          "detail": "1650 US-27 · Clermont",
+          "distanceMi": 4.1,
+          "driveMins": 8
+        }
+      ]
+    }
+  },
+  {
     "id": "prop-1514-muir-cir",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "1514 Muir Cir",
     "city": "Clermont",
     "area": "Clermont",
@@ -147,7 +446,7 @@
   },
   {
     "id": "prop-2286-chatham-place-dr",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "2286 Chatham Place Dr",
     "city": "Orlando",
     "area": "Lake Nona",
@@ -315,7 +614,7 @@
   },
   {
     "id": "prop-10083-eagle-creek-center-blvd",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "10083 Eagle Creek Center Blvd",
     "city": "Orlando",
     "area": "Lake Nona",
@@ -483,7 +782,7 @@
   },
   {
     "id": "prop-2806-raindrop-run-st",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "2806 Raindrop Run St",
     "city": "Clermont",
     "area": "Clermont",
@@ -630,7 +929,7 @@
   },
   {
     "id": "prop-836-elm-forest-dr",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "836 Elm Forest Dr",
     "city": "Minneola",
     "area": "Minneola",
@@ -776,7 +1075,7 @@
   },
   {
     "id": "prop-2011-adair-st",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "2011 Adair St",
     "city": "Ocoee",
     "area": "Ocoee",
@@ -946,7 +1245,7 @@
   },
   {
     "id": "prop-520-e-magnolia-ave",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "520 E Magnolia Ave",
     "city": "Longwood",
     "area": "Longwood",
@@ -1094,7 +1393,7 @@
   },
   {
     "id": "prop-385-cape-honeysuckle-pl",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "385 Cape Honeysuckle Pl",
     "city": "Sanford",
     "area": "Sanford",
@@ -1241,7 +1540,7 @@
   },
   {
     "id": "prop-1043-chambord-ct",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "1043 Chambord Ct",
     "city": "Orlando",
     "area": "Alafaya",
@@ -1409,7 +1708,7 @@
   },
   {
     "id": "prop-11087-leafshore-loop",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "11087 Leafshore Loop",
     "city": "Orlando",
     "area": "Conway / Lee Vista",
@@ -1577,7 +1876,7 @@
   },
   {
     "id": "prop-14445-chinese-elm-dr",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "14445 Chinese Elm Dr",
     "city": "Orlando",
     "area": "Alafaya",
@@ -1741,7 +2040,7 @@
   },
   {
     "id": "prop-1070-spring-palms-loop",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "1070 Spring Palms Loop",
     "city": "Orlando",
     "area": "Alafaya",
@@ -1905,7 +2204,7 @@
   },
   {
     "id": "prop-987-spring-palms-loop",
-    "batch": "Round 3 Snipes",
+    "batch": "Snipe List",
     "address": "987 Spring Palms Loop",
     "city": "Orlando",
     "area": "Alafaya",
@@ -3156,5 +3455,2680 @@
     "lastChecked": "2026-12-14",
     "notes": "MAY 2020 ~3.00% COVID RATE (75 DOM)! Official OCPA deed: May 27, 2020 for $269,500, asking $335k -> Est. Monthly ONLY ~$2,027/mo (saves ~$914/mo!). Verify FHA via Orange Comptroller.",
     "batch": "Tabled Favorites"
+  },
+  {
+    "id": "prop-417-w-6th-st",
+    "batch": "Broad Net",
+    "address": "417 W 6th St",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 329000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1456,
+    "yearBuilt": 1901,
+    "waterfront": false,
+    "dom": 192,
+    "hoaMonthly": 0,
+    "mlsId": "S5150532",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/417-W-6th-St-32771/home/46429521",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/532/genMid.S5150532_0.jpg",
+    "apn": "2519305AG08070060",
+    "altKey": null,
+    "ownerName": "MENDOZA, LOYDA A & ZAMORA, CAR",
+    "ownerMailingAddress": "417 W 6TH ST, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Deborah Roldan",
+    "realtorBrokerage": "Keller Williams Advantage III",
+    "realtorPhone": "(407) 952-0214",
+    "purchaseDate": "2023-06-15",
+    "purchasePrice": 0,
+    "loanType": "FHA",
+    "fhaStatus": "Confirmed FHA Assumable",
+    "verifiedInterestRate": 3.63,
+    "verifiedRemainingBalance": 250507,
+    "comps": [
+      {
+        "address": "911 OAK AVE",
+        "city": "SANFORD",
+        "sqft": 1513,
+        "yearBuilt": 1935,
+        "salePrice": 439000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 290
+      },
+      {
+        "address": "314 W 6TH ST",
+        "city": "SANFORD",
+        "sqft": 1212,
+        "yearBuilt": 1933,
+        "salePrice": 208500,
+        "saleDate": "2025-11",
+        "pricePerSqft": 172
+      },
+      {
+        "address": "1010 HOLLY AVE",
+        "city": "SANFORD",
+        "sqft": 1742,
+        "yearBuilt": 2021,
+        "salePrice": 213100,
+        "saleDate": "2025-09",
+        "pricePerSqft": 122
+      },
+      {
+        "address": "900 MAPLE AVE",
+        "city": "SANFORD",
+        "sqft": 1564,
+        "yearBuilt": 2022,
+        "salePrice": 375000,
+        "saleDate": "2025-08",
+        "pricePerSqft": 240
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 / Idyllwilde Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods / Sanford Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.9,
+        "grade": "A",
+        "summary": "Sanford (32771) — Confirmed FHA Assumable · Broad Net Running List",
+        "amenities": [
+          "Confirmed FHA Assumable",
+          "3bd/2ba · 1,456 SF",
+          "NO HOA ($0/mo)",
+          "192 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 3.9,
+          "driveMins": 8
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 5.6,
+          "driveMins": 11
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 2,
+          "driveMins": 4
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 4.4,
+          "driveMins": 9
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "CONFIRMED FHA ASSUMABLE AT 3.625% IN LIVE MLS REMARKS (192 DOM, $0 HOA)! Just 44 SF under strict 1,500 SF box (1,456 SF), Historic Sanford farmhouse with verified balance $250.5k -> ONLY $1,878/mo all-in & $30.3k gap at Conservative FMV ($280.8k)!"
+  },
+  {
+    "id": "prop-4533-northern-dancer-way",
+    "batch": "Broad Net",
+    "address": "4533 Northern Dancer Way",
+    "city": "Orlando",
+    "area": "Alafaya",
+    "state": "FL",
+    "zip": "32826",
+    "county": "Orange",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 400000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1826,
+    "yearBuilt": 2003,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 57,
+    "hoaMonthly": 69,
+    "mlsId": "O6449824",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/4533-Northern-Dancer-Way-32826/home/46966396",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/824/genMid.O6449824_0.jpg",
+    "apn": "312201779300950",
+    "altKey": "312201779300950",
+    "ownerName": "TROCHEZ HENRY JR & SEYMOUR HEIDI L",
+    "ownerMailingAddress": "4533 NORTHERN DANCER WAY, ORLANDO, FL, 32826",
+    "homesteaded": true,
+    "realtorName": "Stacey Vazquez",
+    "realtorBrokerage": "Keller Williams Realty At The Lakes",
+    "realtorPhone": "(407) 874-5751",
+    "purchaseDate": "2020-05-26",
+    "purchasePrice": 287000,
+    "annualTax": 4262,
+    "loanType": "FHA",
+    "fhaStatus": "Confirmed FHA Assumable",
+    "verifiedInterestRate": 3.33,
+    "verifiedRemainingBalance": 240954,
+    "comps": [
+      {
+        "address": "4232 STONEFIELD DR",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2170,
+        "yearBuilt": 1999,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 410000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 189
+      },
+      {
+        "address": "4338 STONEFIELD DR",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1491,
+        "yearBuilt": 1999,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 355000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 238
+      },
+      {
+        "address": "14751 SEATTLE SLEW PL",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1823,
+        "yearBuilt": 2002,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 470000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 258
+      },
+      {
+        "address": "4731 WILLAMETTE CIR",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1874,
+        "yearBuilt": 2002,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 365000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 195
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Alafaya / UCF / Waterford corridor (32825/32826)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Cypress Springs / Bonneville Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Corner Lake / Legacy Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East River / University High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.9,
+        "grade": "A",
+        "summary": "Alafaya (32826) — Confirmed FHA Assumable · Broad Net Running List",
+        "amenities": [
+          "Confirmed FHA Assumable",
+          "4bd/2ba · 1,826 SF",
+          "HOA $69/mo",
+          "57 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 7.2,
+          "driveMins": 15
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 37 University Blvd",
+          "distanceMi": 7.8,
+          "driveMins": 15
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd · Orlando",
+          "distanceMi": 7.8,
+          "driveMins": 16
+        },
+        {
+          "name": "Publix at Avalon Park",
+          "detail": "3400 Avalon Park East Blvd · Orlando",
+          "distanceMi": 10.1,
+          "driveMins": 20
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "CONFIRMED FHA ASSUMABLE AT 3.33% IN LIVE MLS REMARKS (57 DOM, $69 HOA)! 4bd/2ba 1,826 SF SFH in Alafaya 32826 — verified balance $241k -> ONLY $2,173/mo PITI (larger equity gap, included in Broad Net as Confirmed FHA Assumable MLS listing!)."
+  },
+  {
+    "id": "prop-2590-e-state-road-46",
+    "batch": "Broad Net",
+    "address": "2590 E State Road 46",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 210000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1405,
+    "yearBuilt": 1938,
+    "waterfront": false,
+    "dom": 69,
+    "hoaMonthly": 0,
+    "mlsId": "O6448868",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/2590-E-State-Road-46-32771/home/46447499",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/868/genMid.O6448868_0.jpg",
+    "apn": "3219315050C000500",
+    "altKey": null,
+    "ownerName": "FAISON, AARON & JORGGE, SHANTA",
+    "ownerMailingAddress": "2590 E SR 46, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Thomas Bayrouty, Jr.",
+    "realtorBrokerage": "Redfin Corporation",
+    "realtorPhone": "(407) 913-3665",
+    "purchaseDate": "2023-06-15",
+    "purchasePrice": 0,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 2.78,
+    "verifiedRemainingBalance": 178271,
+    "comps": [
+      {
+        "address": "3735 MAIN ST",
+        "city": "SANFORD",
+        "sqft": 1183,
+        "yearBuilt": 2005,
+        "salePrice": 248000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 210
+      },
+      {
+        "address": "3700 WASHINGTON ST",
+        "city": "SANFORD",
+        "sqft": 1292,
+        "yearBuilt": 1975,
+        "salePrice": 160000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 124
+      },
+      {
+        "address": "1775 BURROWS LN",
+        "city": "SANFORD",
+        "sqft": 1164,
+        "yearBuilt": 1968,
+        "salePrice": 210600,
+        "saleDate": "2025-10",
+        "pricePerSqft": 181
+      },
+      {
+        "address": "1403 DALKEITH CV",
+        "city": "SANFORD",
+        "sqft": 1604,
+        "yearBuilt": 2025,
+        "salePrice": 400000,
+        "saleDate": "2025-05",
+        "pricePerSqft": 249
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 / Idyllwilde Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods / Sanford Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32771) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "3bd/2ba · 1,405 SF",
+          "NO HOA ($0/mo)",
+          "69 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 4.8,
+          "driveMins": 9
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 7.4,
+          "driveMins": 13
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 2.8,
+          "driveMins": 5
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 6.6,
+          "driveMins": 13
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED 2.78% FHA + NO HOA (69 DOM)! 1,405 SF SFH priced at $210k — verified balance $178.3k -> ONLY $1,228/mo all-in & $31.7k gap!"
+  },
+  {
+    "id": "prop-2063-harebell-ln",
+    "batch": "Broad Net",
+    "address": "2063 Harebell Ln",
+    "city": "Ocoee",
+    "area": "Ocoee",
+    "state": "FL",
+    "zip": "34761",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 300500,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1485,
+    "yearBuilt": 2022,
+    "garageSpaces": 1,
+    "waterfront": false,
+    "dom": 260,
+    "hoaMonthly": 205,
+    "mlsId": "O6392905",
+    "listingUrl": "https://www.redfin.com/FL/Ocoee/2063-Harebell-Ln-34761/home/177529959",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/905/genMid.O6392905_0.jpg",
+    "apn": "282209724900640",
+    "altKey": "282209724900640",
+    "ownerName": "ALLY SHARON & BEERAM JANACK",
+    "ownerMailingAddress": "PO BOX 770672, WINTER GARDEN, FL, 34777",
+    "homesteaded": true,
+    "realtorName": "Ramko Kalicharan",
+    "realtorBrokerage": "Ramko Realty Group LLC",
+    "realtorPhone": "(407) 592-9584",
+    "purchaseDate": "2022-02-25",
+    "purchasePrice": 288200,
+    "annualTax": 3958,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 4,
+    "verifiedRemainingBalance": 257922,
+    "comps": [
+      {
+        "address": "611 RICH DR",
+        "city": "Ocoee",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1371,
+        "yearBuilt": 1986,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 328000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 239
+      },
+      {
+        "address": "616 SHERWOOD OAKS CIR",
+        "city": "Ocoee",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1233,
+        "yearBuilt": 1985,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 375000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 304
+      },
+      {
+        "address": "1968 COMPASS FLOWER WAY",
+        "city": "Ocoee",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1342,
+        "yearBuilt": 2009,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 288000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 215
+      },
+      {
+        "address": "2116 SWITCH GRASS CIR",
+        "city": "Ocoee",
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1216,
+        "yearBuilt": 2010,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 283000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 233
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B",
+        "districtNote": "Ocoee / Winter Garden border (34761) — minutes to SR-408 & SR-429",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Thornebrooke / Citrus Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Ocoee Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "Ocoee High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Ocoee (34761) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "3bd/2.5ba · 1,485 SF",
+          "HOA $205/mo",
+          "260 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 2 Clarke Rd / Ocoee",
+          "distanceMi": 3.3,
+          "driveMins": 9
+        },
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 24 West Rd / Ocoee",
+          "distanceMi": 3.8,
+          "driveMins": 10
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Shoppes of Westyn Bay",
+          "detail": "3010 N Clarke Rd · Ocoee",
+          "distanceMi": 0.9,
+          "driveMins": 3
+        },
+        {
+          "name": "Publix at Good Homes Plaza",
+          "detail": "8863 W Colonial Dr · Ocoee",
+          "distanceMi": 3.8,
+          "driveMins": 10
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED 4.00% FHA SITTING 260 DAYS ON MARKET! 1,485 SF (15 SF under 1,500 SF Snipe box) townhome in Ocoee 34761 — verified balance $257.9k -> ONLY $2,182/mo & $42.6k gap (260 DOM = huge negotiation leverage!)."
+  },
+  {
+    "id": "prop-6187-chapledale-dr",
+    "batch": "Broad Net",
+    "address": "6187 Chapledale Dr",
+    "city": "Orlando",
+    "area": "Conway / Lee Vista",
+    "state": "FL",
+    "zip": "32829",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 305000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1403,
+    "yearBuilt": 2006,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 42,
+    "hoaMonthly": 315,
+    "mlsId": "O6455211",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/6187-Chapledale-Dr-32829/home/46599601",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/211/genMid.O6455211_0.jpg",
+    "apn": "312319194801710",
+    "altKey": "312319194801710",
+    "ownerName": "DAY COREY M",
+    "ownerMailingAddress": "6187 CHAPLEDALE DR, ORLANDO, FL, 32829",
+    "homesteaded": true,
+    "realtorName": "Houses with Hart",
+    "realtorBrokerage": "Real Broker, LLC",
+    "realtorPhone": "(855) 450-0442",
+    "purchaseDate": "2022-05-25",
+    "purchasePrice": 335000,
+    "annualTax": 3382,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "9672 DORIS LN",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1659,
+        "yearBuilt": 2005,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 299400,
+        "saleDate": "2026-11",
+        "pricePerSqft": 180
+      },
+      {
+        "address": "10682 EVENING STAR ST",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1641,
+        "yearBuilt": 2026,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 434400,
+        "saleDate": "2026-10",
+        "pricePerSqft": 265
+      },
+      {
+        "address": "6058 TIVOLI GARDENS BLVD",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1465,
+        "yearBuilt": 2006,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 320000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 218
+      },
+      {
+        "address": "10537 GLOWING BEACON ST",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1528,
+        "yearBuilt": 2026,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 360000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 236
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Vista Lakes / Lee Vista (32829) — clean master-planned Orlando community",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Vista Lakes Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Odyssey Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Colonial / Lake Nona High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Conway / Lee Vista (32829) — FHA Likely (Verify Clerk) · Broad Net Running List",
+        "amenities": [
+          "FHA Likely (Verify Clerk)",
+          "3bd/2.5ba · 1,403 SF",
+          "HOA $315/mo",
+          "42 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 26 Lee Vista Blvd",
+          "distanceMi": 1.9,
+          "driveMins": 5
+        },
+        {
+          "name": "SR-528",
+          "exit": "Beachline Expy · Exit 11 Semoran / Airport",
+          "distanceMi": 6.2,
+          "driveMins": 13
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Vista Lakes",
+          "detail": "6485 S Chickasaw Trl · Orlando",
+          "distanceMi": 1.9,
+          "driveMins": 5
+        },
+        {
+          "name": "Publix at Lee Vista Promenade",
+          "detail": "6650 Eagle Watch Dr · Orlando",
+          "distanceMi": 4.6,
+          "driveMins": 11
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "BROAD NET CLOSE-TO-FMV GEM (42 DOM)! 1,403 SF townhome in Lee Vista 32829 — bought May 2022 (~4.95%) -> Bal ~$304.4k vs Ask $305k = ONLY $639 gap & ~$2,755/mo!"
+  },
+  {
+    "id": "prop-600-northern-way-1608",
+    "batch": "Broad Net",
+    "address": "600 Northern Way #1608",
+    "city": "Winter Springs",
+    "area": "Winter Springs",
+    "state": "FL",
+    "zip": "32708",
+    "county": "Seminole",
+    "propertyType": "Condo",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 272000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1425,
+    "yearBuilt": 1981,
+    "waterfront": false,
+    "dom": 300,
+    "hoaMonthly": 373,
+    "mlsId": "G5108558",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Springs/600-Northern-Way-32708/unit-1608/home/46366071",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/558/genMid.G5108558_0.jpg",
+    "apn": "0721315061500015B",
+    "altKey": null,
+    "ownerName": "CAMPANALE, ROCCO R & BARBARA",
+    "ownerMailingAddress": "600 NORTHERN WAY, WINTER SPGS, FL, 32708",
+    "homesteaded": true,
+    "realtorName": "Kelly Boulton",
+    "realtorBrokerage": "Worth Clark Realty",
+    "realtorPhone": "(407) 906-8348",
+    "purchaseDate": "2023-06-15",
+    "purchasePrice": 0,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 5.7,
+    "verifiedRemainingBalance": 227150,
+    "comps": [
+      {
+        "address": "604 CASA PARK A CT",
+        "city": "WINTER SPRINGS",
+        "sqft": 1156,
+        "yearBuilt": 1984,
+        "salePrice": 222500,
+        "saleDate": "2026-05",
+        "pricePerSqft": 192
+      },
+      {
+        "address": "562 PLEASANT GROVE DR",
+        "city": "WINTER SPRINGS",
+        "sqft": 1579,
+        "yearBuilt": 1996,
+        "salePrice": 450000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 285
+      },
+      {
+        "address": "739 ANDOVER CIR",
+        "city": "WINTER SPRINGS",
+        "sqft": 1628,
+        "yearBuilt": 1994,
+        "salePrice": 453000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 278
+      },
+      {
+        "address": "667 ANDOVER CIR",
+        "city": "WINTER SPRINGS",
+        "sqft": 1628,
+        "yearBuilt": 1994,
+        "salePrice": 435000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 267
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Winter Springs High (7/10) & Indian Trails Middle (8/10)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Keeth / Layer Elementary",
+            "rating": "8/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Indian Trails Middle",
+            "rating": "8/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Springs High",
+            "rating": "7/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Winter Springs (32708) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "3bd/2ba · 1,425 SF",
+          "HOA $373/mo",
+          "300 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 44 SR-434 Winter Springs",
+          "distanceMi": 1.8,
+          "driveMins": 5
+        },
+        {
+          "name": "US-17/92",
+          "exit": "SR-434 / Winter Springs Town Center",
+          "distanceMi": 5,
+          "driveMins": 10
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Tuscawilla Bend",
+          "detail": "5655 Red Bug Lake Rd · Winter Springs",
+          "distanceMi": 2.1,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Springs Town Center",
+          "detail": "1160 E SR-434 · Winter Springs",
+          "distanceMi": 2.3,
+          "driveMins": 6
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED 5.70% FHA IN A-RATED WINTER SPRINGS (300 DOM)! Sitting 10 months — verified balance $227.2k -> ~$2,204/mo & $44.8k gap (300 DOM negotiation target!)."
+  },
+  {
+    "id": "prop-17349-serenidad-blvd",
+    "batch": "Broad Net",
+    "address": "17349 Serenidad Blvd",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34714",
+    "county": "Lake",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 300000,
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1501,
+    "yearBuilt": 2013,
+    "waterfront": false,
+    "dom": 210,
+    "hoaMonthly": 356,
+    "mlsId": "O6408702",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/17349-Serenidad-Blvd-34714/home/45778653",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/702/genMid.O6408702_0.jpg",
+    "apn": "252426191000004300",
+    "altKey": "3864878",
+    "ownerName": "BERGMAN KEVIN",
+    "ownerMailingAddress": "3329 IRON GATE DR, BANEBERRY, TN, 37890",
+    "homesteaded": false,
+    "realtorName": "Jenny Wemert",
+    "realtorBrokerage": "Wemert Group Realty LLC",
+    "realtorPhone": "(407) 809-1193",
+    "purchaseDate": "2025-05-23",
+    "purchasePrice": 295000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "17530 PLACIDITY AVE",
+        "city": "Clermont",
+        "sqft": 1501,
+        "yearBuilt": 2014,
+        "salePrice": 260000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 173
+      },
+      {
+        "address": "17508 PLACIDITY AVE",
+        "city": "Clermont",
+        "sqft": 1501,
+        "yearBuilt": 2014,
+        "salePrice": 295000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 197
+      },
+      {
+        "address": "1510 TRANQUIL AVE",
+        "city": "Clermont",
+        "sqft": 1512,
+        "yearBuilt": 2014,
+        "salePrice": 284900,
+        "saleDate": "2026-10",
+        "pricePerSqft": 188
+      },
+      {
+        "address": "1122 CLEAR CREEK CIR",
+        "city": "Clermont",
+        "sqft": 1676,
+        "yearBuilt": 1999,
+        "salePrice": 300000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 179
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "South Clermont / US-27 Corridor (34714) — modern master-planned communities",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Sawgrass Bay Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Clermont (34714) — FHA Likely (Verify Clerk) · Broad Net Running List",
+        "amenities": [
+          "FHA Likely (Verify Clerk)",
+          "3bd/3ba · 1,501 SF",
+          "HOA $356/mo",
+          "210 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · South Clermont",
+          "distanceMi": 7.5,
+          "driveMins": 15
+        },
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 15 New Independence Pkwy",
+          "distanceMi": 12.2,
+          "driveMins": 25
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Summer Bay",
+          "detail": "17445 US-192 · Clermont",
+          "distanceMi": 4.5,
+          "driveMins": 12
+        },
+        {
+          "name": "Publix at Kings Ridge",
+          "detail": "4351 S US-27 · Clermont",
+          "distanceMi": 14.1,
+          "driveMins": 25
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "BROAD NET $0 GAP SNIPE (210 DOM)! Clermont 34714 townhome (HOA $356/mo — $6 over strict cap) — Bal ~$284.2k vs Conservative FMV $271.8k = $0 gap & ~$2,662/mo!"
+  },
+  {
+    "id": "prop-1653-retreat-cir",
+    "batch": "Broad Net",
+    "address": "1653 Retreat Cir",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34714",
+    "county": "Lake",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 310000,
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1501,
+    "yearBuilt": 2018,
+    "waterfront": false,
+    "dom": 136,
+    "hoaMonthly": 385,
+    "mlsId": "1084037",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/1653-Retreat-Cir-34714/home/45778753",
+    "photoUrl": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80",
+    "apn": "252426192000006100",
+    "altKey": "3865037",
+    "ownerName": "COSTALES MEJIAS RANDY R & SHEI",
+    "ownerMailingAddress": "1333 ROUNDHILL AVE NW, PALM BAY, FL, 32907",
+    "homesteaded": false,
+    "realtorName": "Jeremy T. Silber",
+    "realtorBrokerage": "Dale Sorensen Real Estate Inc.",
+    "realtorPhone": "(321) 353-9864",
+    "purchaseDate": "2024-09-19",
+    "purchasePrice": 310000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "17530 PLACIDITY AVE",
+        "city": "Clermont",
+        "sqft": 1501,
+        "yearBuilt": 2014,
+        "salePrice": 260000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 173
+      },
+      {
+        "address": "17508 PLACIDITY AVE",
+        "city": "Clermont",
+        "sqft": 1501,
+        "yearBuilt": 2014,
+        "salePrice": 295000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 197
+      },
+      {
+        "address": "1510 TRANQUIL AVE",
+        "city": "Clermont",
+        "sqft": 1512,
+        "yearBuilt": 2014,
+        "salePrice": 284900,
+        "saleDate": "2026-10",
+        "pricePerSqft": 188
+      },
+      {
+        "address": "1122 CLEAR CREEK CIR",
+        "city": "Clermont",
+        "sqft": 1676,
+        "yearBuilt": 1999,
+        "salePrice": 300000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 179
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "South Clermont / US-27 Corridor (34714) — modern master-planned communities",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Sawgrass Bay Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Clermont (34714) — FHA Likely (Verify Clerk) · Broad Net Running List",
+        "amenities": [
+          "FHA Likely (Verify Clerk)",
+          "3bd/3ba · 1,501 SF",
+          "HOA $385/mo",
+          "136 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · South Clermont",
+          "distanceMi": 7.5,
+          "driveMins": 15
+        },
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 15 New Independence Pkwy",
+          "distanceMi": 12.2,
+          "driveMins": 25
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Summer Bay",
+          "detail": "17445 US-192 · Clermont",
+          "distanceMi": 4.5,
+          "driveMins": 12
+        },
+        {
+          "name": "Publix at Kings Ridge",
+          "detail": "4351 S US-27 · Clermont",
+          "distanceMi": 14.1,
+          "driveMins": 25
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "BROAD NET $0 GAP SNIPE (136 DOM)! Clermont 34714 townhome (HOA $385/mo) — Bal ~$295.2k (~5.75%) vs Conservative FMV $271.8k = $0 gap & ~$2,672/mo!"
+  },
+  {
+    "id": "prop-13015-lexington-summit-st",
+    "batch": "Broad Net",
+    "address": "13015 Lexington Summit St",
+    "city": "Orlando",
+    "area": "Alafaya",
+    "state": "FL",
+    "zip": "32828",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 325000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1476,
+    "yearBuilt": 2003,
+    "garageSpaces": 1,
+    "waterfront": false,
+    "dom": 63,
+    "hoaMonthly": 258,
+    "mlsId": "O6449266",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/13015-Lexington-Summit-St-32828/home/46971453",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/266/genMid.O6449266_0.jpg",
+    "apn": "312222911200490",
+    "altKey": "312222911200490",
+    "ownerName": "BARNETT JUSTIN",
+    "ownerMailingAddress": "555 W 23RD ST APT S4N, NEW YORK, NY, 10011",
+    "homesteaded": false,
+    "realtorName": "Watson / Fusilier Realty Group",
+    "realtorBrokerage": "Watson Realty Corp.",
+    "realtorPhone": "(866) 243-8193",
+    "purchaseDate": "2023-03-02",
+    "purchasePrice": 315000,
+    "annualTax": 4329,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "12621 SOMERSET OAKS ST",
+        "city": "Orlando",
+        "beds": 2,
+        "baths": 2.5,
+        "sqft": 1278,
+        "yearBuilt": 2004,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 290000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 227
+      },
+      {
+        "address": "13054 LEXINGTON SUMMIT ST",
+        "city": "Orlando",
+        "beds": 2,
+        "baths": 2.5,
+        "sqft": 1264,
+        "yearBuilt": 2003,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 292000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 231
+      },
+      {
+        "address": "12724 LEXINGTON SUMMIT ST",
+        "city": "Orlando",
+        "beds": 2,
+        "baths": 2.5,
+        "sqft": 1278,
+        "yearBuilt": 2004,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 288000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 225
+      },
+      {
+        "address": "12769 LEXINGTON SUMMIT ST",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1476,
+        "yearBuilt": 2004,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 320000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 217
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Avalon Park / Alafaya (32828) — Timber Creek High (8/10) & Avalon Middle (8/10)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Timber Lakes / Avalon Elem",
+            "rating": "8/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Avalon Middle",
+            "rating": "8/10"
+          },
+          {
+            "level": "High",
+            "name": "Timber Creek High",
+            "rating": "8/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Alafaya (32828) — FHA Likely (Verify Clerk) · Broad Net Running List",
+        "amenities": [
+          "FHA Likely (Verify Clerk)",
+          "3bd/2.5ba · 1,476 SF",
+          "HOA $258/mo",
+          "63 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 1.1,
+          "driveMins": 4
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 37 University Blvd",
+          "distanceMi": 6.8,
+          "driveMins": 14
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd · Orlando",
+          "distanceMi": 1.7,
+          "driveMins": 5
+        },
+        {
+          "name": "Publix at Avalon Park",
+          "detail": "3400 Avalon Park East Blvd · Orlando",
+          "distanceMi": 6.3,
+          "driveMins": 14
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "A-RATED AVALON PARK (8/10 TIMBER CREEK HS, 63 DOM)! 1,476 SF townhome — Bal ~$294.1k vs Conservative FMV $318.4k = $24.3k gap & ~$2,835/mo!"
+  },
+  {
+    "id": "prop-2122-korat-ln",
+    "batch": "Broad Net",
+    "address": "2122 Korat Ln",
+    "city": "Maitland",
+    "area": "Maitland",
+    "state": "FL",
+    "zip": "32751",
+    "county": "Orange",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 370000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1800,
+    "yearBuilt": 1997,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 62,
+    "hoaMonthly": 16,
+    "mlsId": "O6450101",
+    "listingUrl": "https://www.redfin.com/FL/Maitland/2122-Korat-Ln-32751/home/46869474",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/101/genMid.O6450101_0.jpg",
+    "apn": "292127935601750",
+    "altKey": "292127935601750",
+    "ownerName": "BRUCKNER TIMOTHY D",
+    "ownerMailingAddress": "2122 KORAT LN, MAITLAND, FL, 32751",
+    "homesteaded": true,
+    "realtorName": "Vanessa Paul",
+    "realtorBrokerage": "Mark Spain Real Estate",
+    "realtorPhone": "(352) 872-2607",
+    "purchaseDate": "1997-08-29",
+    "purchasePrice": 116700,
+    "annualTax": 2214,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.27,
+    "verifiedRemainingBalance": 320916,
+    "comps": [
+      {
+        "address": "2180 TORTOISE SHELL DR",
+        "city": "Maitland",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1622,
+        "yearBuilt": 1996,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 432000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 266
+      },
+      {
+        "address": "2115 KORAT LN",
+        "city": "Maitland",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1506,
+        "yearBuilt": 1998,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 392000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 260
+      },
+      {
+        "address": "2150 TORTOISE SHELL DR",
+        "city": "Maitland",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1512,
+        "yearBuilt": 1997,
+        "garageSpaces": 1,
+        "waterfront": false,
+        "salePrice": 375000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 248
+      },
+      {
+        "address": "2155 FENNELL ST",
+        "city": "Maitland",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1822,
+        "yearBuilt": 1997,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 484000,
+        "saleDate": "2026-07",
+        "pricePerSqft": 266
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "A-",
+        "districtNote": "Maitland / Winter Park corridor (32751) — Dommerich Elem (8/10) & Maitland Middle (7/10)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Dommerich / Lake Sybelia Elem",
+            "rating": "8/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Maitland Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Park / Edgewater High",
+            "rating": "7/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Maitland (32751) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "4bd/2ba · 1,800 SF",
+          "HOA $16/mo",
+          "62 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-17/92",
+          "exit": "Orlando Ave · Maitland City Centre",
+          "distanceMi": 3.9,
+          "driveMins": 9
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 90 · Maitland Blvd (SR-414)",
+          "distanceMi": 5.3,
+          "driveMins": 10
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Hollieanna",
+          "detail": "741 S Orlando Ave · Winter Park/Maitland",
+          "distanceMi": 4.9,
+          "driveMins": 10
+        },
+        {
+          "name": "Whole Foods Market",
+          "detail": "1030 N Orlando Ave · Winter Park",
+          "distanceMi": 4.9,
+          "driveMins": 10
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED FHA IN MAITLAND 32751 ($16/MO HOA, 62 DOM)! 4bd/2ba 1,800 SF SFH — verified FHA balance $320.9k @ 6.27% (principal well under $330k!)."
+  },
+  {
+    "id": "prop-10221-winding-creek-ln",
+    "batch": "Broad Net",
+    "address": "10221 Winding Creek Ln",
+    "city": "Orlando",
+    "area": "Alafaya",
+    "state": "FL",
+    "zip": "32825",
+    "county": "Orange",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 389000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1526,
+    "yearBuilt": 1992,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 39,
+    "hoaMonthly": 17,
+    "mlsId": "O6455935",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/10221-Winding-Creek-Ln-32825/home/46906800",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/935/genMid.O6455935_0.jpg",
+    "apn": "312232937100130",
+    "altKey": "312232937100130",
+    "ownerName": "MORAN JUAN JOSE & RODRIGUEZ ALBA L",
+    "ownerMailingAddress": "10221 WINDING CREEK LN, ORLANDO, FL, 32825",
+    "homesteaded": false,
+    "realtorName": "Angela Stewart",
+    "realtorBrokerage": "RE/MAX 200 Realty",
+    "realtorPhone": "(352) 871-7333",
+    "purchaseDate": "2024-02-16",
+    "purchasePrice": 400000,
+    "annualTax": 5047,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.61,
+    "verifiedRemainingBalance": 380630,
+    "comps": [
+      {
+        "address": "989 LITTLE CREEK RD",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1652,
+        "yearBuilt": 1994,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 385000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 233
+      },
+      {
+        "address": "930 RIVECON AVE",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1270,
+        "yearBuilt": 1993,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 340000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 268
+      },
+      {
+        "address": "923 LITTLE CREEK RD",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1512,
+        "yearBuilt": 1992,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 287500,
+        "saleDate": "2026-08",
+        "pricePerSqft": 190
+      },
+      {
+        "address": "948 RIVECON AVE",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1702,
+        "yearBuilt": 1992,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 394500,
+        "saleDate": "2026-08",
+        "pricePerSqft": 232
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Alafaya / UCF / Waterford corridor (32825/32826)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Cypress Springs / Bonneville Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Corner Lake / Legacy Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East River / University High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Alafaya (32825) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "3bd/2ba · 1,526 SF",
+          "HOA $17/mo",
+          "39 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 4.3,
+          "driveMins": 9
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 37 University Blvd",
+          "distanceMi": 6.2,
+          "driveMins": 13
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd · Orlando",
+          "distanceMi": 4.2,
+          "driveMins": 9
+        },
+        {
+          "name": "Publix at Avalon Park",
+          "detail": "3400 Avalon Park East Blvd · Orlando",
+          "distanceMi": 9.8,
+          "driveMins": 18
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED FHA + $17 HOA IN ALAFAYA 32825 (39 DOM)! Principal ($380.6k) exceeds Conservative FMV ($342.1k) -> $0 equity gap! Confirm if seller has buydown or concessions."
+  },
+  {
+    "id": "prop-896-spring-palms-loop",
+    "batch": "Broad Net",
+    "address": "896 Spring Palms Loop",
+    "city": "Orlando",
+    "area": "Alafaya",
+    "state": "FL",
+    "zip": "32828",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 380000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1559,
+    "yearBuilt": 2023,
+    "garageSpaces": 1,
+    "waterfront": false,
+    "dom": 245,
+    "hoaMonthly": 305,
+    "mlsId": "O6398933",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/896-Spring-Palms-Loop-32828/home/174050276",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/933/genMid.O6398933_0.jpg",
+    "apn": "322230789100440",
+    "altKey": "322230789100440",
+    "ownerName": "BAKER JOSHUA MICHAEL & GULINO ANGELA NICOLLE",
+    "ownerMailingAddress": "896 SPRING PALMS LOOP, ORLANDO, FL, 32828",
+    "homesteaded": true,
+    "realtorName": "Colonialtown Realty",
+    "realtorBrokerage": "Colonialtown Realty",
+    "realtorPhone": "(407) 466-5466",
+    "purchaseDate": "2023-08-15",
+    "purchasePrice": 400000,
+    "annualTax": 4513,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.71,
+    "verifiedRemainingBalance": 377894,
+    "comps": [
+      {
+        "address": "1064 SPRING PALMS LOOP",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1633,
+        "yearBuilt": 2023,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 414000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 254
+      },
+      {
+        "address": "15333 VERAMONTE WAY",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1570,
+        "yearBuilt": 2012,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 412500,
+        "saleDate": "2025-08",
+        "pricePerSqft": 263
+      },
+      {
+        "address": "307 BELLA VIDA BLVD",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2,
+        "sqft": 1825,
+        "yearBuilt": 2006,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 455000,
+        "saleDate": "2025-07",
+        "pricePerSqft": 249
+      },
+      {
+        "address": "16036 RIVER POINTE CT",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 1622,
+        "yearBuilt": 2007,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 469000,
+        "saleDate": "2025-05",
+        "pricePerSqft": 289
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Avalon Park / Alafaya (32828) — Timber Creek High (8/10) & Avalon Middle (8/10)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Timber Lakes / Avalon Elem",
+            "rating": "8/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Avalon Middle",
+            "rating": "8/10"
+          },
+          {
+            "level": "High",
+            "name": "Timber Creek High",
+            "rating": "8/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Alafaya (32828) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "3bd/2.5ba · 1,559 SF",
+          "HOA $305/mo",
+          "245 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-408",
+          "exit": "East-West Expy · Exit 23 Alafaya Trail",
+          "distanceMi": 5.8,
+          "driveMins": 11
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 37 University Blvd",
+          "distanceMi": 10.3,
+          "driveMins": 19
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Avalon Park",
+          "detail": "3400 Avalon Park East Blvd · Orlando",
+          "distanceMi": 2.7,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Waterford Lakes",
+          "detail": "12195 Lake Underhill Rd · Orlando",
+          "distanceMi": 4,
+          "driveMins": 11
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED FHA IN A-RATED AVALON PARK (245 DOM)! Verified balance $377.9k vs Conservative FMV $378k -> ONLY $67 equity gap after 8 months on market!"
+  },
+  {
+    "id": "prop-1371-captiva-cv",
+    "batch": "Broad Net",
+    "address": "1371 Captiva Cv",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 384999,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1802,
+    "yearBuilt": 2023,
+    "waterfront": false,
+    "dom": 290,
+    "hoaMonthly": 239,
+    "mlsId": "O6384208",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/1371-Captiva-Cv-32771/home/177302221",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/208/genMid.O6384208_0.jpg",
+    "apn": "1719305VW00000160",
+    "altKey": null,
+    "ownerName": "HATCHER, BRITNEY M & WILLIAMS,",
+    "ownerMailingAddress": "1371 CAPTIVA CV, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Kevin Wilhelm",
+    "realtorBrokerage": "MLSB The Bureau / Carom Realty",
+    "realtorPhone": "(407) 264-1354",
+    "purchaseDate": "2023-06-15",
+    "purchasePrice": 0,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.27,
+    "verifiedRemainingBalance": 368128,
+    "comps": [
+      {
+        "address": "5035 ROCK ROSE LOOP",
+        "city": "SANFORD",
+        "sqft": 1955,
+        "yearBuilt": 2004,
+        "salePrice": 480000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 246
+      },
+      {
+        "address": "1625 STARGAZER TER",
+        "city": "SANFORD",
+        "sqft": 1997,
+        "yearBuilt": 2004,
+        "salePrice": 490000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 245
+      },
+      {
+        "address": "1649 STARGAZER TER",
+        "city": "SANFORD",
+        "sqft": 2016,
+        "yearBuilt": 2003,
+        "salePrice": 450000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 223
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 / Idyllwilde Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods / Sanford Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32771) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "3bd/2.5ba · 1,802 SF",
+          "HOA $239/mo",
+          "290 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 3.4,
+          "driveMins": 9
+        },
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 5.8,
+          "driveMins": 11
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 6.5,
+          "driveMins": 13
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED 6.27% FHA IN A-RATED SEMINOLE COUNTY (290 DOM)! Sitting nearly 10 months — verified balance $368.1k vs Ask $385k = $16.9k gap!"
+  },
+  {
+    "id": "prop-4162-looking-glass-pl",
+    "batch": "Broad Net",
+    "address": "4162 Looking Glass Pl",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 415000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1846,
+    "yearBuilt": 2019,
+    "waterfront": false,
+    "dom": 15,
+    "hoaMonthly": 75,
+    "mlsId": "O6460722",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/4162-Looking-Glass-Pl-32771/home/148371612",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/722/genMid.O6460722_0.jpg",
+    "apn": "3319315VH00000910",
+    "altKey": null,
+    "ownerName": "IZQUIERDO, MIGUEL E",
+    "ownerMailingAddress": "1799 ASTOR FARMS PL, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Valeria Stivala",
+    "realtorBrokerage": "eXp Realty LLC",
+    "realtorPhone": "(407) 978-7302",
+    "purchaseDate": "2023-06-15",
+    "purchasePrice": 0,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.12,
+    "verifiedRemainingBalance": 378316,
+    "comps": [
+      {
+        "address": "2342 TWIN FLOWER LN",
+        "city": "SANFORD",
+        "sqft": 1897,
+        "yearBuilt": 2022,
+        "salePrice": 391000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 206
+      },
+      {
+        "address": "3486 LAZY RIVER TER",
+        "city": "SANFORD",
+        "sqft": 2016,
+        "yearBuilt": 2021,
+        "salePrice": 395000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 196
+      },
+      {
+        "address": "3571 LAZY RIVER TER",
+        "city": "SANFORD",
+        "sqft": 2016,
+        "yearBuilt": 2020,
+        "salePrice": 400000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 198
+      },
+      {
+        "address": "3957 CENTERVILLE WAY",
+        "city": "SANFORD",
+        "sqft": 1697,
+        "yearBuilt": 2021,
+        "salePrice": 268100,
+        "saleDate": "2026-04",
+        "pricePerSqft": 158
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 / Idyllwilde Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods / Sanford Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32771) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "4bd/2ba · 1,846 SF",
+          "HOA $75/mo",
+          "15 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 6.6,
+          "driveMins": 13
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 9.2,
+          "driveMins": 17
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 4.6,
+          "driveMins": 9
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 8.4,
+          "driveMins": 17
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED 6.12% FHA 4BD SFH IN WEST SANFORD ($75 HOA)! Verified balance $378.3k vs Conservative FMV $339.4k = $0 equity gap!"
+  },
+  {
+    "id": "prop-801-pecan-ave",
+    "batch": "Broad Net",
+    "address": "801 Pecan Ave",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 430000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2142,
+    "yearBuilt": 2023,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 199,
+    "hoaMonthly": 0,
+    "mlsId": "O6412730",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/801-Pecan-Ave-32771/home/46430412",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/730/genMid.O6412730_0.jpg",
+    "apn": "2519305AI10130010",
+    "altKey": null,
+    "ownerName": "ANNESTOR, ADRIEN & GERARD, SAM",
+    "ownerMailingAddress": "801 PECAN AVE, SANFORD, FL, 32771",
+    "homesteaded": true,
+    "realtorName": "Rose Dorval",
+    "realtorBrokerage": "Heimaten Real Estate",
+    "realtorPhone": "(407) 534-9796",
+    "purchaseDate": "2025-05-15",
+    "purchasePrice": 403000,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.86,
+    "verifiedRemainingBalance": 389765,
+    "comps": [
+      {
+        "address": "1203 W 9TH ST",
+        "city": "SANFORD",
+        "sqft": 1800,
+        "yearBuilt": 2023,
+        "salePrice": 378000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 210
+      },
+      {
+        "address": "1012 HOLLY AVE",
+        "city": "SANFORD",
+        "sqft": 2150,
+        "yearBuilt": 2024,
+        "salePrice": 405000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 188
+      },
+      {
+        "address": "1010 HOLLY AVE",
+        "city": "SANFORD",
+        "sqft": 1742,
+        "yearBuilt": 2021,
+        "salePrice": 213100,
+        "saleDate": "2025-09",
+        "pricePerSqft": 122
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 / Idyllwilde Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods / Sanford Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32771) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "4bd/3ba · 2,142 SF",
+          "NO HOA ($0/mo)",
+          "199 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 3.3,
+          "driveMins": 8
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 5.3,
+          "driveMins": 11
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 2.1,
+          "driveMins": 5
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 4.1,
+          "driveMins": 9
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED FHA + NO HOA 4BD/3BA 2,142 SF IN SANFORD (199 DOM)! Verified balance $389.8k vs Conservative FMV $375.8k = $0 equity gap!"
+  },
+  {
+    "id": "prop-10923-leafshore-loop",
+    "batch": "Broad Net",
+    "address": "10923 Leafshore Loop",
+    "city": "Orlando",
+    "area": "Conway / Lee Vista",
+    "state": "FL",
+    "zip": "32829",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 408000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 1809,
+    "yearBuilt": 2023,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 44,
+    "hoaMonthly": 266,
+    "mlsId": "S5160638",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/10923-Leafshore-Loop-32829/home/183362169",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/638/genMid.S5160638_0.jpg",
+    "apn": "312317194303460",
+    "altKey": "312317194303460",
+    "ownerName": "GRANADO GONZALEZ PAUL ERNESTO & GUTIERREZ ROSANA NEGRETTE",
+    "ownerMailingAddress": "10923 LEAFSHORE LOOP, ORLANDO, FL, 32829",
+    "homesteaded": true,
+    "realtorName": "Franklin Adrianza",
+    "realtorBrokerage": "Agent Trust Realty Corporation",
+    "realtorPhone": "(786) 241-2060",
+    "purchaseDate": "2023-07-07",
+    "purchasePrice": 395400,
+    "annualTax": 5439,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.63,
+    "verifiedRemainingBalance": 375951,
+    "comps": [
+      {
+        "address": "5217 SAPLING SPROUT DR",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1620,
+        "yearBuilt": 2021,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 364000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 225
+      },
+      {
+        "address": "9744 BROWN BURROW ST",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 1620,
+        "yearBuilt": 2022,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 365000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 225
+      },
+      {
+        "address": "9708 BROWN BURROW ST",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 1809,
+        "yearBuilt": 2022,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 394000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 218
+      },
+      {
+        "address": "5343 SAPLING SPROUT DR",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 1809,
+        "yearBuilt": 2021,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 375000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 207
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "Vista Lakes / Lee Vista (32829) — clean master-planned Orlando community",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Vista Lakes Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Odyssey Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Colonial / Lake Nona High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Conway / Lee Vista (32829) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "4bd/3ba · 1,809 SF",
+          "HOA $266/mo",
+          "44 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 26 Lee Vista Blvd",
+          "distanceMi": 2.7,
+          "driveMins": 7
+        },
+        {
+          "name": "SR-528",
+          "exit": "Beachline Expy · Exit 11 Semoran / Airport",
+          "distanceMi": 7,
+          "driveMins": 15
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Vista Lakes",
+          "detail": "6485 S Chickasaw Trl · Orlando",
+          "distanceMi": 2.8,
+          "driveMins": 7
+        },
+        {
+          "name": "Publix at Lee Vista Promenade",
+          "detail": "6650 Eagle Watch Dr · Orlando",
+          "distanceMi": 5.5,
+          "driveMins": 13
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED FHA 4BD/3BA TOWNHOME IN LEE VISTA (44 DOM)! Verified balance $376.0k vs Conservative FMV $378.1k -> ONLY $2,169 equity gap!"
+  },
+  {
+    "id": "prop-3198-eastgrove-ter",
+    "batch": "Broad Net",
+    "address": "3198 Eastgrove Ter",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 394500,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1828,
+    "yearBuilt": 2022,
+    "waterfront": true,
+    "dom": 193,
+    "hoaMonthly": 141,
+    "mlsId": "O6414437",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/3198-Eastgrove-Ter-32771/home/177307325",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/437/genMid.O6414437_0.jpg",
+    "apn": "33193151900000480",
+    "altKey": null,
+    "ownerName": "REMJE, RAVINDRA",
+    "ownerMailingAddress": "3198 EASTGROVE TER, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Gregory Buckley",
+    "realtorBrokerage": "LoKation Real Estate",
+    "realtorPhone": "(407) 383-9620",
+    "purchaseDate": "2023-06-15",
+    "purchasePrice": 0,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.95,
+    "verifiedRemainingBalance": 366271,
+    "comps": [
+      {
+        "address": "1422 SAVOY LN",
+        "city": "SANFORD",
+        "sqft": 2056,
+        "yearBuilt": 2020,
+        "salePrice": 425000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 207
+      },
+      {
+        "address": "2342 TWIN FLOWER LN",
+        "city": "SANFORD",
+        "sqft": 1897,
+        "yearBuilt": 2022,
+        "salePrice": 391000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 206
+      },
+      {
+        "address": "1720 CEDAR ASH CV",
+        "city": "SANFORD",
+        "sqft": 2162,
+        "yearBuilt": 2025,
+        "salePrice": 457000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 211
+      },
+      {
+        "address": "4511 BLUE ROCK DR",
+        "city": "SANFORD",
+        "sqft": 1516,
+        "yearBuilt": 2021,
+        "salePrice": 355000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 234
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 / Idyllwilde Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods / Sanford Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32771) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "4bd/2ba · 1,828 SF",
+          "HOA $141/mo",
+          "193 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 5.8,
+          "driveMins": 11
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 8.4,
+          "driveMins": 16
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 3.9,
+          "driveMins": 8
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 7.7,
+          "driveMins": 15
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (193 DOM)! Verified balance $366.3k vs Conservative FMV $375.5k -> ONLY $9,276 equity gap!"
+  },
+  {
+    "id": "prop-4171-basinside-ct",
+    "batch": "Broad Net",
+    "address": "4171 Basinside Ct",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 414990,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1815,
+    "yearBuilt": 2024,
+    "waterfront": false,
+    "dom": 78,
+    "hoaMonthly": 130,
+    "mlsId": "O6446113",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/4171-Basinside-Ct-32771/home/188779977",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/113/genMid.O6446113_0.jpg",
+    "apn": "33193152300000060",
+    "altKey": null,
+    "ownerName": "CHEEMARLA, CHAITANYA R & NARED",
+    "ownerMailingAddress": "4171 BASINSIDE CT, SANFORD, FL, 32771",
+    "homesteaded": false,
+    "realtorName": "Joe C. Derilus, PA",
+    "realtorBrokerage": "eXp Realty LLC",
+    "realtorPhone": "(407) 575-4428",
+    "purchaseDate": "2023-06-15",
+    "purchasePrice": 0,
+    "loanType": "FHA",
+    "fhaStatus": "Verified FHA (Loan Index)",
+    "verifiedInterestRate": 6.99,
+    "verifiedRemainingBalance": 363749,
+    "comps": [
+      {
+        "address": "1915 MAPLE PLUM CT",
+        "city": "SANFORD",
+        "sqft": 1705,
+        "yearBuilt": 2024,
+        "salePrice": 440000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 258
+      },
+      {
+        "address": "3957 CENTERVILLE WAY",
+        "city": "SANFORD",
+        "sqft": 1697,
+        "yearBuilt": 2021,
+        "salePrice": 268100,
+        "saleDate": "2026-04",
+        "pricePerSqft": 158
+      },
+      {
+        "address": "1919 MAPLE PLUM CT",
+        "city": "SANFORD",
+        "sqft": 1983,
+        "yearBuilt": 2024,
+        "salePrice": 465600,
+        "saleDate": "2026-03",
+        "pricePerSqft": 235
+      },
+      {
+        "address": "1720 CEDAR ASH CV",
+        "city": "SANFORD",
+        "sqft": 2162,
+        "yearBuilt": 2025,
+        "salePrice": 457000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 211
+      }
+    ],
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 / Idyllwilde Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Markham Woods / Sanford Middle",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32771) — Verified FHA (Loan Index) · Broad Net Running List",
+        "amenities": [
+          "Verified FHA (Loan Index)",
+          "4bd/2ba · 1,815 SF",
+          "HOA $130/mo",
+          "78 DOM"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 6.8,
+          "driveMins": 13
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 9.4,
+          "driveMins": 17
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 4.8,
+          "driveMins": 9
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 8.5,
+          "driveMins": 16
+        }
+      ]
+    },
+    "status": "New Lead",
+    "lastChecked": "2026-12-17",
+    "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (78 DOM)! Verified balance $363.7k vs Conservative FMV $374.3k -> ONLY $10,521 equity gap!"
   }
 ]

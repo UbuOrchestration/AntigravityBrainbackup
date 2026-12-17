@@ -115,6 +115,16 @@ app.put('/api/properties/:id', (req, res) => {
 
 app.delete('/api/properties/:id', (req, res) => {
   const props = readJson(PROPS_FILE, []);
+  const removed = props.find(p => p.id === req.params.id);
+  if (removed && removed.address) {
+    const DISMISSED_FILE = path.join(DATA_DIR, 'dismissed.json');
+    const dismissed = readJson(DISMISSED_FILE, []);
+    const key = removed.address.toUpperCase().trim();
+    if (!dismissed.includes(key)) {
+      dismissed.push(key);
+      writeJson(DISMISSED_FILE, dismissed);
+    }
+  }
   writeJson(PROPS_FILE, props.filter(p => p.id !== req.params.id));
   res.json({ success: true });
 });

@@ -43,6 +43,10 @@
         <span id="stat-active-promos" class="bubble-value text-green">0</span>
       </div>
       <div class="stat-bubble">
+        <span class="bubble-label"><i class="fa-solid fa-repeat"></i> Monthly Subs</span>
+        <span id="stat-monthly-subs" class="bubble-value text-cyan">$0.00</span>
+      </div>
+      <div class="stat-bubble">
         <span class="bubble-label"><i class="fa-solid fa-folder-open"></i> Statements</span>
         <span id="stat-archived-statements" class="bubble-value text-purple">0</span>
       </div>
@@ -58,6 +62,7 @@
         </button>
         <div class="dropdown-menu" id="add-record-menu">
           <a href="#" data-modal="modal-tx"><i class="fa-solid fa-receipt text-cyan"></i> New Transaction</a>
+          <a href="#" id="menu-add-sub"><i class="fa-solid fa-repeat text-green"></i> New Subscription</a>
           <a href="#" data-modal="modal-promo"><i class="fa-solid fa-gift text-green"></i> New Card/Checking Promo</a>
           <a href="#" data-modal="modal-stmt"><i class="fa-solid fa-file-invoice text-purple"></i> Archive Statement</a>
         </div>
@@ -76,6 +81,9 @@
         </a>
         <a href="#transactions" class="nav-item" data-view="transactions">
           <i class="fa-solid fa-list-check"></i> Transactions & Habits
+        </a>
+        <a href="#subscriptions" class="nav-item" data-view="subscriptions">
+          <i class="fa-solid fa-repeat text-cyan"></i> Subscription Tracker
         </a>
         <a href="#statements" class="nav-item" data-view="statements">
           <i class="fa-solid fa-box-archive"></i> Statement Archive
@@ -372,6 +380,90 @@
         </div>
       </section>
 
+      <!-- VIEW: SUBSCRIPTION TRACKER -->
+      <section id="view-subscriptions" class="dashboard-view">
+        <div class="card">
+          <div class="card-header flex-between">
+            <div>
+              <h3><i class="fa-solid fa-repeat text-cyan"></i> Subscription Tracker</h3>
+              <span class="card-subtitle">Track recurring services, amounts, withdrawal dates, and which card each pulls from</span>
+            </div>
+            <button class="btn btn-primary" id="btn-open-sub-modal">
+              <i class="fa-solid fa-plus"></i> Add Subscription
+            </button>
+          </div>
+
+          <!-- KPI Summary Bubbles -->
+          <div class="subs-kpi-grid" id="subs-summary"></div>
+
+          <!-- Quick Inline Add Bar -->
+          <form id="form-quick-sub" class="sub-quick-bar" autocomplete="off">
+            <input type="text" id="qsub-service" placeholder="Service (e.g. Netflix, Spotify)" required>
+            <input type="number" step="0.01" min="0" id="qsub-amount" placeholder="Amount ($)" required>
+            <input type="text" id="qsub-date" placeholder="Withdrawal (e.g. 15th or 2027-01-15)" required>
+            <input type="text" id="qsub-card" list="sub-cards-datalist" placeholder="Card pulling from (e.g. Amex BCP)" required>
+            <select id="qsub-cycle" title="Billing cycle">
+              <option value="Monthly">Monthly</option>
+              <option value="Annual">Annual</option>
+              <option value="Quarterly">Quarterly</option>
+              <option value="Weekly">Weekly</option>
+            </select>
+            <button type="submit" class="btn btn-success"><i class="fa-solid fa-plus"></i> Add</button>
+          </form>
+          <datalist id="sub-cards-datalist"></datalist>
+
+          <!-- Card Distribution Breakdown -->
+          <div id="subs-by-card" class="subs-card-strip hidden"></div>
+
+          <!-- Filters & Sort -->
+          <div class="filter-bar">
+            <div class="filter-group">
+              <label>Card:</label>
+              <select id="subs-filter-card"><option value="ALL">All Cards</option></select>
+            </div>
+            <div class="filter-group">
+              <label>Status:</label>
+              <select id="subs-filter-status">
+                <option value="ACTIVE_ONLY">Active / Trial / Cancel Soon</option>
+                <option value="ALL">All Statuses</option>
+                <option value="Active">Active</option>
+                <option value="Trial">Trial</option>
+                <option value="Cancel Soon">Cancel Soon</option>
+                <option value="Paused">Paused</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label>Sort:</label>
+              <select id="subs-sort">
+                <option value="next">Next withdrawal (soonest)</option>
+                <option value="amount">Amount (highest)</option>
+                <option value="card">Card pulling from</option>
+                <option value="service">Service (A–Z)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Subscriptions Table -->
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Service</th>
+                  <th>Amount</th>
+                  <th>Withdrawal Date</th>
+                  <th>Next Charge</th>
+                  <th>Card Pulling From</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="table-subscriptions"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       <!-- VIEW 5: 0% APR INTEREST-FREE RADAR -->
       <section id="view-apr-radar" class="dashboard-view">
         <div class="card border-amber">
@@ -597,5 +689,6 @@
   <script src="js/app.js"></script>
   <script src="js/radar.js"></script>
   <script src="js/import.js"></script>
+  <script src="js/subscriptions.js"></script>
 </body>
 </html>

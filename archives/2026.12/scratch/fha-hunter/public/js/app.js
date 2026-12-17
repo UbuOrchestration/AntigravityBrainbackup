@@ -56,23 +56,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let list = state.properties.filter(p => {
       const c = p.computed;
-      // Core criteria enforcement (strictly FHA only, NO short sales)
+      const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
+      const isBroad = pBatch === 'Broad Net';
+      // Core criteria enforcement (strictly FHA only, NO short sales; Broad Net allows wider beds/sqft/HOA)
       if (p.isShortSale) return false;
-      if (p.beds < 2 || p.beds > 3) return false;
-      if (p.baths < 2 || p.baths > 3) return false;
-      if (p.sqft < 1500 || p.sqft > 2100) return false;
-      if ((p.hoaMonthly || 0) > 350) return false;
+      if (isBroad) {
+        if (p.beds < 2 || p.beds > 4) return false;
+        if (p.baths < 2 || p.baths > 4) return false;
+        if (p.sqft < 1200 || p.sqft > 2500) return false;
+        if ((p.hoaMonthly || 0) > 450) return false;
+      } else {
+        if (p.beds < 2 || p.beds > 3) return false;
+        if (p.baths < 2 || p.baths > 3) return false;
+        if (p.sqft < 1500 || p.sqft > 2100) return false;
+        if ((p.hoaMonthly || 0) > 350) return false;
+      }
       if (!String(p.loanType || 'FHA').toUpperCase().includes('FHA')) return false;
 
       // Interactive controls
       if (state.interestedOnly) {
         if (!p.interested) return false;
       } else {
-        const pBatch = p.batch || 'Round 3 Snipes';
         if (batch !== 'ALL' && pBatch !== batch) return false;
       }
       if (city !== 'ALL' && (p.area || p.city) !== city) return false;
-      if (fhaFilter === 'verified' && !String(p.fhaStatus || '').toLowerCase().includes('verified')) return false;
+      const stLower = String(p.fhaStatus || '').toLowerCase();
+      if (fhaFilter === 'confirmed_mls' && !stLower.includes('confirmed fha assumable')) return false;
+      if (fhaFilter === 'verified' && !stLower.includes('confirmed fha assumable') && !stLower.includes('verified')) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
       if (era === 'covid' && !c.isPrimeCovidEra) return false;
       if (era === 'target35' && c.interestRate > 4.05) return false;
@@ -92,9 +102,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     list.sort((a, b) => {
       if (sort === 'verified_first') {
-        const va = String(a.fhaStatus || '').toLowerCase().includes('verified') ? 0 : 1;
-        const vb = String(b.fhaStatus || '').toLowerCase().includes('verified') ? 0 : 1;
-        if (va !== vb) return va - vb;
+        const rank = x => {
+          const s = String(x.fhaStatus || '').toLowerCase();
+          if (s.includes('confirmed fha assumable')) return 0;
+          if (s.includes('verified')) return 1;
+          return 2;
+        };
+        const ra = rank(a), rb = rank(b);
+        if (ra !== rb) return ra - rb;
         return (a.computed.equityGapAtFMV - b.computed.equityGapAtFMV) || (a.computed.interestRate - b.computed.interestRate);
       }
       if (sort === 'monthly_asc') return a.computed.estimatedMonthlyCost - b.computed.estimatedMonthlyCost;
@@ -201,7 +216,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderPropertyCard(p, gapBasis) {
     const c = p.computed;
-    const isVerified = String(p.fhaStatus || '').toLowerCase().includes('verified');
+    const stLower = String(p.fhaStatus || '').toLowerCase();
+    const isConfirmedMls = stLower.includes('confirmed fha assumable');
+    const isVerified = isConfirmedMls || stLower.includes('verified');
+    const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
     const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
     const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
     const gapClass = gapVal <= 15000 ? 'text-green' : (gapVal <= 35000 ? 'text-teal' : 'text-amber');
@@ -217,14 +235,14 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="card-media-overlay"></div>
           <div class="media-badges-top">
             <div class="badge-group">
-              <span class="badge ${isVerified ? 'badge-green' : (c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue')}">
-                <i class="fa-solid ${isVerified ? 'fa-shield-halved' : (c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature')}"></i>
-                ${isVerified ? 'Verified FHA' : (c.isPrimeCovidEra ? 'COVID Era (Verify)' : 'FHA Likely')}
+              <span class="badge ${isConfirmedMls ? 'badge-confirmed-fha' : (isVerified ? 'badge-green' : (c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue'))}">
+                <i class="fa-solid ${isConfirmedMls ? 'fa-award' : (isVerified ? 'fa-shield-halved' : (c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature'))}"></i>
+                ${isConfirmedMls ? 'Confirmed FHA Assumable' : (isVerified ? 'Verified FHA' : (c.isPrimeCovidEra ? 'COVID Era (Verify)' : 'FHA Likely'))}
               </span>
               <span class="badge ${domBadgeClass}">
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
               </span>
-              ${p.batch === 'Round 3 Snipes' ? '<span class="badge badge-teal" title="Round 3 Snipe (≤$40k Gap & ≤$350k)">SNIPE</span>' : (p.batch === 'Tabled Favorites' ? '<span class="badge badge-dark" title="Saved Favorite (Tabled)">FAV</span>' : '')}
+              ${pBatch === 'Snipe List' ? '<span class="badge badge-teal" title="Snipe List (Strict ≤$40k Gap & ≤$350k)">SNIPE</span>' : (pBatch === 'Broad Net' ? '<span class="badge badge-blue" title="Broad Net Running List (Principal ≈ FMV / Expanded)">BROAD NET</span>' : '<span class="badge badge-dark" title="Saved Favorite (Tabled)">FAV</span>')}
             </div>
             <div class="media-top-right">
               ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
@@ -849,7 +867,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function resetFilters() {
     state.interestedOnly = false;
-    if ($('filter-batch')) $('filter-batch').value = 'Round 3 Snipes';
+    if ($('filter-batch')) $('filter-batch').value = 'Snipe List';
     $('filter-city').value = 'ALL';
     if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';
     $('filter-type').value = 'ALL';

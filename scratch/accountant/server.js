@@ -40,6 +40,7 @@ const PROMO_FILE = path.join(dataDir, 'promotions.json');
 const STMT_FILE = path.join(dataDir, 'statements.json');
 const OFFERS_FILE = path.join(dataDir, 'offers.json');
 const CREDIT_FILE = path.join(dataDir, 'credit-opps.json');
+const SUBS_FILE = path.join(dataDir, 'subscriptions.json');
 
 // Helper DB Read/Write functions
 function readDb(filePath) {
@@ -87,6 +88,17 @@ app.get('/api/dashboard/stats', (req, res) => {
   const transactions = readDb(TX_FILE);
   const promotions = readDb(PROMO_FILE);
   const statements = readDb(STMT_FILE);
+  const subscriptions = readDb(SUBS_FILE);
+
+  const cycleToMonthly = (amt, cycle) => {
+    const n = Number(amt) || 0;
+    if (cycle === 'Annual') return n / 12;
+    if (cycle === 'Quarterly') return n / 3;
+    if (cycle === 'Weekly') return (n * 52) / 12;
+    return n;
+  };
+  const activeSubs = subscriptions.filter(s => !['Paused', 'Cancelled'].includes(s.status));
+  const monthlySubscriptionBurn = Math.round(activeSubs.reduce((sum, s) => sum + cycleToMonthly(s.amount, s.cycle), 0) * 100) / 100;
 
   let archiveHistory = [];
   if (fs.existsSync(logFile)) {
@@ -132,6 +144,8 @@ app.get('/api/dashboard/stats', (req, res) => {
     expiringInterestFreeCount: expiringInterestFreePromos.length,
     expiringInterestFreePromos,
     archivedStatementsCount: statements.length,
+    activeSubscriptionsCount: activeSubs.length,
+    monthlySubscriptionBurn,
     categoryHabits,
     lastBackup: archiveHistory.length > 0 ? archiveHistory[0] : null
   });
@@ -292,6 +306,50 @@ function mountCollection(route, file, prefix) {
 }
 mountCollection('/api/offers', OFFERS_FILE, 'offer');
 mountCollection('/api/credit-opps', CREDIT_FILE, 'cc');
+
+// 6b. Subscriptions Tracker API
+app.get('/api/subscriptions', (req, res) => res.json(readDb(SUBS_FILE)));
+
+app.post('/api/subscriptions', (req, res) => {
+  const subs = readDb(SUBS_FILE);
+  const b = req.body || {};
+  const service = String(b.service || '').trim();
+  const amount = Math.round((parseFloat(b.amount) || 0) * 100) / 100;
+  if (!service) return res.status(400).json({ error: 'Service name is required' });
+  const sub = {
+    id: 'sub-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+    service,
+    amount,
+    cycle: b.cycle || 'Monthly',
+    withdrawalDate: String(b.withdrawalDate || '').trim(),
+    withdrawalDay: b.withdrawalDay ? parseInt(b.withdrawalDay, 10) : null,
+    card: String(b.card || '').trim() || 'Unspecified Card',
+    category: String(b.category || 'Subscriptions').trim(),
+    status: b.status || 'Active',
+    notes: String(b.notes || '').trim(),
+    createdAt: new Date().toISOString().split('T')[0]
+  };
+  subs.unshift(sub);
+  writeDb(SUBS_FILE, subs);
+  res.status(201).json(sub);
+});
+
+app.put('/api/subscriptions/:id', (req, res) => {
+  const subs = readDb(SUBS_FILE);
+  const idx = subs.findIndex(s => s.id === req.params.id);
+  if (idx === -1) return res.status(404).json({ error: 'Subscription not found' });
+  const patch = { ...req.body };
+  if (patch.amount !== undefined) patch.amount = Math.round((parseFloat(patch.amount) || 0) * 100) / 100;
+  if (patch.withdrawalDay !== undefined) patch.withdrawalDay = patch.withdrawalDay ? parseInt(patch.withdrawalDay, 10) : null;
+  subs[idx] = { ...subs[idx], ...patch, id: subs[idx].id };
+  writeDb(SUBS_FILE, subs);
+  res.json(subs[idx]);
+});
+
+app.delete('/api/subscriptions/:id', (req, res) => {
+  writeDb(SUBS_FILE, readDb(SUBS_FILE).filter(s => s.id !== req.params.id));
+  res.json({ success: true });
+});
 
 // 7. Statement import (local CSV parsing; no AI/tokens) + analytics
 const { parseStatement, analytics, dupKey } = require('./scripts/importer');

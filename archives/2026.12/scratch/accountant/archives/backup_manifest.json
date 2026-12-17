@@ -1,5 +1,21 @@
 [
   {
+    "id": "backup-2026-12-17T20-06-11-137Z",
+    "timestamp": "2026-12-17T20:06:11.145Z",
+    "formattedDate": "12/17/2026, 3:06:11 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\accountant\\archives\\backup-2026-12-17T20-06-11-137Z",
+    "status": "SUCCESS",
+    "filesCount": 6
+  },
+  {
+    "id": "backup-2026-12-17T20-02-37-632Z",
+    "timestamp": "2026-12-17T20:02:37.643Z",
+    "formattedDate": "12/17/2026, 3:02:37 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\accountant\\archives\\backup-2026-12-17T20-02-37-632Z",
+    "status": "SUCCESS",
+    "filesCount": 5
+  },
+  {
     "id": "backup-2026-12-17T15-31-25-890Z",
     "timestamp": "2026-12-17T15:31:25.901Z",
     "formattedDate": "12/17/2026, 10:31:25 AM",

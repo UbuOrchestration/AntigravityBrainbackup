@@ -41,10 +41,11 @@
     <div class="header-filters">
       <div class="filter-pill">
         <i class="fa-solid fa-layer-group"></i>
-        <select id="filter-batch" aria-label="Entry Batch">
-          <option value="Round 3 Snipes" selected>Round 3 Snipes (≤$40k Gap)</option>
+        <select id="filter-batch" aria-label="Running List">
+          <option value="Snipe List" selected>Snipe List (Strict ≤$40k / ≤$350k)</option>
+          <option value="Broad Net">Broad Net (Principal ≈ FMV / Expanded)</option>
           <option value="Tabled Favorites">Tabled Favorites (Saved)</option>
-          <option value="ALL">All Tracked Homes</option>
+          <option value="ALL">All Running Lists</option>
         </select>
       </div>
 
@@ -77,7 +78,8 @@
         <i class="fa-solid fa-shield-halved"></i>
         <select id="filter-fha-status" aria-label="FHA Verification">
           <option value="ALL" selected>All FHA</option>
-          <option value="verified">Verified FHA Only</option>
+          <option value="confirmed_mls">Confirmed FHA Assumable (MLS)</option>
+          <option value="verified">Confirmed + Verified FHA</option>
         </select>
       </div>
 

@@ -837,3 +837,100 @@ body {
 .ins-val { font-family: var(--font-code); font-size: .75rem; color: var(--text-secondary); white-space: nowrap; }
 .ins-line { font-size: .82rem; padding: .3rem 0; border-bottom: 1px solid var(--border-color); }
 .status-select { background: var(--bg-dark); color: var(--text-primary); border: 1px solid var(--border-color); border-radius: 6px; padding: .3rem .5rem; font-size: .78rem; }
+
+/* ================= SUBSCRIPTION TRACKER ================= */
+.subs-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.sub-quick-bar {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr 1.3fr 1.4fr 0.9fr auto;
+  gap: 0.6rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.sub-quick-bar input,
+.sub-quick-bar select {
+  background: var(--bg-dark);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-family: var(--font-main);
+  width: 100%;
+}
+
+.sub-quick-bar input:focus,
+.sub-quick-bar select:focus {
+  outline: none;
+  border-color: var(--accent-cyan);
+}
+
+@media (max-width: 1024px) {
+  .sub-quick-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.subs-card-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: rgba(0, 0, 0, 0.22);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.sub-card-pill {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.45rem 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.sub-card-pill:hover,
+.sub-card-pill.active {
+  border-color: var(--accent-cyan);
+  background: rgba(0, 242, 254, 0.08);
+}
+
+.sub-card-pill .pill-amt {
+  font-family: var(--font-code);
+  font-weight: 600;
+  color: var(--accent-cyan);
+}
+
+.card-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(168, 85, 247, 0.12);
+  color: #d8b4fe;
+  border: 1px solid rgba(168, 85, 247, 0.28);
+  padding: 0.2rem 0.55rem;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.sub-row-muted td {
+  opacity: 0.55;
+}
