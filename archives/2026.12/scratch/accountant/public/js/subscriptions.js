@@ -355,6 +355,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <td>
           <strong>${esc(s.service)}</strong>
           ${s.notes ? `<div style="font-size:0.74rem; color:var(--text-muted);">${esc(s.notes)}</div>` : ''}
+          ${s.retentionOffer ? `<div style="font-size:0.73rem; margin-top:3px; color:${s.retentionLikelihood === 'High' ? 'var(--accent-green)' : s.retentionLikelihood === 'Moderate' ? 'var(--accent-amber)' : 'var(--text-secondary)'};"><i class="fa-solid fa-tag"></i> ${esc(s.retentionOffer)}</div>` : ''}
         </td>
         <td>
           <span class="amount-text text-cyan">${money(s.amount)}</span><span style="color:var(--text-secondary); font-size:0.75rem;">${cycleShort}</span>
@@ -437,6 +438,10 @@ document.addEventListener('DOMContentLoaded', () => {
             <label>Notes (optional)</label>
             <input type="text" id="msub-notes" value="${esc(sub.notes || '')}" placeholder="e.g. Family plan, cancel before renewal...">
           </div>
+          <div class="form-group">
+            <label>Cancel / Retention Promo Intel (optional)</label>
+            <input type="text" id="msub-retention" value="${esc(sub.retentionOffer || '')}" placeholder="e.g. Cancel flow offers 50% off for 3 months">
+          </div>
           <div class="modal-footer">
             <button type="button" class="btn btn-outline" id="sub-modal-cancel">Cancel</button>
             <button type="submit" class="btn btn-primary">${isEdit ? 'Save Changes' : 'Add Subscription'}</button>
@@ -461,7 +466,8 @@ document.addEventListener('DOMContentLoaded', () => {
         card: $('msub-card').value.trim(),
         cycle: $('msub-cycle').value,
         status: $('msub-status').value,
-        notes: $('msub-notes').value.trim()
+        notes: $('msub-notes').value.trim(),
+        retentionOffer: $('msub-retention').value.trim()
       };
       if (isEdit) {
         await api(`/api/subscriptions/${sub.id}`, 'PUT', payload);

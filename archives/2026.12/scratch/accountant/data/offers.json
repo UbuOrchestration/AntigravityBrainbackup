@@ -39,7 +39,7 @@
     "expires": "2027-02-02",
     "status": "Watching",
     "sourceUrl": "https://www.truist.com",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
     "restrictions": "Must use promo code. Ineligible if you had a Truist personal checking account closed on/after 07/14/2025.",
     "notes": ""
@@ -80,10 +80,10 @@
     "expires": "2026-12-31",
     "status": "Watching",
     "sourceUrl": "https://www.regions.com",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
     "restrictions": "Must REGISTER for the offer online BEFORE opening (registration ends 12/31/2026; account must be opened by 1/31/2027)",
-    "notes": "Registration closes 12/31/2026; account must be opened by 01/31/2027. Reports of regional codes in FL; confirm."
+    "notes": "Register online by 12/31/2026 (14 days left); open account by 01/31/2027."
   },
   {
     "id": "offer-bmo",
@@ -97,13 +97,13 @@
     "directDepositRequired": true,
     "minDeposit": 1000,
     "monthlyFee": "Varies",
-    "expires": "2026-12-15",
+    "expires": "2027-03-02",
     "status": "Watching",
     "sourceUrl": "https://www.bmo.com",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
     "restrictions": "Florida is on BMO's eligible-state list; primary applicant must live in an eligible state",
-    "notes": "ENDS 12/15/2026 (tomorrow). FL eligible; $1,000+ DD each month for 6 months."
+    "notes": "EXTENDED through 03/02/2027 (was 12/15/2026). FL explicitly eligible; $100/mo for each of first 6 months with $1,000+ qualifying DD."
   },
   {
     "id": "offer-td",
@@ -120,7 +120,7 @@
     "expires": "2027-01-30",
     "status": "Watching",
     "sourceUrl": "https://www.td.com",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
     "restrictions": "STRICT: ineligible if you have EVER received a prior TD checking bonus, or have/closed TD checking within 12 months",
     "notes": ""
@@ -180,7 +180,7 @@
     "expires": "2027-01-07",
     "status": "Watching",
     "sourceUrl": "https://www.pnc.com",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
     "restrictions": "Ineligible if you have PNC consumer checking, closed one in the past 12 months, or got a PNC bonus in the past 24 months.",
     "notes": "A $700 tier is NOT in the public offer I found; $700-$800 appears only on targeted mailers. Confirm your $700 offer and its promo code/expiry in writing."
@@ -200,10 +200,10 @@
     "expires": "2027-03-31",
     "status": "Watching",
     "sourceUrl": "https://www.53.com",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
     "restrictions": "No Fifth Third checking account closed within the past 13 months. Use offer code.",
-    "notes": "Fifth Third's own page: ends 03/31/2027. One aggregator lists 01/04/2027 for the $300 tier; plan around the earlier date until confirmed."
+    "notes": "Bankrate lists 01/04/2027 for $300 tier ($500+ DD in 90d); 53.com lists 03/31/2027 for $300+$150 bundle. Plan around 01/04/2027."
   },
   {
     "id": "offer-flagstar",
@@ -280,7 +280,7 @@
     "expires": "2027-01-15",
     "status": "Watching",
     "sourceUrl": "https://www.huntington.com",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
     "restrictions": "Florida is listed in Huntington's eligible states. No Huntington checking in past 12 months; confirm your ZIP on the offer page.",
     "notes": "Florida eligibility now reported by two sources."
@@ -330,8 +330,8 @@
     "institution": "Capital One",
     "product": "360 Checking",
     "category": "Checking",
-    "bonusAmount": 250,
-    "bonusLabel": "$100 - $250",
+    "bonusAmount": 300,
+    "bonusLabel": "$250 - $300",
     "requirement": "Open and set up qualifying direct deposit",
     "timeframe": "Varies",
     "directDepositRequired": true,
@@ -340,10 +340,10 @@
     "expires": "",
     "status": "Watching",
     "sourceUrl": "https://www.capitalone.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-12-17",
     "florida": "Yes",
-    "restrictions": "Nationwide; offer appears periodically",
-    "notes": "Not confirmed active this week."
+    "restrictions": "Nationwide online; strict lookback rules if you held a 360 Checking account in recent years.",
+    "notes": "Rotates between $250 and $300 public links; verify active public code before applying."
   },
   {
     "id": "offer-midflorida",
@@ -633,12 +633,12 @@
   {
     "category": "Premium",
     "status": "Watching",
-    "lastChecked": "2026-10-21",
+    "lastChecked": "2026-12-17",
     "id": "offer-citizens",
     "institution": "Citizens Bank",
     "product": "Checking (tiered)",
-    "bonusAmount": 3000,
-    "bonusLabel": "Up to $3,000 (tiered)",
+    "bonusAmount": 1200,
+    "bonusLabel": "Up to $1,200 (checking + savings tiers)",
     "requirement": "Tiered by funding amount; details not confirmed",
     "timeframe": "Varies",
     "directDepositRequired": false,
@@ -646,14 +646,14 @@
     "monthlyFee": "Varies",
     "expires": "",
     "florida": "Verify",
-    "restrictions": "Footprint states reportedly include FL; confirm for your ZIP. Top tiers need large balances.",
+    "restrictions": "Late-Dec aggregator state list (CT, DE, MA, MI, NH, NJ, NY, OH, PA, RI, VT, VA) omits FL; verify with FL ZIP before applying.",
     "sourceUrl": "https://www.citizensbank.com",
-    "notes": "Earlier I said Citizens was not in Florida. A newer aggregator lists FL; verify."
+    "notes": "Likely excluded in FL without a targeted mailer."
   },
   {
     "category": "Checking",
     "status": "Watching",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "id": "offer-usbank",
     "institution": "U.S. Bank",
     "product": "Smartly / Standard Checking",
@@ -668,12 +668,12 @@
     "florida": "Verify",
     "restrictions": "Reported widely available, but U.S. Bank offers are footprint/targeting dependent; confirm for your FL ZIP. New customers only.",
     "sourceUrl": "https://www.usbank.com",
-    "notes": "New this refresh. End date not found."
+    "notes": "Confirmed active late Dec 2026 ($250/$350/$450 for $2k/$5k/$8k+ DD in 90d), stretching into 2027. Confirm FL ZIP eligibility."
   },
   {
     "category": "Checking",
     "status": "Watching",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "id": "offer-santander",
     "institution": "Santander Bank",
     "product": "Simply Right / Select Checking",
@@ -688,7 +688,7 @@
     "florida": "Yes",
     "restrictions": "IN-BRANCH only with promo code; eligible states listed include FL. Ends 12/18/2026.",
     "sourceUrl": "https://www.santanderbank.com",
-    "notes": "Ends 12/18/2026 (4 days). In-branch with promo code."
+    "notes": "EXPIRES TOMORROW (12/18/2026). In-branch only with promo code; FL listed eligible."
   },
   {
     "category": "Checking",
@@ -713,7 +713,7 @@
   {
     "category": "Premium",
     "status": "Watching",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-17",
     "id": "offer-hsbc",
     "institution": "HSBC",
     "product": "Premier Checking",
@@ -728,6 +728,6 @@
     "florida": "Verify",
     "restrictions": "Premier tier requires a large balance/relationship. Confirm Florida branch availability and terms.",
     "sourceUrl": "https://www.us.hsbc.com",
-    "notes": "New this refresh. Reported end 12/31/2026."
+    "notes": "Reported deadline 12/31/2026 (14 days left). High balance requirement; verify FL availability."
   }
 ]

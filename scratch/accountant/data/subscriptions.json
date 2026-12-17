@@ -49,7 +49,9 @@
     "category": "Software Subscriptions",
     "status": "Active",
     "notes": "",
-    "createdAt": "2026-12-17"
+    "createdAt": "2026-12-17",
+    "retentionLikelihood": "None",
+    "retentionOffer": "No cancel-threat promo (metered utility). Check AWS Cost Explorer for unattached Elastic IPs (~$3.65/mo), leftover EBS volumes/snapshots, or idle RDS/Route 53."
   },
   {
     "id": "sub-1797538591000-004",
@@ -62,7 +64,9 @@
     "category": "Dining & Entertainment",
     "status": "Active",
     "notes": "",
-    "createdAt": "2026-12-17"
+    "createdAt": "2026-12-17",
+    "retentionLikelihood": "Moderate",
+    "retentionOffer": "Moderate chance: Manage DashPass -> Cancel sometimes triggers 1 free month, 50% off 1-2 months, or discounted annual switch ($8/mo). Stop before final confirm if none shown."
   },
   {
     "id": "sub-1797538591000-003",
@@ -75,7 +79,9 @@
     "category": "Software Subscriptions",
     "status": "Active",
     "notes": "",
-    "createdAt": "2026-12-17"
+    "createdAt": "2026-12-17",
+    "retentionLikelihood": "Moderate",
+    "retentionOffer": "Moderate chance: Starter tier cancel flow (Turn off auto-renew) sometimes pitches temporary discounted pricing. No pause option; check if monthly vs annual contract."
   },
   {
     "id": "sub-1797538591000-002",
@@ -88,7 +94,9 @@
     "category": "Software Subscriptions",
     "status": "Active",
     "notes": "",
-    "createdAt": "2026-12-17"
+    "createdAt": "2026-12-17",
+    "retentionLikelihood": "High",
+    "retentionOffer": "High chance: Cancel flow at my.arlo.com frequently offers 50% off for 3 months (screenshot offer code; do NOT delete cameras or cloud footage wipes)."
   },
   {
     "id": "sub-1797538318000-001",
@@ -101,6 +109,8 @@
     "category": "Streaming & Media",
     "status": "Active",
     "notes": "",
-    "createdAt": "2026-12-17"
+    "createdAt": "2026-12-17",
+    "retentionLikelihood": "High",
+    "retentionOffer": "High chance: Click Cancel in Account settings -> automated prompt often offers 50%-75% off for 2-3 months (or 1-2 free months) before final confirm."
   }
 ]
