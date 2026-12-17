@@ -21,15 +21,15 @@
     "institution": "American Express",
     "type": "Interest-Free (0% APR)",
     "bonusValue": "0% intro APR",
-    "currentBalance": 4064,
+    "currentBalance": 0,
     "startDate": "2026-10-14",
     "endDate": "2027-01-15",
     "isInterestFree": true,
     "monthlyMinPayment": 0,
     "minSpendRequired": 0,
     "currentSpend": 0,
-    "status": "Active",
-    "notes": "Interest-free intro rate ends 01/15/2027. Balance not yet entered - update it so payoff targets calculate. Confirm post-intro APR and whether interest is deferred/retroactive on the statement."
+    "status": "Paid Off (Completed)",
+    "notes": "PAID OFF IN FULL 2026-12-17, before the 0% intro rate ended 01/15/2027. No interest should accrue; confirm on the next statement."
   },
   {
     "id": "promo-202",
