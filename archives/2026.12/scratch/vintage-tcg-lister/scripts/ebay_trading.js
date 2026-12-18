@@ -161,7 +161,7 @@ async function uploadBufferToEbayEps(imageBuffer, fileName = 'card.jpg', mimeTyp
       'X-EBAY-API-COMPATIBILITY-LEVEL': '1271',
       'X-EBAY-API-SITEID': '0',
       'X-EBAY-API-CALL-NAME': 'UploadSiteHostedPictures',
-      'X-EBAY-API-IAF-TOKEN': `Bearer ${token}`
+      'X-EBAY-API-IAF-TOKEN': token
     },
     body
   });

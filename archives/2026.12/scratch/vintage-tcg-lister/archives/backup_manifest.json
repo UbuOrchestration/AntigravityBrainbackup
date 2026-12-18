@@ -1,0 +1,29 @@
+[
+  {
+    "id": "backup-2026-12-18T19-18-31-318Z",
+    "reason": "update-all-quantities-10",
+    "timestamp": "2026-12-18T19:18:31.323Z",
+    "formattedDate": "12/18/2026, 2:18:31 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-18T19-18-31-318Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-18T19-06-10-811Z",
+    "reason": "published-jungle-48-live",
+    "timestamp": "2026-12-18T19:06:10.818Z",
+    "formattedDate": "12/18/2026, 2:06:10 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-18T19-06-10-811Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-18T19-04-40-274Z",
+    "reason": "stage-jungle-48",
+    "timestamp": "2026-12-18T19:04:40.278Z",
+    "formattedDate": "12/18/2026, 2:04:40 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-18T19-04-40-274Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  }
+]
