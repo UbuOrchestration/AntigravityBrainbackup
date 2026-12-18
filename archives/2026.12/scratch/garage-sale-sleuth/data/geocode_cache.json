@@ -1,0 +1,67 @@
+{
+  "6649 amory ct, unit 7, winter park, fl, 32792": {
+    "lat": 28.594803981555,
+    "lon": -81.300422651538,
+    "precision": "street"
+  },
+  "2872 yonkers court, oviedo, fl, 32765": {
+    "lat": 28.632722033407,
+    "lon": -81.194987305952,
+    "precision": "street"
+  },
+  "2578 ekana drive, oviedo, fl, 32765": {
+    "lat": 28.640628776099,
+    "lon": -81.168107396616,
+    "precision": "street"
+  },
+  "1540 westchester ave., winter park, fl, 32789": {
+    "lat": 28.583586258557,
+    "lon": -81.370560763595,
+    "precision": "street"
+  },
+  "4243 down point lane, windermere, fl, 34786": {
+    "lat": 28.499712522691,
+    "lon": -81.515969070949,
+    "precision": "street"
+  },
+  "1125 new york ave, saint cloud, fl, 34769": {
+    "lat": 28.247726973768,
+    "lon": -81.283487596874,
+    "precision": "street"
+  },
+  "3905 spring creek lane, titusville, fl, 32780": {
+    "lat": 28.568594168491,
+    "lon": -80.825945754791,
+    "precision": "street"
+  },
+  "621 loxley ct,, titusville, fl, 32780": {
+    "lat": 28.54610555629,
+    "lon": -80.804326962383,
+    "precision": "street"
+  },
+  "2263 addison avenue, clermont, fl, 34711": {
+    "lat": 28.515279366127,
+    "lon": -81.712901909322,
+    "precision": "street"
+  },
+  "2317 edmonton court, clermont, fl, 34711": {
+    "lat": 28.500989533894,
+    "lon": -81.713030890302,
+    "precision": "street"
+  },
+  "13726 tybee beach ln, orlando, fl, 32827": {
+    "lat": 28.355960277945,
+    "lon": -81.247458802669,
+    "precision": "street"
+  },
+  "2573 silver star road, orlando, fl, 32804": {
+    "lat": 28.578202398807,
+    "lon": -81.414184977309,
+    "precision": "street"
+  },
+  "1302 buckwood dr, orlando, fl, 32806": {
+    "lat": 28.501649585971,
+    "lon": -81.361797229821,
+    "precision": "street"
+  }
+}

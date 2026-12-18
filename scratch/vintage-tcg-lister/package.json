@@ -1,0 +1,13 @@
+{
+  "name": "kannem-vintage-tcg-lister",
+  "version": "1.0.0",
+  "description": "KANNEM Vintage Pokemon TCG Bulk Ingestion, Comping, Hybrid Routing & eBay Arbitrage Dispatcher",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

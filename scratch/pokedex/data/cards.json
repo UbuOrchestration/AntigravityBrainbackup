@@ -39012,7 +39012,7 @@
     "finish": "Holo",
     "edition": "Cosmos Holo Promo",
     "language": "English",
-    "quantity": 1,
+    "quantity": 2,
     "estimatedCondition": "Raw",
     "costBasis": 0,
     "image": {
@@ -39067,12 +39067,6 @@
             "pop": null,
             "note": null,
             "source": null
-          },
-          "TAG": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
           }
         },
         "5": {
@@ -39089,12 +39083,6 @@
             "source": null
           },
           "CGC": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
-          },
-          "TAG": {
             "price": null,
             "pop": null,
             "note": null,
@@ -39119,12 +39107,6 @@
             "pop": null,
             "note": null,
             "source": null
-          },
-          "TAG": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
           }
         },
         "7": {
@@ -39141,12 +39123,6 @@
             "source": null
           },
           "CGC": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
-          },
-          "TAG": {
             "price": null,
             "pop": null,
             "note": null,
@@ -39171,12 +39147,6 @@
             "pop": null,
             "note": null,
             "source": null
-          },
-          "TAG": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
           }
         },
         "9": {
@@ -39193,12 +39163,6 @@
             "source": null
           },
           "CGC": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
-          },
-          "TAG": {
             "price": null,
             "pop": null,
             "note": null,
@@ -39223,12 +39187,6 @@
             "pop": null,
             "note": null,
             "source": null
-          },
-          "TAG": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
           }
         },
         "9.5": {
@@ -39249,26 +39207,18 @@
             "pop": null,
             "note": null,
             "source": null
-          },
-          "TAG": {
-            "price": null,
-            "pop": null,
-            "note": null,
-            "source": null
           }
         }
       },
       "totalPopByGrader": {
         "PSA": null,
         "BGS": null,
-        "CGC": null,
-        "TAG": null
+        "CGC": null
       },
       "gradingFeeEstimate": {
         "PSA": 39.99,
-        "CGC": 20,
         "BGS": 79.95,
-        "TAG": 39.95
+        "CGC": 20
       },
       "popSource": "PSA / PriceCharting Reports",
       "popUpdatedAt": "2026-12-14T06:59:03.661Z"
@@ -39284,7 +39234,7 @@
     ],
     "notes": "POP Series 3 Blister Cosmos Holo Rare. Loses money vs raw at PSA 7 & 8 — sell raw.",
     "createdAt": "2026-12-14T06:59:03.869Z",
-    "updatedAt": "2026-12-14T06:59:03.869Z"
+    "updatedAt": "2026-12-18T18:02:36.954Z"
   },
   {
     "id": "cubone-60-112-rev",
@@ -56481,5 +56431,238 @@
     "notes": "EX FireRed & LeafGreen Energy Foil Reverse Holo Uncommon Trainer. Sparse PSA 7-8 pop — sell raw.",
     "createdAt": "2026-12-18T00:43:36.873Z",
     "updatedAt": "2026-12-18T00:43:36.873Z"
+  },
+  {
+    "id": "darkness-cube-01-119-147-rev",
+    "name": "Darkness Cube 01",
+    "set": "Aquapolis",
+    "year": 2003,
+    "cardNumber": "119/147",
+    "finish": "Reverse Holo",
+    "edition": "e-Reader Rev Holo",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/darkness-cube-01-119-147-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/-GoAAeSwaINrHNgD/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/267870435256?_skw=Pokemon+Darkness+Cube+01+119%2F147+Aquapolis+Reverse+Holo&hash=item3e5e5277b8:g:-GoAAeSwaINrHNgD",
+      "confirmed": true,
+      "fetchedAt": "2026-12-18T18:02:36.748Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 10.64,
+      "activeMinPrice": 4.04,
+      "activeMaxPrice": 23,
+      "activeSampleSize": 15,
+      "activeSource": "eBay Browse API (Active <= 120d, n=15)",
+      "soldAvgPrice": 5.5,
+      "soldMinPrice": 4,
+      "soldMaxPrice": 8,
+      "soldSampleSize": 10,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-18T18:02:36.748Z"
+    },
+    "platforms": {
+      "ebaySold120d": 5.5,
+      "ebayActive120d": 10.64,
+      "priceChartingRaw": 5.5,
+      "tcgplayerMarket": 5.5
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 5.5,
+        "lowPrice": 4,
+        "highPrice": 8
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 20,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 22,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 40.37,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": null,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 39.99,
+        "BGS": 79.95,
+        "CGC": 20
+      },
+      "popSource": "PSA / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-18T18:02:36.748Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-18",
+        "ebaySold120d": 5.5,
+        "ebayActive120d": 10.64,
+        "tcgplayerMarket": 5.5,
+        "priceChartingRaw": 5.5
+      }
+    ],
+    "notes": "Aquapolis e-Reader Reverse Holo Uncommon Technical Machine Trainer. Loses money through PSA 9 — sell raw.",
+    "createdAt": "2026-12-18T18:02:36.926Z",
+    "updatedAt": "2026-12-18T18:02:36.926Z"
   }
 ]

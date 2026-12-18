@@ -993,6 +993,25 @@
         "Avalon Park Town Center Weekend Stroll (Saturday & Sunday Daytime)",
         "Boxi Park Open-Air Family Lawn (Lake Nona) (Saturday & Sunday, Dec 12 – Dec 13 (Opens 12:00 PM))"
       ]
+    },
+    {
+      "date": "2026-12-18T18:00:08.336Z",
+      "subjectWeekend": "Dec 18 – Dec 20, 2026",
+      "weekendDates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "liveEvents": [
+        "FOTO FEST VOL. V (Sun, Dec 20)",
+        "LEMON DROP & SEAFOOD FESTIVAL (Sun, Dec 20)",
+        "Sol Cafe - 100% R&B Experience - Ugly X-Mas Sweater Edition (Sun, Dec 20)"
+      ],
+      "staples": [
+        "Orlando Farmers Market at Lake Eola (Sunday, Dec 20 (10:00 AM – 3:00 PM))",
+        "Avalon Park Town Center Weekend Stroll (Saturday & Sunday Daytime)",
+        "Boxi Park Open-Air Family Lawn (Lake Nona) (Saturday & Sunday, Dec 19 – Dec 20 (Opens 12:00 PM))"
+      ]
     }
   ]
 }

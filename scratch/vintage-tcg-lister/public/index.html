@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vintage TCG Lister — KANNEM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand-group">
+      <div class="brand-mark" title="KANNEM Vintage TCG Lister">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="kFrame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#00f5d4"/>
+              <stop offset="55%" stop-color="#1ea8ff"/>
+              <stop offset="100%" stop-color="#000A66"/>
+            </linearGradient>
+          </defs>
+          <rect x="2.5" y="2.5" width="43" height="43" rx="12" fill="#0b1120" stroke="url(#kFrame)" stroke-width="1.9"/>
+          <rect x="13" y="10" width="17" height="24" rx="3" fill="#12192b" stroke="#1ea8ff" stroke-width="1.5"/>
+          <rect x="18" y="14" width="17" height="24" rx="3" fill="#0b1120" stroke="#00f5d4" stroke-width="1.7"/>
+          <circle cx="26.5" cy="26" r="4.2" stroke="#00f5d4" stroke-width="1.6"/>
+          <path d="M22.3 26H30.7" stroke="#00f5d4" stroke-width="1.4"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">VINTAGE TCG LISTER</div>
+        <div class="brand-sub mono">POKÉDEX COMPS × EBAY ARBITRAGE DISPATCHER</div>
+      </div>
+    </div>
+
+    <nav class="header-nav">
+      <button class="nav-tab active" data-tab="ingest">
+        <i class="fa-solid fa-mobile-screen-button"></i>
+        <span>1. Phone Ingest</span>
+      </button>
+      <button class="nav-tab" data-tab="inventory">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>2. Bulk Inventory</span>
+        <span class="nav-badge mono" id="badge-cards">0</span>
+      </button>
+      <button class="nav-tab" data-tab="staged">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>3. Staged &amp; Self-QC</span>
+        <span class="nav-badge mono" id="badge-staged">0</span>
+      </button>
+      <button class="nav-tab" data-tab="settings">
+        <i class="fa-solid fa-sliders"></i>
+        <span>4. Store &amp; Rules</span>
+      </button>
+    </nav>
+
+    <div class="header-pills">
+      <div class="status-pill" id="vault-pill" title="Personal Pokédex Vault is strictly isolated">
+        <i class="fa-solid fa-lock text-teal"></i>
+        <span class="mono" id="vault-pill-text">VAULT ISOLATED</span>
+      </div>
+      <div class="status-pill" id="ebay-pill" title="Production eBay Trading & Browse API Status">
+        <span class="status-dot" id="ebay-dot"></span>
+        <span class="mono" id="ebay-pill-text">CHECKING EBAY...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- KPI BAR -->
+    <section class="kpi-bar">
+      <div class="kpi-card">
+        <div class="kpi-label">BULK STACKS / PHYSICAL CARDS</div>
+        <div class="kpi-val mono"><span id="kpi-distinct">0</span> <span class="kpi-dim">/ <span id="kpi-physical">0</span> cards</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">HYBRID ROUTING SPLIT</div>
+        <div class="kpi-val mono text-teal" id="kpi-routing">0 Singles · 0 Sets · 0 Lots</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">STAGED GROSS / EST. NET</div>
+        <div class="kpi-val mono text-green"><span id="kpi-gross">$0.00</span> <span class="kpi-dim">/ <span id="kpi-net">$0.00</span> net</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">SELF-QC AUDIT STATUS</div>
+        <div class="kpi-val mono" id="kpi-qc">NO DRAFTS</div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 1: PHONE LIST INGESTION ==================== -->
+    <section id="tab-ingest" class="tab-panel active">
+      <div class="two-col">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2><i class="fa-solid fa-paste text-teal"></i> Paste Card List from Gemini Mobile</h2>
+              <p class="muted">Supports pipe-separated Gemini tables, CSV, or Pokédex shorthand (e.g. <code class="mono">Charmander 46/102 LP x4</code>) plus <code class="mono">=== Set Name ===</code> headers.</p>
+            </div>
+            <button class="btn btn-secondary" id="btn-load-sample" title="Load sample vintage non-holo bulk batch">
+              <i class="fa-solid fa-flask"></i> Load Sample Batch
+            </button>
+          </div>
+
+          <div class="defaults-row">
+            <div class="field-compact">
+              <label>Default Edition</label>
+              <select id="def-edition">
+                <option value="Unlimited" selected>Unlimited</option>
+                <option value="1st Edition">1st Edition</option>
+                <option value="Shadowless">Shadowless</option>
+              </select>
+            </div>
+            <div class="field-compact">
+              <label>Default Finish</label>
+              <select id="def-finish">
+                <option value="Non-Holo" selected>Non-Holo (Bulk)</option>
+                <option value="Reverse Holo">Reverse Holo</option>
+                <option value="Holo">Holo</option>
+              </select>
+            </div>
+            <div class="field-compact">
+              <label>Default Condition</label>
+              <select id="def-condition">
+                <option value="NM">NM (Near Mint)</option>
+                <option value="LP" selected>LP (Lightly Played)</option>
+                <option value="MP">MP (Moderately Played)</option>
+                <option value="HP">HP (Heavily Played)</option>
+                <option value="DMG">DMG (Damaged)</option>
+              </select>
+            </div>
+            <div class="field-compact">
+              <label>Optional Set Override</label>
+              <input type="text" id="def-set" placeholder="Auto-detect from # (e.g. /102)" />
+            </div>
+          </div>
+
+          <textarea id="ingest-textarea" class="ingest-box mono" rows="11" placeholder="Paste Gemini mobile list here...&#10;Example:&#10;Charmander | 46/102 | Base Set | Unlimited | Non-Holo | Common | LP | 4&#10;Squirtle | 63/102 | Base Set | Unlimited | Non-Holo | Common | NM | 2&#10;Pikachu 58/102 LP x2&#10;Rhydon 46/101 NM"></textarea>
+
+          <div class="action-bar">
+            <button class="btn btn-secondary" id="btn-preview-parse">
+              <i class="fa-solid fa-magnifying-glass"></i> Preview Parse
+            </button>
+            <button class="btn btn-primary" id="btn-commit-ingest">
+              <i class="fa-solid fa-bolt"></i> Ingest &amp; Comp 120d eBay Live
+            </button>
+          </div>
+
+          <div id="ingest-preview-wrap" class="preview-wrap hidden">
+            <div class="preview-title mono" id="ingest-preview-summary">Parsed 0 lines</div>
+            <div class="table-scroll">
+              <table class="data-table compact">
+                <thead>
+                  <tr>
+                    <th>Card Name</th>
+                    <th>#</th>
+                    <th>Resolved Vintage Set</th>
+                    <th>Edition / Finish</th>
+                    <th>Cond</th>
+                    <th>Qty</th>
+                  </tr>
+                </thead>
+                <tbody id="ingest-preview-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2><i class="fa-solid fa-wand-magic-sparkles text-blue"></i> Gemini Phone Camera Prompt</h2>
+              <p class="muted">Copy this prompt into Gemini on your phone when snapping photos of vintage bulk stacks or binder pages.</p>
+            </div>
+            <button class="btn btn-teal-outline" id="btn-copy-prompt">
+              <i class="fa-regular fa-copy"></i> Copy Prompt
+            </button>
+          </div>
+
+          <pre class="prompt-card mono" id="phone-prompt-text">Examine these vintage Pokémon cards carefully and output ONLY a plain-text pipe-separated list (no commentary, one card stack per line) in this exact format:
+
+Card Name | Number (XX/YYY) | Set Name | Edition | Finish | Rarity | Condition | Qty
+
+Rules:
+1. Read the bottom-right collector number (e.g. 46/102, 58/64, 46/101) accurately.
+2. Check for 1st Edition stamp or Shadowless border; otherwise write Unlimited.
+3. Default Finish to Non-Holo unless holographic foil is clearly visible.
+4. Rarity: Common (circle), Uncommon (diamond), or Rare (star).
+5. Estimate Condition from visible whitening/wear: NM, LP, MP, HP, or DMG (default LP if clean vintage).
+6. Group identical cards in the same condition into Qty.</pre>
+
+          <div class="info-callout">
+            <div class="callout-title"><i class="fa-solid fa-diagram-project text-teal"></i> How Hybrid Routing Works</div>
+            <ul>
+              <li><strong>Track A — Singles (<span class="mono" id="rule-single-lbl">&ge; $4.00</span>):</strong> High-value non-holo Rares, starters &amp; iconic cards get individual Cassini SEO listings (<code class="mono">183454</code>, eBay Standard Envelope <code class="mono">$1.12</code> tracked).</li>
+              <li><strong>Track B — Set "You Pick" Dropdowns (<span class="mono" id="rule-set-lbl">&ge; 3 cards/set</span>):</strong> C/UC bulk from the same set merges into a multi-variation dropdown (<code class="mono">+$0.15</code> combined shipping per extra card).</li>
+              <li><strong>Track C — Curated Vintage Bulk Lots:</strong> Remaining loose cards across sets group by Era (<code class="mono">WotC</code> / <code class="mono">EX Era</code>) in <code class="mono">183455</code> w/ USPS Ground Advantage (<code class="mono">$4.99</code>).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: BULK INVENTORY & COMPS ==================== -->
+    <section id="tab-inventory" class="tab-panel">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2><i class="fa-solid fa-boxes-stacked text-teal"></i> Vintage Bulk Inventory &amp; 120-Day Comps</h2>
+            <p class="muted">Adjust price, condition, quantity, or force any card into <code class="mono">SINGLE</code>, <code class="mono">VARIATION_SET</code>, or <code class="mono">BULK_LOT</code>. Upload real photos anytime to host directly on eBay EPS.</p>
+          </div>
+          <div class="head-actions">
+            <input type="text" id="inv-search" class="input-sm" placeholder="Filter card or set..." />
+            <button class="btn btn-primary" id="btn-stage-hybrid">
+              <i class="fa-solid fa-gears"></i> Stage Hybrid Listings &amp; Run Self-QC
+            </button>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Photo</th>
+                <th>Card &amp; Number</th>
+                <th>Vintage Set</th>
+                <th>Edition / Finish</th>
+                <th>Cond</th>
+                <th>Qty</th>
+                <th>120d NM Anchor</th>
+                <th>List Price ($)</th>
+                <th>1-Card Net</th>
+                <th>Hybrid Track</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="inventory-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: STAGED LISTINGS & SELF-QC ==================== -->
+    <section id="tab-staged" class="tab-panel">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2><i class="fa-solid fa-clipboard-check text-teal"></i> Staged eBay Listings, 7-Point Self-QC &amp; Dispatcher</h2>
+            <p class="muted">Every listing is isolated under <code class="mono">TCG-KANNEM-*</code> SKU governance. Run a zero-risk <code class="mono">VerifyAddFixedPriceItem</code> dry-run on <code class="mono">rapid_shipel</code> before publishing live.</p>
+          </div>
+          <div class="head-actions">
+            <label class="checkbox-pill" title="Allow publishing with verified comp reference card scan when you haven't uploaded a custom photo yet">
+              <input type="checkbox" id="chk-allow-ref-photos" />
+              <span>Allow Reference Scans on Publish</span>
+            </label>
+            <button class="btn btn-secondary" id="btn-restage">
+              <i class="fa-solid fa-rotate"></i> Rebuild Drafts from Inventory
+            </button>
+          </div>
+        </div>
+
+        <div id="staged-cards-container" class="staged-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: STORE & ROUTING SETTINGS ==================== -->
+    <section id="tab-settings" class="tab-panel">
+      <div class="two-col">
+        <div class="panel">
+          <div class="panel-head">
+            <h2><i class="fa-solid fa-sliders text-teal"></i> Hybrid Routing &amp; Shipping Rules</h2>
+          </div>
+          <div class="settings-grid">
+            <div class="field-compact">
+              <label>Single Listing Threshold ($)</label>
+              <input type="number" step="0.25" id="set-single-thresh" />
+            </div>
+            <div class="field-compact">
+              <label>Min Distinct Cards for Set "You Pick"</label>
+              <input type="number" step="1" id="set-min-var-cards" />
+            </div>
+            <div class="field-compact">
+              <label>"You Pick" Per-Card Floor Price ($)</label>
+              <input type="number" step="0.05" id="set-min-var-price" />
+            </div>
+            <div class="field-compact">
+              <label>eBay Standard Envelope (&le;$20) ($)</label>
+              <input type="number" step="0.01" id="set-ese-cost" />
+            </div>
+            <div class="field-compact">
+              <label>USPS Ground Advantage (&gt;$20 / Lots) ($)</label>
+              <input type="number" step="0.05" id="set-ground-cost" />
+            </div>
+            <div class="field-compact">
+              <label>Origin Postal Code</label>
+              <input type="text" id="set-postal" />
+            </div>
+          </div>
+          <div class="action-bar">
+            <button class="btn btn-primary" id="btn-save-settings">
+              <i class="fa-solid fa-floppy-disk"></i> Save Routing Rules
+            </button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2><i class="fa-solid fa-store text-blue"></i> Live Managed Storefront (<code class="mono">TCG-KANNEM-*</code>)</h2>
+              <p class="muted">Personal items and RV Arbitrage listings on <code class="mono">rapid_shipel</code> are strictly excluded from AI modification.</p>
+            </div>
+            <button class="btn btn-secondary" id="btn-refresh-managed">
+              <i class="fa-solid fa-arrows-rotate"></i> Sync Live eBay
+            </button>
+          </div>
+          <div id="managed-active-summary" class="muted mono" style="margin-bottom:10px;">Click Sync Live eBay to inspect active TCG-KANNEM-* listings.</div>
+          <div id="managed-active-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <input type="file" id="hidden-photo-input" accept="image/*" class="hidden" />
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
