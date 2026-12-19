@@ -1,5 +1,23 @@
 [
   {
+    "id": "backup-2026-12-19T05-59-23-212Z",
+    "reason": "andy-auto-reprice",
+    "timestamp": "2026-12-19T05:59:23.220Z",
+    "formattedDate": "12/19/2026, 12:59:23 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T05-59-23-212Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
+    "id": "backup-2026-12-19T05-17-14-148Z",
+    "reason": "add-afterthought-disclaimer-all-33",
+    "timestamp": "2026-12-19T05:17:14.157Z",
+    "formattedDate": "12/19/2026, 12:17:14 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T05-17-14-148Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
     "id": "backup-2026-12-19T04-59-57-014Z",
     "reason": "remove-water-energy-801059500208",
     "timestamp": "2026-12-19T04:59:57.020Z",

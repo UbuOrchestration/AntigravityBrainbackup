@@ -90,9 +90,12 @@ function auditSingleListing(listing, options = {}) {
     violations.push(`Net proceeds after eBay fees ($${net.toFixed(2)}) below $${minNet.toFixed(2)} minimum threshold`);
   }
 
-  // 7. Mandatory Item Specifics & Variations Validation
+  // 7. Mandatory Item Specifics, Disclaimer & Variations Validation
   if (listing.itemSpecifics?.Game !== 'Pokémon TCG') {
     violations.push('Mandatory Item Specific "Game: Pokémon TCG" is missing');
+  }
+  if (!String(listing.description || '').toLowerCase().includes('item received may be a different card than the one shown depending on stock availability')) {
+    violations.push('Description missing required stock availability disclaimer');
   }
   if (listing.listingType === 'VARIATION_SET') {
     const vars = Array.isArray(listing.variations) ? listing.variations : [];

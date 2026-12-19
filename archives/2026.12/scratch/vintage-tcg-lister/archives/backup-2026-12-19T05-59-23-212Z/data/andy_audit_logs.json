@@ -1,0 +1,135 @@
+[
+  {
+    "auditId": "andy-2026-12-19-morning-mxtyw29d",
+    "agent": "Andy, the Assessor",
+    "shift": "MORNING",
+    "auditedAt": "2026-12-19T05:19:01.544Z",
+    "summary": {
+      "activeManagedListingsAudited": 33,
+      "liveEbayConfirmedCount": 34,
+      "heldDraftsPendingPhotos": 2,
+      "healthyCount": 32,
+      "pricingFlagsCount": 1,
+      "underpricedCount": 0,
+      "overpricedCount": 1,
+      "marginAlertsCount": 0,
+      "contentIntegrityIssuesCount": 0
+    },
+    "pricingFlags": [
+      {
+        "type": "OVERPRICED_STALE_RISK",
+        "severity": "LOW",
+        "ebayItemId": "801058138065",
+        "sku": "TCG-KANNEM-SGL-JUNGLE-32-64-WIGGLYTUFF-LP",
+        "card": "Wigglytuff 32/64 (Jungle)",
+        "ourSale": 6.99,
+        "ourShip": 2.29,
+        "ourDeliv": 9.28,
+        "netProceeds": 6.4,
+        "lpMed": 5,
+        "nmMed": 6.5,
+        "targetDeliv": 6.5,
+        "recommendedSale": 3.99,
+        "reason": "Priced $2.78 above NM median ($9.28 vs NM $6.5)"
+      }
+    ],
+    "contentIntegrityFlags": [],
+    "heldDrafts": [
+      {
+        "sku": "TCG-KANNEM-SGL-WOTC-BLACK-STAR-PROMOS-5-DRAGONITE",
+        "title": "Pokemon Dragonite 5 Wizards Black Star Promo 1999 Movie WotC MP/HP Vintage TCG",
+        "status": "AWAITING_PHOTOS",
+        "price": 29.99
+      },
+      {
+        "sku": "TCG-KANNEM-SGL-FOSSIL-19-62-DRAGONITE-MP-15",
+        "title": "Pokemon Dragonite 19/62 Fossil 1999 Unlimited Non Holo Rare MP Vintage TCG",
+        "status": "AWAITING_PHOTOS",
+        "price": 13.99
+      }
+    ]
+  },
+  {
+    "auditId": "andy-2026-12-19-morning-mxtyv15h",
+    "agent": "Andy, the Assessor",
+    "shift": "MORNING",
+    "auditedAt": "2026-12-19T05:18:12.320Z",
+    "summary": {
+      "activeManagedListingsAudited": 33,
+      "liveEbayConfirmedCount": 34,
+      "heldDraftsPendingPhotos": 2,
+      "healthyCount": 31,
+      "pricingFlagsCount": 2,
+      "underpricedCount": 1,
+      "overpricedCount": 1,
+      "marginAlertsCount": 0,
+      "contentIntegrityIssuesCount": 2
+    },
+    "pricingFlags": [
+      {
+        "type": "UNDERPRICED_OPPORTUNITY",
+        "severity": "MEDIUM",
+        "ebayItemId": "801059499326",
+        "sku": "TCG-KANNEM-SGL-EX-UNSEEN-FORCES-29-115-LUGIA-LP-7",
+        "card": "Lugia 29/115 (EX Unseen Forces)",
+        "ourSale": 34.99,
+        "ourShip": 4.99,
+        "ourDeliv": 39.98,
+        "netProceeds": 29.93,
+        "lpMed": 77.48,
+        "nmMed": 36,
+        "targetDeliv": 56.74,
+        "recommendedSale": 51.95,
+        "reason": "Leaving ~$16.76 on table (Our Deliv $39.98 vs LP $77.48 / NM $36)"
+      },
+      {
+        "type": "OVERPRICED_STALE_RISK",
+        "severity": "LOW",
+        "ebayItemId": "801058138065",
+        "sku": "TCG-KANNEM-SGL-JUNGLE-32-64-WIGGLYTUFF-LP",
+        "card": "Wigglytuff 32/64 (Jungle)",
+        "ourSale": 6.99,
+        "ourShip": 2.29,
+        "ourDeliv": 9.28,
+        "netProceeds": 6.4,
+        "lpMed": 5,
+        "nmMed": 6.5,
+        "targetDeliv": 6.5,
+        "recommendedSale": 3.99,
+        "reason": "Priced $2.78 above NM median ($9.28 vs NM $6.5)"
+      }
+    ],
+    "contentIntegrityFlags": [
+      {
+        "ebayItemId": "801059500693",
+        "sku": "TCG-KANNEM-SGL-TEAM-ROCKET-22-82-DARK-DRAGONITE-L",
+        "title": "Pokemon Dark Dragonite 22/82 Team Rocket 2000 Unlimited Non Holo Rare LP Vintage",
+        "issues": [
+          "Local photo filename (b2-12-dark-dragonite-22-82-team-rocket.jpg) does not match card \"Dark Dragonite\""
+        ]
+      },
+      {
+        "ebayItemId": "801058137467",
+        "sku": "TCG-KANNEM-SGL-JUNGLE-22-64-MR-MIME-LP",
+        "title": "Pokemon Mr Mime 22/64 Jungle 1999 Unlimited Non Holo Rare NM/LP Vintage TCG",
+        "issues": [
+          "Local photo filename (jungle-22-64-mr-mime-22.jpg) does not match card \"Mr. Mime\""
+        ]
+      }
+    ],
+    "heldDrafts": [
+      {
+        "sku": "TCG-KANNEM-SGL-WOTC-BLACK-STAR-PROMOS-5-DRAGONITE",
+        "title": "Pokemon Dragonite 5 Wizards Black Star Promo 1999 Movie WotC MP/HP Vintage TCG",
+        "status": "AWAITING_PHOTOS",
+        "price": 29.99
+      },
+      {
+        "sku": "TCG-KANNEM-SGL-FOSSIL-19-62-DRAGONITE-MP-15",
+        "title": "Pokemon Dragonite 19/62 Fossil 1999 Unlimited Non Holo Rare MP Vintage TCG",
+        "status": "AWAITING_PHOTOS",
+        "price": 13.99
+      }
+    ]
+  }
+]

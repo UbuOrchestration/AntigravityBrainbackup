@@ -125,7 +125,9 @@ function buildSingleListingPayload(card, settings = {}) {
     `• Edition & Finish: ${card.edition} | ${card.finish}${card.rarity ? ` | ${card.rarity}` : ''}`,
     `• Packaging: Ships securely inside a penny sleeve, rigid toploader, and team bag.`,
     `• Tracked US Domestic Shipping: ${useEse ? `eBay Standard Envelope with tracking ($${shippingCost.toFixed(2)} first card, +$0.20 each additional card — US Only, no international).` : 'USPS Ground Advantage with full tracking in bubble mailer (US Only).'}`,
-    `• Multi-Card Discount: Combine multiple vintage singles or "You Pick" cards in your cart to save automatically!`
+    `• Multi-Card Discount: Combine multiple vintage singles or "You Pick" cards in your cart to save automatically!`,
+    '',
+    'Item received may be a different card than the one shown depending on stock availability.'
   ].join('\n');
 
   const customEps = Array.isArray(card.epsHostedUrls) ? card.epsHostedUrls.filter(Boolean) : [];
@@ -242,7 +244,9 @@ function buildVariationSetListingPayload(group, settings = {}) {
     `• Exact Condition Listed Per Card: Every dropdown option displays that specific card's graded condition (NM = Near Mint, LP = Lightly Played, MP = Moderately Played, HP = Heavily Played).`,
     `• Combined Tracked US Shipping: Only $${shippingCost.toFixed(2)} eBay Standard Envelope tracked shipping on your first card, plus just $0.20 for each additional card (US Domestic Only, no international)! Orders over $20 or 15+ cards automatically upgrade to USPS Ground Advantage bubble mailer protection.`,
     `• Secure Protection: Cards ship sleeved in rigid toploaders / semi-rigid card savers inside a sealed team bag.`,
-    `• Tip: Use "Add to Cart" for each card you need from the dropdown before checking out so combined shipping & multi-card savings apply automatically!`
+    `• Tip: Use "Add to Cart" for each card you need from the dropdown before checking out so combined shipping & multi-card savings apply automatically!`,
+    '',
+    'Item received may be a different card than the one shown depending on stock availability.'
   ].join('\n');
 
   return {
@@ -314,7 +318,9 @@ function buildBulkLotListingPayload(lot, index, settings = {}) {
     ...manifestLines,
     '',
     `• Sets Included: ${uniqueSets.join(', ') || 'Authentic Vintage Pokémon Sets'}`,
-    `• Protection & Shipping: Ships securely sleeved & team-bagged via tracked USPS Ground Advantage.`
+    `• Protection & Shipping: Ships securely sleeved & team-bagged via tracked USPS Ground Advantage.`,
+    '',
+    'Item received may be a different card than the one shown depending on stock availability.'
   ].join('\n');
 
   return {

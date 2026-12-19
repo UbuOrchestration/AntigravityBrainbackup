@@ -411,6 +411,8 @@ async function getManagedActiveTcgListings() {
   for (const b of itemBlocks) {
     const sku = (b.match(/<SKU>(.*?)<\/SKU>/) || [])[1] || '';
     if (!sku.startsWith('TCG-KANNEM-')) continue; // STRICT RULE: Never touch personal or RV items!
+    const status = (b.match(/<ListingStatus>(.*?)<\/ListingStatus>/) || [])[1] || 'Active';
+    if (status !== 'Active') continue;
     const itemId = (b.match(/<ItemID>(.*?)<\/ItemID>/) || [])[1] || '';
     const title = (b.match(/<Title>([\s\S]*?)<\/Title>/) || [])[1] || '';
     const price = parseFloat((b.match(/<CurrentPrice[^>]*>(.*?)<\/CurrentPrice>/) || [])[1] || '0');

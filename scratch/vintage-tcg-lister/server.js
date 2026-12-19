@@ -9,6 +9,7 @@ const { compVintageCard, computeEbayFeeBreakdown } = require('./scripts/ebay_com
 const { classifyCardsPreview } = require('./scripts/hybrid_router');
 const { generateHybridStagedListings } = require('./scripts/cassini_tcg');
 const { auditSingleListing, runBatchSelfQc } = require('./scripts/self_qc');
+const { runAndyAudit, ANDY_LOG_FILE } = require('./scripts/andy_assessor');
 const {
   getSellerHealth,
   uploadBufferToEbayEps,
@@ -648,6 +649,21 @@ app.post('/api/ebay/end/:itemId', async (req, res) => {
     }
     runBackup('end-listing');
     res.json(out);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ==================== ANDY, THE ASSESSOR ENDPOINTS ====================
+app.get('/api/andy/logs', (req, res) => {
+  const logs = readJson(ANDY_LOG_FILE, []);
+  res.json({ logs, latest: logs[0] || null });
+});
+
+app.post('/api/andy/run', async (req, res) => {
+  try {
+    const { report, latestMdPath } = await runAndyAudit();
+    res.json({ report, latestMdPath });
   } catch (err) {
     res.status(500).json({ error: err.message });
   }

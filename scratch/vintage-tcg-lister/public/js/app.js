@@ -87,6 +87,7 @@ async function refreshAll() {
     renderInventoryTable();
     renderStagedListings();
     populateSettingsForm();
+    loadAndyReport();
   } catch (err) {
     toast(`Load error: ${err.message}`, true);
   }
@@ -609,5 +610,70 @@ window.endManagedItem = async (itemId, sku) => {
     toast(err.message, true);
   }
 };
+
+// ==================== TAB 5: ANDY, THE ASSESSOR ====================
+async function loadAndyReport() {
+  try {
+    const data = await api('/api/andy/logs');
+    renderAndyReport(data.latest);
+  } catch {}
+}
+
+function renderAndyReport(rep) {
+  const el = document.getElementById('andy-report-container');
+  if (!el) return;
+  if (!rep) {
+    el.innerHTML = `<div class="muted" style="padding:20px;text-align:center;">No audit runs recorded yet — click <strong>Run Andy Audit Now</strong>.</div>`;
+    return;
+  }
+  const s = rep.summary;
+  const contentHtml = rep.contentIntegrityFlags.length === 0
+    ? `<div class="qc-dryrun-ok" style="margin:8px 0;">✅ 100% CLEAN — All ${s.activeManagedListingsAudited} active listings match photo, title, card #, US-only shipping, and stock disclaimer.</div>`
+    : rep.contentIntegrityFlags.map(f => `<div class="qc-err">❌ #${esc(f.ebayItemId)} (${esc(f.sku)}): ${esc(f.issues.join(' | '))}</div>`).join('');
+
+  const priceHtml = rep.pricingFlags.length === 0
+    ? `<div class="qc-dryrun-ok" style="margin:8px 0;">✅ 100% OPTIMAL — All listings sit inside healthy LP–NM competitive profit bounds.</div>`
+    : `<table class="data-table compact" style="margin-top:8px;">
+        <thead><tr><th>Flag</th><th>Card</th><th>Our Price (Deliv.)</th><th>Market LP / NM</th><th>Suggested Sale</th><th>Reason</th></tr></thead>
+        <tbody>
+          ${rep.pricingFlags.map(f => `
+            <tr>
+              <td class="mono ${f.type === 'UNDERPRICED_OPPORTUNITY' ? 'text-teal' : 'text-amber'}">${esc(f.type)}</td>
+              <td><strong>${esc(f.card)}</strong><div class="mono muted">#${esc(f.ebayItemId)}</div></td>
+              <td class="mono">$${Number(f.ourSale).toFixed(2)} ($${Number(f.ourDeliv || 0).toFixed(2)})</td>
+              <td class="mono">LP $${f.lpMed ?? '—'} / NM $${f.nmMed ?? '—'}</td>
+              <td class="mono text-green"><strong>${f.autoRepricedTo ? `AUTO -> $${Number(f.autoRepricedTo).toFixed(2)}` : `$${f.recommendedSale ?? f.ourSale}`}</strong></td>
+              <td>${esc(f.reason)}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>`;
+
+  el.innerHTML = `
+    <div class="mono muted" style="margin-bottom:12px;">
+      Latest Run: <strong>${esc(rep.shift)}</strong> (${esc(new Date(rep.auditedAt).toLocaleString())}) · Audited: <strong>${s.activeManagedListingsAudited}</strong> active (eBay live: ${s.liveEbayConfirmedCount}) · Healthy: <strong class="text-green">${s.healthyCount}</strong> · Pricing Flags: <strong class="text-amber">${s.pricingFlagsCount}</strong> · Content Issues: <strong class="${s.contentIntegrityIssuesCount ? 'text-red' : 'text-green'}">${s.contentIntegrityIssuesCount}</strong>
+    </div>
+    <h3 style="font-size:14px;margin-bottom:4px;">1. Photo, Title &amp; Description Alignment</h3>
+    ${contentHtml}
+    <h3 style="font-size:14px;margin:16px 0 4px;">2. Profitability &amp; Competitive Pricing</h3>
+    ${priceHtml}
+  `;
+}
+
+document.getElementById('btn-run-andy')?.addEventListener('click', async () => {
+  const btn = document.getElementById('btn-run-andy');
+  try {
+    btn.disabled = true;
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Andy Auditing Live Store...';
+    const data = await api('/api/andy/run', { method: 'POST' });
+    renderAndyReport(data.report);
+    toast('Andy completed full store & pricing audit!');
+  } catch (err) {
+    toast(err.message, true);
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '<i class="fa-solid fa-magnifying-glass-dollar"></i> Run Andy Audit Now';
+  }
+});
 
 refreshAll();

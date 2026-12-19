@@ -54,6 +54,10 @@
         <i class="fa-solid fa-sliders"></i>
         <span>4. Store &amp; Rules</span>
       </button>
+      <button class="nav-tab" data-tab="andy">
+        <i class="fa-solid fa-user-check"></i>
+        <span>5. Andy Assessor</span>
+      </button>
     </nav>
 
     <div class="header-pills">
@@ -318,6 +322,22 @@ Rules:
           <div id="managed-active-summary" class="muted mono" style="margin-bottom:10px;">Click Sync Live eBay to inspect active TCG-KANNEM-* listings.</div>
           <div id="managed-active-list"></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: ANDY, THE ASSESSOR ==================== -->
+    <section id="tab-andy" class="tab-panel">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2><i class="fa-solid fa-user-shield text-teal"></i> Andy, the Assessor — Twice-Daily Storefront &amp; Pricing Auditor</h2>
+            <p class="muted">Audits profitability vs. live competitive comps (preventing underpriced giveaways or stale overpricing) and verifies photo, title, and description match + required stock disclaimer on every Pokémon listing.</p>
+          </div>
+          <button class="btn btn-primary" id="btn-run-andy">
+            <i class="fa-solid fa-magnifying-glass-dollar"></i> Run Andy Audit Now
+          </button>
+        </div>
+        <div id="andy-report-container" class="muted">Loading Andy's latest audit report...</div>
       </div>
     </section>
   </main>

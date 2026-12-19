@@ -1329,12 +1329,12 @@
     "nmItemAnchor": 6.99,
     "activeDeliveredAvg": 9.28,
     "compSampleSize": 12,
-    "recommendedPrice": 6.99,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 9.28,
-      "ebayFee": 1.53,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.4
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/BwcAAeSwrZ5rE0c5/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/237228207061",
@@ -1349,7 +1349,7 @@
     "ebayItemId": "801058138065",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T05:59:23.209Z"
   },
   {
     "id": "jungle-33-64-unlimited-lp",
