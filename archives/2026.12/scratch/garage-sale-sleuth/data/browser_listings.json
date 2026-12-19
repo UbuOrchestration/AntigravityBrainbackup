@@ -1,0 +1,15 @@
+{
+  "fetchedDateEt": "2026-12-19",
+  "sourcesChecked": [],
+  "blockedSources": [
+    {
+      "source": "Facebook Marketplace (32825 Public)",
+      "reason": "BLOCKED / WEBVIEW_UNAVAILABLE: conversation is not open in any Hub window"
+    },
+    {
+      "source": "Orlando Craigslist (gms)",
+      "reason": "BLOCKED / WEBVIEW_UNAVAILABLE: conversation is not open in any Hub window"
+    }
+  ],
+  "listings": []
+}
