@@ -63,6 +63,7 @@ const VINTAGE_SETS = [
 // Official eBay Category 183454 Ungraded (4000) Condition Descriptor 40001 mapping
 const CONDITION_MAP = {
   NM: { code: 'NM', label: 'Near Mint', ebayConditionId: '4000', descriptorId: '40001', descriptorValueId: '400010', descriptorLabel: 'Near mint or better', multiplier: 1.00 },
+  'NM/LP': { code: 'NM/LP', label: 'Near Mint to Lightly Played', ebayConditionId: '4000', descriptorId: '40001', descriptorValueId: '400010', descriptorLabel: 'Near mint or better', multiplier: 0.95 },
   LP: { code: 'LP', label: 'Lightly Played', ebayConditionId: '4000', descriptorId: '40001', descriptorValueId: '400015', descriptorLabel: 'Lightly played (Excellent)', multiplier: 0.85 },
   MP: { code: 'MP', label: 'Moderately Played', ebayConditionId: '4000', descriptorId: '40001', descriptorValueId: '400016', descriptorLabel: 'Moderately played (Very good)', multiplier: 0.68 },
   HP: { code: 'HP', label: 'Heavily Played', ebayConditionId: '4000', descriptorId: '40001', descriptorValueId: '400017', descriptorLabel: 'Heavily played (Poor)', multiplier: 0.48 },
@@ -71,13 +72,14 @@ const CONDITION_MAP = {
 
 function normalizeCondition(raw) {
   const s = String(raw || '').trim().toUpperCase();
-  if (!s) return CONDITION_MAP.LP; // Safe realistic default for vintage bulk when unspecified
+  if (!s) return CONDITION_MAP['NM/LP'];
+  if (/^(NM\/LP|LP\/NM|NM-LP|LP-NM)\b/.test(s)) return CONDITION_MAP['NM/LP'];
   if (/^(MP|VG|VERY\s*GOOD|MOD\s*PLAY|MODERATE\s*PLAY|MODERATELY\s*PLAYED|PL|PLAYED)\b/.test(s)) return CONDITION_MAP.MP;
   if (/^(NM|MINT|NEAR\s*MINT|NM-MT|NM\/M)\b|^M$/.test(s)) return CONDITION_MAP.NM;
   if (/^(LP|EX|EXC|EXCELLENT|LIGHT\s*PLAY|LIGHTLY\s*PLAYED|VLP)\b/.test(s)) return CONDITION_MAP.LP;
   if (/^(DMG|DAMAGED|CREASED|POOR|TORN)\b/.test(s)) return CONDITION_MAP.DMG;
   if (/^(HP|HEAVY\s*PLAY|HEAVILY\s*PLAYED)\b/.test(s)) return CONDITION_MAP.HP;
-  return CONDITION_MAP.LP;
+  return CONDITION_MAP['NM/LP'];
 }
 
 function normalizeEdition(raw) {

@@ -273,7 +273,7 @@ function renderInventoryTable() {
         <td>${esc(c.edition)}<div class="muted">${esc(c.finish)}</div></td>
         <td>
           <select class="inline-select" onchange="updateCardField('${c.id}', { condition: this.value })">
-            ${['NM', 'LP', 'MP', 'HP', 'DMG'].map(code => `<option value="${code}" ${c.condition === code ? 'selected' : ''}>${code}</option>`).join('')}
+            ${['NM', 'NM/LP', 'LP', 'MP', 'HP', 'DMG'].map(code => `<option value="${code}" ${c.condition === code ? 'selected' : ''}>${code}</option>`).join('')}
           </select>
         </td>
         <td>

@@ -1,5 +1,23 @@
 [
   {
+    "id": "backup-2026-12-19T00-27-20-422Z",
+    "reason": "adjust-nm-filter-and-prices",
+    "timestamp": "2026-12-19T00:27:20.431Z",
+    "formattedDate": "12/18/2026, 7:27:20 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T00-27-20-422Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-19T00-24-02-876Z",
+    "reason": "update-all-condition-nmlp",
+    "timestamp": "2026-12-19T00:24:02.884Z",
+    "formattedDate": "12/18/2026, 7:24:02 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T00-24-02-876Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
     "id": "backup-2026-12-18T19-18-31-318Z",
     "reason": "update-all-quantities-10",
     "timestamp": "2026-12-18T19:18:31.323Z",
