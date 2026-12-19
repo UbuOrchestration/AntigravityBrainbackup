@@ -1,5 +1,2795 @@
 [
   {
+    "id": "lst-b8-1-light-wigglytuff",
+    "sku": "TCG-KANNEM-SGL-B8-1-LIGHT-WIGGLYTUFF-54-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Light Wigglytuff 54/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Light Wigglytuff (54/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 16.99,
+    "quantity": 2,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Light Wigglytuff",
+      "Character": "Wigglytuff",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "54/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/SYUAAeSwSk1q808q/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-1-light-wigglytuff"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 19.28,
+      "ebayFee": 2.95,
+      "actualPostageCost": 1.35,
+      "netProceeds": 14.98
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061149906",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061149906",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:03.875Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-1-LIGHT-WIGGLYTUFF-54-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.384Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:33.337Z"
+    },
+    "publishedAt": "2026-12-19T15:48:03.875Z"
+  },
+  {
+    "id": "lst-b8-3-light-machoke",
+    "sku": "TCG-KANNEM-SGL-B8-3-LIGHT-MACHOKE-49-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Light Machoke 49/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Light Machoke (49/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 8.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Light Machoke",
+      "Character": "Machoke",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "49/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/56AAAeSwok1q765I/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-3-light-machoke"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 10.78,
+      "ebayFee": 1.83,
+      "actualPostageCost": 1.35,
+      "netProceeds": 7.6
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061149918",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061149918",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:06.103Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-3-LIGHT-MACHOKE-49-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:34.556Z"
+    },
+    "publishedAt": "2026-12-19T15:48:06.103Z"
+  },
+  {
+    "id": "lst-b8-4-light-venomoth",
+    "sku": "TCG-KANNEM-SGL-B8-4-LIGHT-VENOMOTH-53-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Light Venomoth 53/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Light Venomoth (53/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 6.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Light Venomoth",
+      "Character": "Venomoth",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "53/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/CH4AAeSw7sxqvl6V/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-4-light-venomoth"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 9.24,
+      "ebayFee": 1.52,
+      "actualPostageCost": 1.35,
+      "netProceeds": 6.37
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061149941",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061149941",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:07.584Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-4-LIGHT-VENOMOTH-53-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:35.956Z"
+    },
+    "publishedAt": "2026-12-19T15:48:07.584Z"
+  },
+  {
+    "id": "lst-b8-5-light-vaporeon",
+    "sku": "TCG-KANNEM-SGL-B8-5-LIGHT-VAPOREON-52-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Light Vaporeon 52/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Light Vaporeon (52/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 48.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Light Vaporeon",
+      "Character": "Vaporeon",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "52/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/zHcAAeSw655q~3W2/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-5-light-vaporeon"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 53.48,
+      "ebayFee": 7.49,
+      "actualPostageCost": 4.35,
+      "netProceeds": 41.64
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061149951",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061149951",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:08.999Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-5-LIGHT-VAPOREON-52-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:37.443Z"
+    },
+    "publishedAt": "2026-12-19T15:48:08.999Z"
+  },
+  {
+    "id": "lst-b8-8-dark-sandslash",
+    "sku": "TCG-KANNEM-SGL-B8-8-DARK-SANDSLASH-18-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Sandslash 18/109 EX Team Rocket Returns Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Sandslash (18/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 19.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Sandslash",
+      "Character": "Sandslash",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "18/109",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/-EQAAeSwjk1q4pjI/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-8-dark-sandslash"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 21.78,
+      "ebayFee": 3.29,
+      "actualPostageCost": 1.35,
+      "netProceeds": 17.14
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061149961",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061149961",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:10.497Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-8-DARK-SANDSLASH-18-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:38.817Z"
+    },
+    "publishedAt": "2026-12-19T15:48:10.497Z"
+  },
+  {
+    "id": "lst-b8-9-dark-golbat",
+    "sku": "TCG-KANNEM-SGL-B8-9-DARK-GOLBAT-34-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Golbat 34/109 EX Team Rocket Returns Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Golbat (34/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 6.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Golbat",
+      "Character": "Golbat",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "34/109",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/AaoAAeSwIf9qjRD-/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-9-dark-golbat"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 9.28,
+      "ebayFee": 1.53,
+      "actualPostageCost": 1.35,
+      "netProceeds": 6.4
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150003",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150003",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:11.902Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-9-DARK-GOLBAT-34-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:40.472Z"
+    },
+    "publishedAt": "2026-12-19T15:48:11.902Z"
+  },
+  {
+    "id": "lst-b8-10-dark-dragonair",
+    "sku": "TCG-KANNEM-SGL-B8-10-DARK-DRAGONAIR-31-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Dragonair 31/109 EX Team Rocket Returns Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Dragonair (31/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 10.95,
+    "quantity": 2,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Dragonair",
+      "Character": "Dragonair",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "31/109",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/Q-oAAeSw9zFrHiwZ/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-10-dark-dragonair"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 13.24,
+      "ebayFee": 2.15,
+      "actualPostageCost": 1.35,
+      "netProceeds": 9.74
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150015",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150015",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:14.258Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-10-DARK-DRAGONAIR-31-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:41.727Z"
+    },
+    "publishedAt": "2026-12-19T15:48:14.258Z"
+  },
+  {
+    "id": "lst-b8-11-dark-ariados",
+    "sku": "TCG-KANNEM-SGL-B8-11-DARK-ARIADOS-30-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Ariados 30/109 EX Team Rocket Returns Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Ariados (30/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 4.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Ariados",
+      "Character": "Ariados",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "30/109",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/GywAAeSwcJ5rGseL/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-11-dark-ariados"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
+      "actualPostageCost": 1.35,
+      "netProceeds": 4.63
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150059",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150059",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:16.486Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-11-DARK-ARIADOS-30-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:43.237Z"
+    },
+    "publishedAt": "2026-12-19T15:48:16.486Z"
+  },
+  {
+    "id": "lst-b8-12-dark-vaporeon",
+    "sku": "TCG-KANNEM-SGL-B8-12-DARK-VAPOREON-45-82",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Vaporeon 45/82 Team Rocket 2000 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Vaporeon (45/82) — Team Rocket (2000, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2000 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 4.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Vaporeon",
+      "Character": "Vaporeon",
+      "Card Type": "Pokémon",
+      "Set": "Team Rocket",
+      "Card Number": "45/82",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2000",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/wYwAAeSweONrGbCZ/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-12-dark-vaporeon"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
+      "actualPostageCost": 1.35,
+      "netProceeds": 4.23
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150103",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150103",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:17.972Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-12-DARK-VAPOREON-45-82",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:44.517Z"
+    },
+    "publishedAt": "2026-12-19T15:48:17.972Z"
+  },
+  {
+    "id": "lst-b8-14-dark-wartortle",
+    "sku": "TCG-KANNEM-SGL-B8-14-DARK-WARTORTLE-46-82",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Wartortle 46/82 Team Rocket 2000 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Wartortle (46/82) — Team Rocket (2000, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2000 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 4.95,
+    "quantity": 2,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Wartortle",
+      "Character": "Wartortle",
+      "Card Type": "Pokémon",
+      "Set": "Team Rocket",
+      "Card Number": "46/82",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2000",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/69QAAeSw9SBrIMNG/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-14-dark-wartortle"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
+      "actualPostageCost": 1.35,
+      "netProceeds": 4.63
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150157",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150157",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:20.186Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-14-DARK-WARTORTLE-46-82",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:45.684Z"
+    },
+    "publishedAt": "2026-12-19T15:48:20.186Z"
+  },
+  {
+    "id": "lst-b8-15-dark-muk",
+    "sku": "TCG-KANNEM-SGL-B8-15-DARK-MUK-16-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Muk 16/109 EX Team Rocket Returns 2004 Unlimited Non Holo Rare LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Muk (16/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 10.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Muk",
+      "Character": "Muk",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "16/109",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/LSUAAeSwgd5rHd0P/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-15-dark-muk"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 13.24,
+      "ebayFee": 2.15,
+      "actualPostageCost": 1.35,
+      "netProceeds": 9.74
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150233",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150233",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:22.520Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-15-DARK-MUK-16-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:47.133Z"
+    },
+    "publishedAt": "2026-12-19T15:48:22.520Z"
+  },
+  {
+    "id": "lst-b8-16-dark-raticate",
+    "sku": "TCG-KANNEM-SGL-B8-16-DARK-RATICATE-17-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Raticate 17/109 EX Team Rocket Returns Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Raticate (17/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 7.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Raticate",
+      "Character": "Raticate",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "17/109",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/toIAAeSwyfhq~wZM/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-16-dark-raticate"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 10.28,
+      "ebayFee": 1.76,
+      "actualPostageCost": 1.35,
+      "netProceeds": 7.17
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150322",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150322",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:23.909Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-16-DARK-RATICATE-17-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:48.243Z"
+    },
+    "publishedAt": "2026-12-19T15:48:23.909Z"
+  },
+  {
+    "id": "lst-b8-17-dark-flaaffy",
+    "sku": "TCG-KANNEM-SGL-B8-17-DARK-FLAAFFY-33-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Flaaffy 33/109 EX Team Rocket Returns Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Flaaffy (33/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 14.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Flaaffy",
+      "Character": "Flaaffy",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "33/109",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/h9kAAeSwXpdrAmV~/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-17-dark-flaaffy"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 16.78,
+      "ebayFee": 2.62,
+      "actualPostageCost": 1.35,
+      "netProceeds": 12.81
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150367",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150367",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:25.785Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-17-DARK-FLAAFFY-33-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:49.476Z"
+    },
+    "publishedAt": "2026-12-19T15:48:25.785Z"
+  },
+  {
+    "id": "lst-b8-18-dark-magneton",
+    "sku": "TCG-KANNEM-SGL-B8-18-DARK-MAGNETON-39-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Magneton 39/109 EX Team Rocket Returns Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Magneton (39/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 4.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Magneton",
+      "Character": "Magneton",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "39/109",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/GPIAAeSw~C5qxYV8/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-18-dark-magneton"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
+      "actualPostageCost": 1.35,
+      "netProceeds": 4.63
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150429",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150429",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:28.022Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-18-DARK-MAGNETON-39-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:51.109Z"
+    },
+    "publishedAt": "2026-12-19T15:48:28.022Z"
+  },
+  {
+    "id": "lst-b8-19-dark-marowak",
+    "sku": "TCG-KANNEM-SGL-B8-19-DARK-MAROWAK-7-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Marowak 7/109 EX Team Rocket Returns Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Marowak (7/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Rare — Theme Deck Exclusive).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo (Theme Deck Exclusive) | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 31.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Marowak",
+      "Character": "Marowak",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "7/109",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/4HcAAeSwJvdqdT5A/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-19-dark-marowak"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 36.48,
+      "ebayFee": 5.23,
+      "actualPostageCost": 4.35,
+      "netProceeds": 26.9
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150509",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150509",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:29.489Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-19-DARK-MAROWAK-7-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:52.527Z"
+    },
+    "publishedAt": "2026-12-19T15:48:29.489Z"
+  },
+  {
+    "id": "lst-b8-20-dark-weezing",
+    "sku": "TCG-KANNEM-SGL-B8-20-DARK-WEEZING-42-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Weezing 42/109 EX Team Rocket Returns Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Weezing (42/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 5.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Weezing",
+      "Character": "Weezing",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "42/109",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/maEAAeSwRNxpDW95/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-20-dark-weezing"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
+      "actualPostageCost": 1.35,
+      "netProceeds": 5.1
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150524",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150524",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:31.739Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-20-DARK-WEEZING-42-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:53.547Z"
+    },
+    "publishedAt": "2026-12-19T15:48:31.739Z"
+  },
+  {
+    "id": "lst-b8-23-dark-exeggutor",
+    "sku": "TCG-KANNEM-SGL-B8-23-DARK-EXEGGUTOR-33-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Exeggutor 33/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Exeggutor (33/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 7.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Exeggutor",
+      "Character": "Exeggutor",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "33/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/W4MAAeSwCg5rI~7h/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-23-dark-exeggutor"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 10.28,
+      "ebayFee": 1.76,
+      "actualPostageCost": 1.35,
+      "netProceeds": 7.17
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150559",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150559",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:33.390Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-23-DARK-EXEGGUTOR-33-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:54.700Z"
+    },
+    "publishedAt": "2026-12-19T15:48:33.390Z"
+  },
+  {
+    "id": "lst-b8-25-dark-flaaffy",
+    "sku": "TCG-KANNEM-SGL-B8-25-DARK-FLAAFFY-34-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Flaaffy 34/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Flaaffy (34/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 6.99,
+    "quantity": 2,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Flaaffy",
+      "Character": "Flaaffy",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "34/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/7-UAAeSwJBtrG379/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-25-dark-flaaffy"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 9.28,
+      "ebayFee": 1.53,
+      "actualPostageCost": 1.35,
+      "netProceeds": 6.4
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150594",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150594",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:35.219Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-25-DARK-FLAAFFY-34-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:56.226Z"
+    },
+    "publishedAt": "2026-12-19T15:48:35.219Z"
+  },
+  {
+    "id": "lst-b8-26-dark-ariados",
+    "sku": "TCG-KANNEM-SGL-B8-26-DARK-ARIADOS-17-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Ariados 17/105 Neo Destiny 2002 Unlimited Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Ariados (17/105) — Neo Destiny (2002, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 10.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Ariados",
+      "Character": "Ariados",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "17/105",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/GzcAAeSwtKlq9x7h/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-26-dark-ariados"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 13.24,
+      "ebayFee": 2.15,
+      "actualPostageCost": 1.35,
+      "netProceeds": 9.74
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150618",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150618",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:36.868Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-26-DARK-ARIADOS-17-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:57.402Z"
+    },
+    "publishedAt": "2026-12-19T15:48:36.868Z"
+  },
+  {
+    "id": "lst-b8-28-dark-golduck",
+    "sku": "TCG-KANNEM-SGL-B8-28-DARK-GOLDUCK-35-109",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Golduck 35/109 EX Team Rocket Returns Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Golduck (35/109) — EX Team Rocket Returns (2004, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 10.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Golduck",
+      "Character": "Golduck",
+      "Card Type": "Pokémon",
+      "Set": "EX Team Rocket Returns",
+      "Card Number": "35/109",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/HLkAAeSwfUpqsKt5/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-28-dark-golduck"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 12.78,
+      "ebayFee": 2.09,
+      "actualPostageCost": 1.35,
+      "netProceeds": 9.34
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150630",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150630",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:38.693Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-28-DARK-GOLDUCK-35-109",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.385Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:47:58.579Z"
+    },
+    "publishedAt": "2026-12-19T15:48:38.693Z"
+  },
+  {
+    "id": "lst-b8-30-dark-haunter",
+    "sku": "TCG-KANNEM-SGL-B8-30-DARK-HAUNTER-36-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Haunter 36/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Haunter (36/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 22.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Haunter",
+      "Character": "Haunter",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "36/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/6eAAAeSwMPJq4Mzd/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-30-dark-haunter"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 27.48,
+      "ebayFee": 4.04,
+      "actualPostageCost": 4.35,
+      "netProceeds": 19.09
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150646",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150646",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:40.937Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-30-DARK-HAUNTER-36-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.386Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:48:00.030Z"
+    },
+    "publishedAt": "2026-12-19T15:48:40.937Z"
+  },
+  {
+    "id": "lst-b8-31-dark-omanyte",
+    "sku": "TCG-KANNEM-SGL-B8-31-DARK-OMANYTE-37-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Omanyte 37/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Omanyte (37/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 12.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Omanyte",
+      "Character": "Omanyte",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "37/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/h6oAAeSwQlhrI~2D/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b8-31-dark-omanyte"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 14.78,
+      "ebayFee": 2.36,
+      "actualPostageCost": 1.35,
+      "netProceeds": 11.07
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061150683",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150683",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:43.237Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B8-31-DARK-OMANYTE-37-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.386Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:48:01.222Z"
+    },
+    "publishedAt": "2026-12-19T15:48:43.237Z"
+  },
+  {
+    "id": "lst-b8-light-dark-rocket-neo-set",
+    "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO",
+    "listingType": "VARIATION_SET",
+    "categoryId": "183454",
+    "title": "Pokemon Neo Destiny Team Rocket Returns Light & Dark Pick Your Card LP TCG",
+    "description": "Complete Your Vintage Neo Destiny, Team Rocket & EX Team Rocket Returns Light/Dark Master Sets — Pick Your Exact Cards from the Dropdown Menu!\n\n• 100% Authentic Vintage English Pokémon TCG Singles (Unlimited Non-Holo Light & Dark prints from 2000 Team Rocket, 2002 Neo Destiny & 2004 EX Team Rocket Returns).\n• Condition & Wear: Lightly Played (LP). Items should be assumed to contain signs of play & wear.\n• Combined Tracked US Shipping: Only $2.29 eBay Standard Envelope tracked shipping on your first card, plus just $0.20 for each additional card (US Domestic Only, no international)!\n• Secure Protection: Cards ship sleeved in rigid toploaders / semi-rigid card savers inside a sealed team bag.\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 1.99,
+    "avgVariationPrice": 2.94,
+    "quantity": 16,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny & Team Rocket Vintage",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/PO8AAeSwhaRrCgGF/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/MtIAAeSwlAJqJNhw/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/4NkAAOSw6BBoVFyf/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/PdgAAeSwkWRrHJKI/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/Q5oAAeSwmQJrDfSr/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/Ny0AAeSw~VprIFaa/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/fZYAAeSwgoZq0D7d/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/Q5EAAeSwrJZrFZRH/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [
+      {
+        "cardId": "b8-2-light-dewgong",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-1",
+        "optionName": "Card",
+        "optionValue": "Light Dewgong #45/105 Neo Dest (LP)",
+        "name": "Light Dewgong",
+        "cardNumber": "45/105",
+        "condition": "LP",
+        "price": 3.99,
+        "quantity": 3,
+        "imageUrl": "https://i.ebayimg.com/images/g/PO8AAeSwhaRrCgGF/s-l1600.jpg"
+      },
+      {
+        "cardId": "b8-6-light-sunflora",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-2",
+        "optionName": "Card",
+        "optionValue": "Light Sunflora #72/105 Neo Dest (LP)",
+        "name": "Light Sunflora",
+        "cardNumber": "72/105",
+        "condition": "LP",
+        "price": 3.49,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/MtIAAeSwlAJqJNhw/s-l1600.jpg"
+      },
+      {
+        "cardId": "b8-7-dark-pupitar",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-3",
+        "optionName": "Card",
+        "optionValue": "Dark Pupitar #40/109 TRR (LP)",
+        "name": "Dark Pupitar",
+        "cardNumber": "40/109",
+        "condition": "LP",
+        "price": 3.49,
+        "quantity": 2,
+        "imageUrl": "https://i.ebayimg.com/images/g/4NkAAOSw6BBoVFyf/s-l1600.jpg"
+      },
+      {
+        "cardId": "b8-21-dark-raticate",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-4",
+        "optionName": "Card",
+        "optionValue": "Dark Raticate #51/82 Rocket (LP)",
+        "name": "Dark Raticate",
+        "cardNumber": "51/82",
+        "condition": "LP",
+        "price": 1.99,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/PdgAAeSwkWRrHJKI/s-l1600.jpg"
+      },
+      {
+        "cardId": "b8-22-dark-kadabra",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-5",
+        "optionName": "Card",
+        "optionValue": "Dark Kadabra #39/82 Rocket (LP)",
+        "name": "Dark Kadabra",
+        "cardNumber": "39/82",
+        "condition": "LP",
+        "price": 2.79,
+        "quantity": 2,
+        "imageUrl": "https://i.ebayimg.com/images/g/Q5oAAeSwmQJrDfSr/s-l1600.jpg"
+      },
+      {
+        "cardId": "b8-24-dark-octillery",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-6",
+        "optionName": "Card",
+        "optionValue": "Dark Octillery #62/105 Neo Dest (LP)",
+        "name": "Dark Octillery",
+        "cardNumber": "62/105",
+        "condition": "LP",
+        "price": 2.79,
+        "quantity": 3,
+        "imageUrl": "https://i.ebayimg.com/images/g/Ny0AAeSw~VprIFaa/s-l1600.jpg"
+      },
+      {
+        "cardId": "b8-27-dark-gloom",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-7",
+        "optionName": "Card",
+        "optionValue": "Dark Gloom #36/82 Rocket (LP)",
+        "name": "Dark Gloom",
+        "cardNumber": "36/82",
+        "condition": "LP",
+        "price": 2.49,
+        "quantity": 3,
+        "imageUrl": "https://i.ebayimg.com/images/g/fZYAAeSwgoZq0D7d/s-l1600.jpg"
+      },
+      {
+        "cardId": "b8-29-dark-machoke",
+        "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO-8",
+        "optionName": "Card",
+        "optionValue": "Dark Machoke #40/82 Rocket (LP)",
+        "name": "Dark Machoke",
+        "cardNumber": "40/82",
+        "condition": "LP",
+        "price": 2.49,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/Q5EAAeSwrJZrFZRH/s-l1600.jpg"
+      }
+    ],
+    "cardIds": [
+      "b8-2-light-dewgong",
+      "b8-6-light-sunflora",
+      "b8-7-dark-pupitar",
+      "b8-21-dark-raticate",
+      "b8-22-dark-kadabra",
+      "b8-24-dark-octillery",
+      "b8-27-dark-gloom",
+      "b8-29-dark-machoke"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 11.51,
+      "ebayFee": 1.93,
+      "actualPostageCost": 1.55,
+      "netProceeds": 8.03
+    },
+    "feeNote": "Estimated on typical 3-card master-set checkout",
+    "status": "ACTIVE",
+    "ebayItemId": "801061150711",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061150711",
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:48:45.285Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SET-LIGHT-DARK-ROCKET-NEO",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:47:31.386Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:48:02.444Z"
+    },
+    "publishedAt": "2026-12-19T15:48:45.285Z"
+  },
+  {
+    "id": "lst-b8-13-dark-quilava",
+    "sku": "TCG-KANNEM-SGL-B8-13-DARK-QUILAVA-39-105-MP",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Quilava 39/105 Neo Destiny 2002 Unlimited Non Holo Uncommon MP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Quilava (39/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Moderately Played (MP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear. Please inspect actual photos closely.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 3.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400016",
+    "conditionCode": "MP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Quilava",
+      "Character": "Quilava",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "39/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [],
+    "photoAuthenticityMode": "AWAITING_USER_UPLOAD",
+    "variations": [],
+    "cardIds": [
+      "b8-13-dark-quilava"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
+      "actualPostageCost": 1.35,
+      "netProceeds": 3.36
+    },
+    "status": "AWAITING_PHOTOS",
+    "ebayItemId": null,
+    "ebayViewUrl": null,
+    "createdAt": "2026-12-19T15:47:31.382Z",
+    "updatedAt": "2026-12-19T15:47:31.382Z"
+  },
+  {
+    "id": "lst-b7-9-houndoom",
+    "sku": "TCG-KANNEM-SGL-B7-9-HOUNDOOM-34-97",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Houndoom 34/97 EX Dragon 2003 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG e-Reader Single: Houndoom (34/97) — EX Dragon (2003, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2003 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 17.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Houndoom",
+      "Character": "Houndoom",
+      "Card Type": "Pokémon",
+      "Set": "EX Dragon",
+      "Card Number": "34/97",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2003",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/JNMAAeSwuiJrIhF6/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-9-houndoom"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 20.24,
+      "ebayFee": 3.08,
+      "actualPostageCost": 1.35,
+      "netProceeds": 15.81
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061138972",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061138972",
+    "createdAt": "2026-12-19T15:40:28.404Z",
+    "updatedAt": "2026-12-19T15:40:33.548Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-9-HOUNDOOM-34-97",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:40:28.405Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:40:29.917Z"
+    },
+    "publishedAt": "2026-12-19T15:40:33.548Z"
+  },
+  {
+    "id": "lst-b7-16-houndour",
+    "sku": "TCG-KANNEM-SGL-B7-16-HOUNDOUR-59-97",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Houndour 59/97 EX Dragon 2003 Unlimited Non Holo Common LP TCG",
+    "description": "Authentic Vintage Pokémon TCG e-Reader Single: Houndour (59/97) — EX Dragon (2003, Unlimited Non-Holo Common).\n\n• Condition: Lightly Played (LP) — authentic 2003 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Common\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 6.99,
+    "quantity": 2,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Houndour",
+      "Character": "Houndour",
+      "Card Type": "Pokémon",
+      "Set": "EX Dragon",
+      "Card Number": "59/97",
+      "Rarity": "Common",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2003",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/h54AAeSwUvhqF7MX/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-16-houndour"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 9.28,
+      "ebayFee": 1.53,
+      "actualPostageCost": 1.35,
+      "netProceeds": 6.4
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061139052",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061139052",
+    "createdAt": "2026-12-19T15:40:28.404Z",
+    "updatedAt": "2026-12-19T15:40:34.972Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-16-HOUNDOUR-59-97",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:40:28.406Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:40:31.351Z"
+    },
+    "publishedAt": "2026-12-19T15:40:34.972Z"
+  },
+  {
+    "id": "lst-b7-5-houndour",
+    "sku": "TCG-KANNEM-SGL-B7-5-HOUNDOUR-113-165",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Houndour 113/165 Expedition Base Set 2002 Unlimited Non Holo Common LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Houndour (113/165) — Expedition Base Set (2002, Unlimited Non-Holo Common).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Common\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 12.99,
+    "quantity": 2,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Houndour",
+      "Character": "Houndour",
+      "Card Type": "Pokémon",
+      "Set": "Expedition Base Set",
+      "Card Number": "113/165",
+      "Rarity": "Common",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/FUUAAeSwt9NrE1xE/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-5-houndour"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 15.28,
+      "ebayFee": 2.42,
+      "actualPostageCost": 1.35,
+      "netProceeds": 11.51
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061116656",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061116656",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:31:53.106Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-5-HOUNDOUR-113-165",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:31:38.703Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:40.848Z"
+    },
+    "publishedAt": "2026-12-19T15:31:53.106Z"
+  },
+  {
+    "id": "lst-b7-6-houndour",
+    "sku": "TCG-KANNEM-SGL-B7-6-HOUNDOUR-43-105",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Houndour 43/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Houndour (43/105) — Neo Destiny (2002, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 8.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Houndour",
+      "Character": "Houndour",
+      "Card Type": "Pokémon",
+      "Set": "Neo Destiny",
+      "Card Number": "43/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/mhYAAeSwwqVq~hab/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-6-houndour"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 11.24,
+      "ebayFee": 1.89,
+      "actualPostageCost": 1.35,
+      "netProceeds": 8
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061116711",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061116711",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:31:55.510Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-6-HOUNDOUR-43-105",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:31:38.703Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:42.120Z"
+    },
+    "publishedAt": "2026-12-19T15:31:55.510Z"
+  },
+  {
+    "id": "lst-b7-10-absol",
+    "sku": "TCG-KANNEM-SGL-B7-10-ABSOL-15-92",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Absol 15/92 EX Legend Maker 2006 Unlimited Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Absol (15/92) — EX Legend Maker (2006, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2006 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 18.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Absol",
+      "Character": "Absol",
+      "Card Type": "Pokémon",
+      "Set": "EX Legend Maker",
+      "Card Number": "15/92",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2006",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/u2kAAeSw7wVrJKtu/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-10-absol"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 20.78,
+      "ebayFee": 3.15,
+      "actualPostageCost": 1.35,
+      "netProceeds": 16.28
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061116824",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061116824",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:31:57.746Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-10-ABSOL-15-92",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:31:38.703Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:43.407Z"
+    },
+    "publishedAt": "2026-12-19T15:31:57.746Z"
+  },
+  {
+    "id": "lst-b7-12-absol",
+    "sku": "TCG-KANNEM-SGL-B7-12-ABSOL-18-110",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Absol 18/110 EX Holon Phantoms 2006 Unlimited Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Absol (18/110) — EX Holon Phantoms (2006, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2006 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 9.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Absol",
+      "Character": "Absol",
+      "Card Type": "Pokémon",
+      "Set": "EX Holon Phantoms",
+      "Card Number": "18/110",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2006",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/IiYAAeSwxahqDSwd/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-12-absol"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 12.24,
+      "ebayFee": 2.02,
+      "actualPostageCost": 1.35,
+      "netProceeds": 8.87
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061117014",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061117014",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:31:59.307Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-12-ABSOL-18-110",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:31:38.703Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:44.916Z"
+    },
+    "publishedAt": "2026-12-19T15:31:59.307Z"
+  },
+  {
+    "id": "lst-b7-19-murkrow",
+    "sku": "TCG-KANNEM-SGL-B7-19-MURKROW-24-111",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Murkrow 24/111 Neo Genesis 2000 Unlimited Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Murkrow (24/111) — Neo Genesis (2000, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2000 Wizards of the Coast English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 5.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Murkrow",
+      "Character": "Murkrow",
+      "Card Type": "Pokémon",
+      "Set": "Neo Genesis",
+      "Card Number": "24/111",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2000",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/rDIAAeSwPd1qzC8w/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-19-murkrow"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
+      "actualPostageCost": 1.35,
+      "netProceeds": 5.1
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061117115",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061117115",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:32:00.747Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-19-MURKROW-24-111",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:31:38.703Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:46.482Z"
+    },
+    "publishedAt": "2026-12-19T15:32:00.747Z"
+  },
+  {
+    "id": "lst-b7-20-registeel",
+    "sku": "TCG-KANNEM-SGL-B7-20-REGISTEEL-29-110",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Registeel 29/110 EX Holon Phantoms 2006 Unlimited Non Holo Rare LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Registeel (29/110) — EX Holon Phantoms (2006, Unlimited Non-Holo Rare).\n\n• Condition: Lightly Played (LP) — authentic 2006 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 5.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Registeel",
+      "Character": "Registeel",
+      "Card Type": "Pokémon",
+      "Set": "EX Holon Phantoms",
+      "Card Number": "29/110",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2006",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/ID0AAeSwajVq6-wK/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-20-registeel"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
+      "actualPostageCost": 1.35,
+      "netProceeds": 5.1
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061117206",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061117206",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:32:02.628Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-20-REGISTEEL-29-110",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:31:38.703Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:47.772Z"
+    },
+    "publishedAt": "2026-12-19T15:32:02.628Z"
+  },
+  {
+    "id": "lst-b7-22-kecleon",
+    "sku": "TCG-KANNEM-SGL-B7-22-KECLEON-37-92",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Kecleon 37/92 EX Legend Maker 2006 Unlimited Non Holo Uncommon LP TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Kecleon (37/92) — EX Legend Maker (2006, Unlimited Non-Holo Uncommon).\n\n• Condition: Lightly Played (LP) — authentic 2006 Nintendo English print. Items should be assumed to contain signs of play & wear.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 8.95,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Kecleon",
+      "Character": "Kecleon",
+      "Card Type": "Pokémon",
+      "Set": "EX Legend Maker",
+      "Card Number": "37/92",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2006",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/3HkAAeSwkiZrA4Q6/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b7-22-kecleon"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 11.24,
+      "ebayFee": 1.89,
+      "actualPostageCost": 1.35,
+      "netProceeds": 8
+    },
+    "status": "ACTIVE",
+    "ebayItemId": "801061117237",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061117237",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:32:04.539Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-B7-22-KECLEON-37-92",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:31:38.703Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:49.308Z"
+    },
+    "publishedAt": "2026-12-19T15:32:04.539Z"
+  },
+  {
+    "id": "lst-b7-darkness-metal-vintage-set",
+    "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE",
+    "listingType": "VARIATION_SET",
+    "categoryId": "183454",
+    "title": "Pokemon EX & Neo Darkness Metal Aron Beldum Poochyena Pick Your Card LP TCG",
+    "description": "Complete Your Vintage EX-Series & Neo Darkness / Metal Master Sets — Pick Your Exact Cards from the Dropdown Menu!\n\n• 100% Authentic Vintage English Pokémon TCG Singles (Unlimited Non-Holo prints from Neo Revelation, EX Ruby & Sapphire, EX Hidden Legends, EX Deoxys, EX Delta Species, EX Legend Maker, EX Holon Phantoms & EX Crystal Guardians).\n• Condition & Wear: Lightly Played (LP). Items should be assumed to contain signs of play & wear.\n• Combined Tracked US Shipping: Only $2.29 eBay Standard Envelope tracked shipping on your first card, plus just $0.20 for each additional card (US Domestic Only, no international)!\n• Secure Protection: Cards ship sleeved in rigid toploaders / semi-rigid card savers inside a sealed team bag.\n\nItem received may be a different card than the one shown depending on stock availability.",
+    "price": 1.99,
+    "avgVariationPrice": 3.01,
+    "quantity": 18,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Type": "Pokémon",
+      "Set": "EX & Neo Series Vintage",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/LNsAAeSwj~lqxwhm/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/ngcAAeSw3w1p7Iqq/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/xooAAeSwPYprIJMM/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/b3sAAeSwrb1rIgYU/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hCsAAeSwwMBqtLAT/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/7QMAAeSwEWlqxF8E/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/HdwAAeSw~U5pvLV8/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/0RwAAOSw2Txn3cvS/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/pucAAeSw1L5rJbpm/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/XrUAAeSwr3JqJkWu/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/sVoAAeSwLVtrJIau/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/7w4AAeSwLQRrGst8/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [
+      {
+        "cardId": "b7-1-lairon",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-1",
+        "optionName": "Card",
+        "optionValue": "Lairon #36/100 CG (LP)",
+        "name": "Lairon",
+        "cardNumber": "36/100",
+        "condition": "LP",
+        "price": 2.99,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/LNsAAeSwj~lqxwhm/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-2-beldum",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-2",
+        "optionName": "Card",
+        "optionValue": "Beldum #29/101 HL (LP)",
+        "name": "Beldum",
+        "cardNumber": "29/101",
+        "condition": "LP",
+        "price": 3.95,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/ngcAAeSw3w1p7Iqq/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-3-aron",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-3",
+        "optionName": "Card",
+        "optionValue": "Aron #44/100 CG (LP)",
+        "name": "Aron",
+        "cardNumber": "44/100",
+        "condition": "LP",
+        "price": 1.99,
+        "quantity": 2,
+        "imageUrl": "https://i.ebayimg.com/images/g/xooAAeSwPYprIJMM/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-4-aron",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-4",
+        "optionName": "Card",
+        "optionValue": "Aron #58/110 HP (LP)",
+        "name": "Aron",
+        "cardNumber": "58/110",
+        "condition": "LP",
+        "price": 1.99,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/b3sAAeSwrb1rIgYU/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-7-poochyena",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-5",
+        "optionName": "Card",
+        "optionValue": "Poochyena #70/107 Deoxys (LP)",
+        "name": "Poochyena",
+        "cardNumber": "70/107",
+        "condition": "LP",
+        "price": 3.99,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/hCsAAeSwwMBqtLAT/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-8-poochyena",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-6",
+        "optionName": "Card",
+        "optionValue": "Poochyena #64/109 R&S (LP)",
+        "name": "Poochyena",
+        "cardNumber": "64/109",
+        "condition": "LP",
+        "price": 3.49,
+        "quantity": 2,
+        "imageUrl": "https://i.ebayimg.com/images/g/7QMAAeSwEWlqxF8E/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-11-beldum",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-7",
+        "optionName": "Card",
+        "optionValue": "Beldum #28/101 HL (LP)",
+        "name": "Beldum",
+        "cardNumber": "28/101",
+        "condition": "LP",
+        "price": 2.99,
+        "quantity": 2,
+        "imageUrl": "https://i.ebayimg.com/images/g/HdwAAeSw~U5pvLV8/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-13-poochyena",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-8",
+        "optionName": "Card",
+        "optionValue": "Poochyena #80/110 HP (LP)",
+        "name": "Poochyena",
+        "cardNumber": "80/110",
+        "condition": "LP",
+        "price": 1.99,
+        "quantity": 2,
+        "imageUrl": "https://i.ebayimg.com/images/g/0RwAAOSw2Txn3cvS/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-14-murkrow",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-9",
+        "optionName": "Card",
+        "optionValue": "Murkrow #46/64 Neo Rev (LP)",
+        "name": "Murkrow",
+        "cardNumber": "46/64",
+        "condition": "LP",
+        "price": 3.49,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/pucAAeSw1L5rJbpm/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-15-mightyena",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-10",
+        "optionName": "Card",
+        "optionValue": "Mightyena #42/109 R&S (LP)",
+        "name": "Mightyena",
+        "cardNumber": "42/109",
+        "condition": "LP",
+        "price": 3.49,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/XrUAAeSwr3JqJkWu/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-17-aron",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-11",
+        "optionName": "Card",
+        "optionValue": "Aron #48/92 LM (LP)",
+        "name": "Aron",
+        "cardNumber": "48/92",
+        "condition": "LP",
+        "price": 2.29,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/sVoAAeSwLVtrJIau/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-21-nuzleaf",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-12",
+        "optionName": "Card",
+        "optionValue": "Nuzleaf #45/101 HL (LP)",
+        "name": "Nuzleaf",
+        "cardNumber": "45/101",
+        "condition": "LP",
+        "price": 2.99,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/7w4AAeSwLQRrGst8/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-23-lairon",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-13",
+        "optionName": "Card",
+        "optionValue": "Lairon #36/109 R&S (LP)",
+        "name": "Lairon",
+        "cardNumber": "36/109",
+        "condition": "LP",
+        "price": 3.49,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/RooAAeSw8P5qChCj/s-l1600.jpg"
+      },
+      {
+        "cardId": "b7-18-poochyena",
+        "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE-14",
+        "optionName": "Card",
+        "optionValue": "Poochyena #79/113 Delta Species (LP)",
+        "name": "Poochyena",
+        "cardNumber": "79/113",
+        "condition": "LP",
+        "price": 2.99,
+        "quantity": 1,
+        "imageUrl": "https://i.ebayimg.com/images/g/JDwAAeSwCctp68zo/s-l1600.jpg"
+      }
+    ],
+    "cardIds": [
+      "b7-1-lairon",
+      "b7-2-beldum",
+      "b7-3-aron",
+      "b7-4-aron",
+      "b7-7-poochyena",
+      "b7-8-poochyena",
+      "b7-11-beldum",
+      "b7-13-poochyena",
+      "b7-14-murkrow",
+      "b7-15-mightyena",
+      "b7-17-aron",
+      "b7-21-nuzleaf",
+      "b7-23-lairon",
+      "b7-18-poochyena"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 11.72,
+      "ebayFee": 1.95,
+      "actualPostageCost": 1.55,
+      "netProceeds": 8.22
+    },
+    "feeNote": "Estimated on typical 3-card master-set checkout",
+    "status": "ACTIVE",
+    "ebayItemId": "801061117294",
+    "ebayViewUrl": "https://www.ebay.com/itm/801061117294",
+    "createdAt": "2026-12-19T15:31:38.701Z",
+    "updatedAt": "2026-12-19T15:40:39.048Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SET-DARKNESS-METAL-VINTAGE",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T15:40:34.978Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T15:31:50.812Z"
+    },
+    "publishedAt": "2026-12-19T15:32:07.365Z"
+  },
+  {
     "id": "lst-b6-1-skarmory",
     "sku": "TCG-KANNEM-SGL-B6-1-SKARMORY-23-64",
     "listingType": "SINGLE",

@@ -24,7 +24,7 @@ const ANDY_LOG_FILE = path.join(DATA_DIR, 'andy_audit_logs.json');
 
 const REQUIRED_DISCLAIMER = 'Item received may be a different card than the one shown depending on stock availability';
 
-const STRICT_COMP_EXCLUDE_RX = /\b(1st|first|edition\s*1|shadowless|reverse|rev\b|foil|holo|holofoil|stamped|stamp|prerelease|staff|gold\s*star|crystal|shining|japanese|jpn|korean|german|french|italian|spanish|portuguese|psa|cgc|bgs|sgc|tag|ace|graded|slab|lot\s+of|bulk|playset|complete\s+set|full\s+set|deck|x2|x3|x4|2x|3x|4x|world\s*championship|wc\s*20\d\d|champ|signed|autograph|error|misprint|miscut|crimped|jumbo|oversized|box\s*topper|damaged|dmg|heavily|\bhp\b|crease|poor|proxy|custom|orica)\b/i;
+const STRICT_COMP_EXCLUDE_RX = /\b(1st|first|edition\s*1|shadowless|reverse|rev\b|foil|holo|holofoil|stamped|stamp|prerelease|staff|gold\s*star|shining|japanese|jpn|korean|german|french|italian|spanish|portuguese|psa|cgc|bgs|sgc|tag|ace|graded|slab|lot\s+of|bulk|playset|complete\s+set|full\s+set|deck|x2|x3|x4|2x|3x|4x|world\s*championship|wc\s*20\d\d|champ|signed|autograph|error|misprint|miscut|crimped|jumbo|oversized|box\s*topper|damaged|dmg|heavily|\bhp\b|crease|poor|proxy|custom|orica)\b/i;
 
 function median(arr) {
   if (!arr.length) return null;
@@ -254,7 +254,7 @@ async function runAndyAudit(options = {}) {
       if (l.listingType === 'SINGLE') {
         const linkedCard = cardsById.get((l.cardIds || [])[0]);
         if (specName) {
-          const coreTok = specName.toLowerCase().replace(/[^a-z0-9\s]/g, '').split(/\s+/)[0];
+          const coreTok = specName.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').trim().split(/\s+/)[0];
           if (coreTok && !l.title.toLowerCase().includes(coreTok)) {
             itemIssues.push(`Title "${l.title}" missing Card Name "${specName}"`);
           }

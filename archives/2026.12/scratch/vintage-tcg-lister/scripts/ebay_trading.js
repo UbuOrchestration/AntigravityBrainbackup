@@ -394,42 +394,54 @@ async function publishListingLive(listing, settings = {}, options = {}) {
  * Fetch active listings on rapid_shipel, returning ONLY listings managed by this tool (SKU prefix "TCG-KANNEM-")
  */
 async function getManagedActiveTcgListings() {
-  const inner = `  <ActiveList>
+  const managed = [];
+  let totalStoreActive = 0;
+  let page = 1;
+  let totalPages = 1;
+
+  while (page <= totalPages && page <= 50) {
+    const inner = `  <ActiveList>
     <Sort>StartTimeDescending</Sort>
     <Pagination>
-      <EntriesPerPage>100</EntriesPerPage>
-      <PageNumber>1</PageNumber>
+      <EntriesPerPage>200</EntriesPerPage>
+      <PageNumber>${page}</PageNumber>
     </Pagination>
   </ActiveList>
   <DetailLevel>ReturnAll</DetailLevel>`;
 
-  const { ack, rawXml } = await callTradingApi('GetMyeBaySelling', inner);
-  if (ack !== 'Success' && ack !== 'Warning') return { totalStoreActive: 0, managedTcgListings: [] };
+    const { ack, rawXml } = await callTradingApi('GetMyeBaySelling', inner);
+    if (ack !== 'Success' && ack !== 'Warning') break;
 
-  const activeSection = (rawXml.match(/<ActiveList>[\s\S]*?<\/ActiveList>/) || [''])[0];
-  const itemBlocks = activeSection.match(/<Item>[\s\S]*?<\/Item>/g) || [];
-  const managed = [];
-  for (const b of itemBlocks) {
-    const sku = (b.match(/<SKU>(.*?)<\/SKU>/) || [])[1] || '';
-    if (!sku.startsWith('TCG-KANNEM-')) continue; // STRICT RULE: Never touch personal or RV items!
-    const status = (b.match(/<ListingStatus>(.*?)<\/ListingStatus>/) || [])[1] || 'Active';
-    if (status !== 'Active') continue;
-    const itemId = (b.match(/<ItemID>(.*?)<\/ItemID>/) || [])[1] || '';
-    const title = (b.match(/<Title>([\s\S]*?)<\/Title>/) || [])[1] || '';
-    const price = parseFloat((b.match(/<CurrentPrice[^>]*>(.*?)<\/CurrentPrice>/) || [])[1] || '0');
-    const qty = parseInt((b.match(/<QuantityAvailable>(.*?)<\/QuantityAvailable>/) || b.match(/<Quantity>(.*?)<\/Quantity>/) || [])[1] || '1', 10);
-    managed.push({
-      itemId,
-      sku,
-      title,
-      price,
-      quantityAvailable: qty,
-      viewUrl: `https://www.ebay.com/itm/${itemId}`
-    });
+    const activeSection = (rawXml.match(/<ActiveList>[\s\S]*?<\/ActiveList>/) || [''])[0];
+    if (page === 1) {
+      totalPages = parseInt((activeSection.match(/<TotalNumberOfPages>(.*?)<\/TotalNumberOfPages>/) || [])[1] || '1', 10);
+      totalStoreActive = parseInt((activeSection.match(/<TotalNumberOfEntries>(.*?)<\/TotalNumberOfEntries>/) || [])[1] || '0', 10);
+    }
+
+    const itemBlocks = activeSection.match(/<Item>[\s\S]*?<\/Item>/g) || [];
+    for (const b of itemBlocks) {
+      const sku = (b.match(/<SKU>(.*?)<\/SKU>/) || [])[1] || '';
+      if (!sku.startsWith('TCG-KANNEM-')) continue; // STRICT RULE: Never touch personal or RV items!
+      const status = (b.match(/<ListingStatus>(.*?)<\/ListingStatus>/) || [])[1] || 'Active';
+      if (status !== 'Active') continue;
+      const itemId = (b.match(/<ItemID>(.*?)<\/ItemID>/) || [])[1] || '';
+      const title = (b.match(/<Title>([\s\S]*?)<\/Title>/) || [])[1] || '';
+      const price = parseFloat((b.match(/<CurrentPrice[^>]*>(.*?)<\/CurrentPrice>/) || [])[1] || '0');
+      const qty = parseInt((b.match(/<QuantityAvailable>(.*?)<\/QuantityAvailable>/) || b.match(/<Quantity>(.*?)<\/Quantity>/) || [])[1] || '1', 10);
+      managed.push({
+        itemId,
+        sku,
+        title,
+        price,
+        quantityAvailable: qty,
+        viewUrl: `https://www.ebay.com/itm/${itemId}`
+      });
+    }
+    page++;
   }
 
   return {
-    totalStoreActive: itemBlocks.length,
+    totalStoreActive: totalStoreActive || managed.length,
     managedTcgListings: managed
   };
 }
