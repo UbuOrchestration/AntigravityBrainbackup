@@ -1,5 +1,1307 @@
 [
   {
+    "id": "lst-b2-1-magneton",
+    "sku": "TCG-KANNEM-SGL-EX-DRAGON-17-97-MAGNETON-LP-1",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Magneton 17/97 EX Dragon 2003 Unlimited Non Holo Rare LP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Magneton (17/97) — EX Dragon (2003, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2003 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 3.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Magneton",
+      "Character": "Magneton",
+      "Set": "EX Dragon",
+      "Card Number": "17/97",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2003",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/hMsAAeSw2qdrBy4t/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-1-magneton"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
+      "actualPostageCost": 1.35,
+      "netProceeds": 3.36
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059497202",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059497202",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:45.332Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-DRAGON-17-97-MAGNETON-LP-1",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:01.584Z"
+    },
+    "publishedAt": "2026-12-19T04:57:45.332Z"
+  },
+  {
+    "id": "lst-b2-2-flygon",
+    "sku": "TCG-KANNEM-SGL-EX-DRAGON-15-97-FLYGON-LP-2",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Flygon 15/97 EX Dragon 2003 Unlimited Non Holo Rare LP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Flygon (15/97) — EX Dragon (2003, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2003 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 3.29,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Flygon",
+      "Character": "Flygon",
+      "Set": "EX Dragon",
+      "Card Number": "15/97",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2003",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/9x4AAeSwbIdrJDNT/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-2-flygon"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 5.58,
+      "ebayFee": 1.04,
+      "actualPostageCost": 1.35,
+      "netProceeds": 3.19
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059497579",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059497579",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:47.214Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-DRAGON-15-97-FLYGON-LP-2",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:02.977Z"
+    },
+    "publishedAt": "2026-12-19T04:57:47.214Z"
+  },
+  {
+    "id": "lst-b2-3-sableye",
+    "sku": "TCG-KANNEM-SGL-EX-DEOXYS-23-107-SABLEYE-LP-3",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Sableye 23/107 EX Deoxys 2005 Unlimited Non Holo Rare LP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Sableye (23/107) — EX Deoxys (2005, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2005 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 34.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Sableye",
+      "Character": "Sableye",
+      "Set": "EX Deoxys",
+      "Card Number": "23/107",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2005",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/EBsAAeSwARhrD2nT/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-3-sableye"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 39.98,
+      "ebayFee": 5.7,
+      "actualPostageCost": 4.35,
+      "netProceeds": 29.93
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059497928",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059497928",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:49.276Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-DEOXYS-23-107-SABLEYE-LP-3",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:04.512Z"
+    },
+    "publishedAt": "2026-12-19T04:57:49.276Z"
+  },
+  {
+    "id": "lst-b2-4-entei",
+    "sku": "TCG-KANNEM-SGL-AQUAPOLIS-10-147-ENTEI-LP-4",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Entei 10/147 Aquapolis 2003 Unlimited Non Holo Rare LP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Entei (10/147) — Aquapolis (2003, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2003 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 74.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Entei",
+      "Character": "Entei",
+      "Set": "Aquapolis",
+      "Card Number": "10/147",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2003",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/s0kAAeSwEJBq9OEW/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-4-entei"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 79.98,
+      "ebayFee": 11,
+      "actualPostageCost": 4.35,
+      "netProceeds": 64.63
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059498330",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059498330",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:51.147Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-AQUAPOLIS-10-147-ENTEI-LP-4",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:05.893Z"
+    },
+    "publishedAt": "2026-12-19T04:57:51.147Z"
+  },
+  {
+    "id": "lst-b2-5-plusle",
+    "sku": "TCG-KANNEM-SGL-EX-HIDDEN-LEGENDS-69-101-PLUSLE-LP",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Plusle 69/101 EX Hidden Legends 2004 Unlimited Non Holo Common LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Plusle (69/101) — EX Hidden Legends (2004, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Common\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 28.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Plusle",
+      "Character": "Plusle",
+      "Set": "EX Hidden Legends",
+      "Card Number": "69/101",
+      "Rarity": "Common",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/s7YAAeSwJc9q86QB/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-5-plusle"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 33.98,
+      "ebayFee": 4.9,
+      "actualPostageCost": 4.35,
+      "netProceeds": 24.73
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059498657",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059498657",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:53.371Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-HIDDEN-LEGENDS-69-101-PLUSLE-LP",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:07.142Z"
+    },
+    "publishedAt": "2026-12-19T04:57:53.371Z"
+  },
+  {
+    "id": "lst-b2-6-jigglypuff",
+    "sku": "TCG-KANNEM-SGL-EX-TEAM-MAGMA-VS-TEAM-AQUA-41-95-J",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Jigglypuff 41/95 EX Team Magma vs Team Aqua Unlimited Non Holo Common LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Jigglypuff (41/95) — EX Team Magma vs Team Aqua (2004, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2004 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Common\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 12.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Jigglypuff",
+      "Character": "Jigglypuff",
+      "Set": "EX Team Magma vs Team Aqua",
+      "Card Number": "41/95",
+      "Rarity": "Common",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2004",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/fvkAAeSwoYxqTaKr/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-6-jigglypuff"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 14.78,
+      "ebayFee": 2.36,
+      "actualPostageCost": 1.35,
+      "netProceeds": 11.07
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059499057",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059499057",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:54.786Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-TEAM-MAGMA-VS-TEAM-AQUA-41-95-J",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:08.328Z"
+    },
+    "publishedAt": "2026-12-19T04:57:54.786Z"
+  },
+  {
+    "id": "lst-b2-7-lugia",
+    "sku": "TCG-KANNEM-SGL-EX-UNSEEN-FORCES-29-115-LUGIA-LP-7",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Lugia 29/115 EX Unseen Forces 2005 Unlimited Non Holo Rare LP Vintage",
+    "description": "Authentic Vintage Pokémon TCG Single: Lugia (29/115) — EX Unseen Forces (2005, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2005 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 34.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Lugia",
+      "Character": "Lugia",
+      "Set": "EX Unseen Forces",
+      "Card Number": "29/115",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2005",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/6LcAAeSwS0trF0Dm/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-7-lugia"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 39.98,
+      "ebayFee": 5.7,
+      "actualPostageCost": 4.35,
+      "netProceeds": 29.93
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059499326",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059499326",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:56.826Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-UNSEEN-FORCES-29-115-LUGIA-LP-7",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:09.547Z"
+    },
+    "publishedAt": "2026-12-19T04:57:56.826Z"
+  },
+  {
+    "id": "lst-b2-8-mewtwo",
+    "sku": "TCG-KANNEM-SGL-EX-HOLON-PHANTOMS-24-110-MEWTWO-LP",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Mewtwo 24/110 Delta Species EX Holon Phantoms Unlimited Non Holo Rare LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Mewtwo (24/110) — EX Holon Phantoms (2006, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2006 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 54.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Mewtwo",
+      "Character": "Mewtwo",
+      "Set": "EX Holon Phantoms",
+      "Card Number": "24/110",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2006",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/SGcAAeSwjAFrHr7y/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-8-mewtwo"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 59.98,
+      "ebayFee": 8.35,
+      "actualPostageCost": 4.35,
+      "netProceeds": 47.28
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059499688",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059499688",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:57:58.444Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-HOLON-PHANTOMS-24-110-MEWTWO-LP",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.856Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:10.712Z"
+    },
+    "publishedAt": "2026-12-19T04:57:58.444Z"
+  },
+  {
+    "id": "lst-b2-9-rayquaza",
+    "sku": "TCG-KANNEM-SGL-EX-DEOXYS-22-107-RAYQUAZA-LP-9",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Rayquaza 22/107 EX Deoxys 2005 Unlimited Non Holo Rare LP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Rayquaza (22/107) — EX Deoxys (2005, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2005 Nintendo English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 44.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Rayquaza",
+      "Character": "Rayquaza",
+      "Set": "EX Deoxys",
+      "Card Number": "22/107",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2005",
+      "Manufacturer": "Nintendo",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/VQUAAeSwDB5rCdnj/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-9-rayquaza"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 49.98,
+      "ebayFee": 7.02,
+      "actualPostageCost": 4.35,
+      "netProceeds": 38.61
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059499947",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059499947",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:00.255Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EX-DEOXYS-22-107-RAYQUAZA-LP-9",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:11.880Z"
+    },
+    "publishedAt": "2026-12-19T04:58:00.255Z"
+  },
+  {
+    "id": "lst-b2-11-togepi",
+    "sku": "TCG-KANNEM-SGL-NEO-DESTINY-56-105-TOGEPI-LP-11",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Togepi 56/105 Yuka Morii Neo Destiny 2002 Unlimited Non Holo Uncommon LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Togepi (56/105) — Neo Destiny (2002, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 37.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Togepi",
+      "Character": "Togepi",
+      "Set": "Neo Destiny",
+      "Card Number": "56/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/2sgAAeSwWEBrCg~p/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-11-togepi"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 42.98,
+      "ebayFee": 6.09,
+      "actualPostageCost": 4.35,
+      "netProceeds": 32.54
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059500416",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059500416",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:04.128Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-NEO-DESTINY-56-105-TOGEPI-LP-11",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:14.482Z"
+    },
+    "publishedAt": "2026-12-19T04:58:04.128Z"
+  },
+  {
+    "id": "lst-b2-12-dark-dragonite",
+    "sku": "TCG-KANNEM-SGL-TEAM-ROCKET-22-82-DARK-DRAGONITE-L",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dark Dragonite 22/82 Team Rocket 2000 Unlimited Non Holo Rare LP Vintage",
+    "description": "Authentic Vintage Pokémon TCG Single: Dark Dragonite (22/82) — Team Rocket (2000, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2000 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 32.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dark Dragonite",
+      "Character": "Dragonite",
+      "Set": "Team Rocket",
+      "Card Number": "22/82",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2000",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/U2AAAeSwUCJrJLkk/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-12-dark-dragonite"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 37.98,
+      "ebayFee": 5.43,
+      "actualPostageCost": 4.35,
+      "netProceeds": 28.2
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059500693",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059500693",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:06.304Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-TEAM-ROCKET-22-82-DARK-DRAGONITE-L",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:16.019Z"
+    },
+    "publishedAt": "2026-12-19T04:58:06.304Z"
+  },
+  {
+    "id": "lst-b2-13-dragonite",
+    "sku": "TCG-KANNEM-SGL-FOSSIL-19-62-DRAGONITE-LP-13",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dragonite 19/62 Fossil 1999 Unlimited Non Holo Rare LP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dragonite (19/62) — Fossil (1999, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 1999 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 23.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dragonite",
+      "Character": "Dragonite",
+      "Set": "Fossil",
+      "Card Number": "19/62",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "1999",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/M~UAAeSwgUFrJMJO/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-13-dragonite"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 28.98,
+      "ebayFee": 4.24,
+      "actualPostageCost": 4.35,
+      "netProceeds": 20.39
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059501025",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059501025",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:08.082Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-FOSSIL-19-62-DRAGONITE-LP-13",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:17.169Z"
+    },
+    "publishedAt": "2026-12-19T04:58:08.082Z"
+  },
+  {
+    "id": "lst-b2-14-dragonite",
+    "sku": "TCG-KANNEM-SGL-WOTC-BLACK-STAR-PROMOS-5-DRAGONITE",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dragonite 5 Wizards Black Star Promo 1999 Movie WotC MP/HP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dragonite (5) — WotC Black Star Promos (1999, WotC Black Star Promo).\n\n• Condition: Moderately Played (MP/HP) — authentic 1999 Wizards of the Coast English print.\n• Edition & Finish: Black Star Promo | Non-Holo | Promo\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Actual front & back photos of this exact MP/HP card shown.",
+    "price": 29.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400016",
+    "conditionCode": "MP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dragonite",
+      "Character": "Dragonite",
+      "Set": "WotC Black Star Promos",
+      "Card Number": "5",
+      "Rarity": "Promo",
+      "Finish": "Regular",
+      "Features": "Promo",
+      "Year Manufactured": "1999",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [],
+    "photoAuthenticityMode": "MISSING",
+    "variations": [],
+    "cardIds": [
+      "b2-14-dragonite"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 34.98,
+      "ebayFee": 5.03,
+      "actualPostageCost": 4.35,
+      "netProceeds": 25.6
+    },
+    "status": "AWAITING_PHOTOS",
+    "holdForPhotos": true,
+    "ebayItemId": null,
+    "ebayViewUrl": null,
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:56:59.854Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-WOTC-BLACK-STAR-PROMOS-5-DRAGONITE",
+      "passed": false,
+      "violations": [
+        "Missing product image URLs (minimum 1 public HTTPS image required)"
+      ],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    }
+  },
+  {
+    "id": "lst-b2-15-dragonite",
+    "sku": "TCG-KANNEM-SGL-FOSSIL-19-62-DRAGONITE-MP-15",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Dragonite 19/62 Fossil 1999 Unlimited Non Holo Rare MP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Dragonite (19/62) — Fossil (1999, Unlimited Non-Holo).\n\n• Condition: Moderately Played (MP/HP) — authentic 1999 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Rare\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: eBay Standard Envelope with tracking ($2.29 first card, +$0.20 each additional card — US Only, no international).\n• Photo Note: Actual front & back photos of this exact MP/HP card shown.",
+    "price": 13.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400016",
+    "conditionCode": "MP",
+    "shippingService": "US_eBayStandardEnvelope",
+    "shippingCost": 2.29,
+    "additionalShippingCost": 0.2,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Dragonite",
+      "Character": "Dragonite",
+      "Set": "Fossil",
+      "Card Number": "19/62",
+      "Rarity": "Rare",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "1999",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [],
+    "photoAuthenticityMode": "MISSING",
+    "variations": [],
+    "cardIds": [
+      "b2-15-dragonite"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 16.28,
+      "ebayFee": 2.56,
+      "actualPostageCost": 1.35,
+      "netProceeds": 12.37
+    },
+    "status": "AWAITING_PHOTOS",
+    "holdForPhotos": true,
+    "ebayItemId": null,
+    "ebayViewUrl": null,
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:56:59.854Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-FOSSIL-19-62-DRAGONITE-MP-15",
+      "passed": false,
+      "violations": [
+        "Missing product image URLs (minimum 1 public HTTPS image required)"
+      ],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    }
+  },
+  {
+    "id": "lst-b2-16-light-slowbro",
+    "sku": "TCG-KANNEM-SGL-NEO-DESTINY-51-105-LIGHT-SLOWBRO-L",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Light Slowbro 51/105 Neo Destiny 2002 Unlimited Non Holo Uncommon LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Light Slowbro (51/105) — Neo Destiny (2002, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Uncommon\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 39.99,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Light Slowbro",
+      "Character": "Slowbro",
+      "Set": "Neo Destiny",
+      "Card Number": "51/105",
+      "Rarity": "Uncommon",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/Sc4AAeSwIJlrItlx/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-16-light-slowbro"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 44.98,
+      "ebayFee": 6.36,
+      "actualPostageCost": 4.35,
+      "netProceeds": 34.27
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059501284",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059501284",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:09.872Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-NEO-DESTINY-51-105-LIGHT-SLOWBRO-L",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:18.612Z"
+    },
+    "publishedAt": "2026-12-19T04:58:09.872Z"
+  },
+  {
+    "id": "lst-b2-17-delibird",
+    "sku": "TCG-KANNEM-SGL-SKYRIDGE-49-144-DELIBIRD-LP-17",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Delibird 49/144 Skyridge 2003 Unlimited Non Holo Common LP Vintage TCG",
+    "description": "Authentic Vintage Pokémon TCG Single: Delibird (49/144) — Skyridge (2003, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2003 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Common\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 29.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Delibird",
+      "Character": "Delibird",
+      "Set": "Skyridge",
+      "Card Number": "49/144",
+      "Rarity": "Common",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2003",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/NekAAeSwQqFq63Wq/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-17-delibird"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 34.48,
+      "ebayFee": 4.97,
+      "actualPostageCost": 4.35,
+      "netProceeds": 25.16
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059501558",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059501558",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:11.779Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-SKYRIDGE-49-144-DELIBIRD-LP-17",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:19.774Z"
+    },
+    "publishedAt": "2026-12-19T04:58:11.779Z"
+  },
+  {
+    "id": "lst-b2-18-pikachu",
+    "sku": "TCG-KANNEM-SGL-EXPEDITION-BASE-SET-124-165-PIKACH",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Pikachu 124/165 Expedition Base Set 2002 Unlimited Non Holo Common LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Pikachu (124/165) — Expedition Base Set (2002, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Common\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 22.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Pikachu",
+      "Character": "Pikachu",
+      "Set": "Expedition Base Set",
+      "Card Number": "124/165",
+      "Rarity": "Common",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/YhEAAeSwwLprBHbR/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-18-pikachu"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 27.48,
+      "ebayFee": 4.04,
+      "actualPostageCost": 4.35,
+      "netProceeds": 19.09
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059501804",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059501804",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:13.283Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EXPEDITION-BASE-SET-124-165-PIKACH",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:21.208Z"
+    },
+    "publishedAt": "2026-12-19T04:58:13.283Z"
+  },
+  {
+    "id": "lst-b2-19-charmander",
+    "sku": "TCG-KANNEM-SGL-EXPEDITION-BASE-SET-97-165-CHARMAN",
+    "listingType": "SINGLE",
+    "categoryId": "183454",
+    "title": "Pokemon Charmander 97/165 Expedition Base Set 2002 Unlimited Non Holo Common LP",
+    "description": "Authentic Vintage Pokémon TCG Single: Charmander (97/165) — Expedition Base Set (2002, Unlimited Non-Holo).\n\n• Condition: Lightly Played (LP) — authentic 2002 Wizards of the Coast English print.\n• Edition & Finish: Unlimited | Non-Holo | Common\n• Packaging: Ships securely inside a penny sleeve, rigid toploader, and sealed team bag.\n• Tracked US Domestic Shipping: USPS Ground Advantage in padded bubble mailer with full tracking & insurance ($4.99 — US Only, no international).\n• Photo Note: Clean representative 1999–2006 Unlimited card scan shown; you will receive an authentic English print in Lightly Played (LP) or better condition.",
+    "price": 24.49,
+    "quantity": 1,
+    "conditionId": "4000",
+    "conditionDescriptorId": "40001",
+    "conditionDescriptorValueId": "400015",
+    "conditionCode": "LP",
+    "shippingService": "USPSParcel",
+    "shippingCost": 4.99,
+    "additionalShippingCost": 0.5,
+    "itemSpecifics": {
+      "Game": "Pokémon TCG",
+      "Card Name": "Charmander",
+      "Character": "Charmander",
+      "Set": "Expedition Base Set",
+      "Card Number": "97/165",
+      "Rarity": "Common",
+      "Finish": "Regular",
+      "Features": "Unlimited",
+      "Year Manufactured": "2002",
+      "Manufacturer": "Wizards of the Coast",
+      "Language": "English",
+      "Vintage": "Yes",
+      "Card Size": "Standard"
+    },
+    "imageUrls": [
+      "https://i.ebayimg.com/images/g/OhQAAeSw9mZrDydi/s-l1600.jpg"
+    ],
+    "photoAuthenticityMode": "CUSTOM_UPLOADED",
+    "variations": [],
+    "cardIds": [
+      "b2-19-charmander"
+    ],
+    "feeBreakdown": {
+      "grossCollected": 29.48,
+      "ebayFee": 4.31,
+      "actualPostageCost": 4.35,
+      "netProceeds": 20.82
+    },
+    "status": "ACTIVE",
+    "holdForPhotos": false,
+    "ebayItemId": "801059502017",
+    "ebayViewUrl": "https://www.ebay.com/itm/801059502017",
+    "createdAt": "2026-12-19T04:56:59.854Z",
+    "updatedAt": "2026-12-19T04:58:15.339Z",
+    "qcReport": {
+      "sku": "TCG-KANNEM-SGL-EXPEDITION-BASE-SET-97-165-CHARMAN",
+      "passed": true,
+      "violations": [],
+      "warnings": [],
+      "auditedAt": "2026-12-19T04:56:59.857Z"
+    },
+    "lastDryRun": {
+      "ok": true,
+      "ack": "Warning",
+      "errors": [],
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": "21917236",
+          "shortMessage": "Funds from your sales may be unavailable and show as on hold for a period of time.",
+          "longMessage": "Funds from your sales may be unavailable and show as on hold for a period of time. Learn more: https://www.ebay.com/help/selling/getting-paid/getting-paid-items-youve-sold/pending-payments?id=4816"
+        }
+      ],
+      "verifiedAt": "2026-12-19T04:57:22.288Z"
+    },
+    "publishedAt": "2026-12-19T04:58:15.339Z"
+  },
+  {
     "id": "lst-sgl-jungle-17-64-unlimited-lp",
     "sku": "TCG-KANNEM-SGL-JUNGLE-17-64-CLEFABLE-LP",
     "listingType": "SINGLE",

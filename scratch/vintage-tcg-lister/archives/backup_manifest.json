@@ -1,5 +1,32 @@
 [
   {
+    "id": "backup-2026-12-19T04-59-57-014Z",
+    "reason": "remove-water-energy-801059500208",
+    "timestamp": "2026-12-19T04:59:57.020Z",
+    "formattedDate": "12/18/2026, 11:59:57 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T04-59-57-014Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-19T04-58-15-342Z",
+    "reason": "published-batch2-17-live",
+    "timestamp": "2026-12-19T04:58:15.349Z",
+    "formattedDate": "12/18/2026, 11:58:15 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T04-58-15-342Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-19T04-57-22-291Z",
+    "reason": "stage-batch2-19",
+    "timestamp": "2026-12-19T04:57:22.299Z",
+    "formattedDate": "12/18/2026, 11:57:22 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T04-57-22-291Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
     "id": "backup-2026-12-19T00-27-20-422Z",
     "reason": "adjust-nm-filter-and-prices",
     "timestamp": "2026-12-19T00:27:20.431Z",
