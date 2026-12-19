@@ -253,17 +253,40 @@ async function compVintageCard(card, settings = {}) {
     });
   }
 
-  // Competitive active comp anchor: 35th-50th percentile of itemOnlyEquiv (avoids stale overpriced BINs)
+  // Outlier-filtered NM Max anchor -> Target Item Sale Price = 90% of NM Max (or MP/HP discount when explicitly damaged)
   const sortedEquiv = filtered.map(f => f.itemOnlyEquiv).sort((a, b) => a - b);
   const sortedDelivered = filtered.map(f => f.deliveredTotal).sort((a, b) => a - b);
 
   let nmItemAnchor = null;
+  let nmMaxFiltered = null;
   let activeDeliveredAvg = null;
-  if (sortedEquiv.length > 0) {
-    const lowIdx = Math.floor(sortedEquiv.length * 0.15);
-    const highIdx = Math.max(lowIdx + 1, Math.ceil(sortedEquiv.length * 0.65));
-    const competitiveSlice = sortedEquiv.slice(lowIdx, highIdx);
-    nmItemAnchor = Math.round((competitiveSlice.reduce((s, v) => s + v, 0) / competitiveSlice.length) * 100) / 100;
+  if (sortedDelivered.length > 0) {
+    const mid = Math.floor(sortedDelivered.length / 2);
+    const allMed = sortedDelivered.length % 2
+      ? sortedDelivered[mid]
+      : Number(((sortedDelivered[mid - 1] + sortedDelivered[mid]) / 2).toFixed(2));
+    const allCeiling = Math.max(allMed * 1.95, allMed + 2.75);
+    const nmExplicit = filtered
+      .filter(f => /\b(near\s*mint|\bnm\b|\bmint\b|nm\/m|m\/nm|nm\+)\b/i.test(f.title) && !/\b(lp|lightly|mp|hp|dmg|played)\b/i.test(f.title))
+      .map(f => f.deliveredTotal)
+      .filter(v => v <= allCeiling)
+      .sort((a, b) => a - b);
+    const cleanInliers = sortedDelivered.filter(v => v <= allCeiling);
+    const activePool = nmExplicit.length >= 2 ? nmExplicit : cleanInliers;
+
+    if (activePool.length > 0) {
+      const pMid = Math.floor(activePool.length / 2);
+      const anchor = activePool.length % 2 ? activePool[pMid] : (activePool[pMid - 1] + activePool[pMid]) / 2;
+      const q1 = activePool[Math.floor((activePool.length - 1) * 0.25)];
+      const q3 = activePool[Math.floor((activePool.length - 1) * 0.75)];
+      const iqr = Math.max(q3 - q1, anchor * 0.15);
+      const upperFence = activePool.length >= 4
+        ? Math.min(q3 + 1.5 * iqr, anchor * 1.85, allCeiling)
+        : Math.min(anchor * 1.65, allCeiling);
+      const finalInliers = activePool.filter(v => v <= upperFence);
+      nmMaxFiltered = finalInliers.length ? finalInliers[finalInliers.length - 1] : anchor;
+      nmItemAnchor = nmMaxFiltered;
+    }
     activeDeliveredAvg = Math.round((sortedDelivered.reduce((s, v) => s + v, 0) / sortedDelivered.length) * 100) / 100;
   }
 
@@ -291,14 +314,17 @@ async function compVintageCard(card, settings = {}) {
   }
 
   const condMeta = normalizeCondition(card.condition);
-  const fallbackBase = resolvedRarity === 'Rare' ? 3.50 : (resolvedRarity === 'Uncommon' ? 1.75 : 1.35);
+  const fallbackBase = resolvedRarity === 'Rare' ? 4.50 : (resolvedRarity === 'Uncommon' ? 2.50 : 2.25);
   const baseNm = nmItemAnchor !== null ? nmItemAnchor : fallbackBase;
-  const rawConditionPrice = Math.round(baseNm * condMeta.multiplier * 100) / 100;
+  // Storefront rule: NM and LP cards target 90% of outlier-filtered NM Max (+ shipping on top); MP/HP apply condition discount
+  const targetRatio = (condMeta.code === 'NM' || condMeta.code === 'LP') ? 0.90 : condMeta.multiplier;
+  const rawConditionPrice = Math.round(baseNm * targetRatio * 100) / 100;
 
-  const minFloor = Number(settings.minVariationPrice) || 1.25;
+  const minFloor = Number(settings.minVariationPrice) || 1.99;
   const recommendedPrice = roundCollectorPrice(rawConditionPrice, minFloor);
-  const shipCharge = recommendedPrice <= 20 ? (Number(settings.eseShippingCost) || 1.12) : (Number(settings.groundShippingCost) || 4.99);
-  const feeBreakdown = computeEbayFeeBreakdown(recommendedPrice, shipCharge, shipCharge, Number(card.costBasis) || 0);
+  const shipCharge = recommendedPrice <= 20 ? (Number(settings.eseShippingCost) || 2.29) : (Number(settings.groundShippingCost) || 4.99);
+  const actualPostage = recommendedPrice <= 20 ? 1.35 : 4.35;
+  const feeBreakdown = computeEbayFeeBreakdown(recommendedPrice, shipCharge, actualPostage, Number(card.costBasis) || 0);
 
   const bestPhotoItem = filtered.find(f => f.imageUrl) || null;
 

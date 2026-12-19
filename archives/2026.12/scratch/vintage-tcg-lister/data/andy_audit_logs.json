@@ -1,5 +1,51 @@
 [
   {
+    "auditId": "andy-2026-12-19-morning-mxu2twhp",
+    "agent": "Andy, the Assessor",
+    "shift": "MORNING",
+    "autoRepriceEnabled": true,
+    "auditedAt": "2026-12-19T07:09:06.111Z",
+    "summary": {
+      "activeManagedListingsAudited": 89,
+      "liveEbayConfirmedCount": 89,
+      "heldDraftsPendingPhotos": 2,
+      "healthyCount": 89,
+      "pricingFlagsCount": 0,
+      "autoRepricedCount": 0,
+      "underpricedCount": 0,
+      "overpricedCount": 0,
+      "marginAlertsCount": 0,
+      "contentIntegrityIssuesCount": 1
+    },
+    "autoRepriced": [],
+    "pricingFlags": [],
+    "contentIntegrityFlags": [
+      {
+        "ebayItemId": "801059757289",
+        "sku": "TCG-KANNEM-SGL-B5-49-SNOW-CLOUD-CASTFORM-25-101",
+        "title": "Pokemon Snow cloud Castform 25/101 EX Hidden Legends Non Holo Rare LP TCG",
+        "issues": [
+          "Title \"Pokemon Snow cloud Castform 25/101 EX Hidden Legends Non Holo Rare LP TCG\" missing Card Name \"Snow-cloud Castform\"",
+          "Description missing Card Name \"Snow-cloud Castform\""
+        ]
+      }
+    ],
+    "heldDrafts": [
+      {
+        "sku": "TCG-KANNEM-SGL-WOTC-BLACK-STAR-PROMOS-5-DRAGONITE",
+        "title": "Pokemon Dragonite 5 Wizards Black Star Promo 1999 Movie WotC MP/HP Vintage TCG",
+        "status": "AWAITING_PHOTOS",
+        "price": 29.99
+      },
+      {
+        "sku": "TCG-KANNEM-SGL-FOSSIL-19-62-DRAGONITE-MP-15",
+        "title": "Pokemon Dragonite 19/62 Fossil 1999 Unlimited Non Holo Rare MP Vintage TCG",
+        "status": "AWAITING_PHOTOS",
+        "price": 13.99
+      }
+    ]
+  },
+  {
     "auditId": "andy-2026-12-19-morning-mxu0brrs",
     "agent": "Andy, the Assessor",
     "shift": "MORNING",

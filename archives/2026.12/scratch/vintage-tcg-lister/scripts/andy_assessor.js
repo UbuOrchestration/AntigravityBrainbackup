@@ -24,7 +24,7 @@ const ANDY_LOG_FILE = path.join(DATA_DIR, 'andy_audit_logs.json');
 
 const REQUIRED_DISCLAIMER = 'Item received may be a different card than the one shown depending on stock availability';
 
-const STRICT_COMP_EXCLUDE_RX = /\b(1st|first|edition\s*1|shadowless|reverse|rev\b|foil|holo|holofoil|stamped|stamp|japanese|jpn|german|french|italian|spanish|psa|cgc|bgs|sgc|tag|ace|graded|slab|lot\s+of|bulk|playset|x2|x3|x4|2x|3x|4x|world\s*championship|wc\s*20\d\d|champ|signed|jumbo|oversized|box\s*topper|damaged|dmg|heavily|\bhp\b|crease|poor)\b/i;
+const STRICT_COMP_EXCLUDE_RX = /\b(1st|first|edition\s*1|shadowless|reverse|rev\b|foil|holo|holofoil|stamped|stamp|prerelease|staff|gold\s*star|crystal|shining|japanese|jpn|korean|german|french|italian|spanish|portuguese|psa|cgc|bgs|sgc|tag|ace|graded|slab|lot\s+of|bulk|playset|complete\s+set|full\s+set|deck|x2|x3|x4|2x|3x|4x|world\s*championship|wc\s*20\d\d|champ|signed|autograph|error|misprint|miscut|crimped|jumbo|oversized|box\s*topper|damaged|dmg|heavily|\bhp\b|crease|poor|proxy|custom|orica)\b/i;
 
 function median(arr) {
   if (!arr.length) return null;
@@ -33,24 +33,37 @@ function median(arr) {
   return Number((s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2).toFixed(2));
 }
 
+function percentile(sortedArr, p) {
+  if (!sortedArr.length) return null;
+  const idx = (sortedArr.length - 1) * p;
+  const lo = Math.floor(idx);
+  const hi = Math.ceil(idx);
+  if (lo === hi) return sortedArr[lo];
+  return sortedArr[lo] + (sortedArr[hi] - sortedArr[lo]) * (idx - lo);
+}
+
 async function fetchLiveMarketBenchmarks(cardName, cardNumber, setName, appToken) {
-  const cleanName = String(cardName || '').replace(/[^\w\s.'-]/g, ' ').trim();
+  const cleanName = String(cardName || '')
+    .replace(/\(2003 e-Reader\)/i, '')
+    .replace(/\(2004 reprint\)/i, '')
+    .replace(/[^\w\s.'()-]/g, ' ')
+    .trim();
   const q = `Pokemon ${cleanName} ${cardNumber || ''} ${setName || ''}`.replace(/\s{2,}/g, ' ').trim();
   const params = new URLSearchParams({
     q,
     category_ids: '183454',
-    limit: '50',
+    limit: '60',
     filter: 'buyingOptions:{FIXED_PRICE},itemLocationCountry:US,conditionIds:{4000}'
   });
 
   const res = await fetch(`https://api.ebay.com/buy/browse/v1/item_summary/search?${params.toString()}`, {
     headers: { 'Authorization': `Bearer ${appToken}`, 'X-EBAY-C-MARKETPLACE-ID': 'EBAY_US' }
   });
-  if (!res.ok) return { lpMed: null, nmMed: null, allMed: null, sampleSize: 0 };
+  if (!res.ok) return { lpMed: null, nmMed: null, nmMaxFiltered: null, allMed: null, sampleSize: 0 };
 
   const data = await res.json();
-  const lp = [], nm = [], all = [];
-  const firstWord = cleanName.toLowerCase().split(/\s+/)[0];
+  const lp = [], nm = [], nmLp = [], all = [];
+  const firstWord = cleanName.replace(/[()]/g, ' ').trim().toLowerCase().split(/\s+/).find(w => w.length >= 2) || '';
 
   for (const it of (data.itemSummaries || [])) {
     if (it.seller?.username === 'rapid_shipel') continue; // Never comp against ourselves!
@@ -66,22 +79,52 @@ async function fetchLiveMarketBenchmarks(cardName, cardNumber, setName, appToken
 
     const p = Number(it.price?.value || 0);
     const sh = Number(it.shippingOptions?.[0]?.shippingCost?.value || 0);
-    if (p <= 0 || p > 350) continue;
+    if (p <= 0 || p > 400) continue;
     const deliv = Number((p + sh).toFixed(2));
     all.push(deliv);
 
-    if (/\b(moderately|\bmp\b|played)\b/i.test(rawTitle) && !/\blightly\b/i.test(rawTitle)) continue;
-    if (/\b(near\s*mint|\bnm\b|\bmint\b)\b/i.test(rawTitle) && !/\blp\b/i.test(rawTitle)) {
+    if (/\b(moderately|\bmp\b|heavily|\bhp\b|damaged|dmg|played|wear|crease)\b/i.test(rawTitle) && !/\blightly\b/i.test(rawTitle)) continue;
+    if (/\b(near\s*mint|\bnm\b|\bmint\b|nm\/m|m\/nm|nm\+)\b/i.test(rawTitle) && !/\b(lp|lightly)\b/i.test(rawTitle)) {
       nm.push(deliv);
     } else if (/\b(lightly|\blp\b|excellent|\bex\b|nm\/lp|lp\/nm)\b/i.test(rawTitle)) {
       lp.push(deliv);
     }
+    if (!/\b(\blp\b|lightly\s*played)\b/i.test(rawTitle)) {
+      nmLp.push(deliv);
+    }
+  }
+
+  all.sort((a, b) => a - b);
+  nm.sort((a, b) => a - b);
+  nmLp.sort((a, b) => a - b);
+
+  const allMed = median(all);
+  const pool = nm.length >= 2 ? nm : (nmLp.length >= 2 ? nmLp : all);
+  let nmMaxFiltered = null;
+
+  if (pool.length > 0) {
+    const allCeiling = allMed ? Math.max(allMed * 1.95, allMed + 2.75) : Infinity;
+    const nonHoloPool = pool.filter(v => v <= allCeiling);
+    const activePool = nonHoloPool.length > 0 ? nonHoloPool : all.filter(v => v <= allCeiling);
+    const anchor = median(activePool) || allMed || pool[0];
+    let upperFence;
+    if (activePool.length >= 4) {
+      const q1 = percentile(activePool, 0.25);
+      const q3 = percentile(activePool, 0.75);
+      const iqr = Math.max(q3 - q1, anchor * 0.15);
+      upperFence = Math.min(q3 + 1.5 * iqr, anchor * 1.85, allCeiling);
+    } else {
+      upperFence = Math.min(anchor * 1.65, allCeiling);
+    }
+    const inliers = activePool.filter(v => v <= upperFence);
+    nmMaxFiltered = inliers.length ? inliers[inliers.length - 1] : anchor;
   }
 
   return {
     lpMed: median(lp),
-    nmMed: median(nm),
-    allMed: median(all),
+    nmMed: median(nm) || median(pool),
+    nmMaxFiltered,
+    allMed,
     sampleSize: all.length
   };
 }
@@ -293,13 +336,16 @@ async function runAndyAudit(options = {}) {
             recommendedSale: roundCollectorPrice(ourSale + 1.50, 2.49),
             reason: `Net profit after fees & postage is only $${fees.netProceeds.toFixed(2)}`
           });
-        } else if (lpRef && nmRef && bench.sampleSize >= 3) {
-          // Target sweet spot: midpoint between LP and NM delivered
-          const targetMidDeliv = Number(((lpRef + nmRef) / 2).toFixed(2));
+        } else if (bench.nmMaxFiltered && bench.sampleSize >= 3) {
+          // Storefront Pricing Rule: Item Sale Price = 90% of Outlier-Filtered NM Max (+ $2.29/$4.99 shipping on top)
+          const nmMaxRef = bench.nmMaxFiltered;
+          let targetSale = roundCollectorPrice(Math.max(2.49, nmMaxRef * 0.90), 2.49);
+          if (l.shippingService === 'US_eBayStandardEnvelope' && targetSale > 19.99 && targetSale < 21.99) {
+            targetSale = 19.99;
+          }
 
-          // Check 1: Getting ripped (we are > 18% below LP-NM target AND at least $2.00 below!)
-          if (ourDeliv < targetMidDeliv * 0.82 && (targetMidDeliv - ourDeliv) >= 2.00) {
-            const suggestedSale = roundCollectorPrice(Math.max(2.49, targetMidDeliv - ourShip), 2.49);
+          // Check 1: Getting ripped (our item sale price is > 15% below 90%-of-NM-max target AND at least $1.50 below!)
+          if (ourSale < targetSale * 0.85 && (targetSale - ourSale) >= 1.50) {
             pricingFlags.push({
               type: 'UNDERPRICED_OPPORTUNITY',
               severity: 'MEDIUM',
@@ -312,13 +358,13 @@ async function runAndyAudit(options = {}) {
               netProceeds: fees.netProceeds,
               lpMed: lpRef,
               nmMed: nmRef,
-              targetDeliv: targetMidDeliv,
-              recommendedSale: suggestedSale,
-              reason: `Leaving ~$${(targetMidDeliv - ourDeliv).toFixed(2)} on table (Our Deliv $${ourDeliv} vs LP $${lpRef} / NM $${nmRef})`
+              nmMax: nmMaxRef,
+              targetSale,
+              recommendedSale: targetSale,
+              reason: `Item price $${ourSale} is $${(targetSale - ourSale).toFixed(2)} below 90%-of-NM-max target $${targetSale} (NM Max $${nmMaxRef})`
             });
-          } else if (ourDeliv > nmRef * 1.22 && (ourDeliv - nmRef) >= 2.50) {
-            // Check 2: Overpriced stale risk (> 22% above even NM median!)
-            const suggestedSale = roundCollectorPrice(Math.max(2.49, nmRef - ourShip), 2.49);
+          } else if (ourSale > nmMaxRef * 1.08 && (ourSale - targetSale) >= 2.00) {
+            // Check 2: Overpriced stale risk (item price alone exceeds 108% of top verified NM comp!)
             pricingFlags.push({
               type: 'OVERPRICED_STALE_RISK',
               severity: 'LOW',
@@ -331,9 +377,10 @@ async function runAndyAudit(options = {}) {
               netProceeds: fees.netProceeds,
               lpMed: lpRef,
               nmMed: nmRef,
-              targetDeliv: nmRef,
-              recommendedSale: suggestedSale,
-              reason: `Priced $${(ourDeliv - nmRef).toFixed(2)} above NM median ($${ourDeliv} vs NM $${nmRef})`
+              nmMax: nmMaxRef,
+              targetSale,
+              recommendedSale: targetSale,
+              reason: `Item price $${ourSale} sits above 108% of NM max ($${nmMaxRef}) -> target 90% NM max is $${targetSale}`
             });
           } else {
             healthyItems.push({ ebayItemId: l.ebayItemId, sku: l.sku, card: `${specName} ${specNum}`, ourDeliv, netProceeds: fees.netProceeds });
@@ -465,7 +512,7 @@ async function runAndyAudit(options = {}) {
     `# Andy the Assessor — ${shift} Audit Report (${dateStr})`,
     `- **Timestamp:** ${report.auditedAt}`,
     `- **Active Managed Listings Audited:** ${report.summary.activeManagedListingsAudited} (Live eBay Confirmed: ${report.summary.liveEbayConfirmedCount})`,
-    `- **Healthy LP–NM Sweet-Spot Listings:** ${report.summary.healthyCount}`,
+    `- **Healthy 90%-of-NM-Max Listings:** ${report.summary.healthyCount}`,
     `- **Pricing Opportunities / Warnings:** ${report.summary.pricingFlagsCount} (Auto-Repriced within ±20% bounds: **${report.summary.autoRepricedCount}** | ${report.summary.underpricedCount} Underpriced, ${report.summary.overpricedCount} Overpriced, ${report.summary.marginAlertsCount} Margin Alerts)`,
     `- **Photo / Title / Description Mismatches:** ${report.summary.contentIntegrityIssuesCount}`,
     `- **Held Drafts Awaiting Photos:** ${report.summary.heldDraftsPendingPhotos}`,

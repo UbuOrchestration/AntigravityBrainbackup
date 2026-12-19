@@ -14,15 +14,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 10.99,
-    "activeDeliveredAvg": 13.28,
+    "nmItemAnchor": 19.29,
+    "activeDeliveredAvg": 19.78,
     "compSampleSize": 20,
-    "recommendedPrice": 10.99,
+    "recommendedPrice": 17.49,
     "feeBreakdown": {
-      "grossCollected": 13.28,
-      "ebayFee": 2.16,
+      "grossCollected": 19.78,
+      "ebayFee": 3.02,
       "actualPostageCost": 1.35,
-      "netProceeds": 9.77
+      "netProceeds": 15.41
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/BIsAAeSwNr5rFzir/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|820450662751|0",
@@ -37,7 +37,8 @@
     "ebayItemId": "801059779788",
     "notes": "Batch 6 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:55:47.359Z",
-    "updatedAt": "2026-12-19T06:55:53.674Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 19.29
   },
   {
     "id": "b6-2-double-rainbow-energy",
@@ -54,15 +55,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 6.95,
-    "activeDeliveredAvg": 9.24,
+    "nmItemAnchor": 10.48,
+    "activeDeliveredAvg": 11.78,
     "compSampleSize": 20,
-    "recommendedPrice": 6.95,
+    "recommendedPrice": 9.49,
     "feeBreakdown": {
-      "grossCollected": 9.24,
-      "ebayFee": 1.52,
+      "grossCollected": 11.78,
+      "ebayFee": 1.96,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.37
+      "netProceeds": 8.47
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/1ToAAeSwxaxrGuKT/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|840209724589|0",
@@ -77,7 +78,8 @@
     "ebayItemId": "801059779867",
     "notes": "Batch 6 Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:55:47.359Z",
-    "updatedAt": "2026-12-19T06:55:55.161Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 10.48
   },
   {
     "id": "b6-3-dark-metal-energy",
@@ -94,15 +96,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 4.99,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/43IAAeSw78lrI1Gp/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257900493047|0",
@@ -117,7 +119,8 @@
     "ebayItemId": "801059684023",
     "notes": "Batch 6 Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:55:47.359Z",
-    "updatedAt": "2026-12-19T06:56:00.325Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.99
   },
   {
     "id": "b6-4-r-energy",
@@ -134,15 +137,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 10.95,
-    "activeDeliveredAvg": 13.24,
+    "nmItemAnchor": 19.99,
+    "activeDeliveredAvg": 20.24,
     "compSampleSize": 20,
-    "recommendedPrice": 10.95,
+    "recommendedPrice": 17.95,
     "feeBreakdown": {
-      "grossCollected": 13.24,
-      "ebayFee": 2.15,
+      "grossCollected": 20.24,
+      "ebayFee": 3.08,
       "actualPostageCost": 1.35,
-      "netProceeds": 9.74
+      "netProceeds": 15.81
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/Y7EAAeSwpBlrCvJu/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|840173306423|0",
@@ -157,7 +160,8 @@
     "ebayItemId": "801059779924",
     "notes": "Batch 6 Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:55:47.359Z",
-    "updatedAt": "2026-12-19T06:55:57.028Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 19.99
   },
   {
     "id": "b5-2-relicanth",
@@ -174,15 +178,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 2.49,
+    "activeDeliveredAvg": 4.54,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 2.25,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 4.54,
+      "ebayFee": 0.9,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.29
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/LeoAAeSwgUFrGsp1/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|227655956141|0",
@@ -197,7 +201,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.49
   },
   {
     "id": "b5-3-electrode",
@@ -214,15 +219,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.49,
-    "activeDeliveredAvg": 6.78,
+    "nmItemAnchor": 7.49,
+    "activeDeliveredAvg": 9.24,
     "compSampleSize": 20,
-    "recommendedPrice": 4.49,
+    "recommendedPrice": 6.95,
     "feeBreakdown": {
-      "grossCollected": 6.78,
-      "ebayFee": 1.2,
+      "grossCollected": 9.24,
+      "ebayFee": 1.52,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.23
+      "netProceeds": 6.37
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/y68AAeSwiYNrJKRI/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|206776410441|0",
@@ -237,7 +242,8 @@
     "ebayItemId": "801059756253",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:17.934Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7.49
   },
   {
     "id": "b5-4-magneton",
@@ -254,15 +260,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 2.13,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 4.29,
+      "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/RdMAAeSwIEpq-dC1/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|287697519183|0",
@@ -277,7 +283,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.13
   },
   {
     "id": "b5-6-electrode",
@@ -317,7 +324,8 @@
     "ebayItemId": "801059756350",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:19.750Z"
+    "updatedAt": "2026-12-19T06:50:19.750Z",
+    "nmMaxAnchor": 5
   },
   {
     "id": "b5-8-clefairy-doll",
@@ -334,15 +342,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 5.49,
-    "activeDeliveredAvg": 7.78,
+    "nmItemAnchor": 11.49,
+    "activeDeliveredAvg": 12.78,
     "compSampleSize": 20,
-    "recommendedPrice": 5.49,
+    "recommendedPrice": 10.49,
     "feeBreakdown": {
-      "grossCollected": 7.78,
-      "ebayFee": 1.33,
+      "grossCollected": 12.78,
+      "ebayFee": 2.09,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.1
+      "netProceeds": 9.34
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/hggAAeSwrM1rJVse/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|227667878426|0",
@@ -357,7 +365,8 @@
     "ebayItemId": "801059756448",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:21.530Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 11.49
   },
   {
     "id": "b5-10-manectric",
@@ -374,15 +383,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 5.47,
+    "activeDeliveredAvg": 7.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 4.95,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 4.63
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/icwAAeSwPkZrIDTZ/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|117569135784|0",
@@ -397,7 +406,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.47
   },
   {
     "id": "b5-11-magcargo",
@@ -414,15 +424,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 5.95,
+    "activeDeliveredAvg": 7.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/GVQAAeSwHGpqoCnf/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|298656507955|0",
@@ -437,7 +447,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.95
   },
   {
     "id": "b5-12-gorebyss",
@@ -454,15 +465,15 @@
     "condition": "LP",
     "quantity": 4,
     "costBasis": 0,
-    "nmItemAnchor": 2.25,
-    "activeDeliveredAvg": 4.54,
+    "nmItemAnchor": 7.5,
+    "activeDeliveredAvg": 9.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.25,
+    "recommendedPrice": 6.95,
     "feeBreakdown": {
-      "grossCollected": 4.54,
-      "ebayFee": 0.9,
+      "grossCollected": 9.24,
+      "ebayFee": 1.52,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.29
+      "netProceeds": 6.37
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ct0AAeSwDFNrFf8B/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|137990652574|0",
@@ -477,7 +488,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7.5
   },
   {
     "id": "b5-14-pidgeotto",
@@ -494,15 +506,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 8.99,
-    "activeDeliveredAvg": 11.28,
+    "nmItemAnchor": 11.05,
+    "activeDeliveredAvg": 12.24,
     "compSampleSize": 20,
-    "recommendedPrice": 8.99,
+    "recommendedPrice": 9.95,
     "feeBreakdown": {
-      "grossCollected": 11.28,
-      "ebayFee": 1.89,
+      "grossCollected": 12.24,
+      "ebayFee": 2.02,
       "actualPostageCost": 1.35,
-      "netProceeds": 8.04
+      "netProceeds": 8.87
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/8LAAAeSwzjZrJD6I/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|840229380649|0",
@@ -517,7 +529,8 @@
     "ebayItemId": "801059756534",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:23.008Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 11.05
   },
   {
     "id": "b5-15-gorebyss",
@@ -534,15 +547,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 4.25,
+    "activeDeliveredAvg": 6.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.95,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.24,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.76
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/SV0AAeSwqLprA4Cw/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|336911454758|0",
@@ -557,7 +570,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.25
   },
   {
     "id": "b5-16-primeape",
@@ -574,15 +588,15 @@
     "condition": "LP",
     "quantity": 4,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 7.48,
+    "activeDeliveredAvg": 9.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 6.95,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 9.24,
+      "ebayFee": 1.52,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 6.37
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/-CkAAeSw12lq7h2w/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|287709932678|0",
@@ -597,7 +611,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7.48
   },
   {
     "id": "b5-17-steelix",
@@ -614,15 +629,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.99,
-    "activeDeliveredAvg": 7.28,
+    "nmItemAnchor": 6.99,
+    "activeDeliveredAvg": 8.78,
     "compSampleSize": 20,
-    "recommendedPrice": 4.99,
+    "recommendedPrice": 6.49,
     "feeBreakdown": {
-      "grossCollected": 7.28,
-      "ebayFee": 1.26,
+      "grossCollected": 8.78,
+      "ebayFee": 1.46,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.67
+      "netProceeds": 5.97
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ooUAAeSwf1FqMZcr/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|298422505094|0",
@@ -637,7 +652,8 @@
     "ebayItemId": "801059756596",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:25.222Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.99
   },
   {
     "id": "b5-18-sharpedo",
@@ -654,15 +670,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 2.79,
-    "activeDeliveredAvg": 5.08,
+    "nmItemAnchor": 6,
+    "activeDeliveredAvg": 7.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.79,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 5.08,
-      "ebayFee": 0.97,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.76
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/cFkAAeSwAh5rEPxl/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|198795847471|0",
@@ -677,7 +693,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6
   },
   {
     "id": "b5-19-weezing",
@@ -694,15 +711,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3.5,
+    "activeDeliveredAvg": 5.28,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 2.99,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.28,
+      "ebayFee": 1,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.93
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/BGEAAeSwZ-1rI8Yl/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|940175597405|0",
@@ -717,7 +734,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.5
   },
   {
     "id": "b5-20-jynx",
@@ -734,15 +752,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.49,
-    "activeDeliveredAvg": 6.78,
+    "nmItemAnchor": 10.19,
+    "activeDeliveredAvg": 11.28,
     "compSampleSize": 20,
-    "recommendedPrice": 4.49,
+    "recommendedPrice": 8.99,
     "feeBreakdown": {
-      "grossCollected": 6.78,
-      "ebayFee": 1.2,
+      "grossCollected": 11.28,
+      "ebayFee": 1.89,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.23
+      "netProceeds": 8.04
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/rMgAAeSw1ehrJIfa/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|820494904360|0",
@@ -757,7 +775,8 @@
     "ebayItemId": "801059756649",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:27.076Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 10.19
   },
   {
     "id": "b5-22-dodrio",
@@ -774,15 +793,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 4.5,
+    "activeDeliveredAvg": 6.28,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.99,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.28,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/p2gAAeSwb1BrIDnj/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|138008305500|0",
@@ -797,7 +816,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.5
   },
   {
     "id": "b5-23-hitmonlee",
@@ -814,15 +834,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 4.49,
-    "activeDeliveredAvg": 6.78,
+    "nmItemAnchor": 7.35,
+    "activeDeliveredAvg": 8.78,
     "compSampleSize": 20,
-    "recommendedPrice": 4.49,
+    "recommendedPrice": 6.49,
     "feeBreakdown": {
-      "grossCollected": 6.78,
-      "ebayFee": 1.2,
+      "grossCollected": 8.78,
+      "ebayFee": 1.46,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.23
+      "netProceeds": 5.97
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/o0EAAeSwEKlrJYu6/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|940178761655|0",
@@ -837,7 +857,8 @@
     "ebayItemId": "801059756681",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:28.639Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7.35
   },
   {
     "id": "b5-24-mawile",
@@ -854,15 +875,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 9.2,
+    "activeDeliveredAvg": 10.78,
     "compSampleSize": 20,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 8.49,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 10.78,
+      "ebayFee": 1.83,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 7.6
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/oagAAeSwXg1rFygt/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|900153842896|0",
@@ -877,7 +898,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 9.2
   },
   {
     "id": "b5-26-pelipper",
@@ -894,15 +916,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 17.75,
+    "activeDeliveredAvg": 18.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 15.95,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 18.24,
+      "ebayFee": 2.82,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 14.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/icgAAeSwlu1qzPQ3/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|377564716074|0",
@@ -917,7 +939,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 17.75
   },
   {
     "id": "b5-27-arcanine",
@@ -934,15 +957,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 3.19,
+    "activeDeliveredAvg": 5.04,
     "compSampleSize": 20,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 2.75,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 5.04,
+      "ebayFee": 0.97,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 2.72
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/aU4AAeSwhVNrI30s/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|307287979641|0",
@@ -957,7 +980,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.19
   },
   {
     "id": "b5-28-cloyster",
@@ -997,7 +1021,8 @@
     "ebayItemId": "801059756716",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:30.512Z"
+    "updatedAt": "2026-12-19T06:50:30.512Z",
+    "nmMaxAnchor": 4.99
   },
   {
     "id": "b5-31-muk",
@@ -1014,15 +1039,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 5.45,
+    "activeDeliveredAvg": 7.24,
     "compSampleSize": 20,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 4.95,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 4.63
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/FBAAAeSwAe9q4XUa/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|920081232265|0",
@@ -1037,7 +1062,8 @@
     "ebayItemId": "801059756759",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:32.222Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.45
   },
   {
     "id": "b5-32-aerodactyl",
@@ -1054,15 +1080,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 5.95,
-    "activeDeliveredAvg": 8.24,
+    "nmItemAnchor": 10,
+    "activeDeliveredAvg": 11.28,
     "compSampleSize": 20,
-    "recommendedPrice": 5.95,
+    "recommendedPrice": 8.99,
     "feeBreakdown": {
-      "grossCollected": 8.24,
-      "ebayFee": 1.39,
+      "grossCollected": 11.28,
+      "ebayFee": 1.89,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.5
+      "netProceeds": 8.04
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/XScAAeSwRt9q4XUa/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|920081232254|0",
@@ -1077,7 +1103,8 @@
     "ebayItemId": "801059756794",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:34.349Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 10
   },
   {
     "id": "b5-33-dragonair",
@@ -1094,15 +1121,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
-    "activeDeliveredAvg": 9.28,
+    "nmItemAnchor": 20,
+    "activeDeliveredAvg": 20.28,
     "compSampleSize": 20,
-    "recommendedPrice": 6.99,
+    "recommendedPrice": 17.99,
     "feeBreakdown": {
-      "grossCollected": 9.28,
-      "ebayFee": 1.53,
+      "grossCollected": 20.28,
+      "ebayFee": 3.09,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.4
+      "netProceeds": 15.84
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/sXgAAeSwtD9qaRKl/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|178352151918|0",
@@ -1117,7 +1144,8 @@
     "ebayItemId": "801059756844",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:36.138Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 20
   },
   {
     "id": "b5-34-hypno",
@@ -1134,15 +1162,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 6.65,
+    "activeDeliveredAvg": 8.24,
     "compSampleSize": 20,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 5.95,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 8.24,
+      "ebayFee": 1.39,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 5.5
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/FZkAAeSw44prJGET/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|407440409178|0",
@@ -1157,7 +1185,8 @@
     "ebayItemId": "801059756885",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:38.333Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.65
   },
   {
     "id": "b5-35-shiftry",
@@ -1174,15 +1203,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 2.69,
+    "activeDeliveredAvg": 4.79,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 2.5,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 4.79,
+      "ebayFee": 0.93,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.51
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/TKQAAeSwhpdrEz4w/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|117557164779|0",
@@ -1197,7 +1226,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.69
   },
   {
     "id": "b5-36-bellossom",
@@ -1214,15 +1244,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.99,
-    "activeDeliveredAvg": 7.28,
+    "nmItemAnchor": 10.95,
+    "activeDeliveredAvg": 12.24,
     "compSampleSize": 20,
-    "recommendedPrice": 4.99,
+    "recommendedPrice": 9.95,
     "feeBreakdown": {
-      "grossCollected": 7.28,
-      "ebayFee": 1.26,
+      "grossCollected": 12.24,
+      "ebayFee": 2.02,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.67
+      "netProceeds": 8.87
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/8UYAAeSwzABq71uO/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|840104596968|0",
@@ -1237,7 +1267,8 @@
     "ebayItemId": "801059756934",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:39.783Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 10.95
   },
   {
     "id": "b5-37-team-aqua-s-crawdaunt",
@@ -1254,15 +1285,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 3.99,
-    "activeDeliveredAvg": 6.28,
+    "nmItemAnchor": 4.99,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 20,
-    "recommendedPrice": 3.99,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 6.28,
-      "ebayFee": 1.13,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.8
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/11MAAeSwZLVq3sG2/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|860084090921|0",
@@ -1277,7 +1308,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.99
   },
   {
     "id": "b5-38-murkrow",
@@ -1294,15 +1326,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
-    "activeDeliveredAvg": 5.28,
+    "nmItemAnchor": 3.79,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.99,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 5.28,
-      "ebayFee": 1,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.93
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/WzQAAeSw6jprI1Pp/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257899267479|0",
@@ -1317,7 +1349,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.79
   },
   {
     "id": "b5-40-tropius",
@@ -1334,15 +1367,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 5,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/DR4AAeSwCNhrIv5b/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|307338939397|0",
@@ -1357,7 +1390,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5
   },
   {
     "id": "b5-42-chimecho",
@@ -1374,15 +1408,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 4.59,
+    "activeDeliveredAvg": 6.28,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.99,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.28,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/Oh8AAeSw3YRrDLKS/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|820414818065|0",
@@ -1397,7 +1431,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.59
   },
   {
     "id": "b5-43-dark-magneton",
@@ -1414,15 +1449,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.95,
-    "activeDeliveredAvg": 7.24,
+    "nmItemAnchor": 10.49,
+    "activeDeliveredAvg": 11.78,
     "compSampleSize": 20,
-    "recommendedPrice": 4.95,
+    "recommendedPrice": 9.49,
     "feeBreakdown": {
-      "grossCollected": 7.24,
-      "ebayFee": 1.26,
+      "grossCollected": 11.78,
+      "ebayFee": 1.96,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.63
+      "netProceeds": 8.47
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/91EAAeSw-ONrFF7W/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|168907517613|0",
@@ -1437,7 +1472,8 @@
     "ebayItemId": "801059756960",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:41.213Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 10.49
   },
   {
     "id": "b5-44-dark-vileplume",
@@ -1454,15 +1490,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 5.95,
-    "activeDeliveredAvg": 8.24,
+    "nmItemAnchor": 9.99,
+    "activeDeliveredAvg": 11.24,
     "compSampleSize": 20,
-    "recommendedPrice": 5.95,
+    "recommendedPrice": 8.95,
     "feeBreakdown": {
-      "grossCollected": 8.24,
-      "ebayFee": 1.39,
+      "grossCollected": 11.24,
+      "ebayFee": 1.89,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.5
+      "netProceeds": 8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/gq0AAeSwcrtrHdnk/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|227659413995|0",
@@ -1477,7 +1513,8 @@
     "ebayItemId": "801059756990",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:43.282Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 9.99
   },
   {
     "id": "b5-45-dark-gyarados",
@@ -1494,15 +1531,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 14.95,
-    "activeDeliveredAvg": 17.24,
+    "nmItemAnchor": 19.98,
+    "activeDeliveredAvg": 20.24,
     "compSampleSize": 20,
-    "recommendedPrice": 14.95,
+    "recommendedPrice": 17.95,
     "feeBreakdown": {
-      "grossCollected": 17.24,
-      "ebayFee": 2.68,
+      "grossCollected": 20.24,
+      "ebayFee": 3.08,
       "actualPostageCost": 1.35,
-      "netProceeds": 13.21
+      "netProceeds": 15.81
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/Ww8AAeSws0VrFfNB/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|366864447743|0",
@@ -1517,7 +1554,8 @@
     "ebayItemId": "801059757030",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:44.717Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 19.98
   },
   {
     "id": "b5-46-dark-arbok",
@@ -1534,15 +1572,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 5.95,
-    "activeDeliveredAvg": 8.24,
+    "nmItemAnchor": 10.42,
+    "activeDeliveredAvg": 11.78,
     "compSampleSize": 20,
-    "recommendedPrice": 5.95,
+    "recommendedPrice": 9.49,
     "feeBreakdown": {
-      "grossCollected": 8.24,
-      "ebayFee": 1.39,
+      "grossCollected": 11.78,
+      "ebayFee": 1.96,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.5
+      "netProceeds": 8.47
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/N0gAAeSwBLFrIsWI/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|327511561317|0",
@@ -1557,7 +1595,8 @@
     "ebayItemId": "801059757061",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:46.405Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 10.42
   },
   {
     "id": "b5-47-light-lanturn",
@@ -1574,15 +1613,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 5.99,
-    "activeDeliveredAvg": 8.28,
+    "nmItemAnchor": 10.59,
+    "activeDeliveredAvg": 11.78,
     "compSampleSize": 20,
-    "recommendedPrice": 5.99,
+    "recommendedPrice": 9.49,
     "feeBreakdown": {
-      "grossCollected": 8.28,
-      "ebayFee": 1.4,
+      "grossCollected": 11.78,
+      "ebayFee": 1.96,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.53
+      "netProceeds": 8.47
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/DWgAAeSw4wxrJCed/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|267875230133|0",
@@ -1597,7 +1636,8 @@
     "ebayItemId": "801059757105",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:48.308Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 10.59
   },
   {
     "id": "b5-48-regirock",
@@ -1614,15 +1654,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 7.95,
-    "activeDeliveredAvg": 10.24,
+    "nmItemAnchor": 6.99,
+    "activeDeliveredAvg": 8.78,
     "compSampleSize": 20,
-    "recommendedPrice": 7.95,
+    "recommendedPrice": 6.49,
     "feeBreakdown": {
-      "grossCollected": 10.24,
-      "ebayFee": 1.76,
+      "grossCollected": 8.78,
+      "ebayFee": 1.46,
       "actualPostageCost": 1.35,
-      "netProceeds": 7.13
+      "netProceeds": 5.97
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/GzEAAeSwywpq-qak/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|206704894901|0",
@@ -1637,7 +1677,8 @@
     "ebayItemId": "801059757204",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:50.129Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.99
   },
   {
     "id": "b5-49-snow-cloud-castform",
@@ -1654,15 +1695,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
-    "activeDeliveredAvg": 9.28,
+    "nmItemAnchor": 15.7,
+    "activeDeliveredAvg": 16.28,
     "compSampleSize": 20,
-    "recommendedPrice": 6.99,
+    "recommendedPrice": 13.99,
     "feeBreakdown": {
-      "grossCollected": 9.28,
-      "ebayFee": 1.53,
+      "grossCollected": 16.28,
+      "ebayFee": 2.56,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.4
+      "netProceeds": 12.37
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/2v0AAeSwEmVrCSoO/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|137966670133|0",
@@ -1677,7 +1718,8 @@
     "ebayItemId": "801059757289",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:51.583Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 15.7
   },
   {
     "id": "b5-50-chimecho",
@@ -1694,15 +1736,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3.98,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/wlYAAeSw7F9qhGvl/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|407153668197|0",
@@ -1717,7 +1759,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.98
   },
   {
     "id": "b5-51-machamp",
@@ -1734,15 +1777,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 8.99,
-    "activeDeliveredAvg": 11.28,
+    "nmItemAnchor": 14,
+    "activeDeliveredAvg": 14.78,
     "compSampleSize": 20,
-    "recommendedPrice": 8.99,
+    "recommendedPrice": 12.49,
     "feeBreakdown": {
-      "grossCollected": 11.28,
-      "ebayFee": 1.89,
+      "grossCollected": 14.78,
+      "ebayFee": 2.36,
       "actualPostageCost": 1.35,
-      "netProceeds": 8.04
+      "netProceeds": 11.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/n9QAAOSwKaZmLbuV/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|386964943847|0",
@@ -1757,7 +1800,8 @@
     "ebayItemId": "801059757368",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:53.355Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 14
   },
   {
     "id": "b5-52-dugtrio",
@@ -1774,15 +1818,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 4.99,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/NTIAAeSwlg5q63WY/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|880082998308|0",
@@ -1797,7 +1841,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.99
   },
   {
     "id": "b5-53-magcargo",
@@ -1814,15 +1859,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 29.99,
-    "activeDeliveredAvg": 34.98,
+    "nmItemAnchor": 40,
+    "activeDeliveredAvg": 40.98,
     "compSampleSize": 20,
-    "recommendedPrice": 29.99,
+    "recommendedPrice": 35.99,
     "feeBreakdown": {
-      "grossCollected": 34.98,
-      "ebayFee": 5.03,
+      "grossCollected": 40.98,
+      "ebayFee": 5.83,
       "actualPostageCost": 4.35,
-      "netProceeds": 25.6
+      "netProceeds": 30.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/OhYAAeSwvg1rEDzZ/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|407405437403|0",
@@ -1837,7 +1882,8 @@
     "ebayItemId": "801059757402",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:54.809Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 40
   },
   {
     "id": "b5-54-rhydon",
@@ -1854,15 +1900,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 4.35,
+    "activeDeliveredAvg": 6.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.95,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.24,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.76
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/g6UAAeSw1AxrIDV2/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|117569139755|0",
@@ -1877,7 +1923,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.35
   },
   {
     "id": "b5-55-exeggutor",
@@ -1894,15 +1941,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 11.49,
-    "activeDeliveredAvg": 13.78,
+    "nmItemAnchor": 15,
+    "activeDeliveredAvg": 15.78,
     "compSampleSize": 20,
-    "recommendedPrice": 11.49,
+    "recommendedPrice": 13.49,
     "feeBreakdown": {
-      "grossCollected": 13.78,
-      "ebayFee": 2.23,
+      "grossCollected": 15.78,
+      "ebayFee": 2.49,
       "actualPostageCost": 1.35,
-      "netProceeds": 10.2
+      "netProceeds": 11.94
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ggkAAeSwOPZrC052/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|900130345334|0",
@@ -1917,7 +1964,8 @@
     "ebayItemId": "801059757418",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:56.303Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 15
   },
   {
     "id": "b5-56-hypno",
@@ -1934,15 +1982,15 @@
     "condition": "LP",
     "quantity": 3,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 5.27,
+    "activeDeliveredAvg": 7.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 4.95,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 4.63
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ZZ0AAeSwrM1rJX2P/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|267876114693|0",
@@ -1957,7 +2005,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.27
   },
   {
     "id": "b5-57-espeon",
@@ -1974,15 +2023,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 19.99,
-    "activeDeliveredAvg": 22.28,
+    "nmItemAnchor": 35.99,
+    "activeDeliveredAvg": 37.48,
     "compSampleSize": 20,
-    "recommendedPrice": 19.99,
+    "recommendedPrice": 32.49,
     "feeBreakdown": {
-      "grossCollected": 22.28,
-      "ebayFee": 3.35,
-      "actualPostageCost": 1.35,
-      "netProceeds": 17.58
+      "grossCollected": 37.48,
+      "ebayFee": 5.37,
+      "actualPostageCost": 4.35,
+      "netProceeds": 27.76
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/fhEAAeSwBq9rHhVg/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|407430084812|0",
@@ -1997,7 +2046,8 @@
     "ebayItemId": "801059757444",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:58.106Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 35.99
   },
   {
     "id": "b5-58-kingler",
@@ -2014,15 +2064,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 13.49,
-    "activeDeliveredAvg": 15.78,
+    "nmItemAnchor": 18,
+    "activeDeliveredAvg": 18.28,
     "compSampleSize": 20,
-    "recommendedPrice": 13.49,
+    "recommendedPrice": 15.99,
     "feeBreakdown": {
-      "grossCollected": 15.78,
-      "ebayFee": 2.49,
+      "grossCollected": 18.28,
+      "ebayFee": 2.82,
       "actualPostageCost": 1.35,
-      "netProceeds": 11.94
+      "netProceeds": 14.11
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/fUMAAeSwR7VqpExT/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|800646687437|0",
@@ -2037,7 +2087,8 @@
     "ebayItemId": "801059757468",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:50:59.817Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 18
   },
   {
     "id": "b5-59-crawdaunt",
@@ -2054,15 +2105,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 4.49,
+    "activeDeliveredAvg": 6.28,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.99,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.28,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/PrUAAeSwOzFqcAFn/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|178368669938|0",
@@ -2077,7 +2128,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.49
   },
   {
     "id": "b5-60-huntail",
@@ -2094,15 +2146,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 2.99,
+    "activeDeliveredAvg": 5.04,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 2.75,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.04,
+      "ebayFee": 0.97,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.72
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/Ug8AAeSwGLFrFf83/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|137990655310|0",
@@ -2117,7 +2169,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.99
   },
   {
     "id": "b5-61-ludicolo",
@@ -2134,15 +2187,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3.29,
+    "activeDeliveredAvg": 5.29,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.29,
+      "ebayFee": 1,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.94
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/AdAAAeSwK8dqycaz/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|900002266217|0",
@@ -2157,7 +2210,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.29
   },
   {
     "id": "b5-62-lanturn",
@@ -2174,15 +2228,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 24.99,
-    "activeDeliveredAvg": 29.98,
+    "nmItemAnchor": 20.69,
+    "activeDeliveredAvg": 20.78,
     "compSampleSize": 20,
-    "recommendedPrice": 24.99,
+    "recommendedPrice": 18.49,
     "feeBreakdown": {
-      "grossCollected": 29.98,
-      "ebayFee": 4.37,
-      "actualPostageCost": 4.35,
-      "netProceeds": 21.26
+      "grossCollected": 20.78,
+      "ebayFee": 3.15,
+      "actualPostageCost": 1.35,
+      "netProceeds": 16.28
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/lQIAAeSwMbpq7O-j/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|860116915970|0",
@@ -2197,7 +2251,8 @@
     "ebayItemId": "801059757485",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:01.252Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 20.69
   },
   {
     "id": "b5-63-metang",
@@ -2214,15 +2269,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 5.19,
+    "activeDeliveredAvg": 7.24,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 4.95,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 4.63
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/nXsAAeSwkqJrHQpp/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|227658578165|0",
@@ -2237,7 +2292,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.19
   },
   {
     "id": "b5-64-skarmory",
@@ -2254,15 +2310,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 4.5,
+    "activeDeliveredAvg": 6.28,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.99,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 6.28,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/cnUAAeSwUCFrI1SE/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257900492237|0",
@@ -2277,7 +2333,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.5
   },
   {
     "id": "b5-65-hitmontop",
@@ -2294,15 +2351,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
-    "activeDeliveredAvg": 5.28,
+    "nmItemAnchor": 5,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.99,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 5.28,
-      "ebayFee": 1,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.93
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/PuMAAeSwhR5rEghz/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257884493120|0",
@@ -2317,7 +2374,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5
   },
   {
     "id": "b5-66-shelgon",
@@ -2334,15 +2392,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3,
+    "activeDeliveredAvg": 5.04,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 2.75,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.04,
+      "ebayFee": 0.97,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.72
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/CPoAAeSwFqFrGapl/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|820458832135|0",
@@ -2357,7 +2415,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3
   },
   {
     "id": "b5-67-salamence",
@@ -2374,15 +2433,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.99,
-    "activeDeliveredAvg": 7.28,
+    "nmItemAnchor": 6.29,
+    "activeDeliveredAvg": 8.24,
     "compSampleSize": 20,
-    "recommendedPrice": 4.99,
+    "recommendedPrice": 5.95,
     "feeBreakdown": {
-      "grossCollected": 7.28,
-      "ebayFee": 1.26,
+      "grossCollected": 8.24,
+      "ebayFee": 1.39,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.67
+      "netProceeds": 5.5
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/jrAAAeSwfp5rIgHv/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|860237521185|0",
@@ -2397,7 +2456,8 @@
     "ebayItemId": "801059757511",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:02.690Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.29
   },
   {
     "id": "b5-68-scizor",
@@ -2414,15 +2474,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 12.49,
-    "activeDeliveredAvg": 14.78,
+    "nmItemAnchor": 22.8,
+    "activeDeliveredAvg": 22.28,
     "compSampleSize": 20,
-    "recommendedPrice": 12.49,
+    "recommendedPrice": 19.99,
     "feeBreakdown": {
-      "grossCollected": 14.78,
-      "ebayFee": 2.36,
+      "grossCollected": 22.28,
+      "ebayFee": 3.35,
       "actualPostageCost": 1.35,
-      "netProceeds": 11.07
+      "netProceeds": 17.58
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/R-8AAeSwClZrDaJD/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|800985768959|0",
@@ -2437,7 +2497,8 @@
     "ebayItemId": "801059757530",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:04.041Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 22.8
   },
   {
     "id": "b5-69-shuppet",
@@ -2454,15 +2515,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3.24,
+    "activeDeliveredAvg": 5.29,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.29,
+      "ebayFee": 1,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.94
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/d7QAAeSwiAtrI1V9/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257900492207|0",
@@ -2477,7 +2538,8 @@
     "ebayItemId": "801059757540",
     "notes": "Batch 5 Vintage Rare | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:49:38.225Z",
-    "updatedAt": "2026-12-19T06:51:07.321Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.24
   },
   {
     "id": "b4-10-multi-energy-89-108",
@@ -2494,15 +2556,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
-    "activeDeliveredAvg": 5.28,
+    "nmItemAnchor": 2.79,
+    "activeDeliveredAvg": 4.79,
     "compSampleSize": 15,
-    "recommendedPrice": 2.99,
+    "recommendedPrice": 2.5,
     "feeBreakdown": {
-      "grossCollected": 5.28,
-      "ebayFee": 1,
+      "grossCollected": 4.79,
+      "ebayFee": 0.93,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.93
+      "netProceeds": 2.51
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/QpgAAeSwZmJrCMdB/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|227660748947|0",
@@ -2517,7 +2579,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Appended to #801059684023",
     "createdAt": "2026-12-19T06:23:51.714Z",
-    "updatedAt": "2026-12-19T06:23:51.714Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.79
   },
   {
     "id": "b4-1-double-colorless-energy",
@@ -2534,15 +2597,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 4.33,
+    "activeDeliveredAvg": 6.24,
     "compSampleSize": 20,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 3.95,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 6.24,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 3.76
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/QPgAAeSwLTlrFCb9/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257879413172|0",
@@ -2557,7 +2620,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:34.175Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.33
   },
   {
     "id": "b4-2-react-energy",
@@ -2574,15 +2638,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 2.21,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 20,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 4.29,
+      "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/n08AAeSwKkZrFgXl/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|137990709634|0",
@@ -2597,7 +2661,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:34.175Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.21
   },
   {
     "id": "b4-3-double-rainbow-energy",
@@ -2614,15 +2679,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.99,
-    "activeDeliveredAvg": 7.28,
+    "nmItemAnchor": 12.35,
+    "activeDeliveredAvg": 13.28,
     "compSampleSize": 20,
-    "recommendedPrice": 4.99,
+    "recommendedPrice": 10.99,
     "feeBreakdown": {
-      "grossCollected": 7.28,
-      "ebayFee": 1.26,
+      "grossCollected": 13.28,
+      "ebayFee": 2.16,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.67
+      "netProceeds": 9.77
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/fmkAAeSwfBZrIpYR/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|366886132253|0",
@@ -2637,7 +2702,8 @@
     "ebayItemId": "801059683782",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:25.713Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 12.35
   },
   {
     "id": "b4-4-darkness-energy",
@@ -2654,15 +2720,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 3.99,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/-qsAAeSwyw1rCd-0/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|940127664719|0",
@@ -2677,7 +2743,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:23:51.714Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.99
   },
   {
     "id": "b4-5-metal-energy",
@@ -2694,15 +2761,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 2.99,
+    "activeDeliveredAvg": 5.04,
     "compSampleSize": 20,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 2.75,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 5.04,
+      "ebayFee": 0.97,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 2.72
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/2TIAAeSwheJq2VQb/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|198833933192|0",
@@ -2717,7 +2784,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:34.175Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.99
   },
   {
     "id": "b4-6-boost-energy",
@@ -2734,15 +2802,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 3.89,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/88QAAeSwL7tquYM9/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|188998613059|0",
@@ -2757,7 +2825,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:34.175Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.89
   },
   {
     "id": "b4-7-heal-energy",
@@ -2774,15 +2843,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 6.49,
-    "activeDeliveredAvg": 8.78,
+    "nmItemAnchor": 11,
+    "activeDeliveredAvg": 12.24,
     "compSampleSize": 20,
-    "recommendedPrice": 6.49,
+    "recommendedPrice": 9.95,
     "feeBreakdown": {
-      "grossCollected": 8.78,
-      "ebayFee": 1.46,
+      "grossCollected": 12.24,
+      "ebayFee": 2.02,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.97
+      "netProceeds": 8.87
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/xTMAAeSwt5dqqYC6/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|800666664232|0",
@@ -2797,7 +2866,8 @@
     "ebayItemId": "801059683823",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:27.817Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 11
   },
   {
     "id": "b4-8-cyclone-energy",
@@ -2814,15 +2884,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
-    "activeDeliveredAvg": 5.28,
+    "nmItemAnchor": 3.99,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.99,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 5.28,
-      "ebayFee": 1,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.93
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/uusAAOSwupBno9--/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|126923143055|0",
@@ -2837,7 +2907,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:34.175Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.99
   },
   {
     "id": "b4-9-aqua-energy",
@@ -2854,15 +2925,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 4.49,
-    "activeDeliveredAvg": 6.78,
+    "nmItemAnchor": 8,
+    "activeDeliveredAvg": 9.28,
     "compSampleSize": 20,
-    "recommendedPrice": 4.49,
+    "recommendedPrice": 6.99,
     "feeBreakdown": {
-      "grossCollected": 6.78,
-      "ebayFee": 1.2,
+      "grossCollected": 9.28,
+      "ebayFee": 1.53,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.23
+      "netProceeds": 6.4
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/a~0AAeSwGiVq4j-R/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|287687661142|0",
@@ -2877,7 +2948,8 @@
     "ebayItemId": "801059683882",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:29.517Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 8
   },
   {
     "id": "b4-11-magma-energy",
@@ -2894,15 +2966,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 8.99,
-    "activeDeliveredAvg": 11.28,
+    "nmItemAnchor": 12.48,
+    "activeDeliveredAvg": 13.28,
     "compSampleSize": 20,
-    "recommendedPrice": 8.99,
+    "recommendedPrice": 10.99,
     "feeBreakdown": {
-      "grossCollected": 11.28,
-      "ebayFee": 1.89,
+      "grossCollected": 13.28,
+      "ebayFee": 2.16,
       "actualPostageCost": 1.35,
-      "netProceeds": 8.04
+      "netProceeds": 9.77
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ACAAAeSwrExrE-gX/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|840194125818|0",
@@ -2917,7 +2989,8 @@
     "ebayItemId": "801059683932",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:31.626Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 12.48
   },
   {
     "id": "b4-12-boost-energy",
@@ -2934,15 +3007,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
-    "activeDeliveredAvg": 5.28,
+    "nmItemAnchor": 4.98,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 20,
-    "recommendedPrice": 2.99,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 5.28,
-      "ebayFee": 1,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.93
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/qRgAAeSwDDNrJIb7/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|801055108935|0",
@@ -2957,7 +3030,8 @@
     "ebayItemId": "801059684023",
     "notes": "Special Energy | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:18:17.237Z",
-    "updatedAt": "2026-12-19T06:18:34.175Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.98
   },
   {
     "id": "b3-1-ditto-pikachu",
@@ -2974,15 +3048,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 74.99,
-    "activeDeliveredAvg": 79.98,
+    "nmItemAnchor": 120.99,
+    "activeDeliveredAvg": 113.94,
     "compSampleSize": 18,
-    "recommendedPrice": 74.99,
+    "recommendedPrice": 108.95,
     "feeBreakdown": {
-      "grossCollected": 79.98,
-      "ebayFee": 11,
+      "grossCollected": 113.94,
+      "ebayFee": 15.5,
       "actualPostageCost": 4.35,
-      "netProceeds": 64.63
+      "netProceeds": 94.09
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ODUAAeSwKHFrDsuk/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|920205726366|0",
@@ -2997,7 +3071,8 @@
     "ebayItemId": "801059668720",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:11:49.212Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 120.99
   },
   {
     "id": "b3-2-ditto-squirtle",
@@ -3014,15 +3089,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 77.99,
-    "activeDeliveredAvg": 82.98,
+    "nmItemAnchor": 107,
+    "activeDeliveredAvg": 101.48,
     "compSampleSize": 18,
-    "recommendedPrice": 77.99,
+    "recommendedPrice": 96.49,
     "feeBreakdown": {
-      "grossCollected": 82.98,
-      "ebayFee": 11.39,
+      "grossCollected": 101.48,
+      "ebayFee": 13.85,
       "actualPostageCost": 4.35,
-      "netProceeds": 67.24
+      "netProceeds": 83.28
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/DQMAAeSwDxVrJeVw/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|366891830496|0",
@@ -3037,7 +3112,8 @@
     "ebayItemId": "801059668780",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:11:51.428Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 107
   },
   {
     "id": "b3-3-ditto-charmander",
@@ -3054,15 +3130,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 57.99,
-    "activeDeliveredAvg": 62.98,
+    "nmItemAnchor": 105.71,
+    "activeDeliveredAvg": 99.98,
     "compSampleSize": 18,
-    "recommendedPrice": 57.99,
+    "recommendedPrice": 94.99,
     "feeBreakdown": {
-      "grossCollected": 62.98,
-      "ebayFee": 8.74,
+      "grossCollected": 99.98,
+      "ebayFee": 13.65,
       "actualPostageCost": 4.35,
-      "netProceeds": 49.89
+      "netProceeds": 81.98
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/8b0AAeSwhpdrE4zU/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|960275156669|0",
@@ -3077,7 +3153,8 @@
     "ebayItemId": "801059668831",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:11:53.262Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 105.71
   },
   {
     "id": "b3-4-ditto-bulbasaur",
@@ -3094,15 +3171,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 144.99,
-    "activeDeliveredAvg": 149.98,
+    "nmItemAnchor": 170.99,
+    "activeDeliveredAvg": 158.94,
     "compSampleSize": 18,
-    "recommendedPrice": 144.99,
+    "recommendedPrice": 153.95,
     "feeBreakdown": {
-      "grossCollected": 149.98,
-      "ebayFee": 20.27,
+      "grossCollected": 158.94,
+      "ebayFee": 21.46,
       "actualPostageCost": 4.35,
-      "netProceeds": 125.36
+      "netProceeds": 133.13
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/-nEAAeSwK2prJeEP/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|366891806413|0",
@@ -3117,7 +3194,8 @@
     "ebayItemId": "801059668879",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:11:54.826Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 170.99
   },
   {
     "id": "b3-5-ditto-mr-mime",
@@ -3134,15 +3212,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 49.99,
-    "activeDeliveredAvg": 54.98,
+    "nmItemAnchor": 78.19,
+    "activeDeliveredAvg": 75.48,
     "compSampleSize": 18,
-    "recommendedPrice": 49.99,
+    "recommendedPrice": 70.49,
     "feeBreakdown": {
-      "grossCollected": 54.98,
-      "ebayFee": 7.68,
+      "grossCollected": 75.48,
+      "ebayFee": 10.4,
       "actualPostageCost": 4.35,
-      "netProceeds": 42.95
+      "netProceeds": 60.73
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/KBAAAeSwWf9rIiAU/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|801048101846|0",
@@ -3157,7 +3235,8 @@
     "ebayItemId": "801059668927",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:11:56.993Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 78.19
   },
   {
     "id": "b3-6-ditto-geodude",
@@ -3174,15 +3253,15 @@
     "condition": "LP",
     "quantity": 4,
     "costBasis": 0,
-    "nmItemAnchor": 19.99,
-    "activeDeliveredAvg": 22.28,
+    "nmItemAnchor": 35.99,
+    "activeDeliveredAvg": 37.48,
     "compSampleSize": 18,
-    "recommendedPrice": 19.99,
+    "recommendedPrice": 32.49,
     "feeBreakdown": {
-      "grossCollected": 22.28,
-      "ebayFee": 3.35,
-      "actualPostageCost": 1.35,
-      "netProceeds": 17.58
+      "grossCollected": 37.48,
+      "ebayFee": 5.37,
+      "actualPostageCost": 4.35,
+      "netProceeds": 27.76
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/racAAeSwjMZrJLlE/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|206776527353|0",
@@ -3197,7 +3276,8 @@
     "ebayItemId": "801059669036",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:11:59.266Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 35.99
   },
   {
     "id": "b3-7-squirtle",
@@ -3214,15 +3294,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 64.99,
-    "activeDeliveredAvg": 69.98,
+    "nmItemAnchor": 109.03,
+    "activeDeliveredAvg": 102.98,
     "compSampleSize": 18,
-    "recommendedPrice": 64.99,
+    "recommendedPrice": 97.99,
     "feeBreakdown": {
-      "grossCollected": 69.98,
-      "ebayFee": 9.67,
+      "grossCollected": 102.98,
+      "ebayFee": 14.04,
       "actualPostageCost": 4.35,
-      "netProceeds": 55.96
+      "netProceeds": 84.59
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/2BoAAeSw6vprJZWK/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|377745561993|0",
@@ -3237,7 +3317,8 @@
     "ebayItemId": "801059669076",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:01.128Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 109.03
   },
   {
     "id": "b3-8-cleffa",
@@ -3254,15 +3335,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 27.99,
-    "activeDeliveredAvg": 32.98,
+    "nmItemAnchor": 40.02,
+    "activeDeliveredAvg": 40.98,
     "compSampleSize": 18,
-    "recommendedPrice": 27.99,
+    "recommendedPrice": 35.99,
     "feeBreakdown": {
-      "grossCollected": 32.98,
-      "ebayFee": 4.77,
+      "grossCollected": 40.98,
+      "ebayFee": 5.83,
       "actualPostageCost": 4.35,
-      "netProceeds": 23.86
+      "netProceeds": 30.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/FPAAAeSwsHRqUaQa/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|206408372583|0",
@@ -3277,7 +3358,8 @@
     "ebayItemId": "801059669113",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:03.069Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 40.02
   },
   {
     "id": "b3-9-elekid",
@@ -3294,15 +3376,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 17.99,
-    "activeDeliveredAvg": 20.28,
+    "nmItemAnchor": 30.98,
+    "activeDeliveredAvg": 32.94,
     "compSampleSize": 18,
-    "recommendedPrice": 17.99,
+    "recommendedPrice": 27.95,
     "feeBreakdown": {
-      "grossCollected": 20.28,
-      "ebayFee": 3.09,
-      "actualPostageCost": 1.35,
-      "netProceeds": 15.84
+      "grossCollected": 32.94,
+      "ebayFee": 4.76,
+      "actualPostageCost": 4.35,
+      "netProceeds": 23.83
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/fgwAAeSwLbRrIYHJ/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|407435735406|0",
@@ -3317,7 +3399,8 @@
     "ebayItemId": "801059669145",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:04.584Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 30.98
   },
   {
     "id": "b3-10-smoochum",
@@ -3334,15 +3417,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 17.99,
-    "activeDeliveredAvg": 20.28,
+    "nmItemAnchor": 24.39,
+    "activeDeliveredAvg": 26.94,
     "compSampleSize": 18,
-    "recommendedPrice": 17.99,
+    "recommendedPrice": 21.95,
     "feeBreakdown": {
-      "grossCollected": 20.28,
-      "ebayFee": 3.09,
-      "actualPostageCost": 1.35,
-      "netProceeds": 15.84
+      "grossCollected": 26.94,
+      "ebayFee": 3.97,
+      "actualPostageCost": 4.35,
+      "netProceeds": 18.62
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/AiwAAeSw4IJq2M1~/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|407419880745|0",
@@ -3357,7 +3440,8 @@
     "ebayItemId": "801059669167",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:06.114Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 24.39
   },
   {
     "id": "b3-11-wynaut",
@@ -3374,15 +3458,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 4.99,
-    "activeDeliveredAvg": 7.28,
+    "nmItemAnchor": 8.48,
+    "activeDeliveredAvg": 9.78,
     "compSampleSize": 18,
-    "recommendedPrice": 4.99,
+    "recommendedPrice": 7.49,
     "feeBreakdown": {
-      "grossCollected": 7.28,
-      "ebayFee": 1.26,
+      "grossCollected": 9.78,
+      "ebayFee": 1.6,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.67
+      "netProceeds": 6.83
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/kH4AAeSwdeFrF4D6/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|820451608836|0",
@@ -3397,7 +3481,8 @@
     "ebayItemId": "801059669199",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:08.301Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 8.48
   },
   {
     "id": "b3-12-psyduck",
@@ -3414,15 +3499,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
-    "activeDeliveredAvg": 5.28,
+    "nmItemAnchor": 2.94,
+    "activeDeliveredAvg": 5.04,
     "compSampleSize": 18,
-    "recommendedPrice": 2.99,
+    "recommendedPrice": 2.75,
     "feeBreakdown": {
-      "grossCollected": 5.28,
-      "ebayFee": 1,
+      "grossCollected": 5.04,
+      "ebayFee": 0.97,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.93
+      "netProceeds": 2.72
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/5ZwAAeSwNF1qUOXm/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|398161093497|0",
@@ -3437,7 +3522,8 @@
     "ebayItemId": "801059669249",
     "notes": "Advertised LP",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:09.805Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.94
   },
   {
     "id": "b3-13-xatu",
@@ -3454,15 +3540,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 11.99,
-    "activeDeliveredAvg": 14.28,
+    "nmItemAnchor": 15,
+    "activeDeliveredAvg": 15.78,
     "compSampleSize": 18,
-    "recommendedPrice": 11.99,
+    "recommendedPrice": 13.49,
     "feeBreakdown": {
-      "grossCollected": 14.28,
-      "ebayFee": 2.29,
+      "grossCollected": 15.78,
+      "ebayFee": 2.49,
       "actualPostageCost": 1.35,
-      "netProceeds": 10.64
+      "netProceeds": 11.94
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/QdIAAeSwN1lqpxIN/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|267784447062|0",
@@ -3477,7 +3563,8 @@
     "ebayItemId": "801059669275",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:11.632Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 15
   },
   {
     "id": "b3-14-shuckle",
@@ -3494,15 +3581,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 3.99,
-    "activeDeliveredAvg": 6.28,
+    "nmItemAnchor": 6.26,
+    "activeDeliveredAvg": 7.78,
     "compSampleSize": 18,
-    "recommendedPrice": 3.99,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 6.28,
-      "ebayFee": 1.13,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.8
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/0xcAAeSwC5RrJUSt/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|267875937046|0",
@@ -3517,7 +3604,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.26
   },
   {
     "id": "b3-15-goldeen",
@@ -3534,15 +3622,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
-    "activeDeliveredAvg": 5.28,
+    "nmItemAnchor": 5.49,
+    "activeDeliveredAvg": 7.24,
     "compSampleSize": 18,
-    "recommendedPrice": 2.99,
+    "recommendedPrice": 4.95,
     "feeBreakdown": {
-      "grossCollected": 5.28,
-      "ebayFee": 1,
+      "grossCollected": 7.24,
+      "ebayFee": 1.26,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.93
+      "netProceeds": 4.63
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/HucAAeSwgG5rEF1Z/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|860197658844|0",
@@ -3557,7 +3645,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.49
   },
   {
     "id": "b3-16-girafarig",
@@ -3597,7 +3686,8 @@
     "ebayItemId": "801059669331",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:13.325Z"
+    "updatedAt": "2026-12-19T06:12:13.325Z",
+    "nmMaxAnchor": 5.78
   },
   {
     "id": "b3-17-shelgon",
@@ -3614,15 +3704,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 7.29,
+    "activeDeliveredAvg": 8.78,
     "compSampleSize": 18,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 6.49,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 8.78,
+      "ebayFee": 1.46,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 5.97
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/0R0AAeSwUxlrDsih/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|860193645305|0",
@@ -3637,7 +3727,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7.29
   },
   {
     "id": "b3-18-numel-2003-e-reader",
@@ -3654,7 +3745,7 @@
     "condition": "LP",
     "quantity": 7,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
+    "nmItemAnchor": 3.48,
     "activeDeliveredAvg": 5.28,
     "compSampleSize": 18,
     "recommendedPrice": 2.99,
@@ -3677,7 +3768,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.48
   },
   {
     "id": "b3-19-numel-2004-reprint",
@@ -3694,15 +3786,15 @@
     "condition": "LP",
     "quantity": 5,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 3.49,
+    "activeDeliveredAvg": 5.28,
     "compSampleSize": 18,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 2.99,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 5.28,
+      "ebayFee": 1,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 2.93
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/AFAAAeSw9vtqSsOn/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|198478074495|0",
@@ -3717,7 +3809,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.49
   },
   {
     "id": "b3-20-slowpoke",
@@ -3734,15 +3827,15 @@
     "condition": "LP",
     "quantity": 4,
     "costBasis": 0,
-    "nmItemAnchor": 17.99,
-    "activeDeliveredAvg": 20.28,
+    "nmItemAnchor": 21.49,
+    "activeDeliveredAvg": 21.78,
     "compSampleSize": 18,
-    "recommendedPrice": 17.99,
+    "recommendedPrice": 19.49,
     "feeBreakdown": {
-      "grossCollected": 20.28,
-      "ebayFee": 3.09,
+      "grossCollected": 21.78,
+      "ebayFee": 3.29,
       "actualPostageCost": 1.35,
-      "netProceeds": 15.84
+      "netProceeds": 17.14
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/FR4AAeSwEExq70sy/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|287711962392|0",
@@ -3757,7 +3850,8 @@
     "ebayItemId": "801059669369",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:15.189Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 21.49
   },
   {
     "id": "b3-21-tangela",
@@ -3774,15 +3868,15 @@
     "condition": "LP",
     "quantity": 3,
     "costBasis": 0,
-    "nmItemAnchor": 17.49,
-    "activeDeliveredAvg": 19.78,
+    "nmItemAnchor": 30,
+    "activeDeliveredAvg": 31.98,
     "compSampleSize": 18,
-    "recommendedPrice": 17.49,
+    "recommendedPrice": 26.99,
     "feeBreakdown": {
-      "grossCollected": 19.78,
-      "ebayFee": 3.02,
-      "actualPostageCost": 1.35,
-      "netProceeds": 15.41
+      "grossCollected": 31.98,
+      "ebayFee": 4.64,
+      "actualPostageCost": 4.35,
+      "netProceeds": 22.99
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/7PQAAeSwTedrIEI0/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|138008358428|0",
@@ -3797,7 +3891,8 @@
     "ebayItemId": "801059669439",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:17.355Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 30
   },
   {
     "id": "b3-22-parasect",
@@ -3814,15 +3909,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 12.99,
-    "activeDeliveredAvg": 15.28,
+    "nmItemAnchor": 15.99,
+    "activeDeliveredAvg": 16.78,
     "compSampleSize": 18,
-    "recommendedPrice": 12.99,
+    "recommendedPrice": 14.49,
     "feeBreakdown": {
-      "grossCollected": 15.28,
-      "ebayFee": 2.42,
+      "grossCollected": 16.78,
+      "ebayFee": 2.62,
       "actualPostageCost": 1.35,
-      "netProceeds": 11.51
+      "netProceeds": 12.81
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/rz0AAeSwu8NrBnwM/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|327475489358|0",
@@ -3837,7 +3932,8 @@
     "ebayItemId": "801059669509",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:19.612Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 15.99
   },
   {
     "id": "b3-23-paras",
@@ -3854,15 +3950,15 @@
     "condition": "LP",
     "quantity": 7,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 4.8,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 18,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/J4wAAeSwxMpqahYY/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|227453569065|0",
@@ -3877,7 +3973,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.8
   },
   {
     "id": "b3-24-gulpin",
@@ -3894,15 +3991,15 @@
     "condition": "LP",
     "quantity": 4,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 6.5,
+    "activeDeliveredAvg": 8.24,
     "compSampleSize": 18,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 5.95,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 8.24,
+      "ebayFee": 1.39,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 5.5
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/T20AAeSwWLBrHDOj/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|840212647005|0",
@@ -3917,7 +4014,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.5
   },
   {
     "id": "b3-25-gloom",
@@ -3934,15 +4032,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 7.49,
-    "activeDeliveredAvg": 9.78,
+    "nmItemAnchor": 11.99,
+    "activeDeliveredAvg": 13.24,
     "compSampleSize": 18,
-    "recommendedPrice": 7.49,
+    "recommendedPrice": 10.95,
     "feeBreakdown": {
-      "grossCollected": 9.78,
-      "ebayFee": 1.6,
+      "grossCollected": 13.24,
+      "ebayFee": 2.15,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.83
+      "netProceeds": 9.74
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/DnQAAeSwpINrJUkp/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|840231582880|0",
@@ -3957,7 +4055,8 @@
     "ebayItemId": "801059669547",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:21.326Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 11.99
   },
   {
     "id": "b3-26-baltoy",
@@ -3974,15 +4073,15 @@
     "condition": "LP",
     "quantity": 4,
     "costBasis": 0,
-    "nmItemAnchor": 3.99,
-    "activeDeliveredAvg": 6.28,
+    "nmItemAnchor": 7.99,
+    "activeDeliveredAvg": 9.28,
     "compSampleSize": 18,
-    "recommendedPrice": 3.99,
+    "recommendedPrice": 6.99,
     "feeBreakdown": {
-      "grossCollected": 6.28,
-      "ebayFee": 1.13,
+      "grossCollected": 9.28,
+      "ebayFee": 1.53,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.8
+      "netProceeds": 6.4
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/kJEAAeSwbnpq7qnA/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|820236425696|0",
@@ -3997,7 +4096,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7.99
   },
   {
     "id": "b3-27-natu",
@@ -4014,15 +4114,15 @@
     "condition": "LP",
     "quantity": 2,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 4.62,
+    "activeDeliveredAvg": 6.28,
     "compSampleSize": 18,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 3.99,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 6.28,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 3.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/LNcAAeSwEq5rAiKI/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|377666023337|0",
@@ -4037,7 +4137,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.62
   },
   {
     "id": "b3-28-makuhita",
@@ -4054,7 +4155,7 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 2.99,
+    "nmItemAnchor": 3.49,
     "activeDeliveredAvg": 5.28,
     "compSampleSize": 18,
     "recommendedPrice": 2.99,
@@ -4077,7 +4178,8 @@
     "ebayItemId": "801059669603",
     "notes": "Yuka Morii Clay Art | Advertised LP, priced LP-NM sweet spot",
     "createdAt": "2026-12-19T06:11:01.576Z",
-    "updatedAt": "2026-12-19T06:12:23.985Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.49
   },
   {
     "id": "b2-1-magneton",
@@ -4094,15 +4196,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 4.48,
+    "activeDeliveredAvg": 6.28,
     "compSampleSize": 15,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 3.99,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 6.28,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 3.8
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/hMsAAeSw2qdrBy4t/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/840165566245",
@@ -4117,7 +4219,8 @@
     "ebayItemId": "801059497202",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:45.332Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.48
   },
   {
     "id": "b2-2-flygon",
@@ -4134,15 +4237,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 3.29,
-    "activeDeliveredAvg": 5.58,
+    "nmItemAnchor": 3.5,
+    "activeDeliveredAvg": 5.28,
     "compSampleSize": 15,
-    "recommendedPrice": 3.29,
+    "recommendedPrice": 2.99,
     "feeBreakdown": {
-      "grossCollected": 5.58,
-      "ebayFee": 1.04,
+      "grossCollected": 5.28,
+      "ebayFee": 1,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.19
+      "netProceeds": 2.93
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/9x4AAeSwbIdrJDNT/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/860241705779",
@@ -4157,7 +4260,8 @@
     "ebayItemId": "801059497579",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:47.214Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.5
   },
   {
     "id": "b2-3-sableye",
@@ -4174,15 +4278,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 34.99,
-    "activeDeliveredAvg": 39.98,
+    "nmItemAnchor": 49.99,
+    "activeDeliveredAvg": 49.94,
     "compSampleSize": 15,
-    "recommendedPrice": 34.99,
+    "recommendedPrice": 44.95,
     "feeBreakdown": {
-      "grossCollected": 39.98,
-      "ebayFee": 5.7,
+      "grossCollected": 49.94,
+      "ebayFee": 7.02,
       "actualPostageCost": 4.35,
-      "netProceeds": 29.93
+      "netProceeds": 38.57
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/EBsAAeSwARhrD2nT/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/940138144025",
@@ -4197,7 +4301,8 @@
     "ebayItemId": "801059497928",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:49.276Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 49.99
   },
   {
     "id": "b2-4-entei",
@@ -4214,15 +4319,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 74.99,
-    "activeDeliveredAvg": 79.98,
+    "nmItemAnchor": 105.98,
+    "activeDeliveredAvg": 100.48,
     "compSampleSize": 15,
-    "recommendedPrice": 74.99,
+    "recommendedPrice": 95.49,
     "feeBreakdown": {
-      "grossCollected": 79.98,
-      "ebayFee": 11,
+      "grossCollected": 100.48,
+      "ebayFee": 13.71,
       "actualPostageCost": 4.35,
-      "netProceeds": 64.63
+      "netProceeds": 82.42
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/s0kAAeSwEJBq9OEW/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/287722619134",
@@ -4237,7 +4342,8 @@
     "ebayItemId": "801059498330",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:51.147Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 105.98
   },
   {
     "id": "b2-5-plusle",
@@ -4254,15 +4360,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 28.99,
-    "activeDeliveredAvg": 33.98,
+    "nmItemAnchor": 59.95,
+    "activeDeliveredAvg": 58.94,
     "compSampleSize": 15,
-    "recommendedPrice": 28.99,
+    "recommendedPrice": 53.95,
     "feeBreakdown": {
-      "grossCollected": 33.98,
-      "ebayFee": 4.9,
+      "grossCollected": 58.94,
+      "ebayFee": 8.21,
       "actualPostageCost": 4.35,
-      "netProceeds": 24.73
+      "netProceeds": 46.38
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/s7YAAeSwJc9q86QB/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/206690611134",
@@ -4277,7 +4383,8 @@
     "ebayItemId": "801059498657",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:53.371Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 59.95
   },
   {
     "id": "b2-6-jigglypuff",
@@ -4294,15 +4401,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 12.49,
-    "activeDeliveredAvg": 14.78,
+    "nmItemAnchor": 18.1,
+    "activeDeliveredAvg": 18.78,
     "compSampleSize": 15,
-    "recommendedPrice": 12.49,
+    "recommendedPrice": 16.49,
     "feeBreakdown": {
-      "grossCollected": 14.78,
-      "ebayFee": 2.36,
+      "grossCollected": 18.78,
+      "ebayFee": 2.89,
       "actualPostageCost": 1.35,
-      "netProceeds": 11.07
+      "netProceeds": 14.54
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/fvkAAeSwoYxqTaKr/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/127963005403",
@@ -4317,7 +4424,8 @@
     "ebayItemId": "801059499057",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:54.786Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 18.1
   },
   {
     "id": "b2-7-lugia",
@@ -4334,15 +4442,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 34.99,
-    "activeDeliveredAvg": 39.98,
+    "nmItemAnchor": 47,
+    "activeDeliveredAvg": 47.48,
     "compSampleSize": 15,
-    "recommendedPrice": 34.99,
+    "recommendedPrice": 42.49,
     "feeBreakdown": {
-      "grossCollected": 39.98,
-      "ebayFee": 5.7,
+      "grossCollected": 47.48,
+      "ebayFee": 6.69,
       "actualPostageCost": 4.35,
-      "netProceeds": 29.93
+      "netProceeds": 36.44
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/6LcAAeSwS0trF0Dm/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/257889674173",
@@ -4357,7 +4465,8 @@
     "ebayItemId": "801059499326",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:56.826Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 47
   },
   {
     "id": "b2-8-mewtwo",
@@ -4374,15 +4483,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 54.99,
-    "activeDeliveredAvg": 59.98,
+    "nmItemAnchor": 79.95,
+    "activeDeliveredAvg": 76.94,
     "compSampleSize": 15,
-    "recommendedPrice": 54.99,
+    "recommendedPrice": 71.95,
     "feeBreakdown": {
-      "grossCollected": 59.98,
-      "ebayFee": 8.35,
+      "grossCollected": 76.94,
+      "ebayFee": 10.59,
       "actualPostageCost": 4.35,
-      "netProceeds": 47.28
+      "netProceeds": 62
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/SGcAAeSwjAFrHr7y/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/880203037905",
@@ -4397,7 +4506,8 @@
     "ebayItemId": "801059499688",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:57:58.444Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 79.95
   },
   {
     "id": "b2-9-rayquaza",
@@ -4414,15 +4524,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 44.99,
-    "activeDeliveredAvg": 49.98,
+    "nmItemAnchor": 68.99,
+    "activeDeliveredAvg": 66.98,
     "compSampleSize": 15,
-    "recommendedPrice": 44.99,
+    "recommendedPrice": 61.99,
     "feeBreakdown": {
-      "grossCollected": 49.98,
-      "ebayFee": 7.02,
+      "grossCollected": 66.98,
+      "ebayFee": 9.27,
       "actualPostageCost": 4.35,
-      "netProceeds": 38.61
+      "netProceeds": 53.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/VQUAAeSwDB5rCdnj/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/860182976748",
@@ -4437,7 +4547,8 @@
     "ebayItemId": "801059499947",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:00.255Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 68.99
   },
   {
     "id": "b2-11-togepi",
@@ -4454,15 +4565,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 37.99,
-    "activeDeliveredAvg": 42.98,
+    "nmItemAnchor": 64.99,
+    "activeDeliveredAvg": 63.48,
     "compSampleSize": 15,
-    "recommendedPrice": 37.99,
+    "recommendedPrice": 58.49,
     "feeBreakdown": {
-      "grossCollected": 42.98,
-      "ebayFee": 6.09,
+      "grossCollected": 63.48,
+      "ebayFee": 8.81,
       "actualPostageCost": 4.35,
-      "netProceeds": 32.54
+      "netProceeds": 50.32
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/2sgAAeSwWEBrCg~p/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/880157980724",
@@ -4477,7 +4588,8 @@
     "ebayItemId": "801059500416",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:04.128Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 64.99
   },
   {
     "id": "b2-12-dark-dragonite",
@@ -4494,15 +4606,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 32.99,
-    "activeDeliveredAvg": 37.98,
+    "nmItemAnchor": 31,
+    "activeDeliveredAvg": 32.94,
     "compSampleSize": 15,
-    "recommendedPrice": 32.99,
+    "recommendedPrice": 27.95,
     "feeBreakdown": {
-      "grossCollected": 37.98,
-      "ebayFee": 5.43,
+      "grossCollected": 32.94,
+      "ebayFee": 4.76,
       "actualPostageCost": 4.35,
-      "netProceeds": 28.2
+      "netProceeds": 23.83
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/U2AAAeSwUCJrJLkk/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|206776526877|0",
@@ -4517,7 +4629,8 @@
     "ebayItemId": "801059500693",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:06.304Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 31
   },
   {
     "id": "b2-13-dragonite",
@@ -4534,15 +4647,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 23.99,
-    "activeDeliveredAvg": 28.98,
+    "nmItemAnchor": 27.6,
+    "activeDeliveredAvg": 29.94,
     "compSampleSize": 15,
-    "recommendedPrice": 23.99,
+    "recommendedPrice": 24.95,
     "feeBreakdown": {
-      "grossCollected": 28.98,
-      "ebayFee": 4.24,
+      "grossCollected": 29.94,
+      "ebayFee": 4.37,
       "actualPostageCost": 4.35,
-      "netProceeds": 20.39
+      "netProceeds": 21.22
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/M~UAAeSwgUFrJMJO/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|407440979961|0",
@@ -4557,7 +4670,8 @@
     "ebayItemId": "801059501025",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:08.082Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 27.6
   },
   {
     "id": "b2-14-dragonite",
@@ -4646,15 +4760,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 39.99,
-    "activeDeliveredAvg": 44.98,
+    "nmItemAnchor": 52.98,
+    "activeDeliveredAvg": 52.94,
     "compSampleSize": 15,
-    "recommendedPrice": 39.99,
+    "recommendedPrice": 47.95,
     "feeBreakdown": {
-      "grossCollected": 44.98,
-      "ebayFee": 6.36,
+      "grossCollected": 52.94,
+      "ebayFee": 7.41,
       "actualPostageCost": 4.35,
-      "netProceeds": 34.27
+      "netProceeds": 41.18
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/Sc4AAeSwIJlrItlx/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/198873115012",
@@ -4669,7 +4783,8 @@
     "ebayItemId": "801059501284",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:09.872Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 52.98
   },
   {
     "id": "b2-17-delibird",
@@ -4686,15 +4801,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 29.49,
-    "activeDeliveredAvg": 34.48,
+    "nmItemAnchor": 59.99,
+    "activeDeliveredAvg": 58.94,
     "compSampleSize": 15,
-    "recommendedPrice": 29.49,
+    "recommendedPrice": 53.95,
     "feeBreakdown": {
-      "grossCollected": 34.48,
-      "ebayFee": 4.97,
+      "grossCollected": 58.94,
+      "ebayFee": 8.21,
       "actualPostageCost": 4.35,
-      "netProceeds": 25.16
+      "netProceeds": 46.38
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/NekAAeSwQqFq63Wq/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/840093263767",
@@ -4709,7 +4824,8 @@
     "ebayItemId": "801059501558",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:11.779Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 59.99
   },
   {
     "id": "b2-18-pikachu",
@@ -4726,15 +4842,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 22.49,
-    "activeDeliveredAvg": 27.48,
+    "nmItemAnchor": 35.99,
+    "activeDeliveredAvg": 37.48,
     "compSampleSize": 15,
-    "recommendedPrice": 22.49,
+    "recommendedPrice": 32.49,
     "feeBreakdown": {
-      "grossCollected": 27.48,
-      "ebayFee": 4.04,
+      "grossCollected": 37.48,
+      "ebayFee": 5.37,
       "actualPostageCost": 4.35,
-      "netProceeds": 19.09
+      "netProceeds": 27.76
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/YhEAAeSwwLprBHbR/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|117538251873|0",
@@ -4749,7 +4865,8 @@
     "ebayItemId": "801059501804",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:13.283Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 35.99
   },
   {
     "id": "b2-19-charmander",
@@ -4766,15 +4883,15 @@
     "condition": "LP",
     "quantity": 1,
     "costBasis": 0,
-    "nmItemAnchor": 24.49,
-    "activeDeliveredAvg": 29.48,
+    "nmItemAnchor": 39.98,
+    "activeDeliveredAvg": 40.94,
     "compSampleSize": 15,
-    "recommendedPrice": 24.49,
+    "recommendedPrice": 35.95,
     "feeBreakdown": {
-      "grossCollected": 29.48,
-      "ebayFee": 4.31,
+      "grossCollected": 40.94,
+      "ebayFee": 5.82,
       "actualPostageCost": 4.35,
-      "netProceeds": 20.82
+      "netProceeds": 30.77
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/OhQAAeSw9mZrDydi/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/880169286070",
@@ -4789,7 +4906,8 @@
     "ebayItemId": "801059502017",
     "notes": "Advertised LP, priced between LP & NM",
     "createdAt": "2026-12-19T04:56:59.854Z",
-    "updatedAt": "2026-12-19T04:58:15.339Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 39.98
   },
   {
     "id": "jungle-17-64-unlimited-lp",
@@ -4806,15 +4924,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
-    "activeDeliveredAvg": 9.28,
+    "nmItemAnchor": 5.99,
+    "activeDeliveredAvg": 7.78,
     "compSampleSize": 12,
-    "recommendedPrice": 4.49,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 6.78,
-      "ebayFee": 1.2,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.23
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/9C4AAeSwVXNq-tJE/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/307322187893",
@@ -4829,7 +4947,8 @@
     "ebayItemId": "801058137158",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:27:20.419Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.99
   },
   {
     "id": "jungle-18-64-unlimited-lp",
@@ -4847,14 +4966,14 @@
     "quantity": 10,
     "costBasis": 0,
     "nmItemAnchor": 5.99,
-    "activeDeliveredAvg": 8.28,
+    "activeDeliveredAvg": 7.78,
     "compSampleSize": 12,
-    "recommendedPrice": 5.99,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 8.28,
-      "ebayFee": 1.4,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.53
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/m-QAAeSwOMxrGEVx/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/257890623067",
@@ -4869,7 +4988,8 @@
     "ebayItemId": "801058137191",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.99
   },
   {
     "id": "jungle-19-64-unlimited-lp",
@@ -4886,15 +5006,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 14.99,
-    "activeDeliveredAvg": 17.28,
+    "nmItemAnchor": 20,
+    "activeDeliveredAvg": 20.28,
     "compSampleSize": 12,
-    "recommendedPrice": 16.99,
+    "recommendedPrice": 17.99,
     "feeBreakdown": {
-      "grossCollected": 19.28,
-      "ebayFee": 2.95,
+      "grossCollected": 20.28,
+      "ebayFee": 3.09,
       "actualPostageCost": 1.35,
-      "netProceeds": 14.98
+      "netProceeds": 15.84
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/YCEAAeSwOj9rA-yt/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/128211922760",
@@ -4909,7 +5029,8 @@
     "ebayItemId": "801058137220",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:27:20.419Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 20
   },
   {
     "id": "jungle-20-64-unlimited-lp",
@@ -4926,15 +5047,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 16.99,
-    "activeDeliveredAvg": 19.28,
+    "nmItemAnchor": 20,
+    "activeDeliveredAvg": 20.28,
     "compSampleSize": 12,
-    "recommendedPrice": 16.99,
+    "recommendedPrice": 17.99,
     "feeBreakdown": {
-      "grossCollected": 19.28,
-      "ebayFee": 2.95,
+      "grossCollected": 20.28,
+      "ebayFee": 3.09,
       "actualPostageCost": 1.35,
-      "netProceeds": 14.98
+      "netProceeds": 15.84
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/2ygAAeSwfxVrGpaA/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/820461713645",
@@ -4949,7 +5070,8 @@
     "ebayItemId": "801058137303",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 20
   },
   {
     "id": "jungle-21-64-unlimited-lp",
@@ -4966,15 +5088,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 4.99,
-    "activeDeliveredAvg": 7.28,
+    "nmItemAnchor": 5.99,
+    "activeDeliveredAvg": 7.78,
     "compSampleSize": 12,
-    "recommendedPrice": 3.99,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 6.28,
-      "ebayFee": 1.13,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.8
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/9EYAAeSwSIlrGIUe/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/128240950033",
@@ -4989,7 +5111,8 @@
     "ebayItemId": "801058137406",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:27:20.419Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.99
   },
   {
     "id": "jungle-22-64-unlimited-lp",
@@ -5006,15 +5129,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
-    "activeDeliveredAvg": 9.28,
+    "nmItemAnchor": 5.99,
+    "activeDeliveredAvg": 7.78,
     "compSampleSize": 12,
-    "recommendedPrice": 6.99,
+    "recommendedPrice": 5.49,
     "feeBreakdown": {
-      "grossCollected": 9.28,
-      "ebayFee": 1.53,
+      "grossCollected": 7.78,
+      "ebayFee": 1.33,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.4
+      "netProceeds": 5.1
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/SJcAAeSw5PlrGIVu/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/128240950930",
@@ -5029,7 +5152,8 @@
     "ebayItemId": "801058137467",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5.99
   },
   {
     "id": "jungle-23-64-unlimited-lp",
@@ -5046,15 +5170,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 7.99,
-    "activeDeliveredAvg": 10.28,
+    "nmItemAnchor": 8.49,
+    "activeDeliveredAvg": 9.78,
     "compSampleSize": 12,
-    "recommendedPrice": 7.99,
+    "recommendedPrice": 7.49,
     "feeBreakdown": {
-      "grossCollected": 10.28,
-      "ebayFee": 1.76,
+      "grossCollected": 9.78,
+      "ebayFee": 1.6,
       "actualPostageCost": 1.35,
-      "netProceeds": 7.17
+      "netProceeds": 6.83
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/CQ4AAeSwk-9rGptD/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/820461792206",
@@ -5069,7 +5193,8 @@
     "ebayItemId": "801058137523",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 8.49
   },
   {
     "id": "jungle-24-64-unlimited-lp",
@@ -5086,15 +5211,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
-    "activeDeliveredAvg": 9.28,
+    "nmItemAnchor": 5,
+    "activeDeliveredAvg": 6.78,
     "compSampleSize": 12,
-    "recommendedPrice": 6.99,
+    "recommendedPrice": 4.49,
     "feeBreakdown": {
-      "grossCollected": 9.28,
-      "ebayFee": 1.53,
+      "grossCollected": 6.78,
+      "ebayFee": 1.2,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.4
+      "netProceeds": 4.23
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/M5MAAeSwkNxqe6JX/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/398275372104",
@@ -5109,7 +5234,8 @@
     "ebayItemId": "801058137590",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 5
   },
   {
     "id": "jungle-25-64-unlimited-lp",
@@ -5126,15 +5252,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 4.99,
-    "activeDeliveredAvg": 7.28,
+    "nmItemAnchor": 6.99,
+    "activeDeliveredAvg": 8.78,
     "compSampleSize": 12,
-    "recommendedPrice": 4.99,
+    "recommendedPrice": 6.49,
     "feeBreakdown": {
-      "grossCollected": 7.28,
-      "ebayFee": 1.26,
+      "grossCollected": 8.78,
+      "ebayFee": 1.46,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.67
+      "netProceeds": 5.97
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/Gr8AAeSwmRJrGiSW/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/237239054985",
@@ -5149,7 +5275,8 @@
     "ebayItemId": "801058137621",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.99
   },
   {
     "id": "jungle-26-64-unlimited-lp",
@@ -5166,15 +5293,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 12.99,
-    "activeDeliveredAvg": 15.28,
+    "nmItemAnchor": 15,
+    "activeDeliveredAvg": 15.78,
     "compSampleSize": 12,
-    "recommendedPrice": 9.49,
+    "recommendedPrice": 13.49,
     "feeBreakdown": {
-      "grossCollected": 11.78,
-      "ebayFee": 1.96,
+      "grossCollected": 15.78,
+      "ebayFee": 2.49,
       "actualPostageCost": 1.35,
-      "netProceeds": 8.47
+      "netProceeds": 11.94
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/V-kAAeSwGdprGIWz/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/128240952082",
@@ -5189,7 +5316,8 @@
     "ebayItemId": "801058137684",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:27:20.419Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 15
   },
   {
     "id": "jungle-27-64-unlimited-lp",
@@ -5206,15 +5334,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 19.99,
-    "activeDeliveredAvg": 22.28,
+    "nmItemAnchor": 16.8,
+    "activeDeliveredAvg": 17.28,
     "compSampleSize": 12,
-    "recommendedPrice": 19.99,
+    "recommendedPrice": 14.99,
     "feeBreakdown": {
-      "grossCollected": 22.28,
-      "ebayFee": 3.35,
+      "grossCollected": 17.28,
+      "ebayFee": 2.69,
       "actualPostageCost": 1.35,
-      "netProceeds": 17.58
+      "netProceeds": 13.24
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/r7wAAeSwENBqRLNp/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/377308612911",
@@ -5229,7 +5357,8 @@
     "ebayItemId": "801058137763",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 16.8
   },
   {
     "id": "jungle-28-64-unlimited-lp",
@@ -5246,15 +5375,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 14.99,
-    "activeDeliveredAvg": 17.28,
+    "nmItemAnchor": 15.23,
+    "activeDeliveredAvg": 16.24,
     "compSampleSize": 12,
-    "recommendedPrice": 16.99,
+    "recommendedPrice": 13.95,
     "feeBreakdown": {
-      "grossCollected": 19.28,
-      "ebayFee": 2.95,
+      "grossCollected": 16.24,
+      "ebayFee": 2.55,
       "actualPostageCost": 1.35,
-      "netProceeds": 14.98
+      "netProceeds": 12.34
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/NWEAAeSwFpBrAgfi/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/800948425127",
@@ -5269,7 +5398,8 @@
     "ebayItemId": "801058137863",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:27:20.419Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 15.23
   },
   {
     "id": "jungle-29-64-unlimited-lp",
@@ -5286,15 +5416,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 5.99,
-    "activeDeliveredAvg": 8.28,
+    "nmItemAnchor": 7,
+    "activeDeliveredAvg": 8.78,
     "compSampleSize": 12,
-    "recommendedPrice": 4.49,
+    "recommendedPrice": 6.49,
     "feeBreakdown": {
-      "grossCollected": 6.78,
-      "ebayFee": 1.2,
+      "grossCollected": 8.78,
+      "ebayFee": 1.46,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.23
+      "netProceeds": 5.97
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/xcsAAeSwHIpq1bj9/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/920242891665",
@@ -5309,7 +5439,8 @@
     "ebayItemId": "801058137933",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:27:20.419Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7
   },
   {
     "id": "jungle-30-64-unlimited-lp",
@@ -5326,15 +5457,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
-    "activeDeliveredAvg": 9.28,
+    "nmItemAnchor": 6.8,
+    "activeDeliveredAvg": 8.28,
     "compSampleSize": 12,
-    "recommendedPrice": 4.99,
+    "recommendedPrice": 5.99,
     "feeBreakdown": {
-      "grossCollected": 7.28,
-      "ebayFee": 1.26,
+      "grossCollected": 8.28,
+      "ebayFee": 1.4,
       "actualPostageCost": 1.35,
-      "netProceeds": 4.67
+      "netProceeds": 5.53
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/NJUAAeSw7wpq4Kwg/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/920079288347",
@@ -5349,7 +5480,8 @@
     "ebayItemId": "801058137981",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:27:20.419Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 6.8
   },
   {
     "id": "jungle-31-64-unlimited-lp",
@@ -5366,15 +5498,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
-    "activeDeliveredAvg": 9.28,
+    "nmItemAnchor": 8.07,
+    "activeDeliveredAvg": 9.78,
     "compSampleSize": 12,
-    "recommendedPrice": 6.99,
+    "recommendedPrice": 7.49,
     "feeBreakdown": {
-      "grossCollected": 9.28,
-      "ebayFee": 1.53,
+      "grossCollected": 9.78,
+      "ebayFee": 1.6,
       "actualPostageCost": 1.35,
-      "netProceeds": 6.4
+      "netProceeds": 6.83
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/H~gAAeSw2lxq4fTJ/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/307253720828",
@@ -5389,7 +5521,8 @@
     "ebayItemId": "801058138018",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 8.07
   },
   {
     "id": "jungle-32-64-unlimited-lp",
@@ -5406,15 +5539,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 6.99,
+    "nmItemAnchor": 7.99,
     "activeDeliveredAvg": 9.28,
     "compSampleSize": 12,
-    "recommendedPrice": 5.49,
+    "recommendedPrice": 6.99,
     "feeBreakdown": {
-      "grossCollected": 7.78,
-      "ebayFee": 1.33,
+      "grossCollected": 9.28,
+      "ebayFee": 1.53,
       "actualPostageCost": 1.35,
-      "netProceeds": 5.1
+      "netProceeds": 6.4
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/BwcAAeSwrZ5rE0c5/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/237228207061",
@@ -5429,7 +5562,8 @@
     "ebayItemId": "801058138065",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T05:59:23.209Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 7.99
   },
   {
     "id": "jungle-33-64-unlimited-lp",
@@ -5446,15 +5580,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 3.3,
+    "activeDeliveredAvg": 5.29,
     "compSampleSize": 12,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 3,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 5.29,
+      "ebayFee": 1,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 2.94
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/08kAAeSwLDBq7AIz/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/407341150652",
@@ -5469,7 +5603,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.3
   },
   {
     "id": "jungle-34-64-unlimited-lp",
@@ -5486,15 +5621,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.98,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/4QEAAeSwe4hrGvHf/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/307323787863",
@@ -5509,7 +5644,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.98
   },
   {
     "id": "jungle-35-64-unlimited-lp",
@@ -5527,14 +5663,14 @@
     "quantity": 10,
     "costBasis": 0,
     "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/UYcAAeSwVZNrDOqn/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|117549920567|0",
@@ -5549,7 +5685,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified LP photo from VERIFIED_NMLP_REPLACEMENT",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.99
   },
   {
     "id": "jungle-36-64-unlimited-lp",
@@ -5566,15 +5703,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.98,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/f5YAAeSwEZNrDdcf/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/168870101300",
@@ -5589,7 +5726,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.98
   },
   {
     "id": "jungle-37-64-unlimited-lp",
@@ -5606,15 +5744,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2.23,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/j8EAAeSw-YlrJFXO/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|147733937168|0",
@@ -5629,7 +5767,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from VERIFIED_NMLP_REPLACEMENT",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.23
   },
   {
     "id": "jungle-38-64-unlimited-lp",
@@ -5646,15 +5785,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 2.49,
-    "activeDeliveredAvg": 4.78,
+    "nmItemAnchor": 3.2,
+    "activeDeliveredAvg": 5.29,
     "compSampleSize": 12,
-    "recommendedPrice": 2.49,
+    "recommendedPrice": 3,
     "feeBreakdown": {
-      "grossCollected": 4.78,
-      "ebayFee": 0.93,
+      "grossCollected": 5.29,
+      "ebayFee": 1,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.5
+      "netProceeds": 2.94
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/7fUAAeSwjMZq0U0a/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/900166827933",
@@ -5669,7 +5808,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.2
   },
   {
     "id": "jungle-39-64-unlimited-lp",
@@ -5686,15 +5826,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3.99,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 12,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/5tUAAeSwbjtqdff3/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/147489149593",
@@ -5709,7 +5849,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.99
   },
   {
     "id": "jungle-40-64-unlimited-lp",
@@ -5727,14 +5868,14 @@
     "quantity": 10,
     "costBasis": 0,
     "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/-K0AAOSwWRtl5Ct9/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/315197299610",
@@ -5749,7 +5890,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.99
   },
   {
     "id": "jungle-41-64-unlimited-lp",
@@ -5766,15 +5908,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 4,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/1NoAAeSwahlqchhX/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/188743134341",
@@ -5789,7 +5931,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4
   },
   {
     "id": "jungle-42-64-unlimited-lp",
@@ -5806,15 +5949,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 4.25,
+    "activeDeliveredAvg": 6.24,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 3.95,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 6.24,
+      "ebayFee": 1.13,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 3.76
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/CW4AAeSw~vdqicOR/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/307140839962",
@@ -5829,7 +5972,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.25
   },
   {
     "id": "jungle-43-64-unlimited-lp",
@@ -5846,15 +5990,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2.84,
+    "activeDeliveredAvg": 4.79,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2.5,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 4.79,
+      "ebayFee": 0.93,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.51
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ySEAAOSwaiFi0aa3/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/304564794248",
@@ -5869,7 +6013,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.84
   },
   {
     "id": "jungle-44-64-unlimited-lp",
@@ -5886,15 +6031,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3.62,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 12,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/WXwAAeSw3aJrDySB/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/168898685057",
@@ -5909,7 +6054,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.62
   },
   {
     "id": "jungle-45-64-unlimited-lp",
@@ -5927,14 +6073,14 @@
     "quantity": 10,
     "costBasis": 0,
     "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/tu8AAeSwAnNrBLHk/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/900116017524",
@@ -5949,7 +6095,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.99
   },
   {
     "id": "jungle-46-64-unlimited-lp",
@@ -5966,15 +6113,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 3.99,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/9KoAAeSwrDFrGva9/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/840209973206",
@@ -5989,7 +6136,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.99
   },
   {
     "id": "jungle-47-64-unlimited-lp",
@@ -6006,15 +6154,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2.87,
+    "activeDeliveredAvg": 4.79,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2.5,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 4.79,
+      "ebayFee": 0.93,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.51
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/4qUAAeSwzXdqYTE4/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/257637032369",
@@ -6029,7 +6177,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.87
   },
   {
     "id": "jungle-48-64-unlimited-lp",
@@ -6046,15 +6195,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.89,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/dd4AAeSwJ3tq-CkE/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/336897034466",
@@ -6069,7 +6218,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.89
   },
   {
     "id": "jungle-49-64-unlimited-lp",
@@ -6086,15 +6236,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.89,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/~H8AAeSwxaxrG2sm/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/267869446902",
@@ -6109,7 +6259,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.89
   },
   {
     "id": "jungle-50-64-unlimited-lp",
@@ -6126,15 +6277,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 2.29,
-    "activeDeliveredAvg": 4.58,
+    "nmItemAnchor": 3.99,
+    "activeDeliveredAvg": 5.78,
     "compSampleSize": 12,
-    "recommendedPrice": 2.29,
+    "recommendedPrice": 3.49,
     "feeBreakdown": {
-      "grossCollected": 4.58,
-      "ebayFee": 0.91,
+      "grossCollected": 5.78,
+      "ebayFee": 1.07,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.32
+      "netProceeds": 3.36
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/RBAAAeSwXqFrEJ5M/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/198857647685",
@@ -6149,7 +6300,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 3.99
   },
   {
     "id": "jungle-51-64-unlimited-lp",
@@ -6166,15 +6318,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 3.49,
-    "activeDeliveredAvg": 5.78,
+    "nmItemAnchor": 2.99,
+    "activeDeliveredAvg": 5.04,
     "compSampleSize": 12,
-    "recommendedPrice": 3.49,
+    "recommendedPrice": 2.75,
     "feeBreakdown": {
-      "grossCollected": 5.78,
-      "ebayFee": 1.07,
+      "grossCollected": 5.04,
+      "ebayFee": 0.97,
       "actualPostageCost": 1.35,
-      "netProceeds": 3.36
+      "netProceeds": 2.72
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/CdsAAeSwoM5rEJow/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/198857607856",
@@ -6189,7 +6341,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.99
   },
   {
     "id": "jungle-52-64-unlimited-lp",
@@ -6207,14 +6360,14 @@
     "quantity": 10,
     "costBasis": 0,
     "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/DuwAAeSw5CRq9TN3/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/920133271443",
@@ -6229,7 +6382,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.99
   },
   {
     "id": "jungle-53-64-unlimited-lp",
@@ -6247,14 +6401,14 @@
     "quantity": 10,
     "costBasis": 0,
     "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/YIkAAeSwetFrDdbJ/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/168870101309",
@@ -6269,7 +6423,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.99
   },
   {
     "id": "jungle-54-64-unlimited-lp",
@@ -6286,15 +6441,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2.85,
+    "activeDeliveredAvg": 4.79,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2.5,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 4.79,
+      "ebayFee": 0.93,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.51
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/L~MAAeSwoplrHe27/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/336940267079",
@@ -6309,7 +6464,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.85
   },
   {
     "id": "jungle-55-64-unlimited-lp",
@@ -6327,14 +6483,14 @@
     "quantity": 10,
     "costBasis": 0,
     "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/NM0AAOSwbRFl5Cto/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/315197299579",
@@ -6349,7 +6505,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.99
   },
   {
     "id": "jungle-56-64-unlimited-lp",
@@ -6366,15 +6523,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/vUAAAeSwyQ5rJLtN/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/237256117674",
@@ -6389,7 +6546,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from SOLD_EBAY_LISTING",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2
   },
   {
     "id": "jungle-57-64-unlimited-lp",
@@ -6406,15 +6564,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.79,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/ZqUAAeSw5KRq8pDn/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257891241903|0",
@@ -6429,7 +6587,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from ACTIVE_VERIFIED_NMLP_FALLBACK",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.79
   },
   {
     "id": "jungle-58-64-unlimited-lp",
@@ -6446,15 +6605,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.79,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/WV0AAOSwITdlZUGR/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|325905083335|0",
@@ -6469,7 +6628,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from ACTIVE_VERIFIED_NMLP_FALLBACK",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.79
   },
   {
     "id": "jungle-59-64-unlimited-lp",
@@ -6486,15 +6646,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2.71,
+    "activeDeliveredAvg": 4.79,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2.5,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 4.79,
+      "ebayFee": 0.93,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.51
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/wfoAAeSwy-xrJLzT/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|237256131522|0",
@@ -6509,7 +6669,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified LP photo from VERIFIED_NMLP_REPLACEMENT",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.71
   },
   {
     "id": "jungle-60-64-unlimited-lp",
@@ -6526,7 +6687,7 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 3.99,
+    "nmItemAnchor": 4.69,
     "activeDeliveredAvg": 6.28,
     "compSampleSize": 12,
     "recommendedPrice": 3.99,
@@ -6549,7 +6710,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from ACTIVE_VERIFIED_NMLP_FALLBACK",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 4.69
   },
   {
     "id": "jungle-61-64-unlimited-lp",
@@ -6566,15 +6728,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.78,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/9k4AAeSwM4Zp29d4/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|257899816727|0",
@@ -6589,7 +6751,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified NM photo from ACTIVE_VERIFIED_NMLP_FALLBACK",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.78
   },
   {
     "id": "jungle-62-64-unlimited-lp",
@@ -6606,15 +6769,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2.4,
+    "activeDeliveredAvg": 4.54,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2.25,
     "feeBreakdown": {
-      "grossCollected": 4.28,
-      "ebayFee": 0.87,
+      "grossCollected": 4.54,
+      "ebayFee": 0.9,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.29
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/qDAAAeSwaiRrGdqB/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|920237585026|0",
@@ -6629,7 +6792,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified LP photo from ACTIVE_VERIFIED_NMLP_FALLBACK",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.4
   },
   {
     "id": "jungle-63-64-unlimited-lp",
@@ -6646,15 +6810,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 1.89,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/whkAAeSwZehrIKE7/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|920256285153|0",
@@ -6669,7 +6833,8 @@
     "ebayItemId": "801058138102",
     "notes": "Verified LP photo from ACTIVE_VERIFIED_NMLP_FALLBACK",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 1.89
   },
   {
     "id": "jungle-64-64-unlimited-lp",
@@ -6686,15 +6851,15 @@
     "condition": "NM/LP",
     "quantity": 10,
     "costBasis": 0,
-    "nmItemAnchor": 1.99,
-    "activeDeliveredAvg": 4.28,
+    "nmItemAnchor": 2.25,
+    "activeDeliveredAvg": 4.29,
     "compSampleSize": 12,
-    "recommendedPrice": 1.99,
+    "recommendedPrice": 2,
     "feeBreakdown": {
-      "grossCollected": 4.28,
+      "grossCollected": 4.29,
       "ebayFee": 0.87,
       "actualPostageCost": 1.35,
-      "netProceeds": 2.06
+      "netProceeds": 2.07
     },
     "referenceImageUrl": "https://i.ebayimg.com/images/g/2wMAAeSwbIxrF4Ld/s-l1600.jpg",
     "referenceEbayUrl": "https://www.ebay.com/itm/v1|920230591509|0",
@@ -6709,6 +6874,7 @@
     "ebayItemId": "801058138102",
     "notes": "Verified LP photo from ACTIVE_VERIFIED_NMLP_FALLBACK",
     "createdAt": "2026-12-18T19:04:40.266Z",
-    "updatedAt": "2026-12-19T00:24:02.873Z"
+    "updatedAt": "2026-12-19T07:07:37.069Z",
+    "nmMaxAnchor": 2.25
   }
 ]

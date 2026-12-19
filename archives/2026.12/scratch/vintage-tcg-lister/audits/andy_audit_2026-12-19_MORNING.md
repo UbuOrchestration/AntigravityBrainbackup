@@ -1,16 +1,16 @@
 # Andy the Assessor — MORNING Audit Report (2026-12-19)
-- **Timestamp:** 2026-12-19T05:59:13.790Z
-- **Active Managed Listings Audited:** 33 (Live eBay Confirmed: 34)
-- **Healthy LP–NM Sweet-Spot Listings:** 32
-- **Pricing Opportunities / Warnings:** 1 (Auto-Repriced within ±20% bounds: **1** | 0 Underpriced, 1 Overpriced, 0 Margin Alerts)
-- **Photo / Title / Description Mismatches:** 0
+- **Timestamp:** 2026-12-19T07:09:06.111Z
+- **Active Managed Listings Audited:** 89 (Live eBay Confirmed: 89)
+- **Healthy 90%-of-NM-Max Listings:** 89
+- **Pricing Opportunities / Warnings:** 0 (Auto-Repriced within ±20% bounds: **0** | 0 Underpriced, 0 Overpriced, 0 Margin Alerts)
+- **Photo / Title / Description Mismatches:** 1
 - **Held Drafts Awaiting Photos:** 2
 
 ## 1. Photo, Title & Description Integrity Audit
-✅ **100% CLEAN** — All active listings have live verified photos matching card identity, US-only shipping, and the required stock availability disclaimer.
+- ❌ **#801059757289** (`TCG-KANNEM-SGL-B5-49-SNOW-CLOUD-CASTFORM-25-101`): Title "Pokemon Snow cloud Castform 25/101 EX Hidden Legends Non Holo Rare LP TCG" missing Card Name "Snow-cloud Castform" | Description missing Card Name "Snow-cloud Castform"
 
 ## 2. Profitability & Competitive Market Pricing Flags
-- **[OVERPRICED_STALE_RISK] #801058138065 Wigglytuff 32/64 (Jungle)**: Was `$6.99` (`$9.28` deliv) -> **AUTO-REPRICED LIVE TO `$5.49`** | Priced $2.78 above NM median ($9.28 vs NM $6.5)
+✅ **100% OPTIMAL** — No listings are getting ripped off below market or severely overpriced.
 
 ## 3. Staged Drafts Pending User Photos
 - `TCG-KANNEM-SGL-WOTC-BLACK-STAR-PROMOS-5-DRAGONITE` — Pokemon Dragonite 5 Wizards Black Star Promo 1999 Movie WotC MP/HP Vintage TCG (`$29.99`, status: `AWAITING_PHOTOS`)
