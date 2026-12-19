@@ -1,5 +1,68 @@
 [
   {
+    "id": "backup-2026-12-19T06-56-00-330Z",
+    "reason": "published-batch6-4-live",
+    "timestamp": "2026-12-19T06:56:00.337Z",
+    "formattedDate": "12/19/2026, 1:56:00 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T06-56-00-330Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
+    "id": "backup-2026-12-19T06-51-07-326Z",
+    "reason": "published-batch5-29-live",
+    "timestamp": "2026-12-19T06:51:07.335Z",
+    "formattedDate": "12/19/2026, 1:51:07 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T06-51-07-326Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
+    "id": "backup-2026-12-19T06-23-55-002Z",
+    "reason": "append-multi-89-108-darkness-qty2",
+    "timestamp": "2026-12-19T06:23:55.009Z",
+    "formattedDate": "12/19/2026, 1:23:55 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T06-23-55-002Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
+    "id": "backup-2026-12-19T06-18-34-179Z",
+    "reason": "published-batch4-special-energy-live",
+    "timestamp": "2026-12-19T06:18:34.188Z",
+    "formattedDate": "12/19/2026, 1:18:34 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T06-18-34-179Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
+    "id": "backup-2026-12-19T06-12-23-989Z",
+    "reason": "published-batch3-19-live",
+    "timestamp": "2026-12-19T06:12:23.999Z",
+    "formattedDate": "12/19/2026, 1:12:23 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T06-12-23-989Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
+    "id": "backup-2026-12-19T06-11-27-036Z",
+    "reason": "stage-batch3-28",
+    "timestamp": "2026-12-19T06:11:27.045Z",
+    "formattedDate": "12/19/2026, 1:11:27 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T06-11-27-036Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
+    "id": "backup-2026-12-19T06-07-28-689Z",
+    "reason": "add-play-and-wear-notice-33",
+    "timestamp": "2026-12-19T06:07:28.697Z",
+    "formattedDate": "12/19/2026, 1:07:28 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-19T06-07-28-689Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
     "id": "backup-2026-12-19T05-59-23-212Z",
     "reason": "andy-auto-reprice",
     "timestamp": "2026-12-19T05:59:23.220Z",

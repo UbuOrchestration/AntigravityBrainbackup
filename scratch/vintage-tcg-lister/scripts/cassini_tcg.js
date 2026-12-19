@@ -121,7 +121,7 @@ function buildSingleListingPayload(card, settings = {}) {
   const description = [
     `Authentic Vintage Pokémon TCG Single: ${card.name} ${card.cardNumber ? `(${card.cardNumber})` : ''} — ${card.set} (${card.edition}, ${card.finish}).`,
     '',
-    `• Condition: ${condMeta.label} (${condMeta.code}) — inspected under direct light; 100% authentic ${card.year || 'vintage'} English print.`,
+    `• Condition: ${condMeta.label} (${condMeta.code}) — authentic ${card.year || 'vintage'} English print. Items should be assumed to contain signs of play & wear.`,
     `• Edition & Finish: ${card.edition} | ${card.finish}${card.rarity ? ` | ${card.rarity}` : ''}`,
     `• Packaging: Ships securely inside a penny sleeve, rigid toploader, and team bag.`,
     `• Tracked US Domestic Shipping: ${useEse ? `eBay Standard Envelope with tracking ($${shippingCost.toFixed(2)} first card, +$0.20 each additional card — US Only, no international).` : 'USPS Ground Advantage with full tracking in bubble mailer (US Only).'}`,
@@ -241,7 +241,7 @@ function buildVariationSetListingPayload(group, settings = {}) {
     `Complete Your Vintage ${group.year ? `${group.year} ` : ''}${group.set} (${group.edition}) Pokémon Set — Pick Your Exact Cards from the Dropdown Menu!`,
     '',
     `• 100% Authentic Vintage English Pokémon TCG singles (${group.edition} print, primarily Non-Holo Commons, Uncommons & Rares).`,
-    `• Exact Condition Listed Per Card: Every dropdown option displays that specific card's graded condition (NM = Near Mint, LP = Lightly Played, MP = Moderately Played, HP = Heavily Played).`,
+    `• Condition & Wear: Items should be assumed to contain signs of play & wear. Every dropdown option displays that card's condition tier.`,
     `• Combined Tracked US Shipping: Only $${shippingCost.toFixed(2)} eBay Standard Envelope tracked shipping on your first card, plus just $0.20 for each additional card (US Domestic Only, no international)! Orders over $20 or 15+ cards automatically upgrade to USPS Ground Advantage bubble mailer protection.`,
     `• Secure Protection: Cards ship sleeved in rigid toploaders / semi-rigid card savers inside a sealed team bag.`,
     `• Tip: Use "Add to Cart" for each card you need from the dropdown before checking out so combined shipping & multi-card savings apply automatically!`,
@@ -318,6 +318,7 @@ function buildBulkLotListingPayload(lot, index, settings = {}) {
     ...manifestLines,
     '',
     `• Sets Included: ${uniqueSets.join(', ') || 'Authentic Vintage Pokémon Sets'}`,
+    `• Condition & Wear: Vintage bulk — items should be assumed to contain signs of play & wear.`,
     `• Protection & Shipping: Ships securely sleeved & team-bagged via tracked USPS Ground Advantage.`,
     '',
     'Item received may be a different card than the one shown depending on stock availability.'

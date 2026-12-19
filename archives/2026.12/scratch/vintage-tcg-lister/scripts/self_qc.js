@@ -97,6 +97,9 @@ function auditSingleListing(listing, options = {}) {
   if (!String(listing.description || '').toLowerCase().includes('item received may be a different card than the one shown depending on stock availability')) {
     violations.push('Description missing required stock availability disclaimer');
   }
+  if (!/assumed to contain signs of play (&|and) wear/i.test(String(listing.description || ''))) {
+    violations.push('Description missing required "assumed to contain signs of play & wear" notice');
+  }
   if (listing.listingType === 'VARIATION_SET') {
     const vars = Array.isArray(listing.variations) ? listing.variations : [];
     if (vars.length < 2) {

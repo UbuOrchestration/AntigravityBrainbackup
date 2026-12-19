@@ -406,7 +406,8 @@ async function getManagedActiveTcgListings() {
   const { ack, rawXml } = await callTradingApi('GetMyeBaySelling', inner);
   if (ack !== 'Success' && ack !== 'Warning') return { totalStoreActive: 0, managedTcgListings: [] };
 
-  const itemBlocks = rawXml.match(/<Item>[\s\S]*?<\/Item>/g) || [];
+  const activeSection = (rawXml.match(/<ActiveList>[\s\S]*?<\/ActiveList>/) || [''])[0];
+  const itemBlocks = activeSection.match(/<Item>[\s\S]*?<\/Item>/g) || [];
   const managed = [];
   for (const b of itemBlocks) {
     const sku = (b.match(/<SKU>(.*?)<\/SKU>/) || [])[1] || '';

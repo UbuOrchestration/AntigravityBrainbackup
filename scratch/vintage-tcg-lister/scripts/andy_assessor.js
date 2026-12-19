@@ -195,9 +195,12 @@ async function runAndyAudit(options = {}) {
         itemIssues.push(`Not found in active eBay GetMyeBaySelling (#${l.ebayItemId} may have sold out or ended)`);
       }
 
-      // B. Disclaimer Check
+      // B. Disclaimer & Play/Wear Notice Check
       if (!String(l.description || '').toLowerCase().includes(REQUIRED_DISCLAIMER.toLowerCase())) {
         itemIssues.push('Missing required afterthought stock availability disclaimer in description');
+      }
+      if (!/assumed to contain signs of play (&|and) wear/i.test(String(l.description || ''))) {
+        itemIssues.push('Missing required "items should be assumed to contain signs of play & wear" notice in description');
       }
 
       // C. Identity Match (Title vs Description vs Item Specifics vs Card Photo Record)
