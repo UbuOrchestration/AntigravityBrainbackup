@@ -5998,7 +5998,7 @@
     "county": "Lake",
     "propertyType": "Townhome",
     "isShortSale": false,
-    "interested": false,
+    "interested": true,
     "askingPrice": 349900,
     "beds": 3,
     "baths": 2.5,
@@ -6131,7 +6131,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-21",
     "notes": "UNDER-$330K RECENT-BUYER SNIPE! Official Lake deed: Nov 2025 for $333.9k -> Est. Bal ~$323.6k vs. Conservative FMV $326.4k = ONLY $2,874 gap! Confirm with Alex Hammond (352) 502-2707 if FHA + builder rate buydown."
   },
   {
@@ -6594,8 +6594,8 @@
         }
       ]
     },
-    "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "status": "Passed",
+    "lastChecked": "2026-12-21",
     "notes": "VERIFIED FHA + NO HOA IN A-RATED LONGWOOD (90 DOM)! Verified balance $339,266 vs. Conservative FMV $324.2k = $0 gap at FMV! Note verified rate is 6.82% — confirm terms & seller concessions with Ancizar Alzate (941) 541-9862."
   },
   {
