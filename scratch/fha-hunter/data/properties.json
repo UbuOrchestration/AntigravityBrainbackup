@@ -6756,7 +6756,7 @@
     "county": "Orange",
     "propertyType": "Single Family",
     "isShortSale": false,
-    "interested": true,
+    "interested": false,
     "askingPrice": 355000,
     "beds": 3,
     "baths": 2.5,
@@ -6909,8 +6909,8 @@
         }
       ]
     },
-    "status": "New Lead",
-    "lastChecked": "2026-12-15",
+    "status": "Passed",
+    "lastChecked": "2026-12-21",
     "notes": "BOUGHT-HIGH ALAFAYA SFH ($22 HOA, 31 DOM)! Official OCPA deed: Feb 21, 2024 for $359,900 -> already listed below purchase at $355k (Conservative FMV $340.3k = $0 gap!). Verify FHA & rate with Sandra Velasquez (407) 718-6244."
   },
   {
@@ -7405,8 +7405,8 @@
         }
       ]
     },
-    "status": "New Lead",
-    "lastChecked": "2026-12-15",
+    "status": "Contacted Realtor",
+    "lastChecked": "2026-12-21",
     "notes": "A-RATED ALAFAYA 198-DOM SNIPE! Official OCPA deed: Feb 6, 2023 for $373,800 -> sitting 6+ months at $369k (Est. Bal ~$348k -> ≤ $21k gap!). Confirm FHA & any builder rate buydown with The Wilkins Way LLC."
   },
   {
@@ -7882,8 +7882,8 @@
         }
       ]
     },
-    "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "status": "Contacted Realtor",
+    "lastChecked": "2026-12-21",
     "notes": "VERIFIED 3.85% ASSUMABLE FHA LOAN (CONFIRMED VIA UMEPROJECTS)! Official SCPAFL deed: Apr 28, 2022 for $295,200. Verified balance $260,409 -> Est. Monthly ONLY ~$2,196/mo (blended w/ $10k cash + bridge ONLY ~$2,516/mo!). Absentee owner, 85 DOM, Gap ~$47.6k — prime snipe!",
     "verifiedInterestRate": 3.85,
     "verifiedRemainingBalance": 260409,
@@ -8044,9 +8044,9 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-21",
     "notes": "VERIFIED 3.18% FHA LOAN IN AFFLUENT LAKE NONA (CONFIRMED VIA UMEPROJECTS)! Official OCPA deed: May 19, 2021 for $316,000. Verified balance ~$273,711 -> Est. Monthly ONLY ~$2,321/mo! Listed via flat-fee broker (Beycome) for 95 DOM — strong room to negotiate directly with seller!",
-    "interested": true,
+    "interested": false,
     "batch": "Tabled Favorites"
   },
   {
@@ -8200,8 +8200,8 @@
         }
       ]
     },
-    "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "status": "Verifying FHA Terms",
+    "lastChecked": "2026-12-21",
     "notes": "MLS CONFIRMED 4.125% ASSUMABLE MORTGAGE + TINY ~$13K GAP (119 DOM)! Bought Sep 2025 @ $337k, asking $338.9k -> Est. Monthly ONLY ~$2,470/mo! Verify with Christopher Coburn whether the assumable loan is FHA (vs VA) and confirm exact balance!",
     "batch": "Tabled Favorites"
   },
@@ -8348,8 +8348,8 @@
         }
       ]
     },
-    "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "status": "Contacted Realtor",
+    "lastChecked": "2026-12-21",
     "notes": "VERIFIED 2.77% ASSUMABLE FHA LOAN IN AFFLUENT LONGWOOD 32779 (CONFIRMED VIA UMEPROJECTS)! Refinanced into a 2.77% FHA mortgage (verified balance $294,862) -> Est. Monthly ONLY ~$2,261/mo! NO HOA, 2017 roof, 2021 windows, sitting 125 DOM!",
     "batch": "Tabled Favorites"
   },
