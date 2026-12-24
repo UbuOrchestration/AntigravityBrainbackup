@@ -575,11 +575,11 @@ document.getElementById('btn-refresh-managed').addEventListener('click', async (
   try {
     const data = await api('/api/ebay/managed-active');
     document.getElementById('managed-active-summary').textContent =
-      `Store has ${data.totalStoreActive} active listings total · ${data.managedTcgListings.length} managed under TCG-KANNEM-*`;
+      `Store has ${data.totalStoreActive} active listings total · ${data.managedTcgListings.length} managed under TCG-*`;
 
     const listEl = document.getElementById('managed-active-list');
     if (data.managedTcgListings.length === 0) {
-      listEl.innerHTML = `<div class="muted">No active TCG-KANNEM-* listings live yet.</div>`;
+      listEl.innerHTML = `<div class="muted">No active TCG-* listings live yet.</div>`;
       return;
     }
     listEl.innerHTML = data.managedTcgListings.map(item => `

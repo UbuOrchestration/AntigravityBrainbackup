@@ -99,7 +99,7 @@ function buildSingleListingPayload(card, settings = {}) {
     .replace(/[^A-Z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
     .slice(0, 34);
-  const sku = `TCG-KANNEM-SGL-${skuBase}`;
+  const sku = `TCG-SGL-${skuBase}`;
 
   const title = buildSingleTitle(card);
   const itemSpecifics = {
@@ -171,7 +171,7 @@ function buildVariationSetListingPayload(group, settings = {}) {
     .replace(/[^A-Z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
     .slice(0, 32);
-  const sku = `TCG-KANNEM-SET-${setSlug}`;
+  const sku = `TCG-SET-${setSlug}`;
   const title = buildVariationSetTitle(group);
 
   const minFloor = Number(settings.minVariationPrice) || 1.25;
@@ -284,7 +284,7 @@ function buildVariationSetListingPayload(group, settings = {}) {
 function buildBulkLotListingPayload(lot, index, settings = {}) {
   const pricing = priceBulkLot(lot.cards, settings);
   const eraSlug = String(lot.era || 'VINTAGE').toUpperCase().replace(/[^A-Z0-9]+/g, '-');
-  const sku = `TCG-KANNEM-LOT-${eraSlug}-${index + 1}`;
+  const sku = `TCG-LOT-${eraSlug}-${index + 1}`;
   const title = buildBulkLotTitle(lot);
 
   const uniqueSets = [...new Set(lot.cards.map(c => c.set).filter(s => s && s !== 'Unknown Vintage Set'))];

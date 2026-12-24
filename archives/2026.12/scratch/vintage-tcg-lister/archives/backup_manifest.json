@@ -1,5 +1,14 @@
 [
   {
+    "id": "backup-2026-12-24T19-26-18-140Z",
+    "reason": "removed-kannem-from-variation-skus-and-drafts",
+    "timestamp": "2026-12-24T19:26:18.151Z",
+    "formattedDate": "12/24/2026, 2:26:18 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\vintage-tcg-lister\\archives\\backup-2026-12-24T19-26-18-140Z",
+    "status": "SUCCESS",
+    "filesCount": 4
+  },
+  {
     "id": "backup-2026-12-19T15-48-45-298Z",
     "reason": "published-batch8-live",
     "timestamp": "2026-12-19T15:48:45.307Z",

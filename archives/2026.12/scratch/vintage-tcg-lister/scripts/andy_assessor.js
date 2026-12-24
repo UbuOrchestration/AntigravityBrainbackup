@@ -3,7 +3,7 @@
  * Managed by Antigravity Manager Agent.
  *
  * Duties:
- *  1. Audit logs & live TCG-KANNEM-* eBay listings for profitability + competitive LP-to-NM pricing
+ *  1. Audit logs & live TCG-* eBay listings for profitability + 90%-of-NM-Max pricing
  *     (prevent getting ripped off on underpriced spikes OR sitting stale on overpriced outliers).
  *  2. Audit every Pokémon listing's photo(s), title, item specifics, and description to verify
  *     100% identity alignment, live image health, US-only shipping, and required stock disclaimer.
@@ -150,7 +150,7 @@ async function checkImageHeadOrRange(url) {
 }
 
 async function reviseLiveSinglePriceOnEbay(ebayItemId, sku, newPrice, userToken) {
-  if (!String(sku).startsWith('TCG-KANNEM-')) {
+  if (!/^TCG-(?:KANNEM-)?(?:SGL|SET|LOT)-/.test(String(sku))) {
     throw new Error(`SAFETY BLOCK: Refusing to auto-reprice non-managed SKU "${sku}"`);
   }
   const xml = `<?xml version="1.0" encoding="utf-8"?>

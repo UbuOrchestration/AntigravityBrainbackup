@@ -11,9 +11,16 @@ function auditSingleListing(listing, options = {}) {
   const violations = [];
   const warnings = [];
 
-  // 1. Strict SKU Namespace Guard (Protects personal & RV listings!)
-  if (!listing.sku || !String(listing.sku).startsWith('TCG-KANNEM-')) {
-    violations.push(`SKU Namespace Violation: "${listing.sku}" must begin with "TCG-KANNEM-"`);
+  // 1. Strict SKU Namespace Guard (Protects personal & RV listings; forbids KANNEM in Custom Labels!)
+  if (!listing.sku || !/^TCG-(?:SGL|SET|LOT)-/.test(String(listing.sku))) {
+    violations.push(`SKU Namespace Violation: "${listing.sku}" must begin with "TCG-SGL-", "TCG-SET-", or "TCG-LOT-" (no KANNEM)`);
+  }
+  if (/KANNEM/i.test(String(listing.sku || ''))) {
+    violations.push(`Custom Label Violation: "${listing.sku}" still contains "KANNEM"`);
+  }
+  if (Array.isArray(listing.variations)) {
+    const badVar = listing.variations.find(v => /KANNEM/i.test(String(v.sku || '')));
+    if (badVar) violations.push(`Variation Custom Label Violation: "${badVar.sku}" still contains "KANNEM"`);
   }
 
   // 2. Cassini Title Constraints (35 - 80 chars, Pokemon token, edition truth)

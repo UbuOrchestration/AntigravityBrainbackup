@@ -4,7 +4,7 @@
  * - Supports UploadSiteHostedPictures (EPS hosting for local card photos!)
  * - Supports VerifyAddFixedPriceItem (100% safe server-side dry-run!)
  * - Supports AddFixedPriceItem (Singles, Multi-Variation "You Pick", & Bulk Lots)
- * - Hard SKU Ownership Guard: NEVER modifies or ends any listing without "TCG-KANNEM-" SKU prefix
+ * - Hard SKU Ownership Guard: NEVER modifies or ends any listing without "TCG-" managed SKU prefix
  */
 
 const fs = require('fs');
@@ -276,7 +276,7 @@ ${varPicsXml ? `      <Pictures>\n        <VariationSpecificName>Card</Variation
 
   return `  <Item>
     <SKU>${escapeXml(listing.sku)}</SKU>
-    <InventoryTrackingMethod>SKU</InventoryTrackingMethod>
+    <InventoryTrackingMethod>ItemID</InventoryTrackingMethod>
     <Title>${escapeXml(listing.title)}</Title>
     <Description><![CDATA[${listing.description}]]></Description>
     <PrimaryCategory>
@@ -421,7 +421,7 @@ async function getManagedActiveTcgListings() {
     const itemBlocks = activeSection.match(/<Item>[\s\S]*?<\/Item>/g) || [];
     for (const b of itemBlocks) {
       const sku = (b.match(/<SKU>(.*?)<\/SKU>/) || [])[1] || '';
-      if (!sku.startsWith('TCG-KANNEM-')) continue; // STRICT RULE: Never touch personal or RV items!
+      if (!/^TCG-(?:KANNEM-)?(?:SGL|SET|LOT)-/.test(sku)) continue; // STRICT RULE: Never touch personal or RV items!
       const status = (b.match(/<ListingStatus>(.*?)<\/ListingStatus>/) || [])[1] || 'Active';
       if (status !== 'Active') continue;
       const itemId = (b.match(/<ItemID>(.*?)<\/ItemID>/) || [])[1] || '';
@@ -450,8 +450,8 @@ async function getManagedActiveTcgListings() {
  * End a managed TCG listing (Hard-guarded by SKU prefix "TCG-KANNEM-")
  */
 async function endManagedTcgListing(itemId, sku) {
-  if (!sku || !String(sku).startsWith('TCG-KANNEM-')) {
-    throw new Error(`SAFETY BLOCK: Refusing to end ItemID ${itemId} because SKU "${sku}" does not carry the TCG-KANNEM- prefix.`);
+  if (!sku || !/^TCG-(?:KANNEM-)?(?:SGL|SET|LOT)-/.test(String(sku))) {
+    throw new Error(`SAFETY BLOCK: Refusing to end ItemID ${itemId} because SKU "${sku}" does not carry a managed TCG- prefix.`);
   }
   const inner = `  <ItemID>${escapeXml(itemId)}</ItemID>
   <EndingReason>NotAvailable</EndingReason>`;
