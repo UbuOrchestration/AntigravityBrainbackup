@@ -9,7 +9,8 @@ const DOR_QUERY_URL = 'https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest
 const DOR_COUNTY_MAP = {
   58: 'Orange',
   69: 'Seminole',
-  45: 'Lake'
+  45: 'Lake',
+  63: 'Polk'
 };
 
 function countyFromDorCode(coNo) {

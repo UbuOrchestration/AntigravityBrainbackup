@@ -83,6 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const stLower = String(p.fhaStatus || '').toLowerCase();
       if (fhaFilter === 'confirmed_mls' && !stLower.includes('confirmed fha assumable')) return false;
       if (fhaFilter === 'verified' && !stLower.includes('confirmed fha assumable') && !stLower.includes('verified')) return false;
+      if (fhaFilter === 'ume_index' && !p.umeUrl && !stLower.includes('ume') && !stLower.includes('loan index')) return false;
       if (type !== 'ALL' && p.propertyType !== type) return false;
       if (era === 'covid' && !c.isPrimeCovidEra) return false;
       if (era === 'target35' && c.interestRate > 4.05) return false;
@@ -219,6 +220,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const stLower = String(p.fhaStatus || '').toLowerCase();
     const isConfirmedMls = stLower.includes('confirmed fha assumable');
     const isVerified = isConfirmedMls || stLower.includes('verified');
+    const isUmeIndexed = Boolean(p.umeUrl) || stLower.includes('ume');
     const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
     const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
     const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
@@ -235,9 +237,9 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="card-media-overlay"></div>
           <div class="media-badges-top">
             <div class="badge-group">
-              <span class="badge ${isConfirmedMls ? 'badge-confirmed-fha' : (isVerified ? 'badge-green' : (c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue'))}">
-                <i class="fa-solid ${isConfirmedMls ? 'fa-award' : (isVerified ? 'fa-shield-halved' : (c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature'))}"></i>
-                ${isConfirmedMls ? 'Confirmed FHA Assumable' : (isVerified ? 'Verified FHA' : (c.isPrimeCovidEra ? 'COVID Era (Verify)' : 'FHA Likely'))}
+              <span class="badge ${isConfirmedMls ? 'badge-confirmed-fha' : (isVerified ? 'badge-green' : (isUmeIndexed ? 'badge-teal' : (c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue')))}">
+                <i class="fa-solid ${isConfirmedMls ? 'fa-award' : (isVerified ? 'fa-shield-halved' : (isUmeIndexed ? 'fa-circle-check' : (c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature')))}"></i>
+                ${isConfirmedMls ? 'Confirmed FHA Assumable' : (isVerified ? 'Verified FHA' : (isUmeIndexed ? 'uME Assumable' : (c.isPrimeCovidEra ? 'COVID Era (Verify)' : 'FHA Likely')))}
               </span>
               <span class="badge ${domBadgeClass}">
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
@@ -345,6 +347,11 @@ document.addEventListener('DOMContentLoaded', () => {
             <a class="btn btn-primary btn-sm" href="${esc(safeUrl(p.listingUrl))}" target="_blank" rel="noopener noreferrer">
               <i class="fa-solid fa-up-right-from-square"></i> Open Listing Page
             </a>
+            ${p.umeUrl ? `
+              <a class="btn btn-outline btn-sm" href="${esc(safeUrl(p.umeUrl))}" target="_blank" rel="noopener noreferrer" title="View on uME (UMeProjects Assumable Index)">
+                <i class="fa-solid fa-bolt text-teal"></i> View on uME
+              </a>
+            ` : ''}
             <a class="btn btn-outline btn-sm" href="${esc(safeUrl(p.assessorUrl))}" target="_blank" rel="noopener noreferrer" title="${esc(p.assessorName)}">
               <i class="fa-solid fa-landmark"></i> APN: <span class="mono">${esc(p.apn)}</span>
             </a>

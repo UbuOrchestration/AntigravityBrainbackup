@@ -23,7 +23,7 @@ const PROPS_FILE = path.join(dataDir, 'properties.json');
 const CRITERIA_FILE = path.join(dataDir, 'criteria.json');
 
 const DEFAULT_CRITERIA = {
-  cities: ['Winter Park', 'Alafaya', 'Sanford', 'Winter Garden', 'Oviedo', 'Clermont', 'Lake Mary'],
+  cities: ['Winter Park', 'Alafaya', 'Sanford', 'Winter Garden', 'Oviedo', 'Clermont', 'Lake Mary', 'Winter Haven'],
   propertyTypes: ['Single Family', 'Townhome', 'Condo'],
   minBeds: 2,
   maxBeds: 3,

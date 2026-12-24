@@ -91,6 +91,16 @@ const COUNTY_CONFIG = {
       : `https://vcpa.vcgov.org/search/real-property`,
     clerkName: 'Volusia County Clerk Official Records',
     clerkUrl: () => 'https://app02.clerk.org/or_m/'
+  },
+  Polk: {
+    dorCode: 63,
+    millageRate: 0.0187,
+    assessorName: 'Polk County Property Appraiser (PCPA)',
+    assessorUrl: (apn) => apn
+      ? `https://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&ParcelID=${encodeURIComponent(String(apn || '').replace(/[^0-9]/g, ''))}`
+      : 'https://www.polkflpa.gov/CamaSearch.aspx',
+    clerkName: 'Polk County Clerk Official Records',
+    clerkUrl: () => 'https://www.polkclerkfl.gov/184/Official-Records'
   }
 };
 
