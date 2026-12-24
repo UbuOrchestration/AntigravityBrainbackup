@@ -1,5 +1,1513 @@
 [
   {
+    "id": "prop-715-sw-avenue-b-sw",
+    "batch": "Snipe List",
+    "address": "715 SW Avenue B SW",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33880",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 210000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1580,
+    "yearBuilt": 1953,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 36,
+    "hoaMonthly": 0,
+    "mlsId": "P4940491",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/715-Avenue-B-SW-33880/home/46238835",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/715-avenueb--P4940491",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/491/genMid.P4940491_0.jpg",
+    "apn": "262829632000005300",
+    "altKey": null,
+    "ownerName": "DORN RACHEL",
+    "ownerMailingAddress": "715 AVENUE B SW, WINTER HAVEN FL 33880-2833",
+    "homesteaded": true,
+    "realtorName": "Cathy Stripling",
+    "realtorBrokerage": "Stacey Towns Realty LLC",
+    "realtorPhone": "(863) 557-7727",
+    "purchaseDate": "2021-07-30",
+    "purchasePrice": 221000,
+    "annualTax": 3274,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "751 AVENUE D SW",
+        "city": "WINTER HAVEN",
+        "sqft": 1525,
+        "yearBuilt": 1914,
+        "salePrice": 325000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 213
+      },
+      {
+        "address": "766 BATES AVE SW",
+        "city": "WINTER HAVEN",
+        "sqft": 1380,
+        "yearBuilt": 1953,
+        "salePrice": 207000,
+        "saleDate": "2025-09",
+        "pricePerSqft": 150
+      },
+      {
+        "address": "725 AVENUE B SW",
+        "city": "WINTER HAVEN",
+        "sqft": 1275,
+        "yearBuilt": 1946,
+        "salePrice": 224900,
+        "saleDate": "2025-08",
+        "pricePerSqft": 176
+      },
+      {
+        "address": "625 AVENUE B SW",
+        "city": "WINTER HAVEN",
+        "sqft": 1295,
+        "yearBuilt": 1915,
+        "salePrice": 215000,
+        "saleDate": "2025-06",
+        "pricePerSqft": 166
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$189,600 @ 2.7% vs Conservative FMV $239,128 = $20,400 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Cathy Stripling (863) 557-7727."
+  },
+  {
+    "id": "prop-2801-wingfoot-ct",
+    "batch": "Snipe List",
+    "address": "2801 Wingfoot Ct",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 239900,
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1666,
+    "yearBuilt": 1987,
+    "waterfront": false,
+    "dom": 104,
+    "hoaMonthly": 295,
+    "mlsId": "P4939773",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/2801-Wingfoot-Ct-33884/home/46246843",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/773/genMid.P4939773_0.jpg",
+    "apn": "272831000000012400",
+    "altKey": null,
+    "ownerName": "CINI NANCY J",
+    "ownerMailingAddress": "2801 WINGFOOT CT, WINTER HAVEN FL 33884-1250",
+    "homesteaded": false,
+    "realtorName": "Nancy Cini",
+    "realtorBrokerage": "Village Realty of Winter Haven",
+    "realtorPhone": "(727) 612-0375",
+    "purchaseDate": "2026-05-15",
+    "purchasePrice": 235000,
+    "annualTax": 2231,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "2805 WINGFOOT CT",
+        "city": "WINTER HAVEN",
+        "sqft": 1682,
+        "yearBuilt": 1987,
+        "salePrice": 245000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 146
+      },
+      {
+        "address": "2274 FIRESTONE PL",
+        "city": "WINTER HAVEN",
+        "sqft": 1422,
+        "yearBuilt": 1984,
+        "salePrice": 185000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 130
+      },
+      {
+        "address": "2833 WINGFOOT CT",
+        "city": "WINTER HAVEN",
+        "sqft": 1682,
+        "yearBuilt": 1988,
+        "salePrice": 180000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 107
+      },
+      {
+        "address": "2243 FIRESTONE PL",
+        "city": "WINTER HAVEN",
+        "sqft": 1740,
+        "yearBuilt": 1984,
+        "salePrice": 185000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 106
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$229,187 @ 6.25% vs Conservative FMV $185,470 = $0 gap (FHA Likely (Verify Clerk)). Contact Nancy Cini (727) 612-0375."
+  },
+  {
+    "id": "prop-3789-giorgio-dr",
+    "batch": "Snipe List",
+    "address": "3789 Giorgio Dr",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 262500,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1707,
+    "yearBuilt": 2024,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 63,
+    "hoaMonthly": 17,
+    "mlsId": "P4940205",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3789-Giorgio-Dr-33884/home/194077762",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/205/genMid.P4940205_0.jpg",
+    "apn": "262915688505003130",
+    "altKey": null,
+    "ownerName": "ELBERS DEVIN WALTERS",
+    "ownerMailingAddress": "3789 GIORGIO DR, WINTER HAVEN FL 33884-3750",
+    "homesteaded": true,
+    "realtorName": "Matt Everett",
+    "realtorBrokerage": "Dalton Wade Inc.",
+    "realtorPhone": "(231) 563-3176",
+    "purchaseDate": "2025-04-15",
+    "purchasePrice": 265000,
+    "annualTax": 3298,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "3912 GIORGIO DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 250000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 129
+      },
+      {
+        "address": "4993 KAIA AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 275700,
+        "saleDate": "2026-04",
+        "pricePerSqft": 142
+      },
+      {
+        "address": "3889 GIORGIO DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 240000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 124
+      },
+      {
+        "address": "4973 KAIA AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 240000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 124
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$254,962 @ 6.2% vs Conservative FMV $213,570 = $0 gap (FHA Likely (Verify Clerk)). Contact Matt Everett (231) 563-3176."
+  },
+  {
+    "id": "prop-271-mariposa",
+    "batch": "Snipe List",
+    "address": "271 Mariposa",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 249000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1571,
+    "yearBuilt": 1977,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 135,
+    "hoaMonthly": 125,
+    "mlsId": "TB8536830",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/271-Mariposa-33884/home/46221837",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/271-mariposa--TB8536830",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/830/genMid.TB8536830_0.jpg",
+    "apn": "262825589000001747",
+    "altKey": null,
+    "ownerName": "JOSEPH PIERRE A",
+    "ownerMailingAddress": "271 MARIPOSA, WINTER HAVEN FL 33884-1641",
+    "homesteaded": true,
+    "realtorName": "Rebecca Guy, PA",
+    "realtorBrokerage": "Lokation Real Estate",
+    "realtorPhone": "(954) 908-9131",
+    "purchaseDate": "2022-06-02",
+    "purchasePrice": 230000,
+    "annualTax": 1900,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "109 LAS FLORES ST",
+        "city": "WINTER HAVEN",
+        "sqft": 1486,
+        "yearBuilt": 1976,
+        "salePrice": 212000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 143
+      },
+      {
+        "address": "740 OVERLOOK DR SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1784,
+        "yearBuilt": 1970,
+        "salePrice": 232500,
+        "saleDate": "2025-08",
+        "pricePerSqft": 130
+      },
+      {
+        "address": "266 LAS FLORES DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1449,
+        "yearBuilt": 1977,
+        "salePrice": 210000,
+        "saleDate": "2025-07",
+        "pricePerSqft": 145
+      },
+      {
+        "address": "103 LAS FLORES ST",
+        "city": "WINTER HAVEN",
+        "sqft": 1486,
+        "yearBuilt": 1976,
+        "salePrice": 206000,
+        "saleDate": "2025-05",
+        "pricePerSqft": 139
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$210,094 @ 5.25% vs Conservative FMV $202,005 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Rebecca Guy, PA (954) 908-9131."
+  },
+  {
+    "id": "prop-3927-palazzo-pl",
+    "batch": "Snipe List",
+    "address": "3927 Palazzo Pl",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 299000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1597,
+    "yearBuilt": 2023,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 132,
+    "hoaMonthly": 21,
+    "mlsId": "V4950730",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3927-Palazzo-Pl-33884/home/182905776",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/3927-palazzo-place--V4950730",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/730/genMid.V4950730_0.jpg",
+    "apn": "262923690584000900",
+    "altKey": null,
+    "ownerName": "JOHNSON KEYLA N",
+    "ownerMailingAddress": "3927 PALAZZO PL, WINTER HAVEN FL 33884-3490",
+    "homesteaded": true,
+    "realtorName": "Svetlana Hardwick",
+    "realtorBrokerage": "LPT Realty, LLC",
+    "realtorPhone": "(865) 712-7723",
+    "purchaseDate": "2023-09-29",
+    "purchasePrice": 243378,
+    "annualTax": 3292,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "5113 SYLAS JAX AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1752,
+        "yearBuilt": 2025,
+        "salePrice": 262900,
+        "saleDate": "2025-11",
+        "pricePerSqft": 150
+      },
+      {
+        "address": "4478 RAPALLO AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1818,
+        "yearBuilt": 2025,
+        "salePrice": 265900,
+        "saleDate": "2025-11",
+        "pricePerSqft": 146
+      },
+      {
+        "address": "4486 RAPALLO AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1836,
+        "yearBuilt": 2025,
+        "salePrice": 260900,
+        "saleDate": "2025-09",
+        "pricePerSqft": 142
+      },
+      {
+        "address": "5108 SYLAS JAX AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1836,
+        "yearBuilt": 2025,
+        "salePrice": 255900,
+        "saleDate": "2025-07",
+        "pricePerSqft": 139
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$230,026 @ 6.75% vs Conservative FMV $223,081 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Svetlana Hardwick (865) 712-7723."
+  },
+  {
+    "id": "prop-516-mckenna-dr",
+    "batch": "Snipe List",
+    "address": "516 Mckenna Dr",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 250000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1844,
+    "yearBuilt": 2021,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 53,
+    "hoaMonthly": 200,
+    "mlsId": "S5160571",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/516-McKenna-Dr-33881/home/173887314",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/571/genMid.S5160571_0.jpg",
+    "apn": "262802522103001770",
+    "altKey": null,
+    "ownerName": "SECRETARY OF HOUSING & URBAN DEVELOPMENT",
+    "ownerMailingAddress": "6434 LAWRENCEVILLE HWY, TUCKER GA 30084",
+    "homesteaded": false,
+    "realtorName": "Jesse Carriedo",
+    "realtorBrokerage": "Realtycity Inc",
+    "realtorPhone": "(863) 438-6605",
+    "purchaseDate": "2026-02-15",
+    "purchasePrice": 200100,
+    "annualTax": 4227,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "1417 LUCERNE LOOP RD NE",
+        "city": "WINTER HAVEN",
+        "sqft": 2127,
+        "yearBuilt": 2019,
+        "salePrice": 270000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 127
+      },
+      {
+        "address": "265 MEADOWBROOK BLVD",
+        "city": "WINTER HAVEN",
+        "sqft": 1866,
+        "yearBuilt": 2020,
+        "salePrice": 225000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 121
+      },
+      {
+        "address": "512 MCKENNA DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1950,
+        "yearBuilt": 2021,
+        "salePrice": 245000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 126
+      },
+      {
+        "address": "5530 FOREST RIDGE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1720,
+        "yearBuilt": 2009,
+        "salePrice": 228000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 133
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$194,567 @ 6.25% vs Conservative FMV $223,325 = $28,758 gap (FHA Likely (Verify Clerk)). Contact Jesse Carriedo (863) 438-6605."
+  },
+  {
+    "id": "prop-422-sunfish-dr",
+    "batch": "Snipe List",
+    "address": "422 Sunfish Dr",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 290000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1537,
+    "yearBuilt": 2019,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 0,
+    "hoaMonthly": 95,
+    "mlsId": "O6463828",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/422-Sunfish-Dr-33881/home/170188697",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/828/genMid.O6463828_0.jpg",
+    "apn": "262802522101001090",
+    "altKey": null,
+    "ownerName": "RODRIGUEZ JEZREEL FLORES",
+    "ownerMailingAddress": "2022 CANTON PARK DR, WINTER HAVEN FL 33881-2756",
+    "homesteaded": false,
+    "realtorName": "Ken Pozek",
+    "realtorBrokerage": "Real Broker, LLC",
+    "realtorPhone": "(407) 813-2773",
+    "purchaseDate": "2019-10-30",
+    "purchasePrice": 192000,
+    "annualTax": 3966,
+    "loanType": "FHA",
+    "fhaStatus": "Confirmed FHA Assumable",
+    "verifiedInterestRate": 2.75,
+    "comps": [
+      {
+        "address": "5530 FOREST RIDGE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1720,
+        "yearBuilt": 2009,
+        "salePrice": 228000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 133
+      },
+      {
+        "address": "6388 LOLLY BAY LOOP NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1539,
+        "yearBuilt": 1992,
+        "salePrice": 190000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 123
+      },
+      {
+        "address": "6461 HOLLYBERRY LN NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1344,
+        "yearBuilt": 1993,
+        "salePrice": 164000,
+        "saleDate": "2026-01",
+        "pricePerSqft": 122
+      },
+      {
+        "address": "6305 BAYBERRY BLVD NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1566,
+        "yearBuilt": 1989,
+        "salePrice": 190000,
+        "saleDate": "2025-08",
+        "pricePerSqft": 121
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "CONFIRMED FHA ASSUMABLE AT ~2.75% IN LIVE MLS REMARKS (2026-12-24)! Closed Oct 2019 @ $192k -> Est. Balance ~$157k, ONLY ~$1,326/mo all-in ($95 HOA, no CDD, 2-car garage in Lake Lucerne)! Contact Ken Pozek (407) 813-2773."
+  },
+  {
+    "id": "prop-104-canterbury-bell-dr",
+    "batch": "Snipe List",
+    "address": "104 Canterbury Bell Dr",
+    "city": "Oviedo",
+    "area": "Oviedo",
+    "state": "FL",
+    "zip": "32765",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 344000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1568,
+    "yearBuilt": 2008,
+    "garageSpaces": 1,
+    "waterfront": false,
+    "dom": 100,
+    "hoaMonthly": 183,
+    "mlsId": "O6441914",
+    "listingUrl": "https://www.redfin.com/FL/Oviedo/104-Canterbury-Bell-Dr-32765/home/46337279",
+    "umeUrl": "https://www.umeprojects.com/homes/oviedo-fl/104-canterburybell-drive--O6441914",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/914/genMid.O6441914_0.jpg",
+    "apn": "03213150700000320",
+    "altKey": null,
+    "ownerName": "KISSH, ALBERT A",
+    "ownerMailingAddress": "104 CANTERBURY BELL DR, OVIEDO, FL, 32765",
+    "homesteaded": true,
+    "realtorName": "Teresa Jones",
+    "realtorBrokerage": "Kelly Price & Company LLC",
+    "realtorPhone": "(407) 376-2130",
+    "purchaseDate": "2022-06-15",
+    "purchasePrice": 311993,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "618 PINEBRANCH CIR",
+        "city": "WINTER SPRINGS",
+        "sqft": 1564,
+        "yearBuilt": 2005,
+        "salePrice": 314000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 201
+      },
+      {
+        "address": "958 ORANGE AVE",
+        "city": "OVIEDO",
+        "sqft": 1678,
+        "yearBuilt": 1972,
+        "salePrice": 300000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 179
+      },
+      {
+        "address": "196 CANTERBURY BELL DR",
+        "city": "OVIEDO",
+        "sqft": 1568,
+        "yearBuilt": 2007,
+        "salePrice": 365000,
+        "saleDate": "2025-07",
+        "pricePerSqft": 233
+      },
+      {
+        "address": "334 TERRACE DR",
+        "city": "OVIEDO",
+        "sqft": 1756,
+        "yearBuilt": 1987,
+        "salePrice": 430000,
+        "saleDate": "2025-06",
+        "pricePerSqft": 245
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$284,991 @ 5.25% vs Conservative FMV $310,400 = $25,409 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Teresa Jones (407) 376-2130."
+  },
+  {
+    "id": "prop-703-avenue-l-se",
+    "batch": "Broad Net",
+    "address": "703 Avenue L SE",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33880",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 277000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1830,
+    "yearBuilt": 1956,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 71,
+    "hoaMonthly": 0,
+    "mlsId": "S5159550",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/703-Avenue-L-SE-33880/home/46292553",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/550/genMid.S5159550_0.jpg",
+    "apn": "262833651200000480",
+    "altKey": null,
+    "ownerName": "RODRIGUEZ ROLDAN RODRIGO ALEJANDRO",
+    "ownerMailingAddress": "703 AVENUE L SE, WINTER HAVEN FL 33880-4221",
+    "homesteaded": false,
+    "realtorName": "Sandra Wyhnanskyj, PA",
+    "realtorBrokerage": "Olympus Executive Realty Inc",
+    "realtorPhone": "(305) 498-3837",
+    "purchaseDate": "2025-03-15",
+    "purchasePrice": 270000,
+    "annualTax": 4310,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "508 AVENUE I SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1618,
+        "yearBuilt": 1954,
+        "salePrice": 197000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 122
+      },
+      {
+        "address": "1620 KLATT ST SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1490,
+        "yearBuilt": 1959,
+        "salePrice": 202900,
+        "saleDate": "2026-05",
+        "pricePerSqft": 136
+      },
+      {
+        "address": "660 AVENUE N SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1984,
+        "yearBuilt": 1964,
+        "salePrice": 275000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 139
+      },
+      {
+        "address": "436 AVENUE G SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1655,
+        "yearBuilt": 1984,
+        "salePrice": 200000,
+        "saleDate": "2026-01",
+        "pricePerSqft": 121
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$259,440 @ 6.15% vs Conservative FMV $218,219 = $0 gap (FHA Likely (Verify Clerk)). Contact Sandra Wyhnanskyj, PA (305) 498-3837."
+  },
+  {
+    "id": "prop-1989-carnostie-rd",
+    "batch": "Broad Net",
+    "address": "1989 Carnostie Rd",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 314900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1892,
+    "yearBuilt": 2022,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 27,
+    "hoaMonthly": 16,
+    "mlsId": "S5161357",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/1989-Carnostie-Rd-33884/home/178203941",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/1989-carnostierd--S5161357",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/357/genMid.S5161357_0.jpg",
+    "apn": "262923690585001700",
+    "altKey": null,
+    "ownerName": "LORE JUDITH LAWANA",
+    "ownerMailingAddress": "1989 CARNOSTIE RD, WINTER HAVEN FL 33884-3468",
+    "homesteaded": true,
+    "realtorName": "Kimberly Jones",
+    "realtorBrokerage": "RE/MAX Heritage Professionals",
+    "realtorPhone": "(727) 742-8875",
+    "purchaseDate": "2022-08-15",
+    "purchasePrice": 359490,
+    "annualTax": 3710,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "3333 COSTELLO CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 2034,
+        "yearBuilt": 2023,
+        "salePrice": 330000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 162
+      },
+      {
+        "address": "3420 COSTELLO CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 2232,
+        "yearBuilt": 2025,
+        "salePrice": 282500,
+        "saleDate": "2025-04",
+        "pricePerSqft": 127
+      },
+      {
+        "address": "1170 YUMURI ST",
+        "city": "WINTER HAVEN",
+        "sqft": 1942,
+        "yearBuilt": 2021,
+        "salePrice": 257000,
+        "saleDate": "2025-04",
+        "pricePerSqft": 132
+      },
+      {
+        "address": "3424 COSTELLO CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 2232,
+        "yearBuilt": 2025,
+        "salePrice": 291000,
+        "saleDate": "2025-03",
+        "pricePerSqft": 130
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$328,610 @ 5.05% vs Conservative FMV $233,903 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Kimberly Jones (727) 742-8875."
+  },
+  {
+    "id": "prop-4519-rapallo-ave",
+    "batch": "Broad Net",
+    "address": "4519 Rapallo Ave",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 315000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2074,
+    "yearBuilt": 2025,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 209,
+    "hoaMonthly": 17,
+    "mlsId": "P4938826",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/4519-Rapallo-Ave-33884/home/194077590",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/826/genMid.P4938826_0.jpg",
+    "apn": "262915688505001040",
+    "altKey": null,
+    "ownerName": "ORTEGA JOHN CARLOS",
+    "ownerMailingAddress": "4519 RAPALLO AVE, WINTER HAVEN FL 33884-3782",
+    "homesteaded": true,
+    "realtorName": "Krystal Maddox",
+    "realtorBrokerage": "Dalton Wade Inc.",
+    "realtorPhone": "(863) 514-6555",
+    "purchaseDate": "2025-07-15",
+    "purchasePrice": 341600,
+    "annualTax": 3878,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "3857 GIORGIO DR",
+        "city": "WINTER HAVEN",
+        "sqft": 2428,
+        "yearBuilt": 2025,
+        "salePrice": 275000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 113
+      },
+      {
+        "address": "4993 KAIA AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 275700,
+        "saleDate": "2026-04",
+        "pricePerSqft": 142
+      },
+      {
+        "address": "3889 GIORGIO DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 240000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 124
+      },
+      {
+        "address": "4973 KAIA AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 240000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 124
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$329,666 @ 6.15% vs Conservative FMV $237,789 = $0 gap (FHA Likely (Verify Clerk)). Contact Krystal Maddox (863) 514-6555."
+  },
+  {
+    "id": "prop-4956-jackson-st",
+    "batch": "Broad Net",
+    "address": "4956 Jackson St",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 295000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1876,
+    "yearBuilt": 2023,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 69,
+    "hoaMonthly": 66,
+    "mlsId": "P4940176",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/4956-Jackson-St-33884/home/177295735",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/4956-jackson-street--P4940176",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/176/genMid.P4940176_0.jpg",
+    "apn": "272906855574000050",
+    "altKey": null,
+    "ownerName": "POLANCO ANDREA",
+    "ownerMailingAddress": "4956 JACKSON ST, WINTER HAVEN FL 33884-2606",
+    "homesteaded": true,
+    "realtorName": "Anthony Medina",
+    "realtorBrokerage": "Keller Williams Realty Smart 1",
+    "realtorPhone": "(863) 251-5662",
+    "purchaseDate": "2023-03-28",
+    "purchasePrice": 280250,
+    "annualTax": 2487,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "3305 FOX RIDGE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1985,
+        "yearBuilt": 1985,
+        "salePrice": 255000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 128
+      },
+      {
+        "address": "155 LAMERAUX RD",
+        "city": "WINTER HAVEN",
+        "sqft": 1881,
+        "yearBuilt": 1990,
+        "salePrice": 262500,
+        "saleDate": "2025-12",
+        "pricePerSqft": 140
+      },
+      {
+        "address": "3328 FOX RIDGE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1602,
+        "yearBuilt": 1985,
+        "salePrice": 270000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 169
+      },
+      {
+        "address": "910 HERON CIR E",
+        "city": "WINTER HAVEN",
+        "sqft": 2154,
+        "yearBuilt": 1980,
+        "salePrice": 287500,
+        "saleDate": "2025-06",
+        "pricePerSqft": 133
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$261,624 @ 6.1% vs Conservative FMV $243,700 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Anthony Medina (863) 251-5662."
+  },
+  {
+    "id": "prop-3408-costello-cir",
+    "batch": "Broad Net",
+    "address": "3408 Costello Cir",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 315000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1713,
+    "yearBuilt": 2025,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 204,
+    "hoaMonthly": 17,
+    "mlsId": "O6411460",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3408-Costello-Cir-33884/home/193652649",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/460/genMid.O6411460_0.jpg",
+    "apn": "262915688505001910",
+    "altKey": null,
+    "ownerName": "ROBLES EMPERATRIZ ALCANTARA",
+    "ownerMailingAddress": "3408 COSTELLO CIR, WINTER HAVEN FL 33884-3477",
+    "homesteaded": true,
+    "realtorName": "Rachel Reyes",
+    "realtorBrokerage": "Beach Realtors",
+    "realtorPhone": "(407) 201-6300",
+    "purchaseDate": "2025-02-15",
+    "purchasePrice": 291000,
+    "annualTax": 3331,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "3912 GIORGIO DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 250000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 129
+      },
+      {
+        "address": "4993 KAIA AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 275700,
+        "saleDate": "2026-04",
+        "pricePerSqft": 142
+      },
+      {
+        "address": "3889 GIORGIO DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 240000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 124
+      },
+      {
+        "address": "4973 KAIA AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1940,
+        "yearBuilt": 2025,
+        "salePrice": 240000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 124
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$279,427 @ 6.25% vs Conservative FMV $214,114 = $0 gap (FHA Likely (Verify Clerk)). Contact Rachel Reyes (407) 201-6300."
+  },
+  {
+    "id": "prop-412-ne-avenue-m-ne",
+    "batch": "Broad Net",
+    "address": "412 NE Avenue M NE",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 258000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1451,
+    "yearBuilt": 2024,
+    "garageSpaces": 1,
+    "waterfront": false,
+    "dom": 207,
+    "hoaMonthly": 0,
+    "mlsId": "B26034930",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/412-Avenue-M-NE-33881/home/46202426",
+    "photoUrl": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80",
+    "apn": "262821584100011170",
+    "altKey": null,
+    "ownerName": "JEUNE SCHNEIDER",
+    "ownerMailingAddress": "412 AVENUE M NE, WINTER HAVEN FL 33881-2562",
+    "homesteaded": false,
+    "realtorName": "Julie Joseph",
+    "realtorBrokerage": "Charles & Charles Realty LLC",
+    "realtorPhone": "(561) 633-8470",
+    "purchaseDate": "2025-05-15",
+    "purchasePrice": 255000,
+    "annualTax": 3820,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "243 AVENUE L NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1434,
+        "yearBuilt": 1951,
+        "salePrice": 245000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 171
+      },
+      {
+        "address": "319 AVENUE P NE FVS",
+        "city": "WINTER HAVEN",
+        "sqft": 1250,
+        "yearBuilt": 1946,
+        "salePrice": 210000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 168
+      },
+      {
+        "address": "1340 4TH ST NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1185,
+        "yearBuilt": 1952,
+        "salePrice": 169900,
+        "saleDate": "2025-11",
+        "pricePerSqft": 143
+      },
+      {
+        "address": "500 AVENUE L NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1395,
+        "yearBuilt": 1973,
+        "salePrice": 170000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 122
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$245,649 @ 6.25% vs Conservative FMV $204,492 = $0 gap (FHA Likely (Verify Clerk)). Contact Julie Joseph (561) 633-8470."
+  },
+  {
+    "id": "prop-1425-engelberg-st",
+    "batch": "Broad Net",
+    "address": "1425 Engelberg St",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 310000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1983,
+    "yearBuilt": 2023,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 127,
+    "hoaMonthly": 91,
+    "mlsId": "L4964379",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/1425-Engelberg-St-33881/home/188696297",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/1425-engelberg-street--L4964379",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/379/genMid.L4964379_0.jpg",
+    "apn": "262802522106001950",
+    "altKey": null,
+    "ownerName": "HERBST JUSTINE M",
+    "ownerMailingAddress": "1425 ENGELBERG ST, WINTER HAVEN FL 33881-9443",
+    "homesteaded": false,
+    "realtorName": "Jacqueline Mazurowski",
+    "realtorBrokerage": "Keller Williams Realty Smart 1",
+    "realtorPhone": "(863) 206-0110",
+    "purchaseDate": "2024-04-08",
+    "purchasePrice": 337000,
+    "annualTax": 4908,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "1393 LUCERNE LOOP RD NE",
+        "city": "WINTER HAVEN",
+        "sqft": 2127,
+        "yearBuilt": 2019,
+        "salePrice": 274000,
+        "saleDate": "2025-09",
+        "pricePerSqft": 129
+      },
+      {
+        "address": "5590 FOREST RIDGE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 2267,
+        "yearBuilt": 2016,
+        "salePrice": 255000,
+        "saleDate": "2025-06",
+        "pricePerSqft": 112
+      },
+      {
+        "address": "263 SUNFISH DR",
+        "city": "WINTER HAVEN",
+        "sqft": 2302,
+        "yearBuilt": 2021,
+        "salePrice": 282000,
+        "saleDate": "2025-05",
+        "pricePerSqft": 123
+      },
+      {
+        "address": "1300 LUCERNE LOOP RD NE",
+        "city": "WINTER HAVEN",
+        "sqft": 2356,
+        "yearBuilt": 2022,
+        "salePrice": 392500,
+        "saleDate": "2025-05",
+        "pricePerSqft": 167
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$320,475 @ 6.5% vs Conservative FMV $239,489 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Jacqueline Mazurowski (863) 206-0110."
+  },
+  {
+    "id": "prop-609-lucerne-blvd",
+    "batch": "Broad Net",
+    "address": "609 Lucerne Blvd",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 318000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1981,
+    "yearBuilt": 2017,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 119,
+    "hoaMonthly": 27,
+    "mlsId": "L4964609",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/609-Lucerne-Blvd-33881/home/52799143",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/609-lucerne-boulevard--L4964609",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/609/genMid.L4964609_0.jpg",
+    "apn": "262803522506004100",
+    "altKey": null,
+    "ownerName": "LAPORTE JOSETTE",
+    "ownerMailingAddress": "609 LUCERNE BLVD, WINTER HAVEN FL 33881-0723",
+    "homesteaded": true,
+    "realtorName": "Christine Pasqualino",
+    "realtorBrokerage": "Coldwell Banker Realty",
+    "realtorPhone": "(863) 812-2679",
+    "purchaseDate": "2024-04-30",
+    "purchasePrice": 309000,
+    "annualTax": 3844,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "1492 HAINES DR",
+        "city": "WINTER HAVEN",
+        "sqft": 2169,
+        "yearBuilt": 2021,
+        "salePrice": 315000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 145
+      },
+      {
+        "address": "3231 NIGHTFALL RD",
+        "city": "WINTER HAVEN",
+        "sqft": 2210,
+        "yearBuilt": 2025,
+        "salePrice": 315000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 143
+      },
+      {
+        "address": "3326 TWILIGHT RD",
+        "city": "WINTER HAVEN",
+        "sqft": 1938,
+        "yearBuilt": 2025,
+        "salePrice": 300000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 155
+      },
+      {
+        "address": "1629 AMBAR CT",
+        "city": "WINTER HAVEN",
+        "sqft": 1836,
+        "yearBuilt": 2020,
+        "salePrice": 243000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 132
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$293,848 @ 6.5% vs Conservative FMV $272,868 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Christine Pasqualino (863) 812-2679."
+  },
+  {
+    "id": "prop-128-aldean-dr",
+    "batch": "Broad Net",
+    "address": "128 Aldean Dr",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 410000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1791,
+    "yearBuilt": 1973,
+    "waterfront": false,
+    "dom": 79,
+    "hoaMonthly": 0,
+    "mlsId": "O6447893",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/128-Aldean-Dr-32771/home/46454964",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/128-aldean-drive--O6447893",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/893/genMid.O6447893_0.jpg",
+    "apn": "3419305180B000110",
+    "altKey": null,
+    "ownerName": "KRANTZ, RYAN J & BRANDIE N",
+    "ownerMailingAddress": "128 ALDEAN DR, SANFORD, FL, 32771",
+    "homesteaded": true,
+    "realtorName": "Lara Cato",
+    "realtorBrokerage": "Realty Hub",
+    "realtorPhone": "(407) 402-3762",
+    "purchaseDate": "2021-09-07",
+    "purchasePrice": 360000,
+    "loanType": "FHA",
+    "fhaStatus": "Confirmed FHA Assumable",
+    "comps": [
+      {
+        "address": "150 GOLFSIDE CIR",
+        "city": "SANFORD",
+        "sqft": 1821,
+        "yearBuilt": 1998,
+        "salePrice": 355000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 195
+      },
+      {
+        "address": "107 BOULDER CT",
+        "city": "SANFORD",
+        "sqft": 1718,
+        "yearBuilt": 2001,
+        "salePrice": 410000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 239
+      },
+      {
+        "address": "605 BRIGHTVIEW DR",
+        "city": "LAKE MARY",
+        "sqft": 2081,
+        "yearBuilt": 1991,
+        "salePrice": 300000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 144
+      },
+      {
+        "address": "2586 ALENA PL",
+        "city": "LAKE MARY",
+        "sqft": 1929,
+        "yearBuilt": 1998,
+        "salePrice": 425000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 220
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "CONFIRMED FHA ASSUMABLE IN MLS REMARKS + INDEXED ON uME (2026-12-24)! 4bd/2ba Sanford pool home ($0 HOA), closed Sep 2021 @ $360k (~2.75% est. rate, ~$311k bal vs $345.6k Cons. FMV = ~$35k gap @ FMV)! Contact Lara Cato (407) 402-3762."
+  },
+  {
+    "id": "prop-449-kays-landing-dr",
+    "batch": "Broad Net",
+    "address": "449 Kays Landing Dr",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32771",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 389900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2141,
+    "yearBuilt": 2007,
+    "garageSpaces": 3,
+    "waterfront": false,
+    "dom": 229,
+    "hoaMonthly": 91,
+    "mlsId": "O6403727",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/449-Kays-Landing-Dr-32771/home/46333111",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/449-kayslanding-drive--O6403727",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/727/genMid.O6403727_0.jpg",
+    "apn": "34193052000001120",
+    "altKey": null,
+    "ownerName": "COLLINS, ANDRE",
+    "ownerMailingAddress": "449 KAYS LANDING DR, SANFORD, FL, 32771",
+    "homesteaded": true,
+    "realtorName": "Ronnie Holloman",
+    "realtorBrokerage": "Holloman Gordon Realty, Inc.",
+    "realtorPhone": "(407) 296-0995",
+    "purchaseDate": "2022-06-15",
+    "purchasePrice": 361069,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "205 KAYS LANDING DR",
+        "city": "SANFORD",
+        "sqft": 2546,
+        "yearBuilt": 2006,
+        "salePrice": 490000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 192
+      },
+      {
+        "address": "670 VIHLEN RD",
+        "city": "SANFORD",
+        "sqft": 2020,
+        "yearBuilt": 1959,
+        "salePrice": 300000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 149
+      },
+      {
+        "address": "453 KAYS LANDING DR",
+        "city": "SANFORD",
+        "sqft": 2546,
+        "yearBuilt": 2006,
+        "salePrice": 485000,
+        "saleDate": "2025-06",
+        "pricePerSqft": 190
+      },
+      {
+        "address": "305 PORCHESTER DR",
+        "city": "SANFORD",
+        "sqft": 2282,
+        "yearBuilt": 2006,
+        "salePrice": 429000,
+        "saleDate": "2025-04",
+        "pricePerSqft": 188
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$329,819 @ 5.25% vs Conservative FMV $363,557 = $33,738 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Ronnie Holloman (407) 296-0995."
+  },
+  {
+    "id": "prop-6420-windsor-lake-cir",
+    "batch": "Broad Net",
+    "address": "6420 Windsor Lake Cir",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32773",
+    "county": "Seminole",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 265000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1549,
+    "yearBuilt": 2012,
+    "garageSpaces": 1,
+    "waterfront": false,
+    "dom": 182,
+    "hoaMonthly": 300,
+    "mlsId": "S5152547",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/6420-Windsor-Lake-Cir-32773/home/46344528",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/6420-windsorlake-circle--S5152547",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/547/genMid.S5152547_0.jpg",
+    "apn": "12203051500001750",
+    "altKey": null,
+    "ownerName": "ARROYO, DIANNE",
+    "ownerMailingAddress": "6420 WINDSOR LAKE CIR, SANFORD, FL, 32773",
+    "homesteaded": true,
+    "realtorName": "Yomari Ayala",
+    "realtorBrokerage": "LPT Realty, LLC",
+    "realtorPhone": "(407) 484-6446",
+    "purchaseDate": "2022-06-15",
+    "purchasePrice": 244904,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "115 W WOODLAND DR",
+        "city": "SANFORD",
+        "sqft": 1258,
+        "yearBuilt": 1957,
+        "salePrice": 275000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 219
+      },
+      {
+        "address": "3330 WINDSOR LAKE CIR",
+        "city": "SANFORD",
+        "sqft": 1289,
+        "yearBuilt": 2007,
+        "salePrice": 255000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 198
+      },
+      {
+        "address": "2120 WINDSOR LAKE CIR",
+        "city": "SANFORD",
+        "sqft": 1549,
+        "yearBuilt": 2008,
+        "salePrice": 285000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 184
+      },
+      {
+        "address": "3331 WINDSOR LAKE CIR",
+        "city": "SANFORD",
+        "sqft": 1289,
+        "yearBuilt": 2007,
+        "salePrice": 235000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 182
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-24",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$223,708 @ 5.25% vs Conservative FMV $273,687 = $41,292 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Yomari Ayala (407) 484-6446.",
+    "realtorEmail": "yomari@casabellagroup.com"
+  },
+  {
     "id": "prop-9218-shepton-st",
     "batch": "Broad Net",
     "address": "9218 Shepton St",
@@ -92,7 +1600,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-24",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Remaining principal (~$324,188) is close to Conservative FMV ($384,521) with $40,812 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Remaining principal (~$324,188) is close to Conservative FMV ($384,521) with $40,812 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/9218-sheptonst--O6456749"
   },
   {
     "id": "prop-2857-clever-ln",
@@ -172,7 +1681,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-20",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$354,880) is close to Conservative FMV ($382,698) with $27,818 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$354,880) is close to Conservative FMV ($382,698) with $27,818 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/winterpark-fl/2857-clever-lane--O6434185"
   },
   {
     "id": "prop-4485-weeping-willow-cir",
@@ -242,7 +1752,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-20",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$366,894) is close to Conservative FMV ($398,722) with $13,096 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$366,894) is close to Conservative FMV ($398,722) with $13,096 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/4485-weepingwillow-circle--O6401687"
   },
   {
     "id": "prop-135-heron-bay-cir",
@@ -1176,7 +2687,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$372,678) is close to Conservative FMV ($349,136) with $0 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$372,678) is close to Conservative FMV ($349,136) with $0 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/1502-montcalm-street--O6425673"
   },
   {
     "id": "prop-8346-mattituck-cir",
@@ -1558,7 +3070,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$253,764) is close to Conservative FMV ($363,646) with $41,236 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$253,764) is close to Conservative FMV ($363,646) with $41,236 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/314-madeira-avenue--O6458775"
   },
   {
     "id": "prop-3135-berridge-ln",
@@ -1845,7 +3358,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$293,871) is close to Conservative FMV ($317,324) with $23,453 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$293,871) is close to Conservative FMV ($317,324) with $23,453 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10201-vistacove-lane--O6379602"
   },
   {
     "id": "prop-833-park-manor-dr",
@@ -2037,7 +3551,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$265,857) is close to Conservative FMV ($262,936) with $0 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$265,857) is close to Conservative FMV ($262,936) with $0 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/wintergarden-fl/1444-kenny-court--O6448407"
   },
   {
     "id": "prop-13121-bounty-ave",
@@ -2874,7 +4389,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$355,560) is close to Conservative FMV ($385,257) with $29,697 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$355,560) is close to Conservative FMV ($385,257) with $29,697 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/minneola-fl/2368-treasurehill-street--O6453067"
   },
   {
     "id": "prop-1854-sundance-chase-rd",
@@ -2954,7 +4470,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$360,302) is close to Conservative FMV ($373,822) with $13,520 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$360,302) is close to Conservative FMV ($373,822) with $13,520 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/minneola-fl/1854-sundancechase-road--O6444016"
   },
   {
     "id": "prop-1794-sundance-chase-rd",
@@ -3340,7 +4857,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$392,922) is close to Conservative FMV ($281,469) with $0 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$392,922) is close to Conservative FMV ($281,469) with $0 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/16809-glenbrook-boulevard--L4963308"
   },
   {
     "id": "prop-16610-broadford-ln",
@@ -3494,7 +5012,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$407,821) is close to Conservative FMV ($389,557) with $0 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$407,821) is close to Conservative FMV ($389,557) with $0 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/6002-blissful-street--O6414167"
   },
   {
     "id": "prop-17718-blazing-star-cir",
@@ -3571,7 +5090,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$388,910) is close to Conservative FMV ($387,601) with $0 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$388,910) is close to Conservative FMV ($387,601) with $0 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/17718-blazingstar-circle--G5114291"
   },
   {
     "id": "prop-3850-beacon-ridge-way",
@@ -3803,7 +5323,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$384,117) is close to Conservative FMV ($438,939) with $15,883 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$384,117) is close to Conservative FMV ($438,939) with $15,883 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/14825-greaterpines-boulevard--G5113117"
   },
   {
     "id": "prop-14205-falls-church-dr-2012",
@@ -3994,7 +5515,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "CONFIRMED FHA ASSUMABLE IN MLS REMARKS (2026-12-19)! Added to Broad Net running list — contact listing agent to confirm exact balance & transfer terms."
+    "notes": "CONFIRMED FHA ASSUMABLE IN MLS REMARKS (2026-12-19)! Added to Broad Net running list — contact listing agent to confirm exact balance & transfer terms.",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/2217-paprika-drive--S5161111"
   },
   {
     "id": "prop-11419-aries-dr",
@@ -4280,7 +5802,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$380,574) is close to Conservative FMV ($359,154) with $0 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$380,574) is close to Conservative FMV ($359,154) with $0 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/14856-harvest-street--S5152346"
   },
   {
     "id": "prop-3725-plainview-dr",
@@ -4375,7 +5898,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$353,794) is close to Conservative FMV ($406,762) with $6,206 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$353,794) is close to Conservative FMV ($406,762) with $6,206 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/3725-plainview-drive--O6442971"
   },
   {
     "id": "prop-10837-wyne-tree-ct",
@@ -4565,7 +6089,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$410,677) is close to Conservative FMV ($400,602) with $0 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$410,677) is close to Conservative FMV ($400,602) with $0 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/8659-vedder-lane--O6425015"
   },
   {
     "id": "prop-11574-buoy-point-pl",
@@ -4660,7 +6185,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$343,457) is close to Conservative FMV ($367,755) with $24,298 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$343,457) is close to Conservative FMV ($367,755) with $24,298 gap (FHA Likely (Verify Clerk)).",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/11574-buoypoint-place--O6427162"
   },
   {
     "id": "prop-10558-green-ivy-ln",
@@ -4834,7 +6360,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$282,389) is close to Conservative FMV ($290,283) with $0 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$282,389) is close to Conservative FMV ($290,283) with $0 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2257-brookridge-trail--O6428704"
   },
   {
     "id": "prop-1354-captiva-cv",
@@ -4905,7 +6432,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,708) is close to Conservative FMV ($364,478) with $0 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,708) is close to Conservative FMV ($364,478) with $0 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1354-captiva-cove--O6452514"
   },
   {
     "id": "prop-3110-emerald-acres-ln",
@@ -5061,7 +6589,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$239,680) is close to Conservative FMV ($303,728) with $0 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$239,680) is close to Conservative FMV ($303,728) with $0 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1910-williamclark-avenue--O6363683"
   },
   {
     "id": "prop-3329-eastgrove-ter",
@@ -5140,7 +6669,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$401,438) is close to Conservative FMV ($366,102) with $0 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$401,438) is close to Conservative FMV ($366,102) with $0 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/3329-eastgrove-terrace--O6427707"
   },
   {
     "id": "prop-1570-grand-rue-dr",
@@ -5220,7 +6750,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$270,012) is close to Conservative FMV ($295,946) with $25,934 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$270,012) is close to Conservative FMV ($295,946) with $25,934 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/1570-grandrue-drive--O6454267"
   },
   {
     "id": "prop-304-shadow-oak-dr",
@@ -5299,7 +6830,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$375,295) is close to Conservative FMV ($361,328) with $0 gap (Verified FHA (Loan Index))."
+    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$375,295) is close to Conservative FMV ($361,328) with $0 gap (Verified FHA (Loan Index)).",
+    "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/304-shadowoak-drive--O6431201"
   },
   {
     "id": "prop-1314-scarlet-oak-loop",
@@ -6543,7 +8075,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-14",
-    "notes": "VERIFIED FHA + NO HOA + $285k BALANCE (70 DOM)! Verified remaining balance $285,201 vs. Conservative FMV $256.7k ($0 gap at FMV; note verified rate is 7.22%, so only makes sense as a zero-down/low-cash assumption or refinance play — check if seller offers concessions!)."
+    "notes": "VERIFIED FHA + NO HOA + $285k BALANCE (70 DOM)! Verified remaining balance $285,201 vs. Conservative FMV $256.7k ($0 gap at FMV; note verified rate is 7.22%, so only makes sense as a zero-down/low-cash assumption or refinance play — check if seller offers concessions!).",
+    "umeUrl": "https://www.umeprojects.com/homes/ocoee-fl/2011-adair-street--G5118632"
   },
   {
     "id": "prop-520-e-magnolia-ave",
@@ -6691,7 +8224,8 @@
     },
     "status": "Passed",
     "lastChecked": "2026-12-21",
-    "notes": "VERIFIED FHA + NO HOA IN A-RATED LONGWOOD (90 DOM)! Verified balance $339,266 vs. Conservative FMV $324.2k = $0 gap at FMV! Note verified rate is 6.82% — confirm terms & seller concessions with Ancizar Alzate (941) 541-9862."
+    "notes": "VERIFIED FHA + NO HOA IN A-RATED LONGWOOD (90 DOM)! Verified balance $339,266 vs. Conservative FMV $324.2k = $0 gap at FMV! Note verified rate is 6.82% — confirm terms & seller concessions with Ancizar Alzate (941) 541-9862.",
+    "umeUrl": "https://www.umeprojects.com/homes/longwood-fl/520-magnolia-avenue--O6440972"
   },
   {
     "id": "prop-385-cape-honeysuckle-pl",
@@ -7983,7 +9517,8 @@
     "verifiedInterestRate": 3.85,
     "verifiedRemainingBalance": 260409,
     "interested": true,
-    "batch": "Tabled Favorites"
+    "batch": "Tabled Favorites",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2326-carrabelle-way--O6443033"
   },
   {
     "id": "prop-13303-moss-park-ridge",
@@ -8446,7 +9981,8 @@
     "status": "Contacted Realtor",
     "lastChecked": "2026-12-21",
     "notes": "VERIFIED 2.77% ASSUMABLE FHA LOAN IN AFFLUENT LONGWOOD 32779 (CONFIRMED VIA UMEPROJECTS)! Refinanced into a 2.77% FHA mortgage (verified balance $294,862) -> Est. Monthly ONLY ~$2,261/mo! NO HOA, 2017 roof, 2021 windows, sitting 125 DOM!",
-    "batch": "Tabled Favorites"
+    "batch": "Tabled Favorites",
+    "umeUrl": "https://www.umeprojects.com/homes/longwood-fl/428-ruthst--G5116020"
   },
   {
     "id": "prop-10004-red-eagle-dr",
@@ -9200,7 +10736,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED 2.78% FHA + NO HOA (69 DOM)! 1,405 SF SFH priced at $210k — verified balance $178.3k -> ONLY $1,228/mo all-in & $31.7k gap!"
+    "notes": "VERIFIED 2.78% FHA + NO HOA (69 DOM)! 1,405 SF SFH priced at $210k — verified balance $178.3k -> ONLY $1,228/mo all-in & $31.7k gap!",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2590-stateroad-46--O6448868"
   },
   {
     "id": "prop-2063-harebell-ln",
@@ -9360,7 +10897,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED 4.00% FHA SITTING 260 DAYS ON MARKET! 1,485 SF (15 SF under 1,500 SF Snipe box) townhome in Ocoee 34761 — verified balance $257.9k -> ONLY $2,182/mo & $42.6k gap (260 DOM = huge negotiation leverage!)."
+    "notes": "VERIFIED 4.00% FHA SITTING 260 DAYS ON MARKET! 1,485 SF (15 SF under 1,500 SF Snipe box) townhome in Ocoee 34761 — verified balance $257.9k -> ONLY $2,182/mo & $42.6k gap (260 DOM = huge negotiation leverage!).",
+    "umeUrl": "https://www.umeprojects.com/homes/ocoee-fl/2063-harebell-lane--O6392905"
   },
   {
     "id": "prop-6187-chapledale-dr",
@@ -9660,7 +11198,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED 5.70% FHA IN A-RATED WINTER SPRINGS (300 DOM)! Sitting 10 months — verified balance $227.2k -> ~$2,204/mo & $44.8k gap (300 DOM negotiation target!)."
+    "notes": "VERIFIED 5.70% FHA IN A-RATED WINTER SPRINGS (300 DOM)! Sitting 10 months — verified balance $227.2k -> ~$2,204/mo & $44.8k gap (300 DOM negotiation target!).",
+    "umeUrl": "https://www.umeprojects.com/homes/wintersprings-fl/600-northern-way-unit-1608--G5108558"
   },
   {
     "id": "prop-17349-serenidad-blvd",
@@ -10258,7 +11797,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED FHA IN MAITLAND 32751 ($16/MO HOA, 62 DOM)! 4bd/2ba 1,800 SF SFH — verified FHA balance $320.9k @ 6.27% (principal well under $330k!)."
+    "notes": "VERIFIED FHA IN MAITLAND 32751 ($16/MO HOA, 62 DOM)! 4bd/2ba 1,800 SF SFH — verified FHA balance $320.9k @ 6.27% (principal well under $330k!).",
+    "umeUrl": "https://www.umeprojects.com/homes/maitland-fl/2122-korat-lane--O6450101"
   },
   {
     "id": "prop-10221-winding-creek-ln",
@@ -10418,7 +11958,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED FHA + $17 HOA IN ALAFAYA 32825 (39 DOM)! Principal ($380.6k) exceeds Conservative FMV ($342.1k) -> $0 equity gap! Confirm if seller has buydown or concessions."
+    "notes": "VERIFIED FHA + $17 HOA IN ALAFAYA 32825 (39 DOM)! Principal ($380.6k) exceeds Conservative FMV ($342.1k) -> $0 equity gap! Confirm if seller has buydown or concessions.",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10221-windingcreek-lane--O6455935"
   },
   {
     "id": "prop-896-spring-palms-loop",
@@ -10578,7 +12119,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED FHA IN A-RATED AVALON PARK (245 DOM)! Verified balance $377.9k vs Conservative FMV $378k -> ONLY $67 equity gap after 8 months on market!"
+    "notes": "VERIFIED FHA IN A-RATED AVALON PARK (245 DOM)! Verified balance $377.9k vs Conservative FMV $378k -> ONLY $67 equity gap after 8 months on market!",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/896-springpalms-loop--O6398933"
   },
   {
     "id": "prop-1371-captiva-cv",
@@ -10711,7 +12253,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED 6.27% FHA IN A-RATED SEMINOLE COUNTY (290 DOM)! Sitting nearly 10 months — verified balance $368.1k vs Ask $385k = $16.9k gap!"
+    "notes": "VERIFIED 6.27% FHA IN A-RATED SEMINOLE COUNTY (290 DOM)! Sitting nearly 10 months — verified balance $368.1k vs Ask $385k = $16.9k gap!",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1371-captiva-cove--O6384208"
   },
   {
     "id": "prop-4162-looking-glass-pl",
@@ -10853,7 +12396,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED 6.12% FHA 4BD SFH IN WEST SANFORD ($75 HOA)! Verified balance $378.3k vs Conservative FMV $339.4k = $0 equity gap!"
+    "notes": "VERIFIED 6.12% FHA 4BD SFH IN WEST SANFORD ($75 HOA)! Verified balance $378.3k vs Conservative FMV $339.4k = $0 equity gap!",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/4162-lookingglass-place--O6460722"
   },
   {
     "id": "prop-801-pecan-ave",
@@ -10987,7 +12531,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED FHA + NO HOA 4BD/3BA 2,142 SF IN SANFORD (199 DOM)! Verified balance $389.8k vs Conservative FMV $375.8k = $0 equity gap!"
+    "notes": "VERIFIED FHA + NO HOA 4BD/3BA 2,142 SF IN SANFORD (199 DOM)! Verified balance $389.8k vs Conservative FMV $375.8k = $0 equity gap!",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/801-pecan-avenue--O6412730"
   },
   {
     "id": "prop-10923-leafshore-loop",
@@ -11147,7 +12692,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED FHA 4BD/3BA TOWNHOME IN LEE VISTA (44 DOM)! Verified balance $376.0k vs Conservative FMV $378.1k -> ONLY $2,169 equity gap!"
+    "notes": "VERIFIED FHA 4BD/3BA TOWNHOME IN LEE VISTA (44 DOM)! Verified balance $376.0k vs Conservative FMV $378.1k -> ONLY $2,169 equity gap!",
+    "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10923-leafshore-loop--S5160638"
   },
   {
     "id": "prop-3198-eastgrove-ter",
@@ -11289,7 +12835,8 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (193 DOM)! Verified balance $366.3k vs Conservative FMV $375.5k -> ONLY $9,276 equity gap!"
+    "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (193 DOM)! Verified balance $366.3k vs Conservative FMV $375.5k -> ONLY $9,276 equity gap!",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/3198-eastgrove-terrace--O6414437"
   },
   {
     "id": "prop-4171-basinside-ct",
@@ -11431,6 +12978,7 @@
     },
     "status": "New Lead",
     "lastChecked": "2026-12-17",
-    "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (78 DOM)! Verified balance $363.7k vs Conservative FMV $374.3k -> ONLY $10,521 equity gap!"
+    "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (78 DOM)! Verified balance $363.7k vs Conservative FMV $374.3k -> ONLY $10,521 equity gap!",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/4171-basinside-court--O6446113"
   }
 ]

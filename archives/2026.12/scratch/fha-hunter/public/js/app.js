@@ -237,9 +237,10 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="card-media-overlay"></div>
           <div class="media-badges-top">
             <div class="badge-group">
-              <span class="badge ${isConfirmedMls ? 'badge-confirmed-fha' : (isVerified ? 'badge-green' : (isUmeIndexed ? 'badge-teal' : (c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue')))}">
-                <i class="fa-solid ${isConfirmedMls ? 'fa-award' : (isVerified ? 'fa-shield-halved' : (isUmeIndexed ? 'fa-circle-check' : (c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature')))}"></i>
-                ${isConfirmedMls ? 'Confirmed FHA Assumable' : (isVerified ? 'Verified FHA' : (isUmeIndexed ? 'uME Assumable' : (c.isPrimeCovidEra ? 'COVID Era (Verify)' : 'FHA Likely')))}
+              <span class="badge ${isConfirmedMls ? 'badge-confirmed-fha' : (isVerified ? 'badge-teal' : (isUmeIndexed ? 'badge-teal' : (c.isPrimeCovidEra ? 'badge-teal' : 'badge-blue')))}"
+                    title="${isConfirmedMls ? 'Explicitly mentions FHA Assumable in MLS listing' : esc(p.fhaStatus || 'FHA')}">
+                <i class="fa-solid ${isConfirmedMls ? 'fa-circle-check' : (isVerified ? 'fa-shield-halved' : (isUmeIndexed ? 'fa-database' : (c.isPrimeCovidEra ? 'fa-bolt' : 'fa-file-signature')))}"></i>
+                ${isConfirmedMls ? 'Verified · FHA Assumable' : (isVerified ? 'FHA Index' : (isUmeIndexed ? 'uME Assumable' : (c.isPrimeCovidEra ? 'COVID Era (Verify)' : 'FHA Likely')))}
               </span>
               <span class="badge ${domBadgeClass}">
                 <i class="fa-regular fa-clock"></i> ${p.dom} DOM
@@ -264,7 +265,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         <div class="card-body">
           <div class="card-address">
-            <h2>${esc(p.address)}</h2>
+            <div class="card-address-row">
+              <h2>${esc(p.address)}</h2>
+              ${isConfirmedMls ? `<span class="verified-mls-pill" title="Explicitly states FHA Assumable in MLS listing"><i class="fa-solid fa-circle-check"></i> Verified</span>` : ''}
+            </div>
             <p>${esc(p.city)}, FL ${esc(p.zip)} • ${esc(p.county)} County${p.area && p.area !== p.city ? ` (${esc(p.area)})` : ''}</p>
           </div>
 
@@ -323,6 +327,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const monthlyStatusColor = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
     const gapFmvClass = c.equityGapAtFMV <= 15000 ? 'text-green' : (c.equityGapAtFMV <= 40000 ? 'text-teal' : 'text-amber');
     const gapAskClass = c.equityGapAtAsk <= 40000 ? 'text-teal' : 'text-amber';
+    const isConfirmedMls = String(p.fhaStatus || '').toLowerCase().includes('confirmed fha assumable');
 
     $('detail-content').innerHTML = `
       <!-- HERO -->
@@ -332,11 +337,17 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="detail-hero-info">
           <div>
             <div class="badge-group" style="margin-bottom:0.5rem;">
-              <span class="badge badge-teal"><i class="fa-solid fa-shield-halved"></i> ${esc(p.fhaStatus || 'FHA')}</span>
+              <span class="badge ${isConfirmedMls ? 'badge-confirmed-fha' : 'badge-teal'}">
+                <i class="fa-solid ${isConfirmedMls ? 'fa-circle-check' : 'fa-shield-halved'}"></i>
+                ${isConfirmedMls ? 'Verified · Confirmed FHA Assumable (MLS)' : esc(p.fhaStatus || 'FHA')}
+              </span>
               <span class="badge ${p.dom >= 75 ? 'badge-amber' : 'badge-green'}"><i class="fa-regular fa-clock"></i> ${p.dom} Days on Market (${esc(c.domZone)})</span>
               <span class="badge badge-dark">${esc(p.propertyType)} • Built ${p.yearBuilt || 'N/A'}</span>
             </div>
-            <h2 class="detail-title">${esc(p.address)}</h2>
+            <div class="card-address-row">
+              <h2 class="detail-title">${esc(p.address)}</h2>
+              ${isConfirmedMls ? `<span class="verified-mls-pill verified-mls-pill-lg" title="Explicitly states FHA Assumable in MLS listing"><i class="fa-solid fa-circle-check"></i> Verified</span>` : ''}
+            </div>
             <p class="detail-sub">${esc(p.city)}, FL ${esc(p.zip)} • ${esc(p.county)} County • ${p.beds} Bed / ${p.baths} Bath • ${Number(p.sqft).toLocaleString()} SqFt • MLS# ${esc(p.mlsId || 'N/A')}</p>
           </div>
 

@@ -155,7 +155,9 @@ async function main() {
           const remarks = h.listingRemarks || '';
           if (!street || !price || !sqft || !ALLOWED_ZIPS.has(hZip)) continue;
           if (existingAddrs.has(norm(street))) continue;
-          if (/short\s*sale|auction|foreclosure|bank\s*owned|55\+|senior\s*living|age\s*restricted|mobile\s*home|manufactured|cash\s*only|investor\s*only|opendoor/i.test(remarks)) continue;
+          const subdiv = h.location?.value || '';
+          if (/short\s*sale|auction|foreclosure|bank\s*owned|55\+|senior\s*living|age\s*restricted|active\s*adult|mobile\s*home|manufactured|cash\s*only|investor\s*only|opendoor/i.test(remarks)) continue;
+          if (/vienna\s*square|lake\s*ashton|traditions\s*at\s*lake\s*ruby|four\s*seasons|sweetwater\s*golf|swiss\s*golf|polo\s*park|parkland\s*village/i.test(`${remarks} ${subdiv}`)) continue;
 
           const isConfirmedFhaMls = CONFIRMED_FHA_RE.test(remarks);
           const isMlsMortgageAssumable = isMortgageAssumableRemarks(remarks);
@@ -408,90 +410,92 @@ async function main() {
   const newSnipes = [];
   const newBroad = [];
 
-  for (const c of preShortlist) {
-    if (c.ownerName === 'VERIFY_LAKE') {
-      try {
-        const d = 0.0006;
-        const p = new URLSearchParams({ where: '1=1', geometry: `${c.lng-d},${c.lat-d},${c.lng+d},${c.lat+d}`, geometryType: 'esriGeometryEnvelope', inSR: '4326', spatialRel: 'esriSpatialRelIntersects', outFields: 'PHY_ADDR1,OWN_NAME,OWN_ADDR1,OWN_CITY,OWN_STATE,OWN_ZIPCD,AV_HMSTD', returnGeometry: 'false', f: 'json' });
-        const j = await (await fetch(`https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query?${p}`, { signal: AbortSignal.timeout(9000) })).json();
-        const m = (j.features || []).map(f => f.attributes).find(a => norm(a.PHY_ADDR1).startsWith(hnum(c.address) + ' '));
-        if (!m || !m.OWN_NAME || CORP_RE.test(m.OWN_NAME)) continue;
-        c.ownerName = String(m.OWN_NAME).trim();
-        c.ownerMailingAddress = [m.OWN_ADDR1, m.OWN_CITY, m.OWN_STATE, m.OWN_ZIPCD].filter(Boolean).join(', ');
-        c.homesteaded = Number(m.AV_HMSTD) > 0;
-      } catch { continue; }
-    }
+  for (let i = 0; i < preShortlist.length; i += 5) {
+    await Promise.all(preShortlist.slice(i, i + 5).map(async (c) => {
+      if (c.ownerName === 'VERIFY_LAKE') {
+        try {
+          const d = 0.0006;
+          const p = new URLSearchParams({ where: '1=1', geometry: `${c.lng-d},${c.lat-d},${c.lng+d},${c.lat+d}`, geometryType: 'esriGeometryEnvelope', inSR: '4326', spatialRel: 'esriSpatialRelIntersects', outFields: 'PHY_ADDR1,OWN_NAME,OWN_ADDR1,OWN_CITY,OWN_STATE,OWN_ZIPCD,AV_HMSTD', returnGeometry: 'false', f: 'json' });
+          const j = await (await fetch(`https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query?${p}`, { signal: AbortSignal.timeout(9000) })).json();
+          const m = (j.features || []).map(f => f.attributes).find(a => norm(a.PHY_ADDR1).startsWith(hnum(c.address) + ' '));
+          if (!m || !m.OWN_NAME || CORP_RE.test(m.OWN_NAME)) return;
+          c.ownerName = String(m.OWN_NAME).trim();
+          c.ownerMailingAddress = [m.OWN_ADDR1, m.OWN_CITY, m.OWN_STATE, m.OWN_ZIPCD].filter(Boolean).join(', ');
+          c.homesteaded = Number(m.AV_HMSTD) > 0;
+        } catch { return; }
+      }
 
-    const comps = await fetchComps2025(c);
-    if (comps.length < 3) continue;
+      const comps = await fetchComps2025(c);
+      if (comps.length < 3) return;
 
-    if (c.photoUrl) {
-      try {
-        const pr = await fetch(c.photoUrl, { method: 'HEAD', signal: AbortSignal.timeout(5000) });
-        if (pr.status !== 200) c.photoUrl = 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80';
-      } catch {}
-    }
+      if (c.photoUrl) {
+        try {
+          const pr = await fetch(c.photoUrl, { method: 'HEAD', signal: AbortSignal.timeout(5000) });
+          if (pr.status !== 200) c.photoUrl = 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80';
+        } catch {}
+      }
 
-    const fhaStatus = c.isConfirmedFhaMls
-      ? 'Confirmed FHA Assumable'
-      : (c.isUmeFha
-          ? 'Verified FHA (uME Index)'
-          : (c.umeUrl
-              ? 'uME Assumable (Verify FHA)'
-              : (c.isMlsMortgageAssumable ? 'MLS Assumable (Verify FHA)' : 'FHA Likely (Verify Clerk)')));
+      const fhaStatus = c.isConfirmedFhaMls
+        ? 'Confirmed FHA Assumable'
+        : (c.isUmeFha
+            ? 'Verified FHA (uME Index)'
+            : (c.umeUrl
+                ? 'uME Assumable (Verify FHA)'
+                : (c.isMlsMortgageAssumable ? 'MLS Assumable (Verify FHA)' : 'FHA Likely (Verify Clerk)')));
 
-    const slug = c.address.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    const record = {
-      id: `prop-${slug}`,
-      batch: 'Broad Net',
-      address: c.address, city: c.city, area: c.area, state: 'FL', zip: c.zip, county: c.county,
-      propertyType: c.propertyType, isShortSale: false, interested: false,
-      askingPrice: c.askingPrice, beds: c.beds, baths: c.baths, sqft: c.sqft, yearBuilt: c.yearBuilt,
-      garageSpaces: c.garageSpaces ?? undefined, waterfront: Boolean(c.waterfront),
-      dom: c.dom, hoaMonthly: c.hoaMonthly, mlsId: c.mlsId, listingUrl: c.listingUrl,
-      ...(c.umeUrl ? { umeUrl: c.umeUrl } : {}),
-      photoUrl: c.photoUrl,
-      apn: c.apn, altKey: c.altKey || null, ownerName: c.ownerName,
-      ownerMailingAddress: c.ownerMailingAddress || `${c.address}, ${c.city}, FL ${c.zip}`,
-      homesteaded: Boolean(c.homesteaded),
-      realtorName: c.rfAgentName || 'Verify on Listing Page', realtorBrokerage: '', realtorPhone: '',
-      purchaseDate: c.purchaseDate, purchasePrice: c.purchasePrice || 0,
-      ...(c.annualTax ? { annualTax: c.annualTax } : {}),
-      loanType: 'FHA',
-      fhaStatus,
-      ...(c.verifiedInterestRate ? { verifiedInterestRate: c.verifiedInterestRate } : {}),
-      ...(c.verifiedRemainingBalance ? { verifiedRemainingBalance: c.verifiedRemainingBalance } : {}),
-      comps,
-      status: 'New Lead',
-      lastChecked: TODAY,
-      notes: ''
-    };
+      const slug = c.address.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const record = {
+        id: `prop-${slug}`,
+        batch: 'Broad Net',
+        address: c.address, city: c.city, area: c.area, state: 'FL', zip: c.zip, county: c.county,
+        propertyType: c.propertyType, isShortSale: false, interested: false,
+        askingPrice: c.askingPrice, beds: c.beds, baths: c.baths, sqft: c.sqft, yearBuilt: c.yearBuilt,
+        garageSpaces: c.garageSpaces ?? undefined, waterfront: Boolean(c.waterfront),
+        dom: c.dom, hoaMonthly: c.hoaMonthly, mlsId: c.mlsId, listingUrl: c.listingUrl,
+        ...(c.umeUrl ? { umeUrl: c.umeUrl } : {}),
+        photoUrl: c.photoUrl,
+        apn: c.apn, altKey: c.altKey || null, ownerName: c.ownerName,
+        ownerMailingAddress: c.ownerMailingAddress || `${c.address}, ${c.city}, FL ${c.zip}`,
+        homesteaded: Boolean(c.homesteaded),
+        realtorName: c.rfAgentName || 'Verify on Listing Page', realtorBrokerage: '', realtorPhone: '',
+        purchaseDate: c.purchaseDate, purchasePrice: c.purchasePrice || 0,
+        ...(c.annualTax ? { annualTax: c.annualTax } : {}),
+        loanType: 'FHA',
+        fhaStatus,
+        ...(c.verifiedInterestRate ? { verifiedInterestRate: c.verifiedInterestRate } : {}),
+        ...(c.verifiedRemainingBalance ? { verifiedRemainingBalance: c.verifiedRemainingBalance } : {}),
+        comps,
+        status: 'New Lead',
+        lastChecked: TODAY,
+        notes: ''
+      };
 
-    const cm = computePropertyMetrics(record, { asOfDate: new Date() }).computed;
+      const cm = computePropertyMetrics(record, { asOfDate: new Date() }).computed;
 
-    // Route 1: Strict Snipe List
-    const fitsSnipe = c.beds >= 2 && c.beds <= 3 && c.baths >= 2 && c.baths <= 3
-      && c.sqft >= 1500 && c.sqft <= 2100 && c.hoaMonthly <= 350
-      && cm.equityGapAtFMV <= 40000 && cm.remainingBalance <= 350000 && cm.fairMarketValue <= 355000;
+      // Route 1: Strict Snipe List
+      const fitsSnipe = c.beds >= 2 && c.beds <= 3 && c.baths >= 2 && c.baths <= 3
+        && c.sqft >= 1500 && c.sqft <= 2100 && c.hoaMonthly <= 350
+        && cm.equityGapAtFMV <= 40000 && cm.remainingBalance <= 350000 && cm.fairMarketValue <= 355000;
 
-    // Route 2: Broad Net (Confirmed FHA Assumable MLS, Low-rate uME/MLS Assumable <=$55k gap, OR Principal close to Conservative FMV <=$45k gap)
-    const fitsBroad = !fitsSnipe && (
-      c.isConfirmedFhaMls ||
-      (c.hasAssumableSignal && cm.interestRate <= 4.5 && cm.equityGapAtFMV <= 55000 && cm.remainingBalance <= 415000) ||
-      (cm.equityGapAtFMV <= 45000 && cm.remainingBalance <= 415000)
-    );
+      // Route 2: Broad Net (Confirmed FHA Assumable MLS, Low-rate uME/MLS Assumable <=$55k gap, OR Principal close to Conservative FMV <=$45k gap)
+      const fitsBroad = !fitsSnipe && (
+        c.isConfirmedFhaMls ||
+        (c.hasAssumableSignal && cm.interestRate <= 4.5 && cm.equityGapAtFMV <= 55000 && cm.remainingBalance <= 415000) ||
+        (cm.equityGapAtFMV <= 45000 && cm.remainingBalance <= 415000)
+      );
 
-    if (fitsSnipe) {
-      record.batch = 'Snipe List';
-      record.notes = `AUTO-DISCOVERED SNIPE (${TODAY})! Fits strict <=$40k gap & <=$350k single-income criteria (${fhaStatus}${c.umeUrl ? ' · Indexed on uME' : ''}). Verify exact FHA terms & listing agent contact.`;
-      newSnipes.push({ record, computed: cm });
-    } else if (fitsBroad) {
-      record.batch = 'Broad Net';
-      record.notes = c.isConfirmedFhaMls
-        ? `CONFIRMED FHA ASSUMABLE IN MLS REMARKS (${TODAY})!${c.umeUrl ? ' Also indexed on uME.' : ''} Added to Broad Net running list — contact listing agent to confirm exact balance & transfer terms.`
-        : `BROAD NET OPPORTUNITY (${TODAY})! Remaining principal (~$${cm.remainingBalance.toLocaleString()}) @ ${cm.interestRate}% vs Conservative FMV ($${cm.fairMarketValue.toLocaleString()}) = $${cm.equityGapAtFMV.toLocaleString()} gap (${fhaStatus}${c.umeUrl ? ' · Indexed on uME' : ''}).`;
-      newBroad.push({ record, computed: cm });
-    }
+      if (fitsSnipe) {
+        record.batch = 'Snipe List';
+        record.notes = `AUTO-DISCOVERED SNIPE (${TODAY})! Fits strict <=$40k gap & <=$350k single-income criteria (${fhaStatus}${c.umeUrl ? ' · Indexed on uME' : ''}). Verify exact FHA terms & listing agent contact.`;
+        newSnipes.push({ record, computed: cm });
+      } else if (fitsBroad) {
+        record.batch = 'Broad Net';
+        record.notes = c.isConfirmedFhaMls
+          ? `CONFIRMED FHA ASSUMABLE IN MLS REMARKS (${TODAY})!${c.umeUrl ? ' Also indexed on uME.' : ''} Added to Broad Net running list — contact listing agent to confirm exact balance & transfer terms.`
+          : `BROAD NET OPPORTUNITY (${TODAY})! Remaining principal (~$${cm.remainingBalance.toLocaleString()}) @ ${cm.interestRate}% vs Conservative FMV ($${cm.fairMarketValue.toLocaleString()}) = $${cm.equityGapAtFMV.toLocaleString()} gap (${fhaStatus}${c.umeUrl ? ' · Indexed on uME' : ''}).`;
+        newBroad.push({ record, computed: cm });
+      }
+    }));
   }
 
   const allNew = [...newSnipes, ...newBroad];

@@ -117,7 +117,7 @@ app.delete('/api/properties/:id', (req, res) => {
   const props = readJson(PROPS_FILE, []);
   const removed = props.find(p => p.id === req.params.id);
   if (removed && removed.address) {
-    const DISMISSED_FILE = path.join(DATA_DIR, 'dismissed.json');
+    const DISMISSED_FILE = path.join(dataDir, 'dismissed.json');
     const dismissed = readJson(DISMISSED_FILE, []);
     const key = removed.address.toUpperCase().trim();
     if (!dismissed.includes(key)) {

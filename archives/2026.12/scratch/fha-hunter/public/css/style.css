@@ -1190,3 +1190,38 @@ body {
   font-weight: 700;
   box-shadow: 0 0 12px rgba(0, 245, 212, 0.35);
 }
+
+/* Inline Green Checkmark + "Verified" Pill for Explicit MLS FHA Assumable Listings */
+.card-address-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.verified-mls-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(34, 197, 94, 0.16);
+  border: 1px solid rgba(34, 197, 94, 0.65);
+  color: #4ade80;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  box-shadow: 0 0 10px rgba(34, 197, 94, 0.22);
+}
+
+.verified-mls-pill i {
+  color: #22c55e;
+  font-size: 0.85rem;
+}
+
+.verified-mls-pill-lg {
+  font-size: 0.82rem;
+  padding: 0.26rem 0.72rem;
+}
