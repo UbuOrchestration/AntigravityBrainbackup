@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-19T12:31:32.111Z",
-  "dateEt": "2026-12-19",
-  "subject": "🗺️ Garage Sale Sleuth (Sat, Dec 19, 2026): 2 Close Stops (≤20m) + 3 Multi-Stop Clusters",
-  "reportPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\garage-sale-sleuth\\reports\\garage-sales-2026-12-19.md",
+  "generatedAt": "2026-12-24T12:31:30.758Z",
+  "dateEt": "2026-12-24",
+  "subject": "🗺️ Garage Sale Sleuth (Thu, Dec 24, 2026): 3 Close Stops (≤20m) + 1 Multi-Stop Clusters",
+  "reportPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\garage-sale-sleuth\\reports\\garage-sales-2026-12-24.md",
   "counts": {
-    "rawCombined": 152,
-    "uniqueDeduped": 54,
-    "within35Min": 16,
+    "rawCombined": 37,
+    "uniqueDeduped": 25,
+    "within35Min": 5,
     "tcgAlerts": 0,
-    "zone1Close": 2,
-    "zone2Clusters": 3,
-    "zone2StopsTotal": 8,
-    "droppedSoloFarCount": 6
+    "zone1Close": 3,
+    "zone2Clusters": 1,
+    "zone2StopsTotal": 2,
+    "droppedSoloFarCount": 0
   },
   "sourcesChecked": [
     "EstateSales.NET (32825)",

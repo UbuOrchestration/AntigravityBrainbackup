@@ -63,5 +63,10 @@
     "lat": 28.501649585971,
     "lon": -81.361797229821,
     "precision": "street"
+  },
+  "1436 minnesota avenue, winter park, fl, 32789": {
+    "lat": 28.589407173781,
+    "lon": -81.36846048873,
+    "precision": "street"
   }
 }
