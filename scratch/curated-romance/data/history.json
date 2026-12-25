@@ -1031,6 +1031,25 @@
         "Avalon Park Town Center Weekend Stroll (Saturday & Sunday Daytime)",
         "Boxi Park Open-Air Family Lawn (Lake Nona) (Saturday & Sunday, Dec 19 – Dec 20 (Opens 12:00 PM))"
       ]
+    },
+    {
+      "date": "2026-12-25T18:00:07.354Z",
+      "subjectWeekend": "Dec 25 – Dec 27, 2026",
+      "weekendDates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "liveEvents": [
+        "The Holiday Hangover (Sat, Dec 26)",
+        "DRUNK ON XMAS at COSMO DOWNTOWN (Fri, Dec 25)",
+        "Central Florida's 27th Annual Kwanzaa Celebration Day 1 Umoja - Unity (Sat, Dec 26)"
+      ],
+      "staples": [
+        "Winter Park Farmers' Market (Saturday, Dec 26 (8:00 AM – 1:00 PM))",
+        "Harry P. Leu Gardens Weekend Exploration (Saturday & Sunday, Dec 26 – Dec 27 (9:00 AM – 5:00 PM))",
+        "Orlando Farmers Market at Lake Eola (Sunday, Dec 27 (10:00 AM – 3:00 PM))"
+      ]
     }
   ]
 }
