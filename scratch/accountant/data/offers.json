@@ -1,5 +1,85 @@
 [
   {
+    "category": "Checking",
+    "status": "Watching",
+    "lastChecked": "2026-12-25",
+    "id": "offer-fwccu",
+    "institution": "Florida West Coast Credit Union",
+    "product": "Free Checking (\"Start the Season\" Holiday Promo)",
+    "bonusAmount": 250,
+    "bonusLabel": "$250",
+    "requirement": "Open Free Checking and establish full direct deposit within 60 days",
+    "timeframe": "60 days",
+    "directDepositRequired": true,
+    "minDeposit": 0,
+    "monthlyFee": "$0",
+    "expires": "",
+    "florida": "Verify",
+    "restrictions": "Holiday \"Start the Season\" promo; county membership eligibility in West Coast FL counties (Hillsborough/Pinellas/nearby; no military requirement).",
+    "sourceUrl": "https://www.fwccu.com",
+    "notes": "Seasonal holiday promo — verify end date and county eligibility."
+  },
+  {
+    "category": "Checking",
+    "status": "Watching",
+    "lastChecked": "2026-12-25",
+    "id": "offer-flcu",
+    "institution": "Florida Credit Union",
+    "product": "Free Personal Full-Service Checking",
+    "bonusAmount": 300,
+    "bonusLabel": "$300",
+    "requirement": "Open with promo code 26CHK300 ($5 opening deposit); receive $500+ cumulative direct deposits within 60 days; keep open 90+ days (6 mo to avoid early closure fee)",
+    "timeframe": "60 days",
+    "directDepositRequired": true,
+    "minDeposit": 500,
+    "monthlyFee": "$0",
+    "expires": "",
+    "florida": "Verify",
+    "restrictions": "Must live, work, worship, or attend school in served North/Central FL counties (no military requirement). New members only.",
+    "sourceUrl": "https://www.flcu.org",
+    "notes": "Low $500 DD threshold. Confirm promo code 26CHK300 is still active around year-end."
+  },
+  {
+    "category": "Checking",
+    "status": "Watching",
+    "lastChecked": "2026-12-25",
+    "id": "offer-vystar",
+    "institution": "VyStar Credit Union",
+    "product": "VyStar+ Checking",
+    "bonusAmount": 425,
+    "bonusLabel": "Up to $425 (tiered)",
+    "requirement": "Open VyStar+ Checking via promo link; tiered payout across opening ($25), recurring direct deposits, and debit card transactions",
+    "timeframe": "60-90 days",
+    "directDepositRequired": true,
+    "minDeposit": 0,
+    "monthlyFee": "Waivable",
+    "expires": "2026-12-31",
+    "florida": "Yes",
+    "restrictions": "Open to anyone living or working in FL or GA (no military requirement). Cannot have closed a VyStar checking account in past 30 days.",
+    "sourceUrl": "https://www.vystarcu.org",
+    "notes": "YEAR-END DEADLINE: Expires 12/31/2026 (6 days left)."
+  },
+  {
+    "category": "Checking",
+    "status": "Watching",
+    "lastChecked": "2026-12-25",
+    "id": "offer-republic",
+    "institution": "Republic Bank",
+    "product": "Personal Checking",
+    "bonusAmount": 400,
+    "bonusLabel": "$400",
+    "requirement": "Open with promo code ADV; receive 3+ ACH direct deposits AND make 10+ debit POS purchases within 90 days",
+    "timeframe": "90 days",
+    "directDepositRequired": true,
+    "minDeposit": 0,
+    "monthlyFee": "Varies (waivable)",
+    "expires": "2026-12-31",
+    "florida": "Yes",
+    "restrictions": "Available in FL, IN, KY, OH, TN. New personal checking customers (none in past 12 months); keep open 6 months.",
+    "sourceUrl": "https://www.republicbank.com",
+    "notes": "YEAR-END DEADLINE: Expires 12/31/2026 (6 days left)."
+  },
+  {
     "id": "offer-chase",
     "institution": "Chase",
     "product": "Total Checking",
@@ -39,7 +119,7 @@
     "expires": "2027-02-02",
     "status": "Watching",
     "sourceUrl": "https://www.truist.com",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "florida": "Yes",
     "restrictions": "Must use promo code. Ineligible if you had a Truist personal checking account closed on/after 07/14/2025.",
     "notes": ""
@@ -80,10 +160,10 @@
     "expires": "2026-12-31",
     "status": "Watching",
     "sourceUrl": "https://www.regions.com",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "florida": "Yes",
     "restrictions": "Must REGISTER for the offer online BEFORE opening (registration ends 12/31/2026; account must be opened by 1/31/2027)",
-    "notes": "Register online by 12/31/2026 (14 days left); open account by 01/31/2027."
+    "notes": "YEAR-END DEADLINE: Register online by 12/31/2026 (code EZV3F2M); open account by 01/31/2027. $1,000+ ACH DD in 90 days."
   },
   {
     "id": "offer-bmo",
@@ -100,10 +180,10 @@
     "expires": "2027-03-02",
     "status": "Watching",
     "sourceUrl": "https://www.bmo.com",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "florida": "Yes",
     "restrictions": "Florida is on BMO's eligible-state list; primary applicant must live in an eligible state",
-    "notes": "EXTENDED through 03/02/2027 (was 12/15/2026). FL explicitly eligible; $100/mo for each of first 6 months with $1,000+ qualifying DD."
+    "notes": "Extended through 03/02/2027. FL eligible; $100/mo x 6 months with $1,000+/mo DD."
   },
   {
     "id": "offer-td",
@@ -120,7 +200,7 @@
     "expires": "2027-01-30",
     "status": "Watching",
     "sourceUrl": "https://www.td.com",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "florida": "Yes",
     "restrictions": "STRICT: ineligible if you have EVER received a prior TD checking bonus, or have/closed TD checking within 12 months",
     "notes": ""
@@ -180,10 +260,10 @@
     "expires": "2027-01-07",
     "status": "Watching",
     "sourceUrl": "https://www.pnc.com",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "florida": "Yes",
     "restrictions": "Ineligible if you have PNC consumer checking, closed one in the past 12 months, or got a PNC bonus in the past 24 months.",
-    "notes": "A $700 tier is NOT in the public offer I found; $700-$800 appears only on targeted mailers. Confirm your $700 offer and its promo code/expiry in writing."
+    "notes": "Expires 01/07/2027. Public top tier $400 ($5,000 DD in 60d); $100 lower tier ($500 DD)."
   },
   {
     "id": "offer-53",
@@ -197,13 +277,13 @@
     "directDepositRequired": true,
     "minDeposit": 500,
     "monthlyFee": "Waivable",
-    "expires": "2027-03-31",
+    "expires": "2027-01-04",
     "status": "Watching",
     "sourceUrl": "https://www.53.com",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "florida": "Yes",
     "restrictions": "No Fifth Third checking account closed within the past 13 months. Use offer code.",
-    "notes": "Bankrate lists 01/04/2027 for $300 tier ($500+ DD in 90d); 53.com lists 03/31/2027 for $300+$150 bundle. Plan around 01/04/2027."
+    "notes": "NEW YEAR DEADLINE: $300 tier expires 01/04/2027 ($500+ DD in 90d). Some bundle links (+$150 w/ $5k new money) run through 03/31/2027."
   },
   {
     "id": "offer-flagstar",
@@ -272,7 +352,7 @@
     "category": "Checking",
     "bonusAmount": 600,
     "bonusLabel": "$400 Perks / up to $600 Platinum Perks",
-    "requirement": "$500+ qualifying direct deposits within 90 days; promo code required",
+    "requirement": "Perks ($400): $500+ qualifying DD in 90 days. Platinum Perks ($600): $25,000+ new-to-bank funds in 90 days.",
     "timeframe": "90 days",
     "directDepositRequired": true,
     "minDeposit": 500,
@@ -280,10 +360,10 @@
     "expires": "2027-01-15",
     "status": "Watching",
     "sourceUrl": "https://www.huntington.com",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "florida": "Yes",
     "restrictions": "Florida is listed in Huntington's eligible states. No Huntington checking in past 12 months; confirm your ZIP on the offer page.",
-    "notes": "Florida eligibility now reported by two sources."
+    "notes": "Expires 01/15/2027. FL explicitly eligible."
   },
   {
     "id": "offer-sofi",
@@ -360,10 +440,10 @@
     "expires": "",
     "status": "Watching",
     "sourceUrl": "https://www.midflorida.com",
-    "lastChecked": "2026-10-14",
+    "lastChecked": "2026-12-25",
     "florida": "Verify",
     "restrictions": "Credit-union membership based on living/working in served Florida counties (no military requirement)",
-    "notes": ""
+    "notes": "Confirmed active 12/25/2026: $400 for $4,000+ cumulative DD in 75 days + eStatements, online banking & debit card."
   },
   {
     "id": "offer-addition",
@@ -408,22 +488,22 @@
   {
     "id": "offer-ccuf",
     "institution": "Community Credit Union of Florida",
-    "product": "Checking",
+    "product": "Free Checking Plus (+ Companion Savings)",
     "category": "Checking",
     "bonusAmount": 500,
-    "bonusLabel": "Up to ~$500",
-    "requirement": "Tiered; details not confirmed",
-    "timeframe": "Varies",
+    "bonusLabel": "Up to $500 ($300 chk + $200 sav)",
+    "requirement": "Promo code MK-DEPQ426. Checking ($300): $1,000+/mo DD within 60 days, held 90 days. Savings ($200): $5,000+ new money within 30 days, held 90 days.",
+    "timeframe": "60-90 days",
     "directDepositRequired": true,
-    "minDeposit": 0,
-    "monthlyFee": "Varies",
+    "minDeposit": 1000,
+    "monthlyFee": "$0",
     "expires": "",
     "status": "Watching",
-    "sourceUrl": "",
-    "lastChecked": "2026-10-14",
+    "sourceUrl": "https://www.ccuflorida.org",
+    "lastChecked": "2026-12-25",
     "florida": "Verify",
-    "restrictions": "Credit-union membership rules apply",
-    "notes": "Amount from aggregator summary only."
+    "restrictions": "Credit union county-eligibility in FL (Brevard & surrounding Central FL counties; no military requirement).",
+    "notes": "Q4 holiday code MK-DEPQ426 — verify year-end expiration before applying."
   },
   {
     "id": "offer-busey",
@@ -653,7 +733,7 @@
   {
     "category": "Checking",
     "status": "Watching",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "id": "offer-usbank",
     "institution": "U.S. Bank",
     "product": "Smartly / Standard Checking",
@@ -664,16 +744,16 @@
     "directDepositRequired": true,
     "minDeposit": 2000,
     "monthlyFee": "$12 (waivable)",
-    "expires": "",
+    "expires": "2027-06-01",
     "florida": "Verify",
     "restrictions": "Reported widely available, but U.S. Bank offers are footprint/targeting dependent; confirm for your FL ZIP. New customers only.",
     "sourceUrl": "https://www.usbank.com",
-    "notes": "Confirmed active late Dec 2026 ($250/$350/$450 for $2k/$5k/$8k+ DD in 90d), stretching into 2027. Confirm FL ZIP eligibility."
+    "notes": "Expiration confirmed 06/01/2027 ($250/$350/$450 for $2k/$5k/$8k+ DD in 90d). Verify FL ZIP on promo page."
   },
   {
     "category": "Checking",
     "status": "Watching",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "id": "offer-santander",
     "institution": "Santander Bank",
     "product": "Simply Right / Select Checking",
@@ -684,11 +764,11 @@
     "directDepositRequired": true,
     "minDeposit": 2000,
     "monthlyFee": "Varies",
-    "expires": "2026-12-18",
+    "expires": "2026-12-19",
     "florida": "Yes",
     "restrictions": "IN-BRANCH only with promo code; eligible states listed include FL. Ends 12/18/2026.",
     "sourceUrl": "https://www.santanderbank.com",
-    "notes": "EXPIRES TOMORROW (12/18/2026). In-branch only with promo code; FL listed eligible."
+    "notes": "EXPIRED Dec 18-19, 2026. No active January 2027 replacement posted as of 12/25/2026."
   },
   {
     "category": "Checking",
@@ -713,7 +793,7 @@
   {
     "category": "Premium",
     "status": "Watching",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-25",
     "id": "offer-hsbc",
     "institution": "HSBC",
     "product": "Premier Checking",
@@ -728,6 +808,6 @@
     "florida": "Verify",
     "restrictions": "Premier tier requires a large balance/relationship. Confirm Florida branch availability and terms.",
     "sourceUrl": "https://www.us.hsbc.com",
-    "notes": "Reported deadline 12/31/2026 (14 days left). High balance requirement; verify FL availability."
+    "notes": "YEAR-END DEADLINE: 12/31/2026. High-balance Premier tier; verify FL eligibility."
   }
 ]
