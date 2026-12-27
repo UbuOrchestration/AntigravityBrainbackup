@@ -8,6 +8,9 @@ document.addEventListener('DOMContentLoaded', () => {
     criteria: {},
     activePropId: null,
     interestedOnly: false,
+    allAreas: [],
+    selectedAreas: new Set(),
+    areasInitialized: false,
     draftComps: []
   };
 
@@ -30,6 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const data = await res.json();
       state.properties = data.properties || [];
       state.criteria = data.criteria || {};
+      syncAreaCheckboxes();
       renderDashboard();
       if (state.activePropId) {
         const updated = state.properties.find(p => p.id === state.activePropId);
@@ -40,10 +44,98 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // ---------------- MULTI-SELECT TARGET AREAS ----------------
+  const DEFAULT_TARGET_AREAS = [
+    'Alafaya', 'Altamonte Springs', 'Belle Isle', 'Casselberry', 'Clermont',
+    'Conway', 'Conway / Lee Vista', 'East Orlando / UCF', 'Hunters Creek',
+    'Lake Mary', 'Lake Nona', 'Longwood', 'Maitland', 'Minneola', 'Ocoee',
+    'Oviedo', 'Sanford', 'Windermere', 'Winter Garden', 'Winter Haven',
+    'Winter Park', 'Winter Springs'
+  ];
+
+  function syncAreaCheckboxes() {
+    const counts = {};
+    const areaSet = new Set(DEFAULT_TARGET_AREAS);
+    for (const p of state.properties) {
+      const a = (p.area || p.city || '').trim();
+      if (!a) continue;
+      areaSet.add(a);
+      counts[a] = (counts[a] || 0) + 1;
+    }
+    const sorted = [...areaSet].sort((a, b) => a.localeCompare(b));
+    if (!state.areasInitialized) {
+      state.selectedAreas = new Set(sorted);
+      state.areasInitialized = true;
+    } else {
+      // Auto-check any newly discovered area if all previous areas were checked
+      const allPrevChecked = state.allAreas.length > 0 && state.allAreas.every(a => state.selectedAreas.has(a));
+      for (const a of sorted) {
+        if (!state.allAreas.includes(a) && allPrevChecked) state.selectedAreas.add(a);
+      }
+    }
+    state.allAreas = sorted;
+    renderAreaCheckboxList(counts);
+    updateAreaDropdownLabel();
+  }
+
+  function renderAreaCheckboxList(counts = {}) {
+    const listEl = $('area-checkbox-list');
+    if (!listEl) return;
+    listEl.innerHTML = state.allAreas.map(area => {
+      const checked = state.selectedAreas.has(area);
+      const cnt = counts[area] || 0;
+      return `
+        <label class="area-check-item ${checked ? 'is-checked' : ''}">
+          <input type="checkbox" value="${esc(area)}" ${checked ? 'checked' : ''}>
+          <span class="area-check-box"><i class="fa-solid fa-check"></i></span>
+          <span class="area-check-name">${esc(area)}</span>
+          ${cnt > 0 ? `<span class="area-check-count">${cnt}</span>` : ''}
+        </label>
+      `;
+    }).join('');
+
+    listEl.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener('change', () => {
+        if (cb.checked) state.selectedAreas.add(cb.value);
+        else state.selectedAreas.delete(cb.value);
+        cb.closest('.area-check-item')?.classList.toggle('is-checked', cb.checked);
+        updateAreaDropdownLabel();
+        renderDashboard();
+      });
+    });
+  }
+
+  function updateAreaDropdownLabel() {
+    const lbl = $('area-dropdown-label');
+    if (!lbl) return;
+    const total = state.allAreas.length;
+    const sel = [...state.selectedAreas];
+    if (total === 0 || sel.length === total) {
+      lbl.textContent = 'Target Areas (All)';
+    } else if (sel.length === 0) {
+      lbl.textContent = 'No Areas Checked';
+    } else if (sel.length === 1) {
+      lbl.textContent = sel[0];
+    } else if (sel.length === 2) {
+      lbl.textContent = `${sel[0]}, ${sel[1]}`;
+    } else {
+      lbl.textContent = `${sel.length} Target Areas`;
+    }
+  }
+
+  function setAllAreas(checked) {
+    state.selectedAreas = checked ? new Set(state.allAreas) : new Set();
+    $('area-checkbox-list')?.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.checked = checked;
+      cb.closest('.area-check-item')?.classList.toggle('is-checked', checked);
+    });
+    updateAreaDropdownLabel();
+    renderDashboard();
+  }
+
   // ---------------- FILTERING & SORTING ----------------
   function getFilteredProperties() {
     const batch = $('filter-batch')?.value || 'ALL';
-    const city = $('filter-city').value;
     const fhaFilter = $('filter-fha-status')?.value || 'ALL';
     const type = $('filter-type').value;
     const era = $('filter-era')?.value || 'ALL';
@@ -79,7 +171,8 @@ document.addEventListener('DOMContentLoaded', () => {
       } else {
         if (batch !== 'ALL' && pBatch !== batch) return false;
       }
-      if (city !== 'ALL' && (p.area || p.city) !== city) return false;
+      const propArea = (p.area || p.city || '').trim();
+      if (state.areasInitialized && !state.selectedAreas.has(propArea)) return false;
       const stLower = String(p.fhaStatus || '').toLowerCase();
       if (fhaFilter === 'confirmed_mls' && !stLower.includes('confirmed fha assumable')) return false;
       if (fhaFilter === 'verified' && !stLower.includes('confirmed fha assumable') && !stLower.includes('verified')) return false;
@@ -812,9 +905,27 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------------- EVENT LISTENERS ----------------
   function initEventListeners() {
-    ['filter-batch', 'filter-city', 'filter-fha-status', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
+    ['filter-batch', 'filter-fha-status', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
       .forEach(id => $(id)?.addEventListener('change', renderDashboard));
     $('search-input').addEventListener('input', renderDashboard);
+
+    // Multi-select Target Areas dropdown toggle & quick actions
+    const areaWrap = $('area-dropdown-wrap');
+    const areaBtn = $('area-dropdown-btn');
+    areaBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = areaWrap.classList.toggle('open');
+      areaBtn.setAttribute('aria-expanded', String(open));
+    });
+    $('area-dropdown-menu')?.addEventListener('click', (e) => e.stopPropagation());
+    $('btn-areas-all')?.addEventListener('click', () => setAllAreas(true));
+    $('btn-areas-none')?.addEventListener('click', () => setAllAreas(false));
+    document.addEventListener('click', () => {
+      if (areaWrap?.classList.contains('open')) {
+        areaWrap.classList.remove('open');
+        areaBtn?.setAttribute('aria-expanded', 'false');
+      }
+    });
 
     $('btn-interested-filter')?.addEventListener('click', () => {
       state.interestedOnly = !state.interestedOnly;
@@ -879,6 +990,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.key === 'Escape') {
         closeDetailModal();
         closeAddModal();
+        $('area-dropdown-wrap')?.classList.remove('open');
+        $('area-dropdown-btn')?.setAttribute('aria-expanded', 'false');
       }
     });
   }
@@ -886,7 +999,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function resetFilters() {
     state.interestedOnly = false;
     if ($('filter-batch')) $('filter-batch').value = 'Snipe List';
-    $('filter-city').value = 'ALL';
+    setAllAreas(true);
     if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';
     $('filter-type').value = 'ALL';
     if ($('filter-era')) $('filter-era').value = 'ALL';

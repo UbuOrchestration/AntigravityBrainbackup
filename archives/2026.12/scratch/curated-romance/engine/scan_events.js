@@ -95,59 +95,59 @@ function getSubjectWeekend(refDate = new Date()) {
   };
 }
 
-// Ongoing, trusted outdoor & family weekend staples in Central FL (within 45 mins of 32825)
+// Ongoing, trusted spacious & genuinely stroller-accessible weekend staples (within 45 mins of 32825)
 function getStaplePicksForWeekend(weekend) {
   const staples = [
     {
-      name: "Winter Park Farmers' Market",
-      category: "Outdoor Market & Stroll",
-      schedule: `Saturday, ${weekend.saturday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} (8:00 AM – 1:00 PM)`,
-      location: "Central Park West Meadow, Winter Park",
-      driveTime: "20-25 mins",
-      strollerFriendly: true,
-      description: "Central Florida's top open-air market. Shady live oaks, fresh baked goods, artisan coffees, plants, and farm goods. Highly stroller-friendly.",
-      url: "https://cityofwinterpark.org/departments/parks-recreation/farmers-market/"
-    },
-    {
-      name: "Orlando Farmers Market at Lake Eola",
-      category: "Outdoor Festival & Lake Walk",
-      schedule: `Sunday, ${weekend.sunday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} (10:00 AM – 3:00 PM)`,
-      location: "Lake Eola Park (Southeast Corner / Eola Dr)",
-      driveTime: "20-25 mins",
-      strollerFriendly: true,
-      description: "Lakefront market with local food trucks, seasonal artisans, fresh juices, and live music. Perfect for walking the 0.9-mile paved lake loop to see the swans.",
-      url: "https://www.orlandofarmersmarket.com/"
-    },
-    {
-      name: "Boxi Park Open-Air Family Lawn (Lake Nona)",
-      category: "Outdoor Food Hall & Green Space",
-      schedule: `Saturday & Sunday, ${weekend.saturday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} – ${weekend.sunday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} (Opens 12:00 PM)`,
-      location: "6877 Tavistock Lakes Blvd, Lake Nona",
-      driveTime: "25-30 mins",
-      strollerFriendly: true,
-      description: "Open-air dining and live music district built from shipping containers. Large turf yard, shade canopies, family games, and casual food counters.",
-      url: "https://boxiparklakenona.com/"
-    },
-    {
-      name: "Avalon Park Town Center Weekend Stroll",
-      category: "Neighborhood Family Gathering",
-      schedule: `Saturday & Sunday Daytime`,
-      location: "Downtown Avalon Park (3651 Avalon Park E Blvd)",
-      driveTime: "10-15 mins",
-      strollerFriendly: true,
-      description: "Right next door in East Orlando. Wide brick sidewalks, fountain lake loop, casual cafes, and weekend artisan pop-ups.",
-      url: "https://www.avalonparkorlando.com/"
-    },
-    {
-      name: "Harry P. Leu Gardens Weekend Exploration",
-      category: "Outdoor Nature & Botanical Adventure",
+      name: "Harry P. Leu Gardens",
+      category: "Botanical Garden Stroll",
       schedule: `Saturday & Sunday, ${weekend.saturday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} – ${weekend.sunday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} (9:00 AM – 5:00 PM)`,
       location: "1920 N Forest Ave, Orlando",
       driveTime: "20-25 mins",
       strollerFriendly: true,
-      description: "50-acre botanical oasis with miles of paved, shady walking paths under ancient oaks and subtropical flora. Quiet, peaceful, and effortless with a stroller.",
+      description: "50-acre botanical garden with wide, paved, shaded paths and its own parking lot. Spacious enough that a stroller is never squeezed by crowds.",
       url: "https://www.leugardens.org/"
-    }
+    },
+    {
+      name: "Boxi Park Open-Air Family Lawn (Lake Nona)",
+      category: "Spacious Outdoor Food Hall & Lawn",
+      schedule: `Saturday & Sunday, ${weekend.saturday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} – ${weekend.sunday.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} (Opens 12:00 PM)`,
+      location: "6877 Tavistock Lakes Blvd, Lake Nona",
+      driveTime: "25-30 mins",
+      strollerFriendly: true,
+      description: "Open-air dining and turf lawn built for families. Wide walking paths, shade canopies, and easy stroller maneuvering—best right when it opens around noon.",
+      url: "https://boxiparklakenona.com/"
+    },
+    {
+      name: "Jay Blanchard Park & Little Econ Greenway",
+      category: "Wide Paved Nature Trail",
+      schedule: `Saturday & Sunday (8:00 AM – Sunset)`,
+      location: "2451 N Dean Rd, Orlando (32817)",
+      driveTime: "10 mins",
+      strollerFriendly: true,
+      description: "Wide, flat, shaded paved riverside trail with ample free parking and zero downtown congestion. Ideal for an effortless morning stroller walk.",
+      url: "https://www.orangecountyfl.net/CultureParks/Parks.aspx?m=dtl&d=21"
+    },
+    {
+      name: "Orlando Wetlands Park (Cypress Boardwalk)",
+      category: "Elevated Nature Boardwalk",
+      schedule: `Saturday & Sunday (Sunrise – Sunset, Free)`,
+      location: "25155 Wheeler Rd, Christmas, FL",
+      driveTime: "25-30 mins",
+      strollerFriendly: true,
+      description: "Wide, flat, nearly half-mile elevated wooden boardwalk through the marsh with handrails, wading birds, turtles, and gators. Free entry and dedicated parking—bring hats/sunscreen for minimal shade.",
+      url: "https://www.orlando.gov/wetlands"
+    },
+    {
+      name: "Blue Spring State Park Boardwalk",
+      category: "Shaded Spring Run Boardwalk",
+      schedule: `Saturday & Sunday (8:00 AM – Sundown, $6/vehicle)`,
+      location: "2100 W French Ave, Orange City, FL",
+      driveTime: "45 mins",
+      strollerFriendly: true,
+      description: "Smooth, shaded wooden boardwalk and paved walkway running along the crystal-clear spring run (peak manatee viewing in winter). Arrive early on weekends to beat park capacity.",
+      url: "https://www.floridastateparks.org/parks-and-trails/blue-spring-state-park"
+    },
   ];
 
   // Rotate to show top 3 each week
@@ -190,12 +190,14 @@ async function scanLiveEvents(weekend) {
                 const locName = ev.location?.name || ev.location?.address?.addressLocality || 'Orlando Area';
                 const eventUrl = ev.url || '';
 
-                // Filter out irrelevant, indoor seminar, or adult-oriented events
+                // Filter out irrelevant, indoor seminar, adult-oriented, or cramped downtown street/bar-plaza events
                 const lower = name.toLowerCase();
+                const locLower = locName.toLowerCase();
                 const isAdult = lower.includes('bar crawl') || lower.includes('club') || lower.includes('nightclub') || lower.includes('pub crawl') || lower.includes('21+') || lower.includes('hookah') || lower.includes('party') || lower.includes('wasted');
                 const isSeminar = lower.includes('round table') || lower.includes('mental health') || lower.includes('networking') || lower.includes('conference') || lower.includes('symposium') || lower.includes('lecture') || lower.includes('seminar') || lower.includes('webinar') || lower.includes('house in order') || (lower.includes('class') && !lower.includes('farm'));
+                const isCrampedDowntown = locLower.includes('wall street') || locLower.includes('church street') || lower.includes('block party');
 
-                if (!isAdult && !isSeminar) {
+                if (!isAdult && !isSeminar && !isCrampedDowntown) {
                   const scheduleLabel = weekend.dateLabels[startDateStr] || startDateStr;
 
                   scrapedEvents.push({
@@ -206,7 +208,7 @@ async function scanLiveEvents(weekend) {
                     location: locName,
                     driveTime: estimateDriveFrom32825(locName),
                     strollerFriendly: true,
-                    description: `Special event in ${locName} happening this weekend. Child-friendly and accessible within the Orlando area.`,
+                    description: `Local event at ${locName} this weekend. Check venue parking and crowd levels before going with a stroller.`,
                     url: eventUrl
                   });
                 }

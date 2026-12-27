@@ -1,5 +1,1576 @@
 [
   {
+    "id": "prop-3184-royal-tern-dr",
+    "batch": "Snipe List",
+    "address": "3184 Royal Tern Dr",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 286900,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1725,
+    "yearBuilt": 2020,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 199,
+    "hoaMonthly": 15,
+    "mlsId": "L4962612",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3184-Royal-Tern-Dr-33881/home/154072115",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/612/genMid.L4962612_0.jpg",
+    "apn": "262812531504001890",
+    "altKey": null,
+    "ownerName": "RAMOS WUINDA I",
+    "ownerMailingAddress": "3184 ROYAL TERN DR, WINTER HAVEN FL 33881-7305",
+    "homesteaded": false,
+    "realtorName": "Sara Avellaneda",
+    "realtorBrokerage": "Opulent Realty International",
+    "realtorPhone": "(863) 390-1985",
+    "purchaseDate": "2025-03-15",
+    "purchasePrice": 263500,
+    "annualTax": 4267,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "5796 LAKESIDE LANDINGS BLVD",
+        "city": "WINTER HAVEN",
+        "sqft": 1548,
+        "yearBuilt": 2008,
+        "salePrice": 235000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 152
+      },
+      {
+        "address": "6388 LOLLY BAY LOOP NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1539,
+        "yearBuilt": 1992,
+        "salePrice": 190000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 123
+      },
+      {
+        "address": "218 TURTLE BAY AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1760,
+        "yearBuilt": 2025,
+        "salePrice": 245000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 139
+      },
+      {
+        "address": "227 TURTLE BAY AVE",
+        "city": "WINTER HAVEN",
+        "sqft": 1760,
+        "yearBuilt": 2025,
+        "salePrice": 245000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 139
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-27)! Fits strict <=$40k gap & <=$350k single-income criteria (FHA Likely (Verify Clerk)). Verify exact FHA terms & listing agent contact.",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "North Winter Haven (33881) — Chain of Lakes & US-27 / I-4 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lake Alfred / Garden Grove Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Denison Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.1,
+        "grade": "B+",
+        "summary": "North Winter Haven (33881) — Chain of Lakes access, low/no HOA & quick US-27 / I-4 commute",
+        "amenities": [
+          "Chain of Lakes Recreation",
+          "Low / No HOA Living",
+          "US-27 & I-4 Corridor Access",
+          "Downtown Winter Haven Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Winter Haven / I-4 Connector",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 55 · US-27 North (Davenport/Orlando)",
+          "distanceMi": 11.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Northgate Shopping Center",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-329-lake-daisy-loop",
+    "batch": "Snipe List",
+    "address": "329 Lake Daisy Loop",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 320000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1563,
+    "yearBuilt": 1995,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 226,
+    "hoaMonthly": 0,
+    "mlsId": "G5112198",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/329-Lake-Daisy-Loop-33884/home/46128809",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/329-lakedaisy-loop--G5112198",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/198/genMid.G5112198_0.jpg",
+    "apn": "272906855569013060",
+    "altKey": null,
+    "ownerName": "BENAVIDES ELENA",
+    "ownerMailingAddress": "329 LAKE DAISY LOOP, WINTER HAVEN FL 33884-2634",
+    "homesteaded": false,
+    "realtorName": "Jasmin Vargas",
+    "realtorBrokerage": "La Rosa Realty Winter Garden LLC",
+    "realtorPhone": "(407) 614-5158",
+    "purchaseDate": "2022-12-12",
+    "purchasePrice": 255578,
+    "annualTax": 3052,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "6149 GRAND OAKS DR SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1342,
+        "yearBuilt": 1997,
+        "salePrice": 172000,
+        "saleDate": "2026-01",
+        "pricePerSqft": 128
+      },
+      {
+        "address": "6411 OAK GROVE DR SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1456,
+        "yearBuilt": 1986,
+        "salePrice": 170000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 117
+      },
+      {
+        "address": "3328 FOX RIDGE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1602,
+        "yearBuilt": 1985,
+        "salePrice": 270000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 169
+      },
+      {
+        "address": "5909 GREY FOX DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1456,
+        "yearBuilt": 2025,
+        "salePrice": 257500,
+        "saleDate": "2025-10",
+        "pricePerSqft": 177
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "AUTO-DISCOVERED SNIPE (2026-12-27)! Fits strict <=$40k gap & <=$350k single-income criteria (uME Assumable (Verify FHA) · Indexed on uME). Verify exact FHA terms & listing agent contact.",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B",
+        "districtNote": "Southeast Winter Haven / Cypress Gardens (33884) — top Winter Haven residential corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Chain of Lakes Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Jewett Middle Academy (Magnet)",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Lake Region / Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.4,
+        "grade": "A-",
+        "summary": "Southeast Winter Haven / Lake Daisy (33884) — established lakefront residential area near Cypress Gardens & LEGOLAND",
+        "amenities": [
+          "Lake Daisy / Chain of Lakes",
+          "No HOA Residential Corridor",
+          "Cypress Gardens Blvd Retail",
+          "Jewett Middle Magnet Zone"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-540",
+          "exit": "Cypress Gardens Blvd · US-27 Connector",
+          "distanceMi": 2.4,
+          "driveMins": 6
+        },
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · South Winter Haven",
+          "distanceMi": 3.9,
+          "driveMins": 8
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 2.5,
+          "driveMins": 6
+        },
+        {
+          "name": "ALDI",
+          "detail": "5500 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 2.9,
+          "driveMins": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-6159-peaceful-park-way",
+    "batch": "Broad Net",
+    "address": "6159 Peaceful Park Way",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34714",
+    "county": "Lake",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 395000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1834,
+    "yearBuilt": 2024,
+    "garageSpaces": 1,
+    "waterfront": false,
+    "dom": 411,
+    "hoaMonthly": 180,
+    "mlsId": "O6358858",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/6159-Peaceful-Park-Way-34714/home/189564108",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/858/genMid.O6358858_0.jpg",
+    "apn": "222326001000015100",
+    "altKey": "3935196",
+    "ownerName": "MARTINS LEONARDO O AND LINCOLN",
+    "ownerMailingAddress": "6159 PEACEFUL PARK WAY, CLERMONT, FL, 34714",
+    "homesteaded": false,
+    "realtorName": "Jay Stewart",
+    "realtorBrokerage": "Southern Realty Group LLC",
+    "realtorPhone": "(407) 913-2677",
+    "purchaseDate": "2024-11-26",
+    "purchasePrice": 390000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "6032 BLISSFUL ST",
+        "city": "Clermont",
+        "sqft": 2079,
+        "yearBuilt": 2023,
+        "salePrice": 436507,
+        "saleDate": "2026-10",
+        "pricePerSqft": 210
+      },
+      {
+        "address": "6056 PEACEFUL PARK WAY",
+        "city": "Clermont",
+        "sqft": 1778,
+        "yearBuilt": 2024,
+        "salePrice": 387000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 218
+      },
+      {
+        "address": "6176 SHAVASANA RD",
+        "city": "Clermont",
+        "sqft": 1787,
+        "yearBuilt": 2024,
+        "salePrice": 410000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 229
+      },
+      {
+        "address": "6014 BLISSFUL ST",
+        "city": "Clermont",
+        "sqft": 2079,
+        "yearBuilt": 2023,
+        "salePrice": 439000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 211
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$373,349) @ 6.3% vs Conservative FMV ($388,404) = $15,055 gap (FHA Likely (Verify Clerk)).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "South Clermont / US-27 Corridor (34714) — modern master-planned communities",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Sawgrass Bay Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "South Clermont (34714) — modern master-planned neighborhood near US-27 & SR-429",
+        "amenities": [
+          "411 DOM Extreme Leverage",
+          "Master-Planned Community",
+          "US-27 & SR-429 Access",
+          "Close to Winter Garden & Disney"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · South Clermont",
+          "distanceMi": 1.5,
+          "driveMins": 4
+        },
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 15 New Independence Pkwy",
+          "distanceMi": 6.2,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Kings Ridge",
+          "detail": "4351 S US-27 · Clermont",
+          "distanceMi": 4.1,
+          "driveMins": 8
+        },
+        {
+          "name": "ALDI",
+          "detail": "1650 US-27 · Clermont",
+          "distanceMi": 3.4,
+          "driveMins": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-221-avenue-p-nw",
+    "batch": "Broad Net",
+    "address": "221 Avenue P NW",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 282900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1830,
+    "yearBuilt": 2024,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 74,
+    "hoaMonthly": 0,
+    "mlsId": "O6449573",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/221-Avenue-P-NW-33881/home/182903026",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/221-avenuepnw--O6449573",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/573/genMid.O6449573_0.jpg",
+    "apn": "262820560000000065",
+    "altKey": null,
+    "ownerName": "VAZQUEZ JOSE R",
+    "ownerMailingAddress": "221 AVENUE P NW, WINTER HAVEN FL 33881-4908",
+    "homesteaded": true,
+    "realtorName": "Madeline Rivera",
+    "realtorBrokerage": "Innovation Group Realty LLC",
+    "realtorPhone": "(407) 272-9999",
+    "purchaseDate": "2025-03-15",
+    "purchasePrice": 305000,
+    "annualTax": 3681,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "1736 3RD ST NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1508,
+        "yearBuilt": 2024,
+        "salePrice": 294500,
+        "saleDate": "2025-10",
+        "pricePerSqft": 195
+      },
+      {
+        "address": "220 SEARS AVE NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1785,
+        "yearBuilt": 2025,
+        "salePrice": 268000,
+        "saleDate": "2025-09",
+        "pricePerSqft": 150
+      },
+      {
+        "address": "213 PALMETTO AVE NE",
+        "city": "WINTER HAVEN",
+        "sqft": 2090,
+        "yearBuilt": 1987,
+        "salePrice": 379900,
+        "saleDate": "2025-07",
+        "pricePerSqft": 182
+      },
+      {
+        "address": "1714 2ND ST NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1536,
+        "yearBuilt": 1964,
+        "salePrice": 250000,
+        "saleDate": "2025-07",
+        "pricePerSqft": 163
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$293,071) @ 6.15% vs Conservative FMV ($289,641) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "North Winter Haven (33881) — Chain of Lakes & US-27 / I-4 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lake Alfred / Garden Grove Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Denison Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.1,
+        "grade": "B+",
+        "summary": "North Winter Haven (33881) — Chain of Lakes access, low/no HOA & quick US-27 / I-4 commute",
+        "amenities": [
+          "Chain of Lakes Recreation",
+          "Low / No HOA Living",
+          "US-27 & I-4 Corridor Access",
+          "Downtown Winter Haven Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Winter Haven / I-4 Connector",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 55 · US-27 North (Davenport/Orlando)",
+          "distanceMi": 11.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Northgate Shopping Center",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-297-meadowbrook-blvd",
+    "batch": "Broad Net",
+    "address": "297 Meadowbrook Blvd",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 230000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1426,
+    "yearBuilt": 2020,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 161,
+    "hoaMonthly": 16,
+    "mlsId": "S5153756",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/297-Meadowbrook-Blvd-33881/home/173887240",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/297-meadowbrook-boulevard--S5153756",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/756/genMid.S5153756_0.jpg",
+    "apn": "262802522103001040",
+    "altKey": null,
+    "ownerName": "NIEVES CHRISTINE MARIE VEGA",
+    "ownerMailingAddress": "297 MEADOWBROOK BLVD, WINTER HAVEN FL 33881-9751",
+    "homesteaded": false,
+    "realtorName": "Karina Alfonso",
+    "realtorBrokerage": "LPT Realty",
+    "realtorPhone": "(407) 591-6785",
+    "purchaseDate": "2020-12-17",
+    "purchasePrice": 185999,
+    "annualTax": 3655,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "6336 BAYBERRY BLVD NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1200,
+        "yearBuilt": 1985,
+        "salePrice": 165000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 138
+      },
+      {
+        "address": "6388 LOLLY BAY LOOP NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1539,
+        "yearBuilt": 1992,
+        "salePrice": 190000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 123
+      },
+      {
+        "address": "6379 LOLLY BAY LOOP NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1456,
+        "yearBuilt": 1994,
+        "salePrice": 167500,
+        "saleDate": "2025-07",
+        "pricePerSqft": 115
+      },
+      {
+        "address": "6823 S LAKE HENRY DR NE",
+        "city": "WINTER HAVEN",
+        "sqft": 1152,
+        "yearBuilt": 1989,
+        "salePrice": 210000,
+        "saleDate": "2025-06",
+        "pricePerSqft": 182
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$156,161) @ 2.5% vs Conservative FMV ($176,889) = $20,728 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "North Winter Haven (33881) — Chain of Lakes & US-27 / I-4 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lake Alfred / Garden Grove Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Denison Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.1,
+        "grade": "B+",
+        "summary": "North Winter Haven (33881) — Chain of Lakes access, low/no HOA & quick US-27 / I-4 commute",
+        "amenities": [
+          "Chain of Lakes Recreation",
+          "Low / No HOA Living",
+          "US-27 & I-4 Corridor Access",
+          "Downtown Winter Haven Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Winter Haven / I-4 Connector",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 55 · US-27 North (Davenport/Orlando)",
+          "distanceMi": 11.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Northgate Shopping Center",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-551-lake-smart-blvd",
+    "batch": "Broad Net",
+    "address": "551 Lake Smart Blvd",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 319900,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1936,
+    "yearBuilt": 2020,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 271,
+    "hoaMonthly": 50,
+    "mlsId": "S5146731",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/551-Lake-Smart-Blvd-33881/home/170188976",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/551-lakesmart-boulevard--S5146731",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/731/genMid.S5146731_0.jpg",
+    "apn": "262809530006001320",
+    "altKey": null,
+    "ownerName": "VEGA ARIANA NICOLE SANTIAGO",
+    "ownerMailingAddress": "551 LAKE SMART BLVD, WINTER HAVEN FL 33881-2111",
+    "homesteaded": true,
+    "realtorName": "Kenneth Gonzalez",
+    "realtorBrokerage": "La Rosa Realty CW Properties",
+    "realtorPhone": "(407) 860-2304",
+    "purchaseDate": "2025-05-15",
+    "purchasePrice": 267767,
+    "annualTax": 3870,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "verifiedInterestRate": 2.5,
+    "comps": [
+      {
+        "address": "343 LAKE SMART CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 2110,
+        "yearBuilt": 2020,
+        "salePrice": 295000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 140
+      },
+      {
+        "address": "316 LAKE SMART CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 1950,
+        "yearBuilt": 2022,
+        "salePrice": 215100,
+        "saleDate": "2025-12",
+        "pricePerSqft": 110
+      },
+      {
+        "address": "272 ARBUTHNOT ST",
+        "city": "WINTER HAVEN",
+        "sqft": 1993,
+        "yearBuilt": 2021,
+        "salePrice": 285000,
+        "saleDate": "2026-06",
+        "pricePerSqft": 143
+      },
+      {
+        "address": "281 ARBUTHNOT ST",
+        "city": "WINTER HAVEN",
+        "sqft": 1888,
+        "yearBuilt": 2022,
+        "salePrice": 217600,
+        "saleDate": "2025-11",
+        "pricePerSqft": 115
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "MLS explicitly markets 2.5% assumable mortgage (271 DOM, $1,615/mo est.) — confirm FHA vs. VA with Kenneth Gonzalez! BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$253,409) @ 2.5% vs Conservative FMV ($236,356) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "North Winter Haven (33881) — Chain of Lakes & US-27 / I-4 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lake Alfred / Garden Grove Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Denison Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.1,
+        "grade": "B+",
+        "summary": "North Winter Haven (33881) — Chain of Lakes access, low/no HOA & quick US-27 / I-4 commute",
+        "amenities": [
+          "Chain of Lakes Recreation",
+          "Low / No HOA Living",
+          "US-27 & I-4 Corridor Access",
+          "Downtown Winter Haven Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Winter Haven / I-4 Connector",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 55 · US-27 North (Davenport/Orlando)",
+          "distanceMi": 11.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Northgate Shopping Center",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-624-sarner-pass-way",
+    "batch": "Broad Net",
+    "address": "624 Sarner Pass Way",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 299000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1617,
+    "yearBuilt": 2022,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 107,
+    "hoaMonthly": 92,
+    "mlsId": "TB8547660",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/624-Sarner-Pass-Way-33881/home/177178020",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/624-sarnerpass-way--TB8547660",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/660/genMid.TB8547660_0.jpg",
+    "apn": "262802522104000430",
+    "altKey": null,
+    "ownerName": "PENA ROSSY L",
+    "ownerMailingAddress": "624 SARNER PASS WAY, WINTER HAVEN FL 33881-9421",
+    "homesteaded": true,
+    "realtorName": "Yudelka Perez",
+    "realtorBrokerage": "The Elite Realty Experience",
+    "realtorPhone": "(732) 362-6059",
+    "purchaseDate": "2022-07-15",
+    "purchasePrice": 238501,
+    "annualTax": 3355,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "265 MEADOWBROOK BLVD",
+        "city": "WINTER HAVEN",
+        "sqft": 1866,
+        "yearBuilt": 2020,
+        "salePrice": 225000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 121
+      },
+      {
+        "address": "116 VICTORIA DR",
+        "city": "HAINES CITY",
+        "sqft": 1296,
+        "yearBuilt": 1995,
+        "salePrice": 184900,
+        "saleDate": "2026-04",
+        "pricePerSqft": 143
+      },
+      {
+        "address": "57 STRAPHMORE DR",
+        "city": "HAINES CITY",
+        "sqft": 1344,
+        "yearBuilt": 1996,
+        "salePrice": 165000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 123
+      },
+      {
+        "address": "251 RAMSGATE WAY",
+        "city": "HAINES CITY",
+        "sqft": 1485,
+        "yearBuilt": 2001,
+        "salePrice": 185000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 125
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$217,801) @ 5.1% vs Conservative FMV ($190,161) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "North Winter Haven (33881) — Chain of Lakes & US-27 / I-4 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lake Alfred / Garden Grove Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Denison Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.1,
+        "grade": "B+",
+        "summary": "North Winter Haven (33881) — Chain of Lakes access, low/no HOA & quick US-27 / I-4 commute",
+        "amenities": [
+          "Chain of Lakes Recreation",
+          "Low / No HOA Living",
+          "US-27 & I-4 Corridor Access",
+          "Downtown Winter Haven Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Winter Haven / I-4 Connector",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 55 · US-27 North (Davenport/Orlando)",
+          "distanceMi": 11.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Northgate Shopping Center",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-276-arbuthnot-st",
+    "batch": "Broad Net",
+    "address": "276 Arbuthnot St",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 282000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1420,
+    "yearBuilt": 2021,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 85,
+    "hoaMonthly": 83,
+    "mlsId": "P4940063",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/276-Arbuthnot-St-33881/home/177178153",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/276-arbuthnot-street--P4940063",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/063/genMid.P4940063_0.jpg",
+    "apn": "262808529017000190",
+    "altKey": null,
+    "ownerName": "RODRIGUEZ WANDA YVETTE",
+    "ownerMailingAddress": "HC 2 BOX 11005, YAUCO PR 00698-9693",
+    "homesteaded": true,
+    "realtorName": "Carmen Montes",
+    "realtorBrokerage": "Charles Rutenberg Realty Orlando",
+    "realtorPhone": "(407) 622-2122",
+    "purchaseDate": "2021-08-26",
+    "purchasePrice": 206861,
+    "annualTax": 3297,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "verifiedInterestRate": 3.125,
+    "verifiedRemainingBalance": 221000,
+    "comps": [
+      {
+        "address": "1100 CAREFREE COVE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1362,
+        "yearBuilt": 1969,
+        "salePrice": 186100,
+        "saleDate": "2026-04",
+        "pricePerSqft": 137
+      },
+      {
+        "address": "1013 CAREFREE COVE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1441,
+        "yearBuilt": 1972,
+        "salePrice": 250000,
+        "saleDate": "2025-09",
+        "pricePerSqft": 173
+      },
+      {
+        "address": "525 W HOFFMAN ST",
+        "city": "LAKE ALFRED",
+        "sqft": 1240,
+        "yearBuilt": 1959,
+        "salePrice": 145000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 117
+      },
+      {
+        "address": "135 COLUMBIA ST E",
+        "city": "LAKE ALFRED",
+        "sqft": 1458,
+        "yearBuilt": 1965,
+        "salePrice": 215000,
+        "saleDate": "2025-07",
+        "pricePerSqft": 147
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "MLS explicitly markets 3.125% assumable loan (~$221k balance, $1,568/mo est.) — confirm FHA vs. VA with Carmen Montes! BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$221,000) @ 3.125% vs Conservative FMV ($183,514) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "North Winter Haven (33881) — Chain of Lakes & US-27 / I-4 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lake Alfred / Garden Grove Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Denison Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.1,
+        "grade": "B+",
+        "summary": "North Winter Haven (33881) — Chain of Lakes access, low/no HOA & quick US-27 / I-4 commute",
+        "amenities": [
+          "Chain of Lakes Recreation",
+          "Low / No HOA Living",
+          "US-27 & I-4 Corridor Access",
+          "Downtown Winter Haven Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Winter Haven / I-4 Connector",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 55 · US-27 North (Davenport/Orlando)",
+          "distanceMi": 11.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Northgate Shopping Center",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-86-lake-daisy-blvd",
+    "batch": "Broad Net",
+    "address": "86 Lake Daisy Blvd",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33884",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 254000,
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1826,
+    "yearBuilt": 1990,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 75,
+    "hoaMonthly": 0,
+    "mlsId": "O6449313",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/86-Lake-Daisy-Blvd-33884/home/46127660",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/86-lakedaisy-boulevard--O6449313",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/313/genMid.O6449313_0.jpg",
+    "apn": "272906000000014130",
+    "altKey": null,
+    "ownerName": "TORRES STEVEN",
+    "ownerMailingAddress": "86 LAKE DAISY BLVD, WINTER HAVEN FL 33884-2640",
+    "homesteaded": true,
+    "realtorName": "Steven Torres",
+    "realtorBrokerage": "Dalton Wade Inc.",
+    "realtorPhone": "(407) 592-0698",
+    "purchaseDate": "2020-08-05",
+    "purchasePrice": 205658,
+    "annualTax": 2075,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "3328 FOX RIDGE DR",
+        "city": "WINTER HAVEN",
+        "sqft": 1602,
+        "yearBuilt": 1985,
+        "salePrice": 270000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 169
+      },
+      {
+        "address": "358 LAKE DAISY CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 2119,
+        "yearBuilt": 1999,
+        "salePrice": 250000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 118
+      },
+      {
+        "address": "362 LAKE DAISY CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 1867,
+        "yearBuilt": 2005,
+        "salePrice": 260000,
+        "saleDate": "2025-07",
+        "pricePerSqft": 139
+      },
+      {
+        "address": "6604 SCENIC POINT DR SE",
+        "city": "WINTER HAVEN",
+        "sqft": 1800,
+        "yearBuilt": 2000,
+        "salePrice": 224900,
+        "saleDate": "2025-07",
+        "pricePerSqft": 125
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$171,950) @ 2.75% vs Conservative FMV ($224,179) = $52,229 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B",
+        "districtNote": "Southeast Winter Haven / Cypress Gardens (33884) — top Winter Haven residential corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Chain of Lakes Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Jewett Middle Academy (Magnet)",
+            "rating": "7/10"
+          },
+          {
+            "level": "High",
+            "name": "Lake Region / Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.4,
+        "grade": "A-",
+        "summary": "Southeast Winter Haven / Lake Daisy (33884) — established lakefront residential area near Cypress Gardens & LEGOLAND",
+        "amenities": [
+          "Lake Daisy / Chain of Lakes",
+          "No HOA Residential Corridor",
+          "Cypress Gardens Blvd Retail",
+          "Jewett Middle Magnet Zone"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-540",
+          "exit": "Cypress Gardens Blvd · US-27 Connector",
+          "distanceMi": 2.4,
+          "driveMins": 6
+        },
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · South Winter Haven",
+          "distanceMi": 3.9,
+          "driveMins": 8
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 2.5,
+          "driveMins": 6
+        },
+        {
+          "name": "ALDI",
+          "detail": "5500 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 2.9,
+          "driveMins": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-751-grove-st",
+    "batch": "Broad Net",
+    "address": "751 Grove St",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33881",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 329999,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1867,
+    "yearBuilt": 2023,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 93,
+    "hoaMonthly": 49,
+    "mlsId": "TB8551355",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/751-Grove-St-33881/home/182903341",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/751-grove-street--TB8551355",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/355/genMid.TB8551355_0.jpg",
+    "apn": "262825590017000680",
+    "altKey": null,
+    "ownerName": "CORRALES MIRIAN CRISTINA ALVARADO",
+    "ownerMailingAddress": "10192 DOWDEN RD, ORLANDO FL 32832-5128",
+    "homesteaded": false,
+    "realtorName": "Nellie Martinez",
+    "realtorBrokerage": "Martinez 2 & Associates of FL",
+    "realtorPhone": "(813) 431-8785",
+    "purchaseDate": "2023-07-15",
+    "purchasePrice": 273145,
+    "annualTax": 4801,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "4792 SUMMERFIELD CIR",
+        "city": "WINTER HAVEN",
+        "sqft": 1898,
+        "yearBuilt": 2015,
+        "salePrice": 229900,
+        "saleDate": "2025-12",
+        "pricePerSqft": 121
+      },
+      {
+        "address": "312 INMAN BLVD",
+        "city": "WINTER HAVEN",
+        "sqft": 2008,
+        "yearBuilt": 2023,
+        "salePrice": 307500,
+        "saleDate": "2025-09",
+        "pricePerSqft": 153
+      },
+      {
+        "address": "242 ROSA BLANCA",
+        "city": "WINTER HAVEN",
+        "sqft": 2047,
+        "yearBuilt": 1977,
+        "salePrice": 233500,
+        "saleDate": "2025-07",
+        "pricePerSqft": 114
+      },
+      {
+        "address": "208 LAKE REGION BLVD S",
+        "city": "WINTER HAVEN",
+        "sqft": 2138,
+        "yearBuilt": 2003,
+        "salePrice": 265000,
+        "saleDate": "2025-05",
+        "pricePerSqft": 124
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$256,903) @ 6.4% vs Conservative FMV ($217,930) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "North Winter Haven (33881) — Chain of Lakes & US-27 / I-4 corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Lake Alfred / Garden Grove Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Denison Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.1,
+        "grade": "B+",
+        "summary": "North Winter Haven (33881) — Chain of Lakes access, low/no HOA & quick US-27 / I-4 commute",
+        "amenities": [
+          "Chain of Lakes Recreation",
+          "Low / No HOA Living",
+          "US-27 & I-4 Corridor Access",
+          "Downtown Winter Haven Dining"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · Winter Haven / I-4 Connector",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 55 · US-27 North (Davenport/Orlando)",
+          "distanceMi": 11.8,
+          "driveMins": 18
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Northgate Shopping Center",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 2.6,
+          "driveMins": 6
+        },
+        {
+          "name": "Publix at Winter Haven Square",
+          "detail": "6031 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-725-laurel-way",
+    "batch": "Broad Net",
+    "address": "725 Laurel Way",
+    "city": "Casselberry",
+    "area": "Casselberry",
+    "state": "FL",
+    "zip": "32707",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 375000,
+    "beds": 4,
+    "baths": 2,
+    "sqft": 1454,
+    "yearBuilt": 1973,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 2,
+    "hoaMonthly": 280,
+    "mlsId": "O6465032",
+    "listingUrl": "https://www.redfin.com/FL/Casselberry/725-Laurel-Way-32707/home/46393644",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/032/genMid.O6465032_0.jpg",
+    "apn": "1521305010C000120",
+    "altKey": null,
+    "ownerName": "DIAZ, RAYMOND & BOURCIER, NATA",
+    "ownerMailingAddress": "725 LAUREL WAY, CASSELBERRY, FL, 32707",
+    "homesteaded": false,
+    "realtorName": "Franshely Calero",
+    "realtorBrokerage": "Coldwell Banker Realty",
+    "realtorPhone": "(786) 472-0738",
+    "purchaseDate": "2026-01-15",
+    "purchasePrice": 369000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "525 E FOOTHILL WAY",
+        "city": "CASSELBERRY",
+        "sqft": 1492,
+        "yearBuilt": 1970,
+        "salePrice": 295000,
+        "saleDate": "2026-02",
+        "pricePerSqft": 198
+      },
+      {
+        "address": "103 BLUE HERON LN",
+        "city": "CASSELBERRY",
+        "sqft": 1559,
+        "yearBuilt": 1973,
+        "salePrice": 365900,
+        "saleDate": "2026-01",
+        "pricePerSqft": 235
+      },
+      {
+        "address": "617 DEER RUN CT",
+        "city": "CASSELBERRY",
+        "sqft": 1614,
+        "yearBuilt": 1981,
+        "salePrice": 446000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 276
+      },
+      {
+        "address": "1148 GALAHAD DR",
+        "city": "CASSELBERRY",
+        "sqft": 1645,
+        "yearBuilt": 1971,
+        "salePrice": 410000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 249
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-27",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$358,434) @ 6.25% vs Conservative FMV ($336,140) = $0 gap (FHA Likely (Verify Clerk)).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Public Schools — Casselberry / Winter Park border (32707)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Red Bug / Casselberry Elem",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "South Seminole Academy",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Lake Howell High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "Casselberry (32707) — A-rated Seminole County minutes from Winter Park, SR-436 & US-17/92",
+        "amenities": [
+          "A-Rated Seminole Schools",
+          "Fresh 2-DOM Listing",
+          "Minutes to Winter Park & Maitland",
+          "SR-436 & SR-417 Access"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 41 Red Bug Lake Rd",
+          "distanceMi": 3.1,
+          "driveMins": 7
+        },
+        {
+          "name": "US-17/92",
+          "exit": "Semoran Blvd / Casselberry",
+          "distanceMi": 1.4,
+          "driveMins": 4
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Casselberry Commons",
+          "detail": "1455 SR-436 · Casselberry",
+          "distanceMi": 1.5,
+          "driveMins": 4
+        },
+        {
+          "name": "Target",
+          "detail": "4410 S US-17/92 · Casselberry",
+          "distanceMi": 2,
+          "driveMins": 5
+        }
+      ]
+    }
+  },
+  {
     "id": "prop-715-sw-avenue-b-sw",
     "batch": "Snipe List",
     "address": "715 SW Avenue B SW",

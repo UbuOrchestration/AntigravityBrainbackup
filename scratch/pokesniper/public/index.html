@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PokéSniper — Modern Sealed Snipedex (8767)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Top Telemetry Header -->
+  <header class="app-header">
+    <div class="brand-group" id="brand-reset" title="Reset filters & return to Tier List / Radar">
+      <div class="brand-mark">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="PokéSniper Reticle">
+          <defs>
+            <linearGradient id="sniperGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#00f5d4" />
+              <stop offset="52%" stop-color="#1ea8ff" />
+              <stop offset="100%" stop-color="#f59e0b" />
+            </linearGradient>
+          </defs>
+          <rect x="2.5" y="2.5" width="43" height="43" rx="12" fill="#0b1120" stroke="url(#sniperGrad)" stroke-width="2" />
+          <circle cx="24" cy="24" r="12.5" stroke="url(#sniperGrad)" stroke-width="1.9" />
+          <path d="M11.5 24H18.5M29.5 24H36.5M24 11.5V16.5M24 31.5V36.5" stroke="#00f5d4" stroke-width="1.9" stroke-linecap="round" />
+          <circle cx="24" cy="24" r="4.3" fill="#0b1120" stroke="#f59e0b" stroke-width="2" />
+          <circle cx="24" cy="24" r="1.7" fill="#00f5d4" />
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">POKÉSNIPER <span class="port-chip mono">:8767</span></div>
+        <div class="brand-sub mono">MODERN SEALED SNIPEDEX · DIRECT BUY / OFFER RADAR</div>
+      </div>
+    </div>
+
+    <nav class="header-nav" aria-label="Primary Views">
+      <button class="nav-tab active" data-tab="tiers" id="tab-btn-tiers">
+        <i class="fa-solid fa-ranking-star"></i>
+        <span>Desirability Tier List</span>
+        <span class="nav-badge mono" id="badge-tier-radar">0</span>
+      </button>
+      <button class="nav-tab" data-tab="radar" id="tab-btn-radar">
+        <i class="fa-solid fa-crosshairs"></i>
+        <span>Snipedex Grid</span>
+        <span class="nav-badge mono" id="badge-grid-radar">0</span>
+      </button>
+      <button class="nav-tab" data-tab="hunt" id="tab-btn-hunt">
+        <i class="fa-solid fa-bolt"></i>
+        <span>1-Click Snipe Links</span>
+        <span class="nav-badge nav-badge-muted mono">23 SETS</span>
+      </button>
+      <button class="nav-tab" data-tab="junk" id="tab-btn-junk">
+        <i class="fa-solid fa-shield-virus"></i>
+        <span>Junk &amp; Traps Blocked</span>
+        <span class="nav-badge nav-badge-danger mono" id="badge-junk-count">0</span>
+      </button>
+    </nav>
+
+    <div class="header-actions">
+      <div class="status-pill" id="api-status-pill" title="Live eBay Browse API Status">
+        <span class="status-dot" id="api-dot"></span>
+        <span class="mono" id="api-status-text">CONNECTING...</span>
+      </div>
+      <button class="btn btn-primary" id="btn-live-scan" title="Run fresh live eBay US scan across all 23 modern sets">
+        <i class="fa-solid fa-satellite-dish" id="scan-icon"></i>
+        <span id="scan-btn-label">Scan Live eBay</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- Top KPI Bar -->
+    <section class="kpi-bar">
+      <div class="kpi-card">
+        <div class="kpi-label">LIVE SNIPE RADAR (#)</div>
+        <div class="kpi-val mono text-teal">
+          <span id="kpi-radar-total">0</span>
+          <span class="kpi-sub">clean sealed boxes</span>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">AT / BELOW OFFICIAL MSRP</div>
+        <div class="kpi-val mono text-green">
+          <span id="kpi-sub-msrp">0</span>
+          <span class="kpi-sub">sub-MSRP snipes</span>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">INSTANT BEST-OFFER TARGETS</div>
+        <div class="kpi-val mono text-amber">
+          <span id="kpi-best-offer">0</span>
+          <span class="kpi-sub">accepting offers now</span>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">LOWEST $/PACK ON RADAR</div>
+        <div class="kpi-val mono" id="kpi-lowest-pack-wrap">
+          <span class="text-blue" id="kpi-lowest-pack">—</span>
+          <a href="#" target="_blank" rel="noopener" class="kpi-direct-link hidden" id="kpi-lowest-pack-link">Buy/Offer ↗</a>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">JUNK / FAKE TRAPS BLOCKED</div>
+        <div class="kpi-val mono text-red">
+          <span id="kpi-blocked-total">0</span>
+          <span class="kpi-sub">excluded from (#)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 1: DESIRABILITY TIER LIST ==================== -->
+    <section id="view-tiers" class="tab-view active">
+      <div class="info-banner">
+        <div class="info-banner-left">
+          <i class="fa-solid fa-shield-halved text-teal"></i>
+          <div>
+            <strong>Sealed Integrity Shield Active:</strong> Open/no-pack junk (<span class="mono">OPEN · No Packs</span>, <span class="mono">EMPTY BOX</span>) and counterfeit traps (such as fake <span class="mono">English 36-Pack Special Set Booster Boxes</span>) are automatically excluded from all <span class="mono text-teal">(#)</span> availability counts.
+            Click any <span class="mono text-teal">(# &gt; 0)</span> card to filter the Snipedex Grid, click any <span class="mono text-amber">Best Deal ↗</span> link to jump straight to the product sales page to buy/offer, or click any <span class="mono">(0)</span> set to launch 1-Click Snipe Links.
+          </div>
+        </div>
+        <div class="scan-timestamp mono" id="last-scan-label">Last Scan: —</div>
+      </div>
+
+      <!-- 1. SEALED BOX / PACK FORMAT PRIORITY -->
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-solid fa-boxes-stacked text-teal"></i> 1. Sealed Box / Pack Format Priority — Radar <span class="mono text-teal" id="format-total-badge">(0)</span></h2>
+            <p class="muted">Click any format row to filter live sealed deals, or click the direct <strong class="text-amber">Lowest Live Sales Page ↗</strong> button to buy/offer immediately.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="tier-table" id="format-priority-table">
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Sealed Format</th>
+                <th>Official MSRP</th>
+                <th>Why We Snipe It</th>
+                <th>Lowest Live Sales Page (1-Click Buy/Offer)</th>
+                <th class="text-right">Radar (#)</th>
+              </tr>
+            </thead>
+            <tbody id="format-priority-tbody">
+              <!-- Populated by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 2. MODERN SET DESIRABILITY TIER LIST (23 SETS) -->
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-solid fa-fire-flame-curved text-amber"></i> 2. Modern Set Desirability Tier List (All 23 Sets) — Radar <span class="mono text-teal" id="sets-total-badge">(0)</span></h2>
+            <p class="muted">Covers all Scarlet &amp; Violet (<span class="mono">#SV01–#SV10.5</span>) &amp; 2026 Mega Evolution (<span class="mono">#ME01–#ME06, #ME30</span>) releases. Click any set card to filter live inventory or open 1-click marketplace snipes.</p>
+          </div>
+        </div>
+        <div id="set-tiers-container" class="tier-bands-stack">
+          <!-- S / A / B / C Tier Bands populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: SNIPEDEX GRID (LIVE RADAR) ==================== -->
+    <section id="view-radar" class="tab-view">
+      <!-- Filter & Search Controls -->
+      <div class="filter-bar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="radar-search" placeholder="Search set, code (#SV08.5, #ME02), box format, seller..." autocomplete="off" />
+        </div>
+
+        <select id="filter-tier" class="filter-select" aria-label="Filter by Tier">
+          <option value="ALL">All Tiers (S–C)</option>
+          <option value="S">S-Tier · Grails</option>
+          <option value="A">A-Tier · High Chases</option>
+          <option value="B">B-Tier · Solid Targets</option>
+          <option value="C">C-Tier · Sub-MSRP</option>
+        </select>
+
+        <select id="filter-set" class="filter-select" aria-label="Filter by Set">
+          <option value="ALL">All 23 Modern Sets</option>
+        </select>
+
+        <select id="filter-format" class="filter-select" aria-label="Filter by Sealed Format">
+          <option value="ALL">All 6 Sealed Formats</option>
+        </select>
+
+        <select id="filter-verdict" class="filter-select" aria-label="Filter by Deal Type">
+          <option value="ALL">All Snipe Radar Deals</option>
+          <option value="UNDER_MSRP">At / Under Official MSRP</option>
+          <option value="GRAIL_SNIPE">Grail Discount Snipes</option>
+          <option value="BELOW_MARKET">Below Market Value</option>
+          <option value="OFFER_TARGET">Best Offer Targets</option>
+        </select>
+
+        <label class="toggle-chip" title="Only show listings with eBay Best Offer enabled">
+          <input type="checkbox" id="filter-best-offer" />
+          <span>Best Offer Only</span>
+        </label>
+
+        <label class="toggle-chip" title="Also include at-market reference comps">
+          <input type="checkbox" id="filter-include-watch" />
+          <span>+ Market Comps</span>
+        </label>
+
+        <select id="filter-sort" class="filter-select" aria-label="Sort Radar">
+          <option value="score-desc">Sort: Highest Snipe Score</option>
+          <option value="market-pct-asc">Sort: Biggest % Below Market</option>
+          <option value="msrp-pct-asc">Sort: Biggest % Below MSRP</option>
+          <option value="pack-asc">Sort: Lowest $/Pack</option>
+          <option value="price-asc">Sort: Lowest Landed $</option>
+        </select>
+
+        <button class="btn btn-ghost" id="btn-clear-filters" title="Clear all filters">
+          <i class="fa-solid fa-rotate-left"></i> Reset
+        </button>
+      </div>
+
+      <!-- Active Filter Breadcrumb -->
+      <div id="active-filter-banner" class="active-filter-banner hidden">
+        <span id="active-filter-text">Filtered view</span>
+        <div class="active-filter-actions">
+          <button class="btn btn-sm btn-secondary" id="btn-open-filtered-hunt">
+            <i class="fa-solid fa-bolt"></i> 1-Click Cross-Market Hunt
+          </button>
+          <button class="btn btn-sm btn-ghost" id="btn-banner-reset">Show All Radar</button>
+        </div>
+      </div>
+
+      <!-- Snipedex Product Cards Grid -->
+      <div id="radar-grid" class="snipe-grid">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: 1-CLICK CROSS-MARKET HUNT MATRIX ==================== -->
+    <section id="view-hunt" class="tab-view">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-solid fa-bolt text-amber"></i> 1-Click Cross-Market Snipe Launchpad (All 23 Modern Sets)</h2>
+            <p class="muted">Every link opens a pre-filtered live marketplace search (excluding empty boxes, no-pack listings, and foreign-language sets) sorted by Newly Listed or Best Offer so you can snipe casual closets first.</p>
+          </div>
+          <input type="text" id="hunt-search" class="compact-search" placeholder="Filter 23 sets..." />
+        </div>
+        <div class="table-wrap">
+          <table class="tier-table" id="hunt-matrix-table">
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Set &amp; Code</th>
+                <th>Headliner Chase</th>
+                <th>Radar (#)</th>
+                <th>Direct 1-Click Marketplace Snipe Searches</th>
+              </tr>
+            </thead>
+            <tbody id="hunt-matrix-tbody">
+              <!-- Populated by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: BLOCKED JUNK & COUNTERFEIT SHIELD ==================== -->
+    <section id="view-junk" class="tab-view">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-solid fa-shield-virus text-red"></i> Blocked Open / No-Pack Junk &amp; Counterfeit Traps</h2>
+            <p class="muted">These listings were caught during live scans (or manually moved to Junk) and are <strong>100% excluded</strong> from your Snipe Radar and <span class="mono">(#)</span> availability counts.</p>
+          </div>
+        </div>
+        <div id="junk-grid" class="junk-list">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 1-CLICK SNIPE LINKS MODAL (Opens when clicking any (0) Set or "Hunt Links" button) -->
+  <div class="modal-backdrop hidden" id="hunt-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow mono" id="modal-set-code">#SV03.5 · S-TIER</div>
+          <h3 id="modal-set-title">Pokémon 151 — 1-Click Snipe Links</h3>
+          <p class="muted" id="modal-set-chase">Headliner chase</p>
+        </div>
+        <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-quick-row">
+          <button class="btn btn-primary" id="modal-rescan-set-btn">
+            <i class="fa-solid fa-satellite-dish"></i> Deep-Scan This Set Live on eBay
+          </button>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-amber" id="modal-ebay-bo-btn">
+            <i class="fa-solid fa-hand-holding-dollar"></i> eBay Best Offer Listings ↗
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary" id="modal-ebay-new-btn">
+            <i class="fa-solid fa-clock"></i> eBay Newly Listed ↗
+          </a>
+        </div>
+
+        <div class="modal-marketplaces" id="modal-closet-links">
+          <!-- Poshmark / Depop / Mercari / TCGplayer links -->
+        </div>
+
+        <h4 class="modal-subhead">Format-Specific Direct Searches &amp; Benchmarks</h4>
+        <div id="modal-formats-list" class="modal-formats-grid">
+          <!-- Per-format MSRP vs Market Est + Direct eBay/Poshmark/Mercari links -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script id="embedded-snapshot" type="application/json">null</script>
+  <script src="js/app.js"></script>
+</body>
+</html>

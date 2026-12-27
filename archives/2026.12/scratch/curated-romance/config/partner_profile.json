@@ -20,7 +20,18 @@
       "evenings": "High fatigue due to baby crying all day and refusing to be set down (arms-free deficit) + dinner preparation rush"
     },
     "health_goals": "Both actively working on weight loss; focus on lower-carb, higher-protein meals and portion-controlled treats",
-    "childcare_status": "No babysitting available right now; all outings must be ultra low-friction or executed at home after baby bedtime"
+    "childcare_status": "No babysitting available right now; all outings must be ultra low-friction or executed at home after baby bedtime",
+    "outing_and_stroller_constraints": {
+      "hard_rule": "Avoid packed historic downtown cores, narrow sidewalks, cramped shops, and congested street festivals on weekends/holidays (lesson learned from Downtown Mount Dora on Dec 26, 2026).",
+      "top_hit": "Nature boardwalks (e.g., Palm Island Park boardwalk)—flat, smooth wooden boardwalks, wildlife/nature immersion, quiet, and effortless with a stroller.",
+      "preferred_venues": [
+        "Elevated nature boardwalks (e.g., Orlando Wetlands Cypress Boardwalk, Blue Spring State Park boardwalk, Palm Island Park)",
+        "Wide paved park trails and botanical gardens with low foot traffic",
+        "Spacious open-air yards and large patios with easy stroller clearance",
+        "Venues with dedicated parking lots outside dense downtown chokepoints"
+      ],
+      "timing_rule": "If suggesting a popular market or town center, explicitly note off-peak arrival windows (e.g., before 9:30 AM) or provide a spacious perimeter alternative."
+    }
   },
   "love_languages": [
     "Acts of Service",

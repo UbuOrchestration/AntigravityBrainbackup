@@ -49,30 +49,19 @@
         </select>
       </div>
 
-      <div class="filter-pill">
-        <i class="fa-solid fa-location-dot"></i>
-        <select id="filter-city" aria-label="City">
-          <option value="ALL">All Target Areas</option>
-          <option value="Winter Haven">Winter Haven</option>
-          <option value="Winter Park">Winter Park</option>
-          <option value="Maitland">Maitland</option>
-          <option value="Oviedo">Oviedo</option>
-          <option value="Winter Springs">Winter Springs</option>
-          <option value="Alafaya">Alafaya</option>
-          <option value="East Orlando / UCF">East Orlando / UCF</option>
-          <option value="Conway / Lee Vista">Conway / Lee Vista</option>
-          <option value="Lake Mary">Lake Mary</option>
-          <option value="Longwood">Longwood</option>
-          <option value="Altamonte Springs">Altamonte Springs</option>
-          <option value="Casselberry">Casselberry</option>
-          <option value="Sanford">Sanford</option>
-          <option value="Winter Garden">Winter Garden</option>
-          <option value="Ocoee">Ocoee</option>
-          <option value="Clermont">Clermont</option>
-          <option value="Minneola">Minneola</option>
-          <option value="Lake Nona">Lake Nona</option>
-          <option value="Hunters Creek">Hunters Creek</option>
-        </select>
+      <div class="filter-pill area-dropdown-wrap" id="area-dropdown-wrap">
+        <button type="button" class="area-dropdown-btn" id="area-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+          <i class="fa-solid fa-location-dot"></i>
+          <span id="area-dropdown-label">Target Areas (All)</span>
+          <i class="fa-solid fa-chevron-down area-caret"></i>
+        </button>
+        <div class="area-dropdown-menu" id="area-dropdown-menu" role="menu" aria-label="Target Areas">
+          <div class="area-dropdown-actions">
+            <button type="button" class="area-act-btn" id="btn-areas-all">Check All</button>
+            <button type="button" class="area-act-btn" id="btn-areas-none">Uncheck All</button>
+          </div>
+          <div class="area-checkbox-list" id="area-checkbox-list"></div>
+        </div>
       </div>
 
       <div class="filter-pill">
