@@ -140,6 +140,7 @@
     "safeCloseDate": "",
     "standingRules": "$5,000+ in qualifying direct deposits must land within 28 days of the first direct deposit posting. $0 monthly fees and no early closure fee.",
     "status": "In Progress",
-    "notes": "Opened 12/28/2026. The 28-day clock starts automatically when you log your first direct deposit."
+    "notes": "Opened 12/28/2026. The 28-day clock starts automatically when you log your first direct deposit.",
+    "ddEntries": []
   }
 ]
