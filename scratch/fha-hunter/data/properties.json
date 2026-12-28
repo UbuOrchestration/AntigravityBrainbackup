@@ -1,5 +1,147 @@
 [
   {
+    "id": "prop-101-n-somerset-ct",
+    "batch": "Broad Net",
+    "address": "101 N Somerset Ct",
+    "city": "Sanford",
+    "area": "Sanford",
+    "state": "FL",
+    "zip": "32773",
+    "county": "Seminole",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 320000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1493,
+    "yearBuilt": 1989,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 17,
+    "hoaMonthly": 29,
+    "mlsId": "O6462002",
+    "listingUrl": "https://www.redfin.com/FL/Sanford/101-N-Somerset-Ct-32773/home/46364474",
+    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/101-somerset-court--O6462002",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/002/genMid.O6462002_0.jpg",
+    "apn": "07203150600000440",
+    "altKey": null,
+    "ownerName": "URBINA, LILIAM P",
+    "ownerMailingAddress": "101 N SOMERSET CT, SANFORD, FL, 32773",
+    "homesteaded": true,
+    "realtorName": "Dominick Florio",
+    "realtorBrokerage": "RE/MAX Town & Country Realty",
+    "realtorPhone": "(321) 377-4045",
+    "purchaseDate": "2020-07-27",
+    "purchasePrice": 290710,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "278 CARINA CIR",
+        "city": "SANFORD",
+        "sqft": 1372,
+        "yearBuilt": 2013,
+        "salePrice": 254000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 185
+      },
+      {
+        "address": "229 CARINA CIR",
+        "city": "SANFORD",
+        "sqft": 1589,
+        "yearBuilt": 2012,
+        "salePrice": 215000,
+        "saleDate": "2026-04",
+        "pricePerSqft": 135
+      },
+      {
+        "address": "102 N HAMPTON CT",
+        "city": "SANFORD",
+        "sqft": 1354,
+        "yearBuilt": 1990,
+        "salePrice": 320000,
+        "saleDate": "2025-12",
+        "pricePerSqft": 236
+      },
+      {
+        "address": "120 SANORA BLVD",
+        "city": "SANFORD",
+        "sqft": 1637,
+        "yearBuilt": 1972,
+        "salePrice": 360000,
+        "saleDate": "2025-10",
+        "pricePerSqft": 220
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-28",
+    "notes": "PRIME JULY 2020 COVID-ERA (~2.85%) BROAD NET GEM (1,493 SF — JUST 7 SF UNDER SNIPE FLOOR)! Ultra-low $29/mo HOA, homesteaded individual owner, indexed on uME -> Est. Bal ~$243k vs. Conservative FMV $269k = $26k gap & ONLY ~$1,894/mo all-in! Call Dominick Florio (RE/MAX Town & Country Realty) at (321) 377-4045 to confirm FHA vs. VA & exact rate.",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Schools — East Sanford / SR-417 corridor (32773)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Pine Crest / Layer Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford Middle (Magnet)",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32773) — Prime July 2020 COVID-era (~2.85%) SFH with $29/mo HOA, indexed on uME, ONLY 7 SF under Snipe floor!",
+        "amenities": [
+          "Prime Jul 2020 ~2.85% COVID Rate Window",
+          "Ultra-Low HOA ($29/mo) · SFH",
+          "Indexed on uME Assumable Index",
+          "Est. Monthly ONLY ~$1,894/mo · $26k Gap @ FMV"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 49 Lake Jesup / Sanford",
+          "distanceMi": 2.8,
+          "driveMins": 6
+        },
+        {
+          "name": "US-17/92",
+          "exit": "S Orlando Dr · Sanford / Winter Springs",
+          "distanceMi": 3.1,
+          "driveMins": 7
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 3.4,
+          "driveMins": 7
+        },
+        {
+          "name": "ALDI",
+          "detail": "3655 S Orlando Dr · Sanford",
+          "distanceMi": 3.6,
+          "driveMins": 8
+        }
+      ]
+    }
+  },
+  {
     "id": "prop-3184-royal-tern-dr",
     "batch": "Snipe List",
     "address": "3184 Royal Tern Dr",
