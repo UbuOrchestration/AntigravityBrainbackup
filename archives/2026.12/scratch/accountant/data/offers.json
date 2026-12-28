@@ -17,7 +17,8 @@
     "florida": "Yes",
     "restrictions": "Requires a business or sole proprietorship (e.g., matches your Blue Business Amex eligibility). Nationwide; no hard credit pull.",
     "sourceUrl": "https://relayfi.com",
-    "notes": "New 12/28 scan. Easy $100 filler if eligible for business accounts."
+    "notes": "New 12/28 scan. Easy $100 filler if eligible for business accounts.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -37,7 +38,8 @@
     "florida": "Yes",
     "restrictions": "Available in AL, FL, NJ, NY. No Valley personal checking in past 12 months.",
     "sourceUrl": "https://www.valley.com",
-    "notes": "New 12/28 scan. Smaller $100 payout."
+    "notes": "New 12/28 scan. Smaller $100 payout.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -57,7 +59,8 @@
     "florida": "Yes",
     "restrictions": "Available in AL, CO, FL, GA, NC, SC, TX, VA. No SouthState personal checking in past 12 months; keep account open in same product until payout.",
     "sourceUrl": "https://www.southstatebank.com",
-    "notes": "New 12/28 scan. Low hurdle: auto-draft of $25+ can substitute for the $250 direct deposit requirement."
+    "notes": "New 12/28 scan. Low hurdle: auto-draft of $25+ can substitute for the $250 direct deposit requirement.",
+    "debitPurchasesRequired": true
   },
   {
     "category": "Checking",
@@ -77,7 +80,8 @@
     "florida": "Yes",
     "restrictions": "Available to FL and GA residents. Must not have owned/closed a Seacoast personal checking or savings account in the past 12 months.",
     "sourceUrl": "https://www.seacoastbank.com",
-    "notes": "New 12/28 scan. Also runs up to $600 Business Checking promo (BIZ600/BIZ300)."
+    "notes": "New 12/28 scan. Also runs up to $600 Business Checking promo (BIZ600/BIZ300).",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -97,7 +101,8 @@
     "florida": "Verify",
     "restrictions": "Holiday \"Start the Season\" promo; county membership eligibility in West Coast FL counties (Hillsborough/Pinellas/nearby; no military requirement).",
     "sourceUrl": "https://www.fwccu.com",
-    "notes": "Seasonal holiday promo — verify end date and county eligibility."
+    "notes": "Seasonal holiday promo — verify end date and county eligibility.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -117,7 +122,8 @@
     "florida": "Verify",
     "restrictions": "Must live, work, worship, or attend school in served North/Central FL counties (no military requirement). New members only.",
     "sourceUrl": "https://www.flcu.org",
-    "notes": "Low $500 DD threshold. Confirm promo code 26CHK300 is still active around year-end."
+    "notes": "Low $500 DD threshold. Confirm promo code 26CHK300 is still active around year-end.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -128,7 +134,7 @@
     "product": "VyStar+ Checking",
     "bonusAmount": 425,
     "bonusLabel": "Up to $425 (tiered)",
-    "requirement": "Open VyStar+ Checking via promo link; tiered payout across opening ($25), recurring direct deposits, and debit card transactions",
+    "requirement": "Open VyStar+ Checking ($25) + $1,000/mo recurring DD AND 15 debit card transactions in 90 days ($150); remaining up to $250 via referrals",
     "timeframe": "60-90 days",
     "directDepositRequired": true,
     "minDeposit": 0,
@@ -137,7 +143,8 @@
     "florida": "Yes",
     "restrictions": "Open to anyone living or working in FL or GA (no military requirement). Cannot have closed a VyStar checking account in past 30 days.",
     "sourceUrl": "https://www.vystarcu.org",
-    "notes": "URGENT (3 DAYS LEFT): Expires 12/31/2026. Open to FL/GA residents or workers."
+    "notes": "Hidden by default: core bonus tier requires 15 debit card transactions.",
+    "debitPurchasesRequired": true
   },
   {
     "category": "Checking",
@@ -157,7 +164,8 @@
     "florida": "Yes",
     "restrictions": "Available in FL, IN, KY, OH, TN. New personal checking customers (none in past 12 months); keep open 6 months.",
     "sourceUrl": "https://www.republicbank.com",
-    "notes": "URGENT (3 DAYS LEFT): Expires 12/31/2026. Code ADV; 3+ ACH DDs + 10+ debit POS purchases in 90d."
+    "notes": "URGENT (3 DAYS LEFT): Expires 12/31/2026. Code ADV; 3+ ACH DDs + 10+ debit POS purchases in 90d.",
+    "debitPurchasesRequired": true
   },
   {
     "id": "offer-chase",
@@ -182,7 +190,8 @@
     "receivedDate": "week of 2026-11-23",
     "cooldown": true,
     "cooldownYears": 2,
-    "closeDate": ""
+    "closeDate": "",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-truist",
@@ -202,7 +211,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Must use promo code. Ineligible if you had a Truist personal checking account closed on/after 07/14/2025.",
-    "notes": ""
+    "notes": "",
+    "debitPurchasesRequired": true
   },
   {
     "id": "offer-boa",
@@ -223,7 +233,8 @@
     "florida": "Yes",
     "restrictions": "Open online via promo page",
     "notes": "Bonus reportedly received (amount not recorded). Account being closed week of 2026-11-30. This is the checking account only; the BofA interest-free card balance is unaffected.",
-    "receivedDate": "week of 2026-11-23"
+    "receivedDate": "week of 2026-11-23",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-regions",
@@ -243,7 +254,9 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Must REGISTER for the offer online BEFORE opening (registration ends 12/31/2026; account must be opened by 1/31/2027)",
-    "notes": "URGENT (3 DAYS LEFT): Register online by 12/31/2026 (code EZV3F2M); open account by 01/31/2027. $1,000+ ACH DD in 90d."
+    "notes": "VERIFIED LIVE ON REGIONS.COM (12/28/2026): Use the direct registration link (?promo=EZV3F2M) by 12/31/2026 (NOT the 10-digit mailer page). Open by 01/31/2027; $1,000+ ACH DD in 90d.",
+    "debitPurchasesRequired": false,
+    "promoUrl": "https://www.regions.com/promo/pm/switch-to-regions?promo=EZV3F2M"
   },
   {
     "id": "offer-bmo",
@@ -263,7 +276,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Florida is on BMO's eligible-state list; primary applicant must live in an eligible state",
-    "notes": "Extended through 03/02/2027. FL eligible; $100/mo x 6 months with $1,000+/mo DD."
+    "notes": "Extended through 03/02/2027. FL eligible; $100/mo x 6 months with $1,000+/mo DD.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-td",
@@ -283,7 +297,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "STRICT: ineligible if you have EVER received a prior TD checking bonus, or have/closed TD checking within 12 months",
-    "notes": ""
+    "notes": "",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-wf",
@@ -303,7 +318,8 @@
     "lastChecked": "2026-11-28",
     "florida": "Yes",
     "restrictions": "New customers only",
-    "notes": "Wells Fargo checking account CLOSED (bonus amount not recorded). Reflect card debt-watch entry is separate and unchanged."
+    "notes": "Wells Fargo checking account CLOSED (bonus amount not recorded). Reflect card debt-watch entry is separate and unchanged.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-citi",
@@ -323,7 +339,8 @@
     "lastChecked": "2026-12-10",
     "florida": "Verify",
     "restrictions": "Reported market limitations in Florida for standard Citi checking bonuses. Enter your FL ZIP on Citi's promo page to confirm before applying.",
-    "notes": ""
+    "notes": "",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-pnc",
@@ -343,7 +360,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Ineligible if you have PNC consumer checking, closed one in the past 12 months, or got a PNC bonus in the past 24 months.",
-    "notes": "Expires 01/07/2027. Public top tier $400 ($5,000 DD in 60d); $100 lower tier ($500 DD)."
+    "notes": "Expires 01/07/2027. Public top tier $400 ($5,000 DD in 60d); $100 lower tier ($500 DD).",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-53",
@@ -363,7 +381,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "No Fifth Third checking account closed within the past 13 months. Use offer code.",
-    "notes": "NEW YEAR DEADLINE: $300 tier expires 01/04/2027 ($500+ DD in 90d). Some bundle links (+$150 w/ $5k new money) run through 03/31/2027."
+    "notes": "NEW YEAR DEADLINE: $300 tier expires 01/04/2027 ($500+ DD in 90d). Some bundle links (+$150 w/ $5k new money) run through 03/31/2027.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-flagstar",
@@ -383,7 +402,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Yes",
     "restrictions": "One bonus per household; early-closure fee/clawback within 180 days",
-    "notes": ""
+    "notes": "",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-hancock",
@@ -403,7 +423,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Verify",
     "restrictions": "Branch-footprint limited (Florida panhandle/Gulf areas); one bonus per household per 2 years; $20 fee if closed in 180 days",
-    "notes": "Direct-deposit minimum varies by promo; confirm current terms."
+    "notes": "Direct-deposit minimum varies by promo; confirm current terms.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-firsthorizon",
@@ -423,7 +444,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Verify",
     "restrictions": "Must live within ~50 miles of a First Horizon banking center; no checking with them in past 18-24 months; Zelle does not count",
-    "notes": "Private Client tier ($1k-$3k) reportedly ends late Oct 2026."
+    "notes": "Private Client tier ($1k-$3k) reportedly ends late Oct 2026.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-huntington",
@@ -443,7 +465,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Florida is listed in Huntington's eligible states. No Huntington checking in past 12 months; confirm your ZIP on the offer page.",
-    "notes": "Expires 01/15/2027. FL explicitly eligible."
+    "notes": "Expires 01/15/2027. FL explicitly eligible.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-sofi",
@@ -463,7 +486,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Online bank, nationwide",
-    "notes": "Extended/active through 12/31/2027: $50 ($1,000-$4,999 DD) or $400 ($5,000+ DD) within 25-day window."
+    "notes": "Extended/active through 12/31/2027: $50 ($1,000-$4,999 DD) or $400 ($5,000+ DD) within 25-day window.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-chime",
@@ -483,7 +507,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Yes",
     "restrictions": "Nationwide fintech; offers vary/referral-based",
-    "notes": "Amount reported by an aggregator; confirm."
+    "notes": "Amount reported by an aggregator; confirm.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-capone",
@@ -503,7 +528,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Nationwide online; strict lookback rules if you held a 360 Checking account in recent years.",
-    "notes": "Updated 12/28/2026: code DEBIT250 requires debit purchases instead of direct deposit. Expires 01/27/2027."
+    "notes": "Updated 12/28/2026: code DEBIT250 requires debit purchases instead of direct deposit. Expires 01/27/2027.",
+    "debitPurchasesRequired": true
   },
   {
     "id": "offer-midflorida",
@@ -512,7 +538,7 @@
     "category": "Checking",
     "bonusAmount": 400,
     "bonusLabel": "$400",
-    "requirement": "eStatements, debit card, online banking + $4,000+ direct deposits within 75 days",
+    "requirement": "40 debit card purchases + $4,000+ cumulative direct deposits + eStatements & online banking within 75 days",
     "timeframe": "75 days",
     "directDepositRequired": true,
     "minDeposit": 4000,
@@ -523,7 +549,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Verify",
     "restrictions": "Credit-union membership based on living/working in served Florida counties (no military requirement)",
-    "notes": "Confirmed active 12/25/2026: $400 for $4,000+ cumulative DD in 75 days + eStatements, online banking & debit card."
+    "notes": "Hidden by default: requires 40 debit card purchases within 75 days.",
+    "debitPurchasesRequired": true
   },
   {
     "id": "offer-addition",
@@ -543,7 +570,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Verify",
     "restrictions": "Credit-union membership rules apply (Florida/Georgia); terms unconfirmed",
-    "notes": "Amount from aggregator summary only."
+    "notes": "Amount from aggregator summary only.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-connect",
@@ -563,7 +591,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Verify",
     "restrictions": "Florida-only promo; membership rules apply",
-    "notes": "Amount from aggregator summary only."
+    "notes": "Amount from aggregator summary only.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-ccuf",
@@ -583,7 +612,8 @@
     "lastChecked": "2026-12-28",
     "florida": "Verify",
     "restrictions": "Credit union county-eligibility in FL (Brevard & surrounding Central FL counties; no military requirement).",
-    "notes": "Q4 holiday code MK-DEPQ426 — verify year-end expiration before applying."
+    "notes": "Q4 holiday code MK-DEPQ426 — verify year-end expiration before applying.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-busey",
@@ -603,7 +633,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Verify",
     "restrictions": "Footprint limited; confirm Florida branch area",
-    "notes": "Amount from aggregator summary only."
+    "notes": "Amount from aggregator summary only.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-chasepc",
@@ -626,7 +657,8 @@
     "notes": "$1k/$2k/$3k at $150k/$250k/$500k tiers.",
     "cooldown": true,
     "cooldownYears": 2,
-    "closeDate": ""
+    "closeDate": "",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-synovus",
@@ -646,7 +678,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Verify",
     "restrictions": "TARGETED: generally no public offer; needs a mailer/ad code",
-    "notes": "Skip unless you receive a code."
+    "notes": "Skip unless you receive a code.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-key",
@@ -666,7 +699,8 @@
     "lastChecked": "2026-12-10",
     "florida": "No",
     "restrictions": "Offer limited to 15 states (AK, CO, CT, ID, IN, MA, ME, MI, NY, OH, OR, PA, UT, VT, WA). Florida is not included.",
-    "notes": "Excluded from the Florida view."
+    "notes": "Excluded from the Florida view.",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-navyfed",
@@ -686,7 +720,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Restricted",
     "restrictions": "MILITARY/DoD affiliation required (service members, veterans, family, DoD civilians)",
-    "notes": ""
+    "notes": "",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-usaa",
@@ -706,7 +741,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Restricted",
     "restrictions": "MILITARY affiliation required (members, veterans, eligible family)",
-    "notes": ""
+    "notes": "",
+    "debitPurchasesRequired": false
   },
   {
     "id": "offer-penfed",
@@ -726,7 +762,8 @@
     "lastChecked": "2026-10-14",
     "florida": "Restricted",
     "restrictions": "Membership via military, employer group, or joining a partner association (small donation)",
-    "notes": "Open-ish membership, but needs an association/employer tie."
+    "notes": "Open-ish membership, but needs an association/employer tie.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -746,7 +783,8 @@
     "florida": "Yes",
     "restrictions": "Nationwide online. Confirm promo code and deadline on the offer page.",
     "sourceUrl": "https://www.etrade.com",
-    "notes": "Code and amount from an aggregator summary."
+    "notes": "Code and amount from an aggregator summary.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Bundle",
@@ -769,7 +807,8 @@
     "notes": "Reported by an aggregator; terms not confirmed.",
     "cooldown": true,
     "cooldownYears": 2,
-    "closeDate": ""
+    "closeDate": "",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Premium",
@@ -788,7 +827,8 @@
     "expires": "",
     "florida": "Yes",
     "restrictions": "Very large balance requirement.",
-    "sourceUrl": "https://www.wellsfargo.com"
+    "sourceUrl": "https://www.wellsfargo.com",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Premium",
@@ -808,7 +848,8 @@
     "florida": "Verify",
     "restrictions": "Late-Dec aggregator state list (CT, DE, MA, MI, NH, NJ, NY, OH, PA, RI, VT, VA) omits FL; verify with FL ZIP before applying.",
     "sourceUrl": "https://www.citizensbank.com",
-    "notes": "Likely excluded in FL without a targeted mailer."
+    "notes": "Likely excluded in FL without a targeted mailer.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -828,7 +869,8 @@
     "florida": "Verify",
     "restrictions": "Reported widely available, but U.S. Bank offers are footprint/targeting dependent; confirm for your FL ZIP. New customers only.",
     "sourceUrl": "https://www.usbank.com",
-    "notes": "Expiration confirmed 06/01/2027 ($250/$350/$450 for $2k/$5k/$8k+ DD in 90d). Verify FL ZIP on promo page."
+    "notes": "Expiration confirmed 06/01/2027 ($250/$350/$450 for $2k/$5k/$8k+ DD in 90d). Verify FL ZIP on promo page.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -848,7 +890,8 @@
     "florida": "Yes",
     "restrictions": "IN-BRANCH only with promo code; eligible states listed include FL. Ends 12/18/2026.",
     "sourceUrl": "https://www.santanderbank.com",
-    "notes": "EXPIRED Dec 18-19, 2026. No active January 2027 replacement posted as of 12/25/2026."
+    "notes": "EXPIRED Dec 18-19, 2026. No active January 2027 replacement posted as of 12/25/2026.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Checking",
@@ -868,7 +911,8 @@
     "florida": "Yes",
     "restrictions": "Nationwide online. Reported end date is TODAY (12/10/2026); may already be gone.",
     "sourceUrl": "https://www.ally.com",
-    "notes": "Reported end date 12/10/2026 has passed; likely gone."
+    "notes": "Reported end date 12/10/2026 has passed; likely gone.",
+    "debitPurchasesRequired": false
   },
   {
     "category": "Premium",
@@ -888,6 +932,7 @@
     "florida": "Verify",
     "restrictions": "Premier tier requires a large balance/relationship. Confirm Florida branch availability and terms.",
     "sourceUrl": "https://www.us.hsbc.com",
-    "notes": "YEAR-END DEADLINE: 12/31/2026. High-balance Premier tier; verify FL eligibility."
+    "notes": "YEAR-END DEADLINE: 12/31/2026. High-balance Premier tier; verify FL eligibility.",
+    "debitPurchasesRequired": false
   }
 ]

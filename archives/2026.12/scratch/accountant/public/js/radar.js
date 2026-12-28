@@ -76,14 +76,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const status = $('offers-filter-status').value;
     const fl = $('offers-filter-fl').value;
     const sort = $('offers-sort').value;
+    const noDebit = $('offers-no-debit') ? $('offers-no-debit').checked : true;
     const noDd = $('offers-no-dd').checked;
     const q = (document.getElementById('global-search')?.value || '').toLowerCase();
     const isExpired = (o) => o.expires && daysUntil(o.expires) < 0;
+    const hasDebitReq = (o) => Boolean(o.debitPurchasesRequired);
     const flOf = (o) => o.cooldown ? 'Cooldown' : (o.florida || 'Verify');
     const flMatch = (o) => fl === 'ALL' || (fl === 'OK' && ['Yes', 'Verify'].includes(flOf(o)) && !isExpired(o)) ||
       (fl === 'Excluded' && ['No', 'Restricted', 'Cooldown'].includes(flOf(o))) || flOf(o) === fl;
 
     let list = state.offers.filter(o =>
+      (!noDebit || !hasDebitReq(o)) &&
       flMatch(o) &&
       (status === 'ALL' || o.status === status) &&
       (!noDd || !o.directDepositRequired) &&
@@ -95,11 +98,12 @@ document.addEventListener('DOMContentLoaded', () => {
       return (b.bonusAmount || 0) - (a.bonusAmount || 0);
     });
 
-    const cnt = (f) => state.offers.filter(o => flOf(o) === f).length;
-    const stale = state.offers.filter(o => (daysSince(o.lastChecked) ?? 999) > STALE_DAYS).length;
+    const pool = state.offers.filter(o => !noDebit || !hasDebitReq(o));
+    const cnt = (f) => pool.filter(o => flOf(o) === f && !isExpired(o) && o.status !== 'Completed').length;
+    const stale = pool.filter(o => (daysSince(o.lastChecked) ?? 999) > STALE_DAYS).length;
     $('offers-summary').innerHTML = summaryHtml([
-      ['Florida: confirmed yes', cnt('Yes')], ['Florida: verify', cnt('Verify')],
-      ['Excluded (no / restricted)', cnt('No') + cnt('Restricted') + cnt('Cooldown')], ['Needs re-verify', stale]]);
+      ['Open FL: confirmed yes', cnt('Yes')], ['Open FL: verify', cnt('Verify')],
+      ['No-debit offers shown', list.length], ['Needs re-verify', stale]]);
 
     const cooldownLabel = (o) => { if (o.closeDate) { const d = new Date(o.closeDate + 'T00:00:00Z'); d.setUTCFullYear(d.getUTCFullYear() + (o.cooldownYears || 2)); return 'Cooldown until ' + d.toISOString().slice(0, 10); } return 'Cooldown: ' + (o.cooldownYears || 2) + ' yrs after closing'; };
     const flBadge = (o) => {
@@ -118,6 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div style="font-family:var(--font-heading); font-size:1.2rem; color:var(--accent-green); font-weight:700;">${esc(o.bonusLabel || money(o.bonusAmount))}</div>
           <div style="font-size:.8rem; color:var(--text-secondary); margin-top:4px;">${esc(o.requirement)}</div>
           ${o.directDepositRequired ? '<div style="font-size:.72rem; color:var(--accent-amber); margin-top:4px;"><i class="fa-solid fa-money-bill-transfer"></i> Direct deposit required</div>' : ''}
+          ${o.debitPurchasesRequired ? '<div style="font-size:.72rem; color:var(--accent-red); margin-top:4px;"><i class="fa-solid fa-credit-card"></i> Debit card purchases required</div>' : ''}
         </div>
         ${o.restrictions ? `<div style="font-size:.75rem; color:var(--text-secondary); border-left:3px solid var(--accent-amber); padding-left:.5rem; margin-bottom:.5rem;"><strong>Fine print:</strong> ${esc(o.restrictions)}</div>` : ''}
         <div style="display:flex; gap:.4rem; flex-wrap:wrap; margin-bottom:.5rem;">${o.bonusReceived ? `<span class="badge badge-green">Received ${money(o.bonusReceived)}${o.receivedDate ? " (" + esc(o.receivedDate) + ")" : ""}</span>` : ""} ${flBadge(o)} ${expiryBadge(o)} ${verifyBadge(o)}</div>
@@ -185,6 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ['timeframe', 'Timeframe', 'text'], ['minDeposit', 'Min deposit ($)', 'number'],
       ['monthlyFee', 'Monthly fee', 'text'], ['expires', 'Offer end date', 'date'],
       ['sourceUrl', 'Offer URL (https://...)', 'text'], ['directDepositRequired', 'Direct deposit required', 'checkbox'],
+      ['debitPurchasesRequired', 'Debit card purchases required', 'checkbox'],
       ['florida', 'Available in Florida?', 'select:Verify|Yes|No|Restricted'], ['restrictions', 'Fine print / eligibility limits', 'text'],
       ['notes', 'Notes', 'text']] },
     'credit-opps': { title: 'Add Card Offer', fields: [
@@ -232,7 +238,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---------- events ----------
   $('btn-add-offer').onclick = () => openModal('offers');
   $('btn-add-credit').onclick = () => openModal('credit-opps');
-  ['offers-filter-status', 'offers-filter-fl', 'offers-sort', 'offers-no-dd'].forEach(id => $(id).addEventListener('change', renderOffers));
+  ['offers-filter-status', 'offers-filter-fl', 'offers-sort', 'offers-no-debit', 'offers-no-dd'].forEach(id => $(id)?.addEventListener('change', renderOffers));
   ['credit-filter-type', 'credit-filter-status', 'credit-filter-fee'].forEach(id => $(id).addEventListener('change', renderCredit));
   $('global-search').addEventListener('input', () => { renderOffers(); renderCredit(); });
 
