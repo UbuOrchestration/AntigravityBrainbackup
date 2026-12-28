@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dd-hancock-20261228",
+    "institution": "Hancock Whitney",
+    "accountTitle": "Freestyle Checking + Freestyle Savings",
+    "expectedBonus": 600,
+    "bonusBreakdown": "$300 Checking + $100 Savings + $200 Both-Accounts Kicker (confirm exact tier on your enrollment sheet)",
+    "openDate": "2026-12-28",
+    "ddRequired": 2000,
+    "ddCurrent": 0,
+    "ddWindowDays": 90,
+    "ddDeadline": "2027-03-28",
+    "ddLog": [],
+    "hasSavingsReq": true,
+    "savingsRequired": 5000,
+    "savingsCurrent": 0,
+    "savingsDepositWindowDays": 30,
+    "savingsDepositDeadline": "2027-01-27",
+    "savingsHoldDays": 60,
+    "savingsFundedDate": "",
+    "savingsHoldEndDate": "",
+    "payoutWindowDays": 135,
+    "payoutByDate": "2027-05-12",
+    "bonusPaidDate": "",
+    "bonusPaidAmount": 0,
+    "safeCloseDays": 180,
+    "safeCloseDate": "2027-06-26",
+    "feeWaiverNotes": "Check fee waiver rules on Freestyle Checking & Freestyle Savings while holding/awaiting payout; $20 early closure fee if closed within 180 days.",
+    "status": "In Progress",
+    "notes": "Opened 12/28/2026. Step 1: Deposit $5,000 into Savings by 01/27/2027 and hold 60 days. Step 2: Complete $2,000+ in qualifying DDs to Checking by 03/28/2027. Bonus pays by 05/12/2027."
+  }
+]

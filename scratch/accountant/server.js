@@ -41,6 +41,7 @@ const STMT_FILE = path.join(dataDir, 'statements.json');
 const OFFERS_FILE = path.join(dataDir, 'offers.json');
 const CREDIT_FILE = path.join(dataDir, 'credit-opps.json');
 const SUBS_FILE = path.join(dataDir, 'subscriptions.json');
+const DDPROMO_FILE = path.join(dataDir, 'dd-promos.json');
 
 // Helper DB Read/Write functions
 function readDb(filePath) {
@@ -306,6 +307,7 @@ function mountCollection(route, file, prefix) {
 }
 mountCollection('/api/offers', OFFERS_FILE, 'offer');
 mountCollection('/api/credit-opps', CREDIT_FILE, 'cc');
+mountCollection('/api/dd-promos', DDPROMO_FILE, 'dd');
 
 // 6b. Subscriptions Tracker API
 app.get('/api/subscriptions', (req, res) => res.json(readDb(SUBS_FILE)));
