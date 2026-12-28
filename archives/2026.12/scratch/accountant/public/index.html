@@ -63,7 +63,7 @@
         <div class="dropdown-menu" id="add-record-menu">
           <a href="#" data-modal="modal-tx"><i class="fa-solid fa-receipt text-cyan"></i> New Transaction</a>
           <a href="#" id="menu-add-sub"><i class="fa-solid fa-repeat text-green"></i> New Subscription</a>
-          <a href="#" id="menu-add-ddpromo"><i class="fa-solid fa-money-bill-transfer text-cyan"></i> New Active DD Promo</a>
+          <a href="#" id="menu-add-ddpromo"><i class="fa-solid fa-money-bill-transfer text-cyan"></i> New Active Checking Promo</a>
           <a href="#" data-modal="modal-promo"><i class="fa-solid fa-gift text-green"></i> New Card/Checking Promo</a>
           <a href="#" data-modal="modal-stmt"><i class="fa-solid fa-file-invoice text-purple"></i> Archive Statement</a>
         </div>
@@ -90,7 +90,7 @@
           <i class="fa-solid fa-box-archive"></i> Statement Archive
         </a>
         <a href="#dd-promos" class="nav-item" data-view="dd-promos">
-          <i class="fa-solid fa-money-bill-transfer text-green"></i> Active DD Promos
+          <i class="fa-solid fa-money-bill-transfer text-green"></i> Active Checking Promos
         </a>
         <a href="#promotions" class="nav-item" data-view="promotions">
           <i class="fa-solid fa-tags"></i> Promo & Bonus Tracker
@@ -173,8 +173,8 @@
         <div class="grid-1col" id="overview-dd-promos-wrap">
           <div class="card">
             <div class="card-header flex-between">
-              <h3><i class="fa-solid fa-money-bill-transfer text-green"></i> Active DD Promos — Milestone Watch</h3>
-              <button class="btn btn-sm btn-outline" id="btn-goto-ddpromos">Open DD Tracker</button>
+              <h3><i class="fa-solid fa-money-bill-transfer text-green"></i> Active Checking Promos — Milestone Watch</h3>
+              <button class="btn btn-sm btn-outline" id="btn-goto-ddpromos">Open Checking Promos</button>
             </div>
             <div id="overview-dd-promos-list"></div>
           </div>
@@ -290,16 +290,16 @@
         </div>
       </section>
 
-      <!-- VIEW: ACTIVE DD PROMOS -->
+      <!-- VIEW: ACTIVE CHECKING PROMOS -->
       <section id="view-dd-promos" class="dashboard-view">
         <div class="card">
           <div class="card-header flex-between">
             <div>
-              <h3><i class="fa-solid fa-money-bill-transfer text-green"></i> Active Direct-Deposit Promos</h3>
-              <span class="card-subtitle">Track direct-deposit thresholds, companion savings holds, 135-day payout windows, and safe-close dates</span>
+              <h3><i class="fa-solid fa-money-bill-transfer text-green"></i> Active Checking Promos</h3>
+              <span class="card-subtitle">Track direct deposits, debit-purchase counts, savings holds, account/routing info, and payout windows</span>
             </div>
             <button class="btn btn-success" id="btn-add-ddpromo">
-              <i class="fa-solid fa-plus"></i> Track New DD Promo
+              <i class="fa-solid fa-plus"></i> Track Checking Promo
             </button>
           </div>
 

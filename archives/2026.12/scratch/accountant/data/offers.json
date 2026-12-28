@@ -185,12 +185,12 @@
     "minDeposit": 2000,
     "monthlyFee": "$12 (waive: $500 DD/mo)",
     "expires": "2027-02-02",
-    "status": "Watching",
+    "status": "Applied",
     "sourceUrl": "https://www.truist.com",
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Must use promo code. Ineligible if you had a Truist personal checking account closed on/after 07/14/2025.",
-    "notes": "",
+    "notes": "OPENED / ACTIVATED 12/28/2026 — actively tracked in Active Checking Promos.",
     "debitPurchasesRequired": true
   },
   {
@@ -397,12 +397,12 @@
     "minDeposit": 0,
     "monthlyFee": "Varies",
     "expires": "",
-    "status": "Completed",
+    "status": "Applied",
     "sourceUrl": "https://www.hancockwhitney.com",
     "lastChecked": "2026-12-28",
     "florida": "Verify",
     "restrictions": "Branch-footprint limited (Florida panhandle/Gulf areas); one bonus per household per 2 years; $20 fee if closed in 180 days",
-    "notes": "Pure DD checking tier only (removed companion savings balance bonus). FL Panhandle/Gulf footprint.",
+    "notes": "OPENED / ACTIVATED 12/28/2026 — actively tracked in Active Checking Promos.",
     "debitPurchasesRequired": false
   },
   {
@@ -460,12 +460,12 @@
     "minDeposit": 5000,
     "monthlyFee": "$0",
     "expires": "2027-12-31",
-    "status": "Watching",
+    "status": "Applied",
     "sourceUrl": "https://www.sofi.com",
     "lastChecked": "2026-12-28",
     "florida": "Yes",
     "restrictions": "Online bank, nationwide",
-    "notes": "Extended/active through 12/31/2027: $50 ($1,000-$4,999 DD) or $400 ($5,000+ DD) within 25-day window.",
+    "notes": "OPENED / ACTIVATED 12/28/2026 — actively tracked in Active Checking Promos.",
     "debitPurchasesRequired": false
   },
   {
