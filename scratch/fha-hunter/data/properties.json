@@ -1,142 +1,741 @@
 [
   {
-    "id": "prop-101-n-somerset-ct",
+    "id": "prop-6021-blissful-st",
     "batch": "Broad Net",
-    "address": "101 N Somerset Ct",
-    "city": "Sanford",
-    "area": "Sanford",
+    "address": "6021 Blissful St",
+    "city": "Clermont",
+    "area": "Clermont",
     "state": "FL",
-    "zip": "32773",
-    "county": "Seminole",
-    "propertyType": "Single Family",
+    "zip": "34714",
+    "county": "Lake",
+    "propertyType": "Townhome",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 320000,
+    "askingPrice": 379999,
     "beds": 3,
     "baths": 2.5,
-    "sqft": 1493,
-    "yearBuilt": 1989,
+    "sqft": 1644,
+    "yearBuilt": 2024,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 17,
-    "hoaMonthly": 29,
-    "mlsId": "O6462002",
-    "listingUrl": "https://www.redfin.com/FL/Sanford/101-N-Somerset-Ct-32773/home/46364474",
-    "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/101-somerset-court--O6462002",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/002/genMid.O6462002_0.jpg",
-    "apn": "07203150600000440",
-    "altKey": null,
-    "ownerName": "URBINA, LILIAM P",
-    "ownerMailingAddress": "101 N SOMERSET CT, SANFORD, FL, 32773",
-    "homesteaded": true,
-    "realtorName": "Dominick Florio",
-    "realtorBrokerage": "RE/MAX Town & Country Realty",
-    "realtorPhone": "(321) 377-4045",
-    "purchaseDate": "2020-07-27",
-    "purchasePrice": 290710,
+    "dom": 2,
+    "hoaMonthly": 257,
+    "mlsId": "G5121532",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/6021-Blissful-St-34714/home/187233671",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/532/genMid.G5121532_0.jpg",
+    "apn": "222326001000017300",
+    "altKey": "3935218",
+    "ownerName": "CESPEDES ALFONSO SINDY M",
+    "ownerMailingAddress": "6021 BLISSFUL ST, CLERMONT, FL, 34714",
+    "homesteaded": false,
+    "realtorName": "Lydia Todd",
+    "realtorBrokerage": "Coldwell Banker Hubbard Hansen",
+    "realtorPhone": "(407) 947-6771",
+    "purchaseDate": "2024-05-29",
+    "purchasePrice": 366000,
     "loanType": "FHA",
-    "fhaStatus": "uME Assumable (Verify FHA)",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
     "comps": [
       {
-        "address": "278 CARINA CIR",
-        "city": "SANFORD",
-        "sqft": 1372,
-        "yearBuilt": 2013,
-        "salePrice": 254000,
-        "saleDate": "2026-04",
-        "pricePerSqft": 185
+        "address": "6056 PEACEFUL PARK WAY",
+        "city": "Clermont",
+        "sqft": 1778,
+        "yearBuilt": 2024,
+        "salePrice": 387000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 218
       },
       {
-        "address": "229 CARINA CIR",
-        "city": "SANFORD",
-        "sqft": 1589,
-        "yearBuilt": 2012,
-        "salePrice": 215000,
-        "saleDate": "2026-04",
-        "pricePerSqft": 135
-      },
-      {
-        "address": "102 N HAMPTON CT",
-        "city": "SANFORD",
-        "sqft": 1354,
-        "yearBuilt": 1990,
-        "salePrice": 320000,
-        "saleDate": "2025-12",
-        "pricePerSqft": 236
-      },
-      {
-        "address": "120 SANORA BLVD",
-        "city": "SANFORD",
-        "sqft": 1637,
-        "yearBuilt": 1972,
+        "address": "2713 RUNNERS CIR",
+        "city": "Clermont",
+        "sqft": 1432,
+        "yearBuilt": 2023,
         "salePrice": 360000,
-        "saleDate": "2025-10",
-        "pricePerSqft": 220
+        "saleDate": "2026-09",
+        "pricePerSqft": 251
+      },
+      {
+        "address": "6176 SHAVASANA RD",
+        "city": "Clermont",
+        "sqft": 1787,
+        "yearBuilt": 2024,
+        "salePrice": 410000,
+        "saleDate": "2026-08",
+        "pricePerSqft": 229
+      },
+      {
+        "address": "2893 FITNESS ST",
+        "city": "Clermont",
+        "sqft": 1787,
+        "yearBuilt": 2024,
+        "salePrice": 425000,
+        "saleDate": "2026-05",
+        "pricePerSqft": 238
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-28",
-    "notes": "PRIME JULY 2020 COVID-ERA (~2.85%) BROAD NET GEM (1,493 SF — JUST 7 SF UNDER SNIPE FLOOR)! Ultra-low $29/mo HOA, homesteaded individual owner, indexed on uME -> Est. Bal ~$243k vs. Conservative FMV $269k = $26k gap & ONLY ~$1,894/mo all-in! Call Dominick Florio (RE/MAX Town & Country Realty) at (321) 377-4045 to confirm FHA vs. VA & exact rate.",
+    "lastChecked": "2026-12-30",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-30)! Remaining principal (~$348,337) @ 6.45% vs Conservative FMV ($376,946) = $28,609 gap (FHA Likely (Verify Clerk)).",
     "locationMetrics": {
       "schoolDistrict": {
-        "district": "Seminole County Public Schools (SCPS)",
-        "districtGrade": "A",
-        "districtNote": "A-rated Seminole County Schools — East Sanford / SR-417 corridor (32773)",
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "South Clermont / US-27 Corridor (34714) — modern master-planned communities",
         "schools": [
           {
             "level": "Elem",
-            "name": "Pine Crest / Layer Elementary",
-            "rating": "6/10"
+            "name": "Sawgrass Bay Elementary",
+            "rating": "7/10"
           },
           {
             "level": "Mid",
-            "name": "Sanford Middle (Magnet)",
+            "name": "Windy Hill Middle",
             "rating": "6/10"
           },
           {
             "level": "High",
-            "name": "Seminole High (IB Program)",
-            "rating": "5/10"
+            "name": "East Ridge High",
+            "rating": "6/10"
           }
         ]
       },
       "lifestyle": {
         "rating": 8.5,
         "grade": "A-",
-        "summary": "Sanford (32773) — Prime July 2020 COVID-era (~2.85%) SFH with $29/mo HOA, indexed on uME, ONLY 7 SF under Snipe floor!",
+        "summary": "South Clermont (34714) — modern master-planned neighborhood near US-27 & SR-429",
         "amenities": [
-          "Prime Jul 2020 ~2.85% COVID Rate Window",
-          "Ultra-Low HOA ($29/mo) · SFH",
-          "Indexed on uME Assumable Index",
-          "Est. Monthly ONLY ~$1,894/mo · $26k Gap @ FMV"
+          "Fresh 2-DOM Listing",
+          "Master-Planned Community",
+          "US-27 & SR-429 Access",
+          "Close to Winter Garden & Disney"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · South Clermont",
+          "distanceMi": 1.6,
+          "driveMins": 4
+        },
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 15 New Independence Pkwy",
+          "distanceMi": 6.3,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Kings Ridge",
+          "detail": "4351 S US-27 · Clermont",
+          "distanceMi": 4,
+          "driveMins": 8
+        },
+        {
+          "name": "ALDI",
+          "detail": "1650 US-27 · Clermont",
+          "distanceMi": 3.4,
+          "driveMins": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-1525-still-dr",
+    "batch": "Broad Net",
+    "address": "1525 Still Dr",
+    "city": "Clermont",
+    "area": "Clermont",
+    "state": "FL",
+    "zip": "34714",
+    "county": "Lake",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 310000,
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1510,
+    "yearBuilt": 2014,
+    "garageSpaces": 0,
+    "waterfront": false,
+    "dom": 2,
+    "hoaMonthly": 356,
+    "mlsId": "S5163398",
+    "listingUrl": "https://www.redfin.com/FL/Clermont/1525-Still-Dr-34714/home/45778641",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/398/genMid.S5163398_0.jpg",
+    "apn": "252426191000002400",
+    "altKey": "3864859",
+    "ownerName": "GORING ROBERT F III AND HEIDI",
+    "ownerMailingAddress": "1525 STILL DR, CLERMONT, FL, 34714",
+    "homesteaded": true,
+    "realtorName": "Jaylon Johnson",
+    "realtorBrokerage": "LPT Realty",
+    "realtorPhone": "(757) 904-8200",
+    "purchaseDate": "2023-07-07",
+    "purchasePrice": 340000,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "17530 PLACIDITY AVE",
+        "city": "Clermont",
+        "sqft": 1501,
+        "yearBuilt": 2014,
+        "salePrice": 260000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 173
+      },
+      {
+        "address": "17508 PLACIDITY AVE",
+        "city": "Clermont",
+        "sqft": 1501,
+        "yearBuilt": 2014,
+        "salePrice": 295000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 197
+      },
+      {
+        "address": "1510 TRANQUIL AVE",
+        "city": "Clermont",
+        "sqft": 1512,
+        "yearBuilt": 2014,
+        "salePrice": 284900,
+        "saleDate": "2026-10",
+        "pricePerSqft": 188
+      },
+      {
+        "address": "17650 WOODCREST WAY",
+        "city": "Clermont",
+        "sqft": 1673,
+        "yearBuilt": 2004,
+        "salePrice": 378000,
+        "saleDate": "2026-09",
+        "pricePerSqft": 226
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-30",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-30)! Remaining principal (~$319,782) @ 6.4% vs Conservative FMV ($283,075) = $0 gap (FHA Likely (Verify Clerk)).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Lake County Schools",
+        "districtGrade": "B",
+        "districtNote": "South Clermont / US-27 Corridor (34714) — modern master-planned communities",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Sawgrass Bay Elementary",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Windy Hill Middle",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "East Ridge High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "South Clermont (34714) — modern master-planned neighborhood near US-27 & SR-429",
+        "amenities": [
+          "Fresh 2-DOM Listing",
+          "Master-Planned Community",
+          "US-27 & SR-429 Access",
+          "Close to Winter Garden & Disney"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-27",
+          "exit": "US-27 Corridor · South Clermont",
+          "distanceMi": 1.6,
+          "driveMins": 4
+        },
+        {
+          "name": "SR-429",
+          "exit": "Western Beltway · Exit 15 New Independence Pkwy",
+          "distanceMi": 6.3,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Kings Ridge",
+          "detail": "4351 S US-27 · Clermont",
+          "distanceMi": 4,
+          "driveMins": 8
+        },
+        {
+          "name": "ALDI",
+          "detail": "1650 US-27 · Clermont",
+          "distanceMi": 3.4,
+          "driveMins": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-15349-willow-arbor-cir",
+    "batch": "Broad Net",
+    "address": "15349 Willow Arbor Cir",
+    "city": "Orlando",
+    "area": "Lake Nona",
+    "state": "FL",
+    "zip": "32824",
+    "county": "Orange",
+    "propertyType": "Townhome",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 345000,
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1803,
+    "yearBuilt": 2018,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 2,
+    "hoaMonthly": 365,
+    "mlsId": "S5163414",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/15349-Willow-Arbor-Cir-32824/home/160592985",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/414/genMid.S5163414_0.jpg",
+    "apn": "292425008001160",
+    "altKey": "292425008001160",
+    "ownerName": "VARGAS DURANGO DIANA IRLETH",
+    "ownerMailingAddress": "15349 WILLOW ARBOR CIR, ORLANDO, FL, 32824",
+    "homesteaded": true,
+    "realtorName": "Min Ng Aviles",
+    "realtorBrokerage": "The Property Pros Real Estate, Inc.",
+    "realtorPhone": "(407) 201-9621",
+    "purchaseDate": "2023-07-24",
+    "purchasePrice": 357000,
+    "annualTax": 4215,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "1572 ASTORIA ARBOR LN",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2060,
+        "yearBuilt": 2019,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 405000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 197
+      },
+      {
+        "address": "2245 CHATHAM PLACE DR",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2103,
+        "yearBuilt": 2007,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 355000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 169
+      },
+      {
+        "address": "15367 WILLOW ARBOR CIR",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2.5,
+        "sqft": 2039,
+        "yearBuilt": 2018,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 355000,
+        "saleDate": "2026-11",
+        "pricePerSqft": 174
+      },
+      {
+        "address": "2035 ISLAND BROOK LN",
+        "city": "Orlando",
+        "beds": 3,
+        "baths": 2,
+        "sqft": 2161,
+        "yearBuilt": 2003,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 324500,
+        "saleDate": "2026-10",
+        "pricePerSqft": 150
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-30",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-30)! Remaining principal (~$335,771) @ 6.4% vs Conservative FMV ($309,661) = $0 gap (FHA Likely (Verify Clerk)).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "South Lake Nona / Wyndham Lakes (32824) — minutes to SR-417 & Medical City",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Wyndham Lakes Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "South Creek Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "Cypress Creek / Lake Nona High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "South Lake Nona (32824) — clean suburban Orlando corridor near SR-417, Turnpike & Medical City",
+        "amenities": [
+          "Fresh Listing (0–2 DOM)",
+          "Listed Below Prior Purchase Price",
+          "Minutes to SR-417 & Medical City",
+          "Turnpike & MCO Airport Access"
         ]
       },
       "highways": [
         {
           "name": "SR-417",
-          "exit": "Central FL GreeneWay · Exit 49 Lake Jesup / Sanford",
-          "distanceMi": 2.8,
-          "driveMins": 6
+          "exit": "Central FL GreeneWay · Exit 17 Boggy Creek Rd",
+          "distanceMi": 3.2,
+          "driveMins": 7
         },
         {
-          "name": "US-17/92",
-          "exit": "S Orlando Dr · Sanford / Winter Springs",
-          "distanceMi": 3.1,
-          "driveMins": 7
+          "name": "Florida's Turnpike",
+          "exit": "Exit 249 · Osceola Pkwy",
+          "distanceMi": 4.1,
+          "driveMins": 9
         }
       ],
       "groceries": [
         {
-          "name": "Publix at Sanford Marketplace",
-          "detail": "870 Village Oak Ln · Sanford",
-          "distanceMi": 3.4,
+          "name": "Publix at Meadow Woods",
+          "detail": "13850 Landstar Blvd · Orlando",
+          "distanceMi": 2.8,
           "driveMins": 7
         },
         {
           "name": "ALDI",
-          "detail": "3655 S Orlando Dr · Sanford",
-          "distanceMi": 3.6,
-          "driveMins": 8
+          "detail": "13824 Landstar Blvd · Orlando",
+          "distanceMi": 2.9,
+          "driveMins": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-12309-holly-jane-ct",
+    "batch": "Broad Net",
+    "address": "12309 Holly Jane Ct",
+    "city": "Orlando",
+    "area": "Lake Nona",
+    "state": "FL",
+    "zip": "32824",
+    "county": "Orange",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 410000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2326,
+    "yearBuilt": 1998,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 0,
+    "hoaMonthly": 26,
+    "mlsId": "123798",
+    "listingUrl": "https://www.redfin.com/FL/Orlando/12309-Holly-Jane-Ct-32824/home/46843329",
+    "photoUrl": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80",
+    "apn": "292423816100350",
+    "altKey": "292423816100350",
+    "ownerName": "BHUSHAN SETHI AND RENU BALA  SETHI TURST",
+    "ownerMailingAddress": "23426 41ST DR SE, BOTHELL, WA, 98021",
+    "homesteaded": false,
+    "realtorName": "Nicole Dege",
+    "realtorBrokerage": "Redfin Corporation",
+    "realtorPhone": "(407) 512-9025",
+    "purchaseDate": "2022-03-24",
+    "purchasePrice": 422000,
+    "annualTax": 6375,
+    "loanType": "FHA",
+    "fhaStatus": "FHA Likely (Verify Clerk)",
+    "comps": [
+      {
+        "address": "12441 BOHANNON BLVD",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2418,
+        "yearBuilt": 1994,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 455000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 188
+      },
+      {
+        "address": "12212 HOLLY JANE CT",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2318,
+        "yearBuilt": 1996,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 485000,
+        "saleDate": "2026-10",
+        "pricePerSqft": 209
+      },
+      {
+        "address": "265 KASSIK CIR",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 3,
+        "sqft": 2620,
+        "yearBuilt": 1995,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 482500,
+        "saleDate": "2026-09",
+        "pricePerSqft": 184
+      },
+      {
+        "address": "12018 GRECO DR",
+        "city": "Orlando",
+        "beds": 4,
+        "baths": 2.5,
+        "sqft": 2360,
+        "yearBuilt": 1998,
+        "garageSpaces": 2,
+        "waterfront": false,
+        "salePrice": 316500,
+        "saleDate": "2026-09",
+        "pricePerSqft": 134
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-30",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-30)! Remaining principal (~$377,236) @ 4.05% vs Conservative FMV ($413,104) = $32,764 gap (FHA Likely (Verify Clerk)).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Orange County Public Schools (OCPS)",
+        "districtGrade": "B+",
+        "districtNote": "South Lake Nona / Wyndham Lakes (32824) — minutes to SR-417 & Medical City",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Wyndham Lakes Elementary",
+            "rating": "6/10"
+          },
+          {
+            "level": "Mid",
+            "name": "South Creek Middle",
+            "rating": "5/10"
+          },
+          {
+            "level": "High",
+            "name": "Cypress Creek / Lake Nona High",
+            "rating": "6/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.6,
+        "grade": "A-",
+        "summary": "South Lake Nona (32824) — clean suburban Orlando corridor near SR-417, Turnpike & Medical City",
+        "amenities": [
+          "Fresh Listing (0–2 DOM)",
+          "Listed Below Prior Purchase Price",
+          "Minutes to SR-417 & Medical City",
+          "Turnpike & MCO Airport Access"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 17 Boggy Creek Rd",
+          "distanceMi": 3.2,
+          "driveMins": 7
+        },
+        {
+          "name": "Florida's Turnpike",
+          "exit": "Exit 249 · Osceola Pkwy",
+          "distanceMi": 4.1,
+          "driveMins": 9
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Meadow Woods",
+          "detail": "13850 Landstar Blvd · Orlando",
+          "distanceMi": 2.8,
+          "driveMins": 7
+        },
+        {
+          "name": "ALDI",
+          "detail": "13824 Landstar Blvd · Orlando",
+          "distanceMi": 2.9,
+          "driveMins": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "prop-1508-majestic-ln",
+    "batch": "Broad Net",
+    "address": "1508 Majestic Ln",
+    "city": "Winter Haven",
+    "area": "Winter Haven",
+    "state": "FL",
+    "zip": "33880",
+    "county": "Polk",
+    "propertyType": "Single Family",
+    "isShortSale": false,
+    "interested": false,
+    "askingPrice": 320000,
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1900,
+    "yearBuilt": 2023,
+    "garageSpaces": 2,
+    "waterfront": false,
+    "dom": 222,
+    "hoaMonthly": 37,
+    "mlsId": "L4962086",
+    "listingUrl": "https://www.redfin.com/FL/Winter-Haven/1508-Majestic-Ln-33880/home/182905281",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/1508-majestic-lane--L4962086",
+    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/086/genMid.L4962086_0.jpg",
+    "apn": "262916689009001970",
+    "altKey": null,
+    "ownerName": "GONZALEZ JANESSA GLISSETTE",
+    "ownerMailingAddress": "1508 MAJESTIC LN, WINTER HAVEN FL 33880-5891",
+    "homesteaded": true,
+    "realtorName": "Rose Cayson",
+    "realtorBrokerage": "La Rosa Realty Prestige",
+    "realtorPhone": "(863) 559-4360",
+    "purchaseDate": "2023-04-03",
+    "purchasePrice": 255374,
+    "annualTax": 3652,
+    "loanType": "FHA",
+    "fhaStatus": "uME Assumable (Verify FHA)",
+    "comps": [
+      {
+        "address": "563 EAGLE LANDING BLVD",
+        "city": "WINTER HAVEN",
+        "sqft": 1816,
+        "yearBuilt": 2021,
+        "salePrice": 255000,
+        "saleDate": "2026-03",
+        "pricePerSqft": 140
+      },
+      {
+        "address": "1778 WHITE ELEPHANT LOOP",
+        "city": "WINTER HAVEN",
+        "sqft": 2114,
+        "yearBuilt": 2025,
+        "salePrice": 298900,
+        "saleDate": "2026-01",
+        "pricePerSqft": 141
+      },
+      {
+        "address": "1641 NANTUCKET WAY",
+        "city": "WINTER HAVEN",
+        "sqft": 2114,
+        "yearBuilt": 2025,
+        "salePrice": 299000,
+        "saleDate": "2025-11",
+        "pricePerSqft": 141
+      },
+      {
+        "address": "1625 NANTUCKET WAY",
+        "city": "WINTER HAVEN",
+        "sqft": 1819,
+        "yearBuilt": 2025,
+        "salePrice": 279900,
+        "saleDate": "2025-08",
+        "pricePerSqft": 154
+      }
+    ],
+    "status": "New Lead",
+    "lastChecked": "2026-12-30",
+    "notes": "BROAD NET OPPORTUNITY (2026-12-30)! Remaining principal (~$238,392) @ 5.95% vs Conservative FMV ($258,257) = $19,865 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Polk County Public Schools",
+        "districtGrade": "B-",
+        "districtNote": "Winter Haven (33880) — Chain of Lakes residential corridor",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Inwood / Eagle Lake Elem",
+            "rating": "5/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Westwood Middle",
+            "rating": "4/10"
+          },
+          {
+            "level": "High",
+            "name": "Lake Region / Winter Haven High",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.2,
+        "grade": "B+",
+        "summary": "Winter Haven (33880) — 4bd/2.5ba SFH with $37 HOA sitting 222 DOM & indexed on uME!",
+        "amenities": [
+          "222 DOM Extreme Leverage",
+          "Ultra-Low HOA ($37/mo)",
+          "Indexed on uME Assumable Index",
+          "Est. Monthly ~$2,080/mo · $19.9k Gap"
+        ]
+      },
+      "highways": [
+        {
+          "name": "US-17",
+          "exit": "US-17 / Havendale Blvd · Winter Haven",
+          "distanceMi": 2.5,
+          "driveMins": 6
+        },
+        {
+          "name": "Polk Pkwy (SR-570)",
+          "exit": "Exit 18 · US-92 Auburndale / I-4",
+          "distanceMi": 6.8,
+          "driveMins": 12
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Winter Haven",
+          "detail": "1395 6th St NW · Winter Haven",
+          "distanceMi": 3.1,
+          "driveMins": 7
+        },
+        {
+          "name": "ALDI",
+          "detail": "5500 Cypress Gardens Blvd · Winter Haven",
+          "distanceMi": 4.4,
+          "driveMins": 9
         }
       ]
     }
@@ -160,7 +759,7 @@
     "yearBuilt": 2020,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 199,
+    "dom": 203,
     "hoaMonthly": 15,
     "mlsId": "L4962612",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3184-Royal-Tern-Dr-33881/home/154072115",
@@ -217,7 +816,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-27)! Fits strict <=$40k gap & <=$350k single-income criteria (FHA Likely (Verify Clerk)). Verify exact FHA terms & listing agent contact.",
     "locationMetrics": {
       "schoolDistrict": {
@@ -302,7 +901,7 @@
     "yearBuilt": 1995,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 226,
+    "dom": 230,
     "hoaMonthly": 0,
     "mlsId": "G5112198",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/329-Lake-Daisy-Loop-33884/home/46128809",
@@ -360,7 +959,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-27)! Fits strict <=$40k gap & <=$350k single-income criteria (uME Assumable (Verify FHA) · Indexed on uME). Verify exact FHA terms & listing agent contact.",
     "locationMetrics": {
       "schoolDistrict": {
@@ -427,147 +1026,6 @@
     }
   },
   {
-    "id": "prop-6159-peaceful-park-way",
-    "batch": "Broad Net",
-    "address": "6159 Peaceful Park Way",
-    "city": "Clermont",
-    "area": "Clermont",
-    "state": "FL",
-    "zip": "34714",
-    "county": "Lake",
-    "propertyType": "Townhome",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 395000,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1834,
-    "yearBuilt": 2024,
-    "garageSpaces": 1,
-    "waterfront": false,
-    "dom": 411,
-    "hoaMonthly": 180,
-    "mlsId": "O6358858",
-    "listingUrl": "https://www.redfin.com/FL/Clermont/6159-Peaceful-Park-Way-34714/home/189564108",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/858/genMid.O6358858_0.jpg",
-    "apn": "222326001000015100",
-    "altKey": "3935196",
-    "ownerName": "MARTINS LEONARDO O AND LINCOLN",
-    "ownerMailingAddress": "6159 PEACEFUL PARK WAY, CLERMONT, FL, 34714",
-    "homesteaded": false,
-    "realtorName": "Jay Stewart",
-    "realtorBrokerage": "Southern Realty Group LLC",
-    "realtorPhone": "(407) 913-2677",
-    "purchaseDate": "2024-11-26",
-    "purchasePrice": 390000,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "comps": [
-      {
-        "address": "6032 BLISSFUL ST",
-        "city": "Clermont",
-        "sqft": 2079,
-        "yearBuilt": 2023,
-        "salePrice": 436507,
-        "saleDate": "2026-10",
-        "pricePerSqft": 210
-      },
-      {
-        "address": "6056 PEACEFUL PARK WAY",
-        "city": "Clermont",
-        "sqft": 1778,
-        "yearBuilt": 2024,
-        "salePrice": 387000,
-        "saleDate": "2026-10",
-        "pricePerSqft": 218
-      },
-      {
-        "address": "6176 SHAVASANA RD",
-        "city": "Clermont",
-        "sqft": 1787,
-        "yearBuilt": 2024,
-        "salePrice": 410000,
-        "saleDate": "2026-08",
-        "pricePerSqft": 229
-      },
-      {
-        "address": "6014 BLISSFUL ST",
-        "city": "Clermont",
-        "sqft": 2079,
-        "yearBuilt": 2023,
-        "salePrice": 439000,
-        "saleDate": "2026-08",
-        "pricePerSqft": 211
-      }
-    ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-27",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$373,349) @ 6.3% vs Conservative FMV ($388,404) = $15,055 gap (FHA Likely (Verify Clerk)).",
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Lake County Schools",
-        "districtGrade": "B",
-        "districtNote": "South Clermont / US-27 Corridor (34714) — modern master-planned communities",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Sawgrass Bay Elementary",
-            "rating": "7/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Windy Hill Middle",
-            "rating": "6/10"
-          },
-          {
-            "level": "High",
-            "name": "East Ridge High",
-            "rating": "6/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 8.5,
-        "grade": "A-",
-        "summary": "South Clermont (34714) — modern master-planned neighborhood near US-27 & SR-429",
-        "amenities": [
-          "411 DOM Extreme Leverage",
-          "Master-Planned Community",
-          "US-27 & SR-429 Access",
-          "Close to Winter Garden & Disney"
-        ]
-      },
-      "highways": [
-        {
-          "name": "US-27",
-          "exit": "US-27 Corridor · South Clermont",
-          "distanceMi": 1.5,
-          "driveMins": 4
-        },
-        {
-          "name": "SR-429",
-          "exit": "Western Beltway · Exit 15 New Independence Pkwy",
-          "distanceMi": 6.2,
-          "driveMins": 12
-        }
-      ],
-      "groceries": [
-        {
-          "name": "Publix at Kings Ridge",
-          "detail": "4351 S US-27 · Clermont",
-          "distanceMi": 4.1,
-          "driveMins": 8
-        },
-        {
-          "name": "ALDI",
-          "detail": "1650 US-27 · Clermont",
-          "distanceMi": 3.4,
-          "driveMins": 7
-        }
-      ]
-    }
-  },
-  {
     "id": "prop-221-avenue-p-nw",
     "batch": "Broad Net",
     "address": "221 Avenue P NW",
@@ -586,7 +1044,7 @@
     "yearBuilt": 2024,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 74,
+    "dom": 78,
     "hoaMonthly": 0,
     "mlsId": "O6449573",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/221-Avenue-P-NW-33881/home/182903026",
@@ -644,7 +1102,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$293,071) @ 6.15% vs Conservative FMV ($289,641) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -729,7 +1187,7 @@
     "yearBuilt": 2020,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 161,
+    "dom": 165,
     "hoaMonthly": 16,
     "mlsId": "S5153756",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/297-Meadowbrook-Blvd-33881/home/173887240",
@@ -787,7 +1245,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$156,161) @ 2.5% vs Conservative FMV ($176,889) = $20,728 gap (uME Assumable (Verify FHA) · Indexed on uME).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -872,7 +1330,7 @@
     "yearBuilt": 2020,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 271,
+    "dom": 275,
     "hoaMonthly": 50,
     "mlsId": "S5146731",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/551-Lake-Smart-Blvd-33881/home/170188976",
@@ -931,7 +1389,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "MLS explicitly markets 2.5% assumable mortgage (271 DOM, $1,615/mo est.) — confirm FHA vs. VA with Kenneth Gonzalez! BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$253,409) @ 2.5% vs Conservative FMV ($236,356) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -1016,7 +1474,7 @@
     "yearBuilt": 2022,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 107,
+    "dom": 111,
     "hoaMonthly": 92,
     "mlsId": "TB8547660",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/624-Sarner-Pass-Way-33881/home/177178020",
@@ -1074,7 +1532,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$217,801) @ 5.1% vs Conservative FMV ($190,161) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -1159,7 +1617,7 @@
     "yearBuilt": 2021,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 85,
+    "dom": 89,
     "hoaMonthly": 83,
     "mlsId": "P4940063",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/276-Arbuthnot-St-33881/home/177178153",
@@ -1219,7 +1677,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "MLS explicitly markets 3.125% assumable loan (~$221k balance, $1,568/mo est.) — confirm FHA vs. VA with Carmen Montes! BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$221,000) @ 3.125% vs Conservative FMV ($183,514) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -1297,14 +1755,14 @@
     "propertyType": "Single Family",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 254000,
+    "askingPrice": 249999,
     "beds": 2,
     "baths": 2,
     "sqft": 1826,
     "yearBuilt": 1990,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 75,
+    "dom": 79,
     "hoaMonthly": 0,
     "mlsId": "O6449313",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/86-Lake-Daisy-Blvd-33884/home/46127660",
@@ -1362,7 +1820,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$171,950) @ 2.75% vs Conservative FMV ($224,179) = $52,229 gap (uME Assumable (Verify FHA) · Indexed on uME).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -1447,7 +1905,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 93,
+    "dom": 97,
     "hoaMonthly": 49,
     "mlsId": "TB8551355",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/751-Grove-St-33881/home/182903341",
@@ -1505,7 +1963,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$256,903) @ 6.4% vs Conservative FMV ($217,930) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -1590,7 +2048,7 @@
     "yearBuilt": 1973,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 2,
+    "dom": 6,
     "hoaMonthly": 280,
     "mlsId": "O6465032",
     "listingUrl": "https://www.redfin.com/FL/Casselberry/725-Laurel-Way-32707/home/46393644",
@@ -1646,7 +2104,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-27",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-27)! Remaining principal (~$358,434) @ 6.25% vs Conservative FMV ($336,140) = $0 gap (FHA Likely (Verify Clerk)).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -1731,7 +2189,7 @@
     "yearBuilt": 1953,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 36,
+    "dom": 42,
     "hoaMonthly": 0,
     "mlsId": "P4940491",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/715-Avenue-B-SW-33880/home/46238835",
@@ -1789,7 +2247,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$189,600 @ 2.7% vs Conservative FMV $239,128 = $20,400 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Cathy Stripling (863) 557-7727."
   },
   {
@@ -1810,7 +2268,7 @@
     "sqft": 1666,
     "yearBuilt": 1987,
     "waterfront": false,
-    "dom": 104,
+    "dom": 110,
     "hoaMonthly": 295,
     "mlsId": "P4939773",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/2801-Wingfoot-Ct-33884/home/46246843",
@@ -1867,7 +2325,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$229,187 @ 6.25% vs Conservative FMV $185,470 = $0 gap (FHA Likely (Verify Clerk)). Contact Nancy Cini (727) 612-0375."
   },
   {
@@ -1889,7 +2347,7 @@
     "yearBuilt": 2024,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 63,
+    "dom": 69,
     "hoaMonthly": 17,
     "mlsId": "P4940205",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3789-Giorgio-Dr-33884/home/194077762",
@@ -1946,7 +2404,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$254,962 @ 6.2% vs Conservative FMV $213,570 = $0 gap (FHA Likely (Verify Clerk)). Contact Matt Everett (231) 563-3176."
   },
   {
@@ -1968,7 +2426,7 @@
     "yearBuilt": 1977,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 135,
+    "dom": 141,
     "hoaMonthly": 125,
     "mlsId": "TB8536830",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/271-Mariposa-33884/home/46221837",
@@ -2026,7 +2484,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$210,094 @ 5.25% vs Conservative FMV $202,005 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Rebecca Guy, PA (954) 908-9131."
   },
   {
@@ -2048,7 +2506,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 132,
+    "dom": 138,
     "hoaMonthly": 21,
     "mlsId": "V4950730",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3927-Palazzo-Pl-33884/home/182905776",
@@ -2106,7 +2564,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$230,026 @ 6.75% vs Conservative FMV $223,081 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Svetlana Hardwick (865) 712-7723."
   },
   {
@@ -2128,7 +2586,7 @@
     "yearBuilt": 2021,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 53,
+    "dom": 59,
     "hoaMonthly": 200,
     "mlsId": "S5160571",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/516-McKenna-Dr-33881/home/173887314",
@@ -2185,7 +2643,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$194,567 @ 6.25% vs Conservative FMV $223,325 = $28,758 gap (FHA Likely (Verify Clerk)). Contact Jesse Carriedo (863) 438-6605."
   },
   {
@@ -2207,7 +2665,7 @@
     "yearBuilt": 2019,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 0,
+    "dom": 1,
     "hoaMonthly": 95,
     "mlsId": "O6463828",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/422-Sunfish-Dr-33881/home/170188697",
@@ -2265,8 +2723,9 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
-    "notes": "CONFIRMED FHA ASSUMABLE AT ~2.75% IN LIVE MLS REMARKS (2026-12-24)! Closed Oct 2019 @ $192k -> Est. Balance ~$157k, ONLY ~$1,326/mo all-in ($95 HOA, no CDD, 2-car garage in Lake Lucerne)! Contact Ken Pozek (407) 813-2773."
+    "lastChecked": "2026-12-30",
+    "notes": "CONFIRMED FHA ASSUMABLE AT ~2.75% IN LIVE MLS REMARKS (2026-12-24)! Closed Oct 2019 @ $192k -> Est. Balance ~$157k, ONLY ~$1,326/mo all-in ($95 HOA, no CDD, 2-car garage in Lake Lucerne)! Contact Ken Pozek (407) 813-2773.",
+    "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/422-sunfish-drive--O6463828"
   },
   {
     "id": "prop-104-canterbury-bell-dr",
@@ -2287,7 +2746,7 @@
     "yearBuilt": 2008,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 100,
+    "dom": 106,
     "hoaMonthly": 183,
     "mlsId": "O6441914",
     "listingUrl": "https://www.redfin.com/FL/Oviedo/104-Canterbury-Bell-Dr-32765/home/46337279",
@@ -2344,7 +2803,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$284,991 @ 5.25% vs Conservative FMV $310,400 = $25,409 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Teresa Jones (407) 376-2130."
   },
   {
@@ -2366,7 +2825,7 @@
     "yearBuilt": 1956,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 71,
+    "dom": 77,
     "hoaMonthly": 0,
     "mlsId": "S5159550",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/703-Avenue-L-SE-33880/home/46292553",
@@ -2423,7 +2882,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$259,440 @ 6.15% vs Conservative FMV $218,219 = $0 gap (FHA Likely (Verify Clerk)). Contact Sandra Wyhnanskyj, PA (305) 498-3837."
   },
   {
@@ -2445,7 +2904,7 @@
     "yearBuilt": 2022,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 27,
+    "dom": 33,
     "hoaMonthly": 16,
     "mlsId": "S5161357",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/1989-Carnostie-Rd-33884/home/178203941",
@@ -2503,7 +2962,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$328,610 @ 5.05% vs Conservative FMV $233,903 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Kimberly Jones (727) 742-8875."
   },
   {
@@ -2525,7 +2984,7 @@
     "yearBuilt": 2025,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 209,
+    "dom": 215,
     "hoaMonthly": 17,
     "mlsId": "P4938826",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/4519-Rapallo-Ave-33884/home/194077590",
@@ -2582,7 +3041,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$329,666 @ 6.15% vs Conservative FMV $237,789 = $0 gap (FHA Likely (Verify Clerk)). Contact Krystal Maddox (863) 514-6555."
   },
   {
@@ -2604,7 +3063,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 69,
+    "dom": 75,
     "hoaMonthly": 66,
     "mlsId": "P4940176",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/4956-Jackson-St-33884/home/177295735",
@@ -2662,7 +3121,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$261,624 @ 6.1% vs Conservative FMV $243,700 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Anthony Medina (863) 251-5662."
   },
   {
@@ -2684,7 +3143,7 @@
     "yearBuilt": 2025,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 204,
+    "dom": 210,
     "hoaMonthly": 17,
     "mlsId": "O6411460",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/3408-Costello-Cir-33884/home/193652649",
@@ -2741,7 +3200,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$279,427 @ 6.25% vs Conservative FMV $214,114 = $0 gap (FHA Likely (Verify Clerk)). Contact Rachel Reyes (407) 201-6300."
   },
   {
@@ -2763,7 +3222,7 @@
     "yearBuilt": 2024,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 207,
+    "dom": 213,
     "hoaMonthly": 0,
     "mlsId": "B26034930",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/412-Avenue-M-NE-33881/home/46202426",
@@ -2820,7 +3279,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$245,649 @ 6.25% vs Conservative FMV $204,492 = $0 gap (FHA Likely (Verify Clerk)). Contact Julie Joseph (561) 633-8470."
   },
   {
@@ -2842,7 +3301,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 127,
+    "dom": 133,
     "hoaMonthly": 91,
     "mlsId": "L4964379",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/1425-Engelberg-St-33881/home/188696297",
@@ -2900,7 +3359,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$320,475 @ 6.5% vs Conservative FMV $239,489 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Jacqueline Mazurowski (863) 206-0110."
   },
   {
@@ -2922,7 +3381,7 @@
     "yearBuilt": 2017,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 119,
+    "dom": 125,
     "hoaMonthly": 27,
     "mlsId": "L4964609",
     "listingUrl": "https://www.redfin.com/FL/Winter-Haven/609-Lucerne-Blvd-33881/home/52799143",
@@ -2980,7 +3439,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$293,848 @ 6.5% vs Conservative FMV $272,868 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Christine Pasqualino (863) 812-2679."
   },
   {
@@ -3001,7 +3460,7 @@
     "sqft": 1791,
     "yearBuilt": 1973,
     "waterfront": false,
-    "dom": 79,
+    "dom": 85,
     "hoaMonthly": 0,
     "mlsId": "O6447893",
     "listingUrl": "https://www.redfin.com/FL/Sanford/128-Aldean-Dr-32771/home/46454964",
@@ -3058,7 +3517,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "CONFIRMED FHA ASSUMABLE IN MLS REMARKS + INDEXED ON uME (2026-12-24)! 4bd/2ba Sanford pool home ($0 HOA), closed Sep 2021 @ $360k (~2.75% est. rate, ~$311k bal vs $345.6k Cons. FMV = ~$35k gap @ FMV)! Contact Lara Cato (407) 402-3762."
   },
   {
@@ -3080,7 +3539,7 @@
     "yearBuilt": 2007,
     "garageSpaces": 3,
     "waterfront": false,
-    "dom": 229,
+    "dom": 235,
     "hoaMonthly": 91,
     "mlsId": "O6403727",
     "listingUrl": "https://www.redfin.com/FL/Sanford/449-Kays-Landing-Dr-32771/home/46333111",
@@ -3137,7 +3596,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$329,819 @ 5.25% vs Conservative FMV $363,557 = $33,738 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Ronnie Holloman (407) 296-0995."
   },
   {
@@ -3159,7 +3618,7 @@
     "yearBuilt": 2012,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 182,
+    "dom": 188,
     "hoaMonthly": 300,
     "mlsId": "S5152547",
     "listingUrl": "https://www.redfin.com/FL/Sanford/6420-Windsor-Lake-Cir-32773/home/46344528",
@@ -3216,7 +3675,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$223,708 @ 5.25% vs Conservative FMV $273,687 = $41,292 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Yomari Ayala (407) 484-6446.",
     "realtorEmail": "yomari@casabellagroup.com"
   },
@@ -3239,7 +3698,7 @@
     "yearBuilt": 2013,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 43,
+    "dom": 49,
     "hoaMonthly": 176,
     "mlsId": "O6456749",
     "listingUrl": "https://www.redfin.com/FL/Orlando/9218-Shepton-St-32825/home/46664741",
@@ -3312,7 +3771,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Remaining principal (~$324,188) is close to Conservative FMV ($384,521) with $40,812 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/9218-sheptonst--O6456749"
   },
@@ -3328,14 +3787,14 @@
     "propertyType": "Townhome",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 384500,
+    "askingPrice": 375000,
     "beds": 3,
     "baths": 2.5,
     "sqft": 1782,
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 124,
+    "dom": 134,
     "hoaMonthly": 375,
     "mlsId": "O6434185",
     "listingUrl": "https://www.redfin.com/FL/Winter-Park/2857-Clever-Ln-32792/home/182625641",
@@ -3393,7 +3852,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$354,880) is close to Conservative FMV ($382,698) with $27,818 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/winterpark-fl/2857-clever-lane--O6434185"
   },
@@ -3415,7 +3874,7 @@
     "sqft": 1855,
     "yearBuilt": 1991,
     "waterfront": false,
-    "dom": 238,
+    "dom": 248,
     "hoaMonthly": 23,
     "mlsId": "O6401687",
     "listingUrl": "https://www.redfin.com/FL/Casselberry/4485-Weeping-Willow-Cir-32707/home/46390175",
@@ -3464,7 +3923,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$366,894) is close to Conservative FMV ($398,722) with $13,096 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/4485-weepingwillow-circle--O6401687"
   },
@@ -3486,7 +3945,7 @@
     "sqft": 1544,
     "yearBuilt": 1985,
     "waterfront": false,
-    "dom": 73,
+    "dom": 83,
     "hoaMonthly": 373,
     "mlsId": "O6447337",
     "listingUrl": "https://www.redfin.com/FL/Lake-Mary/135-Heron-Bay-Cir-32746/home/46401677",
@@ -3542,7 +4001,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$262,346) is close to Conservative FMV ($301,152) with $38,806 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -3564,7 +4023,7 @@
     "yearBuilt": 2020,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 29,
+    "dom": 40,
     "hoaMonthly": 250,
     "mlsId": "O6458575",
     "listingUrl": "https://www.redfin.com/FL/Orlando/12144-Water-Poppy-Ct-32828/home/160595114",
@@ -3637,7 +4096,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$378,560) is close to Conservative FMV ($371,102) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -3659,7 +4118,7 @@
     "yearBuilt": 1999,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 50,
+    "dom": 61,
     "hoaMonthly": 62,
     "mlsId": "O6453861",
     "listingUrl": "https://www.redfin.com/FL/Orlando/13224-St-Cole-Ct-32828/home/46946723",
@@ -3732,7 +4191,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$356,498) is close to Conservative FMV ($315,178) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -3754,7 +4213,7 @@
     "yearBuilt": 2005,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 130,
+    "dom": 141,
     "hoaMonthly": 270,
     "mlsId": "S5155221",
     "listingUrl": "https://www.redfin.com/FL/Orlando/14623-Sweet-Acacia-Dr-32828/home/46600678",
@@ -3827,7 +4286,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$352,393) is close to Conservative FMV ($379,201) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -3849,7 +4308,7 @@
     "yearBuilt": 2022,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 38,
+    "dom": 49,
     "hoaMonthly": 305,
     "mlsId": "O6456773",
     "listingUrl": "https://www.redfin.com/FL/Orlando/980-Spring-Palms-Loop-32828/home/174050258",
@@ -3922,7 +4381,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$401,134) is close to Conservative FMV ($414,080) with $12,946 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -3944,7 +4403,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 1,
     "waterfront": true,
-    "dom": 99,
+    "dom": 110,
     "hoaMonthly": 305,
     "mlsId": "O6440224",
     "listingUrl": "https://www.redfin.com/FL/Orlando/1076-Spring-Palms-Loop-32828/home/174050241",
@@ -4017,7 +4476,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$355,955) is close to Conservative FMV ($389,272) with $33,317 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4032,14 +4491,14 @@
     "propertyType": "Single Family",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 320000,
+    "askingPrice": 310000,
     "beds": 3,
     "baths": 2,
     "sqft": 1399,
     "yearBuilt": 1983,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 12,
+    "dom": 23,
     "hoaMonthly": 0,
     "mlsId": "O6460001",
     "listingUrl": "https://www.redfin.com/FL/Orlando/9241-Toby-Ln-32817/home/46722255",
@@ -4112,7 +4571,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$330,786) is close to Conservative FMV ($340,241) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4134,7 +4593,7 @@
     "yearBuilt": 1987,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 79,
+    "dom": 90,
     "hoaMonthly": 86,
     "mlsId": "O6445248",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10103-Chesham-Dr-32817/home/46713977",
@@ -4207,7 +4666,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$376,254) is close to Conservative FMV ($355,223) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4229,7 +4688,7 @@
     "yearBuilt": 1952,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 191,
+    "dom": 202,
     "hoaMonthly": 0,
     "mlsId": "S5150808",
     "listingUrl": "https://www.redfin.com/FL/Orlando/2818-E-Michigan-St-32806/home/46723010",
@@ -4302,7 +4761,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$383,167) is close to Conservative FMV ($346,381) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4317,14 +4776,14 @@
     "propertyType": "Single Family",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 425000,
+    "askingPrice": 400000,
     "beds": 3,
     "baths": 2,
     "sqft": 1383,
     "yearBuilt": 1958,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 142,
+    "dom": 153,
     "hoaMonthly": 0,
     "mlsId": "O6425673",
     "listingUrl": "https://www.redfin.com/FL/Orlando/1502-Montcalm-St-32806/home/46730252",
@@ -4399,7 +4858,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$372,678) is close to Conservative FMV ($349,136) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/1502-montcalm-street--O6425673"
   },
@@ -4422,7 +4881,7 @@
     "yearBuilt": 1980,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 37,
+    "dom": 48,
     "hoaMonthly": 0,
     "mlsId": "O6455481",
     "listingUrl": "https://www.redfin.com/FL/Orlando/8346-Mattituck-Cir-32829/home/46766983",
@@ -4495,7 +4954,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$366,723) is close to Conservative FMV ($441,175) with $23,277 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4517,7 +4976,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 155,
+    "dom": 166,
     "hoaMonthly": 268,
     "mlsId": "O6426000",
     "listingUrl": "https://www.redfin.com/FL/Orlando/5592-Pineland-Run-32829/home/183362202",
@@ -4590,7 +5049,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$376,258) is close to Conservative FMV ($340,269) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4612,7 +5071,7 @@
     "yearBuilt": 1997,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 45,
+    "dom": 56,
     "hoaMonthly": 74,
     "mlsId": "O6453979",
     "listingUrl": "https://www.redfin.com/FL/Orlando/7323-Fulcrum-Ave-32812/home/46886641",
@@ -4685,7 +5144,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$390,541) is close to Conservative FMV ($445,189) with $34,459 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4707,7 +5166,7 @@
     "yearBuilt": 1976,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 29,
+    "dom": 40,
     "hoaMonthly": 0,
     "mlsId": "O6458775",
     "listingUrl": "https://www.redfin.com/FL/Orlando/314-Madeira-Ave-32825/home/46856495",
@@ -4782,7 +5241,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$253,764) is close to Conservative FMV ($363,646) with $41,236 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/314-madeira-avenue--O6458775"
   },
@@ -4805,7 +5264,7 @@
     "yearBuilt": 1984,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 43,
+    "dom": 54,
     "hoaMonthly": 55,
     "mlsId": "O6454088",
     "listingUrl": "https://www.redfin.com/FL/Orlando/3135-Berridge-Ln-32812/home/46707903",
@@ -4878,7 +5337,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$339,829) is close to Conservative FMV ($300,954) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4900,7 +5359,7 @@
     "yearBuilt": 1958,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 231,
+    "dom": 242,
     "hoaMonthly": 0,
     "mlsId": "G5110468",
     "listingUrl": "https://www.redfin.com/FL/Orlando/1700-Edmundshire-Rd-32812/home/46718014",
@@ -4973,7 +5432,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,082) is close to Conservative FMV ($312,781) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -4995,7 +5454,7 @@
     "yearBuilt": 1999,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 307,
+    "dom": 318,
     "hoaMonthly": 0,
     "mlsId": "O6379602",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10201-Vista-Cove-Ln-32825/home/46819307",
@@ -5070,7 +5529,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$293,871) is close to Conservative FMV ($317,324) with $23,453 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10201-vistacove-lane--O6379602"
   },
@@ -5093,7 +5552,7 @@
     "yearBuilt": 1970,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 130,
+    "dom": 141,
     "hoaMonthly": 0,
     "mlsId": "B26063081",
     "listingUrl": "https://www.redfin.com/FL/Orlando/833-Park-Manor-Dr-32825/home/46819265",
@@ -5166,7 +5625,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,825) is close to Conservative FMV ($364,781) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -5188,7 +5647,7 @@
     "yearBuilt": 1983,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 64,
+    "dom": 75,
     "hoaMonthly": 0,
     "mlsId": "O6448407",
     "listingUrl": "https://www.redfin.com/FL/Winter-Garden/1444-Kenny-Ct-34787/home/46844753",
@@ -5263,104 +5722,9 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$265,857) is close to Conservative FMV ($262,936) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/wintergarden-fl/1444-kenny-court--O6448407"
-  },
-  {
-    "id": "prop-13121-bounty-ave",
-    "batch": "Broad Net",
-    "address": "13121 Bounty Ave",
-    "city": "Winter Garden",
-    "area": "Winter Garden",
-    "state": "FL",
-    "zip": "34787",
-    "county": "Orange",
-    "propertyType": "Townhome",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 388950,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1568,
-    "yearBuilt": 2022,
-    "garageSpaces": 2,
-    "waterfront": false,
-    "dom": 29,
-    "hoaMonthly": 257,
-    "mlsId": "O6458812",
-    "listingUrl": "https://www.redfin.com/FL/Winter-Garden/13121-Bounty-Ave-34787/home/183355485",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/812/genMid.O6458812_0.jpg",
-    "apn": "272407750900750",
-    "altKey": "272407750900750",
-    "ownerName": "SIMMS SHAWNA LYNN",
-    "ownerMailingAddress": "13121 BOUNTY AVE, WINTER GARDEN, FL, 34787",
-    "homesteaded": true,
-    "realtorName": "Fanny Stollmeyer",
-    "realtorBrokerage": "Lifestyle International Realty",
-    "realtorPhone": "(407) 632-1188",
-    "purchaseDate": "2022-10-21",
-    "purchasePrice": 419800,
-    "annualTax": 4834,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "comps": [
-      {
-        "address": "16209 ADMIRALS COVE LN",
-        "city": "Winter Garden",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1568,
-        "yearBuilt": 2020,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 400000,
-        "saleDate": "2026-09",
-        "pricePerSqft": 255
-      },
-      {
-        "address": "16946 OAKBORO ST",
-        "city": "Winter Garden",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1705,
-        "yearBuilt": 2020,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 470000,
-        "saleDate": "2026-09",
-        "pricePerSqft": 276
-      },
-      {
-        "address": "16879 HYPATIA ALY",
-        "city": "Winter Garden",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1685,
-        "yearBuilt": 2019,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 405000,
-        "saleDate": "2026-08",
-        "pricePerSqft": 240
-      },
-      {
-        "address": "9318 MCLAREN ALY",
-        "city": "Winter Garden",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1685,
-        "yearBuilt": 2020,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 480000,
-        "saleDate": "2026-07",
-        "pricePerSqft": 285
-      }
-    ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$390,678) is close to Conservative FMV ($411,536) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
     "id": "prop-1753-terrapin-rd",
@@ -5381,7 +5745,7 @@
     "yearBuilt": 2022,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 16,
+    "dom": 27,
     "hoaMonthly": 323,
     "mlsId": "O6460212",
     "listingUrl": "https://www.redfin.com/FL/Ocoee/1753-Terrapin-Rd-34761/home/177529080",
@@ -5454,7 +5818,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$411,892) is close to Conservative FMV ($354,321) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -5476,7 +5840,7 @@
     "yearBuilt": 2007,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 170,
+    "dom": 181,
     "hoaMonthly": 330,
     "mlsId": "O6420984",
     "listingUrl": "https://www.redfin.com/FL/Ocoee/755-Marotta-Loop-34761/home/46611355",
@@ -5549,7 +5913,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$279,339) is close to Conservative FMV ($247,724) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -5571,7 +5935,7 @@
     "yearBuilt": 1982,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 148,
+    "dom": 159,
     "hoaMonthly": 0,
     "mlsId": "S5154349",
     "listingUrl": "https://www.redfin.com/FL/Ocoee/2011-Nancy-Ann-Ter-34761/home/46733452",
@@ -5644,7 +6008,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$319,593) is close to Conservative FMV ($242,568) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -5666,7 +6030,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 93,
+    "dom": 104,
     "hoaMonthly": 81,
     "mlsId": "S5157540",
     "listingUrl": "https://www.redfin.com/FL/Ocoee/3495-Sandalwood-Isle-Way-34761/home/189757913",
@@ -5739,103 +6103,8 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$392,746) is close to Conservative FMV ($407,907) with $15,161 gap (FHA Likely (Verify Clerk))."
-  },
-  {
-    "id": "prop-3306-briarwood-grove-dr",
-    "batch": "Broad Net",
-    "address": "3306 Briarwood Grove Dr",
-    "city": "Ocoee",
-    "area": "Ocoee",
-    "state": "FL",
-    "zip": "34761",
-    "county": "Orange",
-    "propertyType": "Single Family",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 415000,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1510,
-    "yearBuilt": 2025,
-    "garageSpaces": 2,
-    "waterfront": false,
-    "dom": 72,
-    "hoaMonthly": 0,
-    "mlsId": "O6448457",
-    "listingUrl": "https://www.redfin.com/FL/Ocoee/3306-Briarwood-Grove-Dr-34761/home/198779540",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/457/genMid.O6448457_0.jpg",
-    "apn": "282134949203200",
-    "altKey": "282134949203200",
-    "ownerName": "ROOPRAM JAINANAN",
-    "ownerMailingAddress": "3306 BRIARWOOD GROVE DR, OCOEE, FL, 34761",
-    "homesteaded": false,
-    "realtorName": "Mark Allen",
-    "realtorBrokerage": "Realty International LLC",
-    "realtorPhone": "(407) 207-4000",
-    "purchaseDate": "2025-12-23",
-    "purchasePrice": 393800,
-    "annualTax": 5682,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "comps": [
-      {
-        "address": "3321 SPINEYWOOD DR",
-        "city": "Ocoee",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1510,
-        "yearBuilt": 2026,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 412000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 273
-      },
-      {
-        "address": "3411 SPINEYWOOD DR",
-        "city": "Ocoee",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1510,
-        "yearBuilt": 2026,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 411000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 272
-      },
-      {
-        "address": "3415 SPINEYWOOD DR",
-        "city": "Ocoee",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1686,
-        "yearBuilt": 2026,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 420000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 249
-      },
-      {
-        "address": "3313 SPINEYWOOD DR",
-        "city": "Ocoee",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1510,
-        "yearBuilt": 2026,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 400000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 265
-      }
-    ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$381,963) is close to Conservative FMV ($393,441) with $11,478 gap (FHA Likely (Verify Clerk))."
   },
   {
     "id": "prop-1911-terrapin-rd",
@@ -5856,7 +6125,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 15,
+    "dom": 26,
     "hoaMonthly": 351,
     "mlsId": "O6461299",
     "listingUrl": "https://www.redfin.com/FL/Ocoee/1911-Terrapin-Rd-34761/home/177529109",
@@ -5929,103 +6198,8 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$378,041) is close to Conservative FMV ($392,256) with $10,959 gap (FHA Likely (Verify Clerk))."
-  },
-  {
-    "id": "prop-7712-fordson-ln",
-    "batch": "Broad Net",
-    "address": "7712 Fordson Ln",
-    "city": "Windermere",
-    "area": "Windermere",
-    "state": "FL",
-    "zip": "34786",
-    "county": "Orange",
-    "propertyType": "Townhome",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 340000,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1644,
-    "yearBuilt": 2008,
-    "garageSpaces": 2,
-    "waterfront": false,
-    "dom": 154,
-    "hoaMonthly": 379,
-    "mlsId": "O6425885",
-    "listingUrl": "https://www.redfin.com/FL/Windermere/7712-Fordson-Ln-34786/home/46654547",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/885/genMid.O6425885_0.jpg",
-    "apn": "272326476400220",
-    "altKey": "272326476400220",
-    "ownerName": "DERUNTZ BRAD & GRYBAS DAYNA",
-    "ownerMailingAddress": "7712 FORDSON LN, WINDERMERE, FL, 34786",
-    "homesteaded": false,
-    "realtorName": "Jorge Martinez, Jr",
-    "realtorBrokerage": "Keller Williams Classic",
-    "realtorPhone": "(407) 502-4719",
-    "purchaseDate": "2021-10-28",
-    "purchasePrice": 346500,
-    "annualTax": 5469,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "comps": [
-      {
-        "address": "12966 VENNETTA WAY",
-        "city": "Windermere",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1680,
-        "yearBuilt": 2008,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 360000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 214
-      },
-      {
-        "address": "12934 VENNETTA WAY",
-        "city": "Windermere",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1680,
-        "yearBuilt": 2008,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 363000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 216
-      },
-      {
-        "address": "7710 FAIRGROVE AVE",
-        "city": "Windermere",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1680,
-        "yearBuilt": 2008,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 380000,
-        "saleDate": "2026-08",
-        "pricePerSqft": 226
-      },
-      {
-        "address": "7719 ANSELMO LN",
-        "city": "Windermere",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1680,
-        "yearBuilt": 2008,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 375000,
-        "saleDate": "2026-06",
-        "pricePerSqft": 223
-      }
-    ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$300,552) is close to Conservative FMV ($353,638) with $39,448 gap (FHA Likely (Verify Clerk))."
   },
   {
     "id": "prop-2368-treasure-hill-st",
@@ -6045,7 +6219,7 @@
     "sqft": 1502,
     "yearBuilt": 2023,
     "waterfront": false,
-    "dom": 47,
+    "dom": 58,
     "hoaMonthly": 118,
     "mlsId": "O6453067",
     "listingUrl": "https://www.redfin.com/FL/Minneola/2368-Treasure-Hill-St-34715/home/189562021",
@@ -6101,7 +6275,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$355,560) is close to Conservative FMV ($385,257) with $29,697 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/minneola-fl/2368-treasurehill-street--O6453067"
   },
@@ -6124,7 +6298,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 87,
+    "dom": 98,
     "hoaMonthly": 39,
     "mlsId": "O6444016",
     "listingUrl": "https://www.redfin.com/FL/Minneola/1854-Sundance-Chase-Rd-34715/home/186464748",
@@ -6182,7 +6356,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$360,302) is close to Conservative FMV ($373,822) with $13,520 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/minneola-fl/1854-sundancechase-road--O6444016"
   },
@@ -6204,7 +6378,7 @@
     "sqft": 1896,
     "yearBuilt": 2023,
     "waterfront": false,
-    "dom": 222,
+    "dom": 233,
     "hoaMonthly": 39,
     "mlsId": "O6405865",
     "listingUrl": "https://www.redfin.com/FL/Minneola/1794-Sundance-Chase-Rd-34715/home/186464750",
@@ -6260,7 +6434,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$381,726) is close to Conservative FMV ($422,551) with $35,774 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -6281,7 +6455,7 @@
     "sqft": 1822,
     "yearBuilt": 2023,
     "waterfront": false,
-    "dom": 26,
+    "dom": 37,
     "hoaMonthly": 333,
     "mlsId": "S5161832",
     "listingUrl": "https://www.redfin.com/FL/Clermont/17610-Blazing-Star-Cir-34714/home/188248678",
@@ -6337,7 +6511,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$383,793) is close to Conservative FMV ($387,601) with $3,808 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -6358,7 +6532,7 @@
     "sqft": 1494,
     "yearBuilt": 2007,
     "waterfront": false,
-    "dom": 16,
+    "dom": 27,
     "hoaMonthly": 385,
     "mlsId": "O6461206",
     "listingUrl": "https://www.redfin.com/FL/Clermont/1403-Retreat-Cir-34714/home/45778807",
@@ -6414,7 +6588,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$299,878) is close to Conservative FMV ($271,094) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -6435,7 +6609,7 @@
     "sqft": 1708,
     "yearBuilt": 2022,
     "waterfront": false,
-    "dom": 33,
+    "dom": 44,
     "hoaMonthly": 117,
     "mlsId": "O6457406",
     "listingUrl": "https://www.redfin.com/FL/Clermont/844-Rivers-Crossing-St-34714/home/183591334",
@@ -6491,7 +6665,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$373,905) is close to Conservative FMV ($327,171) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -6513,7 +6687,7 @@
     "yearBuilt": 2002,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 166,
+    "dom": 177,
     "hoaMonthly": 222,
     "mlsId": "L4963308",
     "listingUrl": "https://www.redfin.com/FL/Clermont/16809-Glenbrook-Blvd-34714/home/45891785",
@@ -6569,7 +6743,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$392,922) is close to Conservative FMV ($281,469) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/16809-glenbrook-boulevard--L4963308"
   },
@@ -6591,7 +6765,7 @@
     "sqft": 2265,
     "yearBuilt": 2015,
     "waterfront": false,
-    "dom": 114,
+    "dom": 125,
     "hoaMonthly": 40,
     "mlsId": "O6432970",
     "listingUrl": "https://www.redfin.com/FL/Clermont/16610-Broadford-Ln-34714/home/45781270",
@@ -6647,7 +6821,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$373,416) is close to Conservative FMV ($440,185) with $26,583 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -6668,7 +6842,7 @@
     "sqft": 1787,
     "yearBuilt": 2024,
     "waterfront": false,
-    "dom": 180,
+    "dom": 191,
     "hoaMonthly": 174,
     "mlsId": "O6414167",
     "listingUrl": "https://www.redfin.com/FL/Clermont/6002-Blissful-St-34714/home/188809660",
@@ -6724,7 +6898,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$407,821) is close to Conservative FMV ($389,557) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/6002-blissful-street--O6414167"
   },
@@ -6746,7 +6920,7 @@
     "sqft": 1822,
     "yearBuilt": 2023,
     "waterfront": false,
-    "dom": 172,
+    "dom": 183,
     "hoaMonthly": 333,
     "mlsId": "G5114291",
     "listingUrl": "https://www.redfin.com/FL/Clermont/17718-Blazing-Star-Cir-34714/home/189564431",
@@ -6802,7 +6976,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$388,910) is close to Conservative FMV ($387,601) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/17718-blazingstar-circle--G5114291"
   },
@@ -6824,7 +6998,7 @@
     "sqft": 1838,
     "yearBuilt": 2001,
     "waterfront": false,
-    "dom": 92,
+    "dom": 103,
     "hoaMonthly": 341,
     "mlsId": "G5117855",
     "listingUrl": "https://www.redfin.com/FL/Clermont/3850-Beacon-Ridge-Way-34711/home/45888017",
@@ -6880,7 +7054,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$386,654) is close to Conservative FMV ($365,515) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -6902,7 +7076,7 @@
     "yearBuilt": 1998,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 67,
+    "dom": 78,
     "hoaMonthly": 25,
     "mlsId": "O6449636",
     "listingUrl": "https://www.redfin.com/FL/Clermont/11535-Clair-Pl-34711/home/45788980",
@@ -6958,7 +7132,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$331,516) is close to Conservative FMV ($365,602) with $34,086 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -6979,7 +7153,7 @@
     "sqft": 1794,
     "yearBuilt": 1994,
     "waterfront": false,
-    "dom": 200,
+    "dom": 208,
     "hoaMonthly": 58,
     "mlsId": "G5113117",
     "listingUrl": "https://www.redfin.com/FL/Clermont/14825-Greater-Pines-Blvd-34711/home/45861347",
@@ -7035,7 +7209,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$384,117) is close to Conservative FMV ($438,939) with $15,883 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/14825-greaterpines-boulevard--G5113117"
   },
@@ -7058,7 +7232,7 @@
     "yearBuilt": 1998,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 1,
+    "dom": 12,
     "hoaMonthly": 398,
     "mlsId": "O6460630",
     "listingUrl": "https://www.redfin.com/FL/Orlando/14205-Falls-Church-Dr-32837/unit-2012/home/46640078",
@@ -7131,7 +7305,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$250,152) is close to Conservative FMV ($212,236) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -7153,7 +7327,7 @@
     "yearBuilt": 1987,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 39,
+    "dom": 50,
     "hoaMonthly": 0,
     "mlsId": "S5161111",
     "listingUrl": "https://www.redfin.com/FL/Orlando/2217-Paprika-Dr-32837/home/46834894",
@@ -7227,104 +7401,9 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "CONFIRMED FHA ASSUMABLE IN MLS REMARKS (2026-12-19)! Added to Broad Net running list — contact listing agent to confirm exact balance & transfer terms.",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/2217-paprika-drive--S5161111"
-  },
-  {
-    "id": "prop-11419-aries-dr",
-    "batch": "Broad Net",
-    "address": "11419 Aries Dr",
-    "city": "Orlando",
-    "area": "Hunters Creek",
-    "state": "FL",
-    "zip": "32837",
-    "county": "Orange",
-    "propertyType": "Single Family",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 375000,
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1416,
-    "yearBuilt": 1978,
-    "garageSpaces": 1,
-    "waterfront": false,
-    "dom": 79,
-    "hoaMonthly": 30,
-    "mlsId": "O6445140",
-    "listingUrl": "https://www.redfin.com/FL/Orlando/11419-Aries-Dr-32837/home/46797529",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/140/genMid.O6445140_0.jpg",
-    "apn": "292416811404770",
-    "altKey": "292416811404770",
-    "ownerName": "STEARMAN JAMES",
-    "ownerMailingAddress": "11419 ARIES DR, ORLANDO, FL, 32837",
-    "homesteaded": true,
-    "realtorName": "Robert (Bobby) Christiano",
-    "realtorBrokerage": "Coldwell Banker Realty",
-    "realtorPhone": "(407) 353-5714",
-    "purchaseDate": "2025-04-21",
-    "purchasePrice": 345000,
-    "annualTax": 3670,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "comps": [
-      {
-        "address": "3130 KOVAL CT",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1252,
-        "yearBuilt": 1989,
-        "garageSpaces": 1,
-        "waterfront": false,
-        "salePrice": 343000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 274
-      },
-      {
-        "address": "10722 WHISPERWOOD LN",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1243,
-        "yearBuilt": 1979,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 391000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 315
-      },
-      {
-        "address": "2354 BLUE SAPPHIRE CIR",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1447,
-        "yearBuilt": 1999,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 399500,
-        "saleDate": "2026-10",
-        "pricePerSqft": 276
-      },
-      {
-        "address": "11207 TORBERT CT",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1186,
-        "yearBuilt": 1986,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 300000,
-        "saleDate": "2026-09",
-        "pricePerSqft": 253
-      }
-    ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-19",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$331,932) is close to Conservative FMV ($371,582) with $39,650 gap (FHA Likely (Verify Clerk))."
   },
   {
     "id": "prop-4385-campsite-loop",
@@ -7345,7 +7424,7 @@
     "yearBuilt": 2024,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 17,
+    "dom": 28,
     "hoaMonthly": 0,
     "mlsId": "cmx6hsene00fxs601j4n87y15",
     "listingUrl": "https://www.redfin.com/FL/Orlando/4385-Campsite-Loop-32824/home/188798311",
@@ -7418,7 +7497,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$407,358) is close to Conservative FMV ($400,814) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -7440,7 +7519,7 @@
     "yearBuilt": 2024,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 177,
+    "dom": 188,
     "hoaMonthly": 223,
     "mlsId": "S5152346",
     "listingUrl": "https://www.redfin.com/FL/Orlando/14856-Harvest-St-32824/home/187315905",
@@ -7514,7 +7593,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$380,574) is close to Conservative FMV ($359,154) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/14856-harvest-street--S5152346"
   },
@@ -7537,7 +7616,7 @@
     "yearBuilt": 2020,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 86,
+    "dom": 97,
     "hoaMonthly": 398,
     "mlsId": "O6442971",
     "listingUrl": "https://www.redfin.com/FL/Orlando/3725-Plainview-Dr-32824/home/170663451",
@@ -7610,7 +7689,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$353,794) is close to Conservative FMV ($406,762) with $6,206 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/3725-plainview-drive--O6442971"
   },
@@ -7633,7 +7712,7 @@
     "yearBuilt": 2020,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 176,
+    "dom": 187,
     "hoaMonthly": 235,
     "mlsId": "O6420491",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10837-Wyne-Tree-Ct-32824/home/174042155",
@@ -7706,7 +7785,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$326,725) is close to Conservative FMV ($294,847) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -7728,7 +7807,7 @@
     "yearBuilt": 2016,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 158,
+    "dom": 169,
     "hoaMonthly": 162,
     "mlsId": "O6425015",
     "listingUrl": "https://www.redfin.com/FL/Orlando/8659-Vedder-Ln-32832/home/107969545",
@@ -7801,7 +7880,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$410,677) is close to Conservative FMV ($400,602) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/8659-vedder-lane--O6425015"
   },
@@ -7817,14 +7896,14 @@
     "propertyType": "Townhome",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 389900,
+    "askingPrice": 389800,
     "beds": 3,
     "baths": 2.5,
     "sqft": 1491,
     "yearBuilt": 2022,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 149,
+    "dom": 160,
     "hoaMonthly": 357,
     "mlsId": "O6427162",
     "listingUrl": "https://www.redfin.com/FL/Orlando/11574-Buoy-Point-Pl-32832/home/177539188",
@@ -7897,7 +7976,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$343,457) is close to Conservative FMV ($367,755) with $24,298 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/11574-buoypoint-place--O6427162"
   },
@@ -7920,7 +7999,7 @@
     "yearBuilt": 2017,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 177,
+    "dom": 188,
     "hoaMonthly": 265,
     "mlsId": "O6419885",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10558-Green-Ivy-Ln-32832/home/64117530",
@@ -7993,7 +8072,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$358,768) is close to Conservative FMV ($343,114) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -8014,7 +8093,7 @@
     "sqft": 1363,
     "yearBuilt": 2013,
     "waterfront": false,
-    "dom": 137,
+    "dom": 148,
     "hoaMonthly": 273,
     "mlsId": "O6428704",
     "listingUrl": "https://www.redfin.com/FL/Sanford/2257-Brookridge-Trl-32773/home/46346223",
@@ -8072,7 +8151,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$282,389) is close to Conservative FMV ($290,283) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2257-brookridge-trail--O6428704"
   },
@@ -8088,14 +8167,14 @@
     "propertyType": "Townhome",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 380000,
+    "askingPrice": 350000,
     "beds": 4,
     "baths": 2.5,
     "sqft": 1802,
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 38,
+    "dom": 49,
     "hoaMonthly": 239,
     "mlsId": "O6452514",
     "listingUrl": "https://www.redfin.com/FL/Sanford/1354-Captiva-Cv-32771/home/177302252",
@@ -8144,7 +8223,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,708) is close to Conservative FMV ($364,478) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1354-captiva-cove--O6452514"
   },
@@ -8166,7 +8245,7 @@
     "sqft": 1682,
     "yearBuilt": 2025,
     "waterfront": false,
-    "dom": 72,
+    "dom": 83,
     "hoaMonthly": 238,
     "mlsId": "S5159186",
     "listingUrl": "https://www.redfin.com/FL/Sanford/3110-Emerald-Acres-Ln-32771/home/194243496",
@@ -8222,7 +8301,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$360,768) is close to Conservative FMV ($337,081) with $0 gap (FHA Likely (Verify Clerk))."
   },
   {
@@ -8243,7 +8322,7 @@
     "sqft": 1426,
     "yearBuilt": 1929,
     "waterfront": true,
-    "dom": 383,
+    "dom": 394,
     "hoaMonthly": 0,
     "mlsId": "O6363683",
     "listingUrl": "https://www.redfin.com/FL/Sanford/1910-William-Clark-Ave-32771/home/46464643",
@@ -8301,7 +8380,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$239,680) is close to Conservative FMV ($303,728) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1910-williamclark-avenue--O6363683"
   },
@@ -8323,7 +8402,7 @@
     "sqft": 1815,
     "yearBuilt": 2022,
     "waterfront": false,
-    "dom": 145,
+    "dom": 156,
     "hoaMonthly": 145,
     "mlsId": "O6427707",
     "listingUrl": "https://www.redfin.com/FL/Sanford/3329-Eastgrove-Ter-32771/home/177307351",
@@ -8381,7 +8460,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$401,438) is close to Conservative FMV ($366,102) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/3329-eastgrove-terrace--O6427707"
   },
@@ -8404,7 +8483,7 @@
     "yearBuilt": 2022,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 47,
+    "dom": 58,
     "hoaMonthly": 227,
     "mlsId": "O6454267",
     "listingUrl": "https://www.redfin.com/FL/Casselberry/1570-Grand-Rue-Dr-32707/home/173777527",
@@ -8462,7 +8541,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$270,012) is close to Conservative FMV ($295,946) with $25,934 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/1570-grandrue-drive--O6454267"
   },
@@ -8484,7 +8563,7 @@
     "sqft": 1998,
     "yearBuilt": 1979,
     "waterfront": false,
-    "dom": 134,
+    "dom": 145,
     "hoaMonthly": 41,
     "mlsId": "O6431201",
     "listingUrl": "https://www.redfin.com/FL/Casselberry/304-Shadow-Oak-Dr-32707/home/46394930",
@@ -8542,7 +8621,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$375,295) is close to Conservative FMV ($361,328) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/304-shadowoak-drive--O6431201"
   },
@@ -8565,7 +8644,7 @@
     "yearBuilt": 2013,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 1,
+    "dom": 14,
     "hoaMonthly": 290,
     "mlsId": "O6463599",
     "listingUrl": "https://www.redfin.com/FL/Winter-Garden/1314-Scarlet-Oak-Loop-34787/home/46677112",
@@ -8638,7 +8717,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "BRAND-NEW 1-DOM WINTER GARDEN SNIPE (AUTO-DISCOVERED 2026-12-17)! Ask $359,900 vs. Conservative FMV $340,119, Est. Bal ~$334.2k -> ONLY $5,879 equity gap! Contact Carlos German (eXp Realty LLC) at (407) 378-4555 to confirm FHA loan & exact rate.",
     "locationMetrics": {
       "schoolDistrict": {
@@ -8723,7 +8802,7 @@
     "yearBuilt": 2004,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 1,
+    "dom": 13,
     "hoaMonthly": 64,
     "mlsId": "G5121409",
     "listingUrl": "https://www.redfin.com/FL/Clermont/15703-Markham-Dr-34714/home/45750537",
@@ -8779,7 +8858,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "BRAND-NEW 1-DOM CLERMONT SFH SNIPE (AUTO-DISCOVERED 2026-12-17)! Mission Park gated community, $64 HOA, Est. Bal ~$322k (under your $330k limit!) vs. Conservative FMV $305.8k = $0 gap & ~$2,885/mo! Contact La Rosa Realty LLC at (321) 939-3748 to confirm FHA & rate.",
     "locationMetrics": {
       "schoolDistrict": {
@@ -8863,7 +8942,7 @@
     "sqft": 1569,
     "yearBuilt": 2001,
     "waterfront": false,
-    "dom": 213,
+    "dom": 229,
     "hoaMonthly": 33,
     "mlsId": "O6406292",
     "listingUrl": "https://www.redfin.com/FL/Clermont/1514-Muir-Cir-34711/home/45885113",
@@ -8988,7 +9067,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "TOP SINGLE-INCOME SNIPE (213 DOM, $33 HOA)! Official Lake deed: Sep 2024 for $315k -> Est. Bal ~$300k vs. Conservative FMV $299.5k = $0 equity gap & ~$2,483/mo all-in! Ask Freddie Crespo (407) 688-4355 to verify FHA loan & rate."
   },
   {
@@ -9010,7 +9089,7 @@
     "yearBuilt": 2007,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 124,
+    "dom": 140,
     "hoaMonthly": 257,
     "mlsId": "O6431544",
     "listingUrl": "https://www.redfin.com/FL/Orlando/2286-Chatham-Place-Dr-32824/home/46645088",
@@ -9156,7 +9235,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "TOP UNDER-$330K PRINCIPAL SNIPE (124 DOM)! Official OCPA deed: May 20, 2022 for $339k (~4.95% window) -> Est. Bal ~$308k vs. Conservative FMV $334.7k = $26.7k gap & ~$2,789/mo! Verify FHA on Orange Comptroller."
   },
   {
@@ -9178,7 +9257,7 @@
     "yearBuilt": 2014,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 119,
+    "dom": 135,
     "hoaMonthly": 350,
     "mlsId": "S5155790",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10083-Eagle-Creek-Center-Blvd-32832/home/56334178",
@@ -9324,7 +9403,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "A-RATED LAKE NONA GOLF COMMUNITY SNIPE (119 DOM)! Official OCPA deed: Mar 21, 2022 for $375k (~4.05%!) -> Listed $20k below purchase at $355k! Est. Bal ~$335k vs. Conservative FMV $348.7k = ONLY $13.5k gap & ~$2,904/mo!"
   },
   {
@@ -9346,7 +9425,7 @@
     "yearBuilt": 2025,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 21,
+    "dom": 37,
     "hoaMonthly": 155,
     "mlsId": "O6458657",
     "listingUrl": "https://www.redfin.com/FL/Clermont/2806-Raindrop-Run-St-34714/home/206908449",
@@ -9471,7 +9550,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-30",
     "notes": "UNDER-$330K RECENT-BUYER SNIPE! Official Lake deed: Nov 2025 for $333.9k -> Est. Bal ~$323.6k vs. Conservative FMV $326.4k = ONLY $2,874 gap! Confirm with Alex Hammond (352) 502-2707 if FHA + builder rate buydown."
   },
   {
@@ -9492,7 +9571,7 @@
     "sqft": 1648,
     "yearBuilt": 1995,
     "waterfront": false,
-    "dom": 121,
+    "dom": 137,
     "hoaMonthly": 0,
     "mlsId": "O6432669",
     "listingUrl": "https://www.redfin.com/FL/Minneola/836-Elm-Forest-Dr-34715/home/45827155",
@@ -9617,7 +9696,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "NO-HOA MINNEOLA SNIPE (121 DOM)! Seller asking $389k is WAY above conservative same-street comps ($285.6k FMV, 818 Elm Forest sold Aug 2026 for $259.9k!). Bought Jul 2023 for $325k -> Est. Bal ~$305.7k = $0 gap at FMV! Verify FHA & rate."
   },
   {
@@ -9639,7 +9718,7 @@
     "yearBuilt": 1982,
     "garageSpaces": 0,
     "waterfront": false,
-    "dom": 70,
+    "dom": 86,
     "hoaMonthly": 0,
     "mlsId": "G5118632",
     "listingUrl": "https://www.redfin.com/FL/Ocoee/2011-Adair-St-34761/home/46734294",
@@ -9787,7 +9866,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA + NO HOA + $285k BALANCE (70 DOM)! Verified remaining balance $285,201 vs. Conservative FMV $256.7k ($0 gap at FMV; note verified rate is 7.22%, so only makes sense as a zero-down/low-cash assumption or refinance play — check if seller offers concessions!).",
     "umeUrl": "https://www.umeprojects.com/homes/ocoee-fl/2011-adair-street--G5118632"
   },
@@ -9809,7 +9888,7 @@
     "sqft": 1875,
     "yearBuilt": 1995,
     "waterfront": false,
-    "dom": 90,
+    "dom": 106,
     "hoaMonthly": 0,
     "mlsId": "O6440972",
     "listingUrl": "https://www.redfin.com/FL/Longwood/520-E-Magnolia-Ave-32750/home/46448781",
@@ -9936,7 +10015,7 @@
       ]
     },
     "status": "Passed",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA + NO HOA IN A-RATED LONGWOOD (90 DOM)! Verified balance $339,266 vs. Conservative FMV $324.2k = $0 gap at FMV! Note verified rate is 6.82% — confirm terms & seller concessions with Ancizar Alzate (941) 541-9862.",
     "umeUrl": "https://www.umeprojects.com/homes/longwood-fl/520-magnolia-avenue--O6440972"
   },
@@ -9959,7 +10038,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 142,
+    "dom": 158,
     "hoaMonthly": 225,
     "mlsId": "O6428153",
     "listingUrl": "https://www.redfin.com/FL/Sanford/385-Cape-Honeysuckle-Pl-32771/home/182728573",
@@ -10084,176 +10163,8 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "TOWNS AT LAKE MONROE COMMONS (142 DOM)! Official FL DOR deed: May 2025 for $355k -> listed $7k below purchase at $348k (Conservative same-street FMV $308.8k = $0 gap!). WATCH-OUTS: confirm FHA vs. Conv & rate with Emma Pilarte (954) 701-1221, and check active tenant lease expiration (FHA requires 60-day owner-occupancy)."
-  },
-  {
-    "id": "prop-1043-chambord-ct",
-    "batch": "Snipe List",
-    "address": "1043 Chambord Ct",
-    "city": "Orlando",
-    "area": "Alafaya",
-    "state": "FL",
-    "zip": "32825",
-    "county": "Orange",
-    "propertyType": "Single Family",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 355000,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1518,
-    "yearBuilt": 1988,
-    "garageSpaces": 1,
-    "waterfront": false,
-    "dom": 31,
-    "hoaMonthly": 22,
-    "mlsId": "O6457177",
-    "listingUrl": "https://www.redfin.com/FL/Orlando/1043-Chambord-Ct-32825/home/46815594",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/177/genMid.O6457177_0.jpg",
-    "apn": "312219848200180",
-    "altKey": "312219848200180",
-    "ownerName": "PUCKETT COURTNEY & BECK MORGAN",
-    "ownerMailingAddress": "1043 CHAMBORD CT, ORLANDO, FL, 32825",
-    "homesteaded": true,
-    "realtorName": "Sandra Velasquez (Simon Simaan Group)",
-    "realtorBrokerage": "The Simon Simaan Group",
-    "realtorPhone": "(407) 718-6244",
-    "purchaseDate": "2024-02-21",
-    "purchasePrice": 359900,
-    "annualTax": 4003,
-    "loanType": "FHA",
-    "fhaStatus": "FHA Likely (Verify Clerk)",
-    "comps": [
-      {
-        "address": "818 MAPLE FOREST DR",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1218,
-        "yearBuilt": 1987,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "sameSubdivision": true,
-        "salePrice": 355000,
-        "saleDate": "2026-10",
-        "pricePerSqft": 291
-      },
-      {
-        "address": "1207 RUSTIC DR",
-        "city": "Orlando",
-        "beds": 2,
-        "baths": 2,
-        "sqft": 1282,
-        "yearBuilt": 1985,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "sameSubdivision": true,
-        "salePrice": 199000,
-        "saleDate": "2026-10",
-        "pricePerSqft": 155
-      },
-      {
-        "address": "9478 BRACKIN ST",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1219,
-        "yearBuilt": 1993,
-        "garageSpaces": 1,
-        "waterfront": false,
-        "sameSubdivision": true,
-        "salePrice": 345000,
-        "saleDate": "2026-09",
-        "pricePerSqft": 283
-      },
-      {
-        "address": "8612 SPRING CONE CT",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1282,
-        "yearBuilt": 1984,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "sameSubdivision": true,
-        "salePrice": 305000,
-        "saleDate": "2026-09",
-        "pricePerSqft": 238
-      }
-    ],
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Orange County Public Schools (OCPS)",
-        "districtGrade": "B",
-        "districtNote": "Alafaya / Waterford Lakes (32825) — minutes to SR-408 & UCF",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Cypress Springs / Andover Elem",
-            "rating": "7/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Legacy Middle",
-            "rating": "6/10"
-          },
-          {
-            "level": "High",
-            "name": "University High",
-            "rating": "4/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 8.5,
-        "grade": "A-",
-        "summary": "Alafaya (32825) — Single-family home with $22/mo HOA listed below Feb 2024 purchase price!",
-        "amenities": [
-          "Ultra-Low HOA ($22/mo) · SFH",
-          "Listed Below Feb 2024 Purchase",
-          "Gap @ FMV: $0 (Bal ~$341k)",
-          "Minutes to SR-408 & Waterford"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-417",
-          "exit": "Central FL GreeneWay · Exit 33 Curry Ford",
-          "distanceMi": 2.8,
-          "driveMins": 7
-        },
-        {
-          "name": "SR-408",
-          "exit": "East-West Expy · Exit 23 Alafaya Trail",
-          "distanceMi": 5,
-          "driveMins": 11
-        }
-      ],
-      "groceries": [
-        {
-          "name": "ALDI",
-          "detail": "12001 E Colonial Dr · Orlando",
-          "distanceMi": 4,
-          "driveMins": 8
-        },
-        {
-          "name": "Publix at Waterford Lakes",
-          "detail": "12195 Lake Underhill Rd · Orlando",
-          "distanceMi": 6,
-          "driveMins": 12
-        },
-        {
-          "name": "Publix at Avalon Park",
-          "detail": "3400 Avalon Park East Blvd · Orlando",
-          "distanceMi": 10.9,
-          "driveMins": 20
-        }
-      ]
-    },
-    "status": "Passed",
-    "lastChecked": "2026-12-21",
-    "notes": "BOUGHT-HIGH ALAFAYA SFH ($22 HOA, 31 DOM)! Official OCPA deed: Feb 21, 2024 for $359,900 -> already listed below purchase at $355k (Conservative FMV $340.3k = $0 gap!). Verify FHA & rate with Sandra Velasquez (407) 718-6244."
   },
   {
     "id": "prop-11087-leafshore-loop",
@@ -10274,7 +10185,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 1,
+    "dom": 16,
     "hoaMonthly": 268,
     "mlsId": "O6463034",
     "listingUrl": "https://www.redfin.com/FL/Orlando/11087-Leafshore-Loop-32829/home/180041382",
@@ -10420,7 +10331,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-30",
     "notes": "FRESH LISTING $19K UNDER MAY 2023 PURCHASE! Official OCPA deed: May 13, 2023 for $374,300 -> listed at $355,000 (Conservative same-subdivision FMV $340.3k = $0 gap!). Ask Michael Wathen (407) 205-7660 if FHA + builder rate buydown!"
   },
   {
@@ -10442,7 +10353,7 @@
     "yearBuilt": 2005,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 116,
+    "dom": 132,
     "hoaMonthly": 274,
     "mlsId": "O6419643",
     "listingUrl": "https://www.redfin.com/FL/Orlando/14445-Chinese-Elm-Dr-32828/home/46967712",
@@ -10584,7 +10495,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "A-RATED AVALON PARK BOUGHT-HIGH SNIPE (116 DOM)! Official OCPA deed: Jun 30, 2022 for $382,371 (~5.25% rate!) -> listed $13k below purchase at $369k! Est. Bal ~$349k (at upper edge of $350k limit) -> ≤ $20k gap! Verify FHA on Orange Comptroller."
   },
   {
@@ -10606,7 +10517,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 1,
     "waterfront": true,
-    "dom": 198,
+    "dom": 214,
     "hoaMonthly": 235,
     "mlsId": "O6410896",
     "listingUrl": "https://www.redfin.com/FL/Orlando/1070-Spring-Palms-Loop-32828/home/174050242",
@@ -10748,7 +10659,7 @@
       ]
     },
     "status": "Contacted Realtor",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-30",
     "notes": "A-RATED ALAFAYA 198-DOM SNIPE! Official OCPA deed: Feb 6, 2023 for $373,800 -> sitting 6+ months at $369k (Est. Bal ~$348k -> ≤ $21k gap!). Confirm FHA & any builder rate buydown with The Wilkins Way LLC."
   },
   {
@@ -10770,7 +10681,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 231,
+    "dom": 247,
     "hoaMonthly": 305,
     "mlsId": "O6401418",
     "listingUrl": "https://www.redfin.com/FL/Orlando/987-Spring-Palms-Loop-32828/home/174050325",
@@ -10912,7 +10823,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "A-RATED ALAFAYA 231-DOM SNIPE! Official OCPA deed: Feb 11, 2023 for $376,400 -> sitting nearly 8 months (Est. Bal ~$350k -> ≤ $28k gap!). Ask Mihai Echim (321) 599-3232 if FHA + seller concessions!"
   },
   {
@@ -10930,7 +10841,7 @@
     "baths": 2.5,
     "sqft": 1602,
     "yearBuilt": 2005,
-    "dom": 136,
+    "dom": 154,
     "hoaMonthly": 263,
     "mlsId": "O6429343",
     "listingUrl": "https://www.redfin.com/FL/Winter-Springs/617-Pinebranch-Cir-32708/home/46329578",
@@ -11067,7 +10978,7 @@
       ]
     },
     "status": "Passed",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "SWEET-SPOT $2,712/MO WINTER SPRINGS SNIPE! Official SCPAFL deed verified: Jun 9, 2022 for $325,500 (~5.25% est. rate). Out-of-state seller (Montana mailing address), 133 DOM, listed below purchase at $325k (Gap ~$27.7k). Negotiating just 5.4% off ask ($307.3k) via 133 DOM hits your $10k cash budget! Verify FHA mortgage on Seminole County Clerk.",
     "interested": true,
     "batch": "Tabled Favorites"
@@ -11087,7 +10998,7 @@
     "baths": 2.5,
     "sqft": 1575,
     "yearBuilt": 2022,
-    "dom": 85,
+    "dom": 103,
     "hoaMonthly": 250,
     "mlsId": "O6443033",
     "listingUrl": "https://www.redfin.com/FL/Sanford/2326-Carrabelle-Way-32771/home/173783286",
@@ -11225,172 +11136,13 @@
       ]
     },
     "status": "Contacted Realtor",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED 3.85% ASSUMABLE FHA LOAN (CONFIRMED VIA UMEPROJECTS)! Official SCPAFL deed: Apr 28, 2022 for $295,200. Verified balance $260,409 -> Est. Monthly ONLY ~$2,196/mo (blended w/ $10k cash + bridge ONLY ~$2,516/mo!). Absentee owner, 85 DOM, Gap ~$47.6k — prime snipe!",
     "verifiedInterestRate": 3.85,
     "verifiedRemainingBalance": 260409,
     "interested": true,
     "batch": "Tabled Favorites",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2326-carrabelle-way--O6443033"
-  },
-  {
-    "id": "prop-13303-moss-park-ridge",
-    "address": "13303 Moss Park Ridge Dr",
-    "city": "Orlando",
-    "area": "Lake Nona",
-    "state": "FL",
-    "zip": "32832",
-    "county": "Orange",
-    "propertyType": "Single Family",
-    "isShortSale": false,
-    "askingPrice": 429900,
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1724,
-    "yearBuilt": 2009,
-    "dom": 95,
-    "hoaMonthly": 100,
-    "mlsId": "O6440010",
-    "listingUrl": "https://www.redfin.com/FL/Orlando/13303-Moss-Park-Ridge-Dr-32832/home/46646216",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/010/genMid.O6440010_0.jpg",
-    "apn": "312403512301830",
-    "altKey": "312403512301830",
-    "assessorUrl": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312403512301830",
-    "ownerName": "VALERE CHARLENNE",
-    "ownerMailingAddress": "13303 MOSS PARK RIDGE DR, ORLANDO, FL, 32832",
-    "homesteaded": true,
-    "realtorName": "Steven Koleno",
-    "realtorBrokerage": "Beycome of Florida LLC",
-    "realtorPhone": "(844) 239-2663",
-    "realtorEmail": "steve@beycome.com",
-    "purchaseDate": "2021-05-19",
-    "purchasePrice": 316000,
-    "loanType": "FHA",
-    "fhaStatus": "Verified FHA",
-    "verifiedInterestRate": 3.18,
-    "verifiedRemainingBalance": 273711,
-    "annualTax": 5015,
-    "comps": [
-      {
-        "address": "11843 DEER PATH WAY",
-        "city": "Orlando",
-        "beds": 2,
-        "baths": 2.5,
-        "sqft": 1360,
-        "yearBuilt": 2006,
-        "salePrice": 260000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 191
-      },
-      {
-        "address": "12751 MOSS PARK RIDGE DR",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1640,
-        "yearBuilt": 2006,
-        "salePrice": 390500,
-        "saleDate": "2026-09",
-        "pricePerSqft": 238
-      },
-      {
-        "address": "12073 IMAGINARY WAY",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 2089,
-        "yearBuilt": 2019,
-        "salePrice": 575000,
-        "saleDate": "2026-09",
-        "pricePerSqft": 275
-      },
-      {
-        "address": "2611 CABANA ST",
-        "city": "Orlando",
-        "beds": 4,
-        "baths": 3,
-        "sqft": 2019,
-        "yearBuilt": 2026,
-        "salePrice": 592700,
-        "saleDate": "2026-09",
-        "pricePerSqft": 294
-      }
-    ],
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Orange County Public Schools (OCPS)",
-        "districtGrade": "A-",
-        "districtNote": "Top-rated Lake Nona / Moss Park (32832) feeder: 9/10 Elem/Mid & 7/10 Lake Nona High",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Moss Park / Sun Blaze Elem",
-            "rating": "9/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Innovation / Lake Nona Mid",
-            "rating": "8/10"
-          },
-          {
-            "level": "High",
-            "name": "Lake Nona High",
-            "rating": "7/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 9.2,
-        "grade": "A+",
-        "summary": "Moss Park Ridge in Lake Nona (32832) — Single-family home with $100/mo HOA, pool & top OCPS schools",
-        "amenities": [
-          "Lake Nona 32832 Single-Family",
-          "Low HOA ($100/mo)",
-          "Community Pool & Park",
-          "Top-Rated Lake Nona Schools",
-          "Direct SR-417 & Medical City Access"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-417",
-          "exit": "Central FL GreeneWay · Exit 19 Lake Nona Blvd",
-          "distanceMi": 5.1,
-          "driveMins": 10
-        },
-        {
-          "name": "SR-528",
-          "exit": "Beachline Expy · Exit 13 Narcoossee Rd",
-          "distanceMi": 6.7,
-          "driveMins": 13
-        }
-      ],
-      "groceries": [
-        {
-          "name": "Publix at Cornerstone at Lake Hart",
-          "detail": "10615 Narcoossee Rd",
-          "distanceMi": 4.2,
-          "driveMins": 9
-        },
-        {
-          "name": "Walmart Supercenter",
-          "detail": "11930 Narcoossee Rd",
-          "distanceMi": 5.5,
-          "driveMins": 11
-        },
-        {
-          "name": "Publix at Lake Nona Creekside",
-          "detail": "14185 Lake Nona Blvd",
-          "distanceMi": 6.5,
-          "driveMins": 12
-        }
-      ]
-    },
-    "status": "New Lead",
-    "lastChecked": "2026-12-21",
-    "notes": "VERIFIED 3.18% FHA LOAN IN AFFLUENT LAKE NONA (CONFIRMED VIA UMEPROJECTS)! Official OCPA deed: May 19, 2021 for $316,000. Verified balance ~$273,711 -> Est. Monthly ONLY ~$2,321/mo! Listed via flat-fee broker (Beycome) for 95 DOM — strong room to negotiate directly with seller!",
-    "interested": false,
-    "batch": "Tabled Favorites"
   },
   {
     "id": "prop-2559-sedge-grass-way",
@@ -11408,7 +11160,7 @@
     "baths": 2.5,
     "sqft": 1571,
     "yearBuilt": 2019,
-    "dom": 119,
+    "dom": 135,
     "hoaMonthly": 201,
     "mlsId": "O6433958",
     "listingUrl": "https://www.redfin.com/FL/Orlando/2559-Sedge-Grass-Way-32824/home/160593560",
@@ -11544,7 +11296,7 @@
       ]
     },
     "status": "Verifying FHA Terms",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-30",
     "notes": "MLS CONFIRMED 4.125% ASSUMABLE MORTGAGE + TINY ~$13K GAP (119 DOM)! Bought Sep 2025 @ $337k, asking $338.9k -> Est. Monthly ONLY ~$2,470/mo! Verify with Christopher Coburn whether the assumable loan is FHA (vs VA) and confirm exact balance!",
     "batch": "Tabled Favorites"
   },
@@ -11564,7 +11316,7 @@
     "baths": 2,
     "sqft": 1639,
     "yearBuilt": 1958,
-    "dom": 125,
+    "dom": 141,
     "hoaMonthly": 0,
     "mlsId": "G5116020",
     "listingUrl": "https://www.redfin.com/FL/Longwood/428-Ruth-St-32779/home/46368934",
@@ -11692,7 +11444,7 @@
       ]
     },
     "status": "Contacted Realtor",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED 2.77% ASSUMABLE FHA LOAN IN AFFLUENT LONGWOOD 32779 (CONFIRMED VIA UMEPROJECTS)! Refinanced into a 2.77% FHA mortgage (verified balance $294,862) -> Est. Monthly ONLY ~$2,261/mo! NO HOA, 2017 roof, 2021 windows, sitting 125 DOM!",
     "batch": "Tabled Favorites",
     "umeUrl": "https://www.umeprojects.com/homes/longwood-fl/428-ruthst--G5116020"
@@ -11713,7 +11465,7 @@
     "baths": 2.5,
     "sqft": 1741,
     "yearBuilt": 2020,
-    "dom": 28,
+    "dom": 44,
     "hoaMonthly": 255,
     "mlsId": "O6457541",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10004-Red-Eagle-Dr-32825/home/171104030",
@@ -11848,7 +11600,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "JUL 2020 ~2.85% COVID RATE (28 DOM)! Official OCPA deed: Jul 15, 2020 for $280,900, asking $340k -> Est. Monthly ONLY ~$2,057/mo (saves ~$915/mo!). Verify FHA via Orange Comptroller.",
     "batch": "Tabled Favorites"
   },
@@ -11868,7 +11620,7 @@
     "baths": 2.5,
     "sqft": 1741,
     "yearBuilt": 2020,
-    "dom": 75,
+    "dom": 91,
     "hoaMonthly": 265,
     "mlsId": "O6446377",
     "listingUrl": "https://www.redfin.com/FL/Orlando/302-Muscogee-Ln-32825/home/171104011",
@@ -12003,311 +11755,9 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-14",
+    "lastChecked": "2026-12-30",
     "notes": "MAY 2020 ~3.00% COVID RATE (75 DOM)! Official OCPA deed: May 27, 2020 for $269,500, asking $335k -> Est. Monthly ONLY ~$2,027/mo (saves ~$914/mo!). Verify FHA via Orange Comptroller.",
     "batch": "Tabled Favorites"
-  },
-  {
-    "id": "prop-417-w-6th-st",
-    "batch": "Broad Net",
-    "address": "417 W 6th St",
-    "city": "Sanford",
-    "area": "Sanford",
-    "state": "FL",
-    "zip": "32771",
-    "county": "Seminole",
-    "propertyType": "Single Family",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 329000,
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1456,
-    "yearBuilt": 1901,
-    "waterfront": false,
-    "dom": 192,
-    "hoaMonthly": 0,
-    "mlsId": "S5150532",
-    "listingUrl": "https://www.redfin.com/FL/Sanford/417-W-6th-St-32771/home/46429521",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/532/genMid.S5150532_0.jpg",
-    "apn": "2519305AG08070060",
-    "altKey": null,
-    "ownerName": "MENDOZA, LOYDA A & ZAMORA, CAR",
-    "ownerMailingAddress": "417 W 6TH ST, SANFORD, FL, 32771",
-    "homesteaded": false,
-    "realtorName": "Deborah Roldan",
-    "realtorBrokerage": "Keller Williams Advantage III",
-    "realtorPhone": "(407) 952-0214",
-    "purchaseDate": "2023-06-15",
-    "purchasePrice": 0,
-    "loanType": "FHA",
-    "fhaStatus": "Confirmed FHA Assumable",
-    "verifiedInterestRate": 3.63,
-    "verifiedRemainingBalance": 250507,
-    "comps": [
-      {
-        "address": "911 OAK AVE",
-        "city": "SANFORD",
-        "sqft": 1513,
-        "yearBuilt": 1935,
-        "salePrice": 439000,
-        "saleDate": "2026-02",
-        "pricePerSqft": 290
-      },
-      {
-        "address": "314 W 6TH ST",
-        "city": "SANFORD",
-        "sqft": 1212,
-        "yearBuilt": 1933,
-        "salePrice": 208500,
-        "saleDate": "2025-11",
-        "pricePerSqft": 172
-      },
-      {
-        "address": "1010 HOLLY AVE",
-        "city": "SANFORD",
-        "sqft": 1742,
-        "yearBuilt": 2021,
-        "salePrice": 213100,
-        "saleDate": "2025-09",
-        "pricePerSqft": 122
-      },
-      {
-        "address": "900 MAPLE AVE",
-        "city": "SANFORD",
-        "sqft": 1564,
-        "yearBuilt": 2022,
-        "salePrice": 375000,
-        "saleDate": "2025-08",
-        "pricePerSqft": 240
-      }
-    ],
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Seminole County Public Schools (SCPS)",
-        "districtGrade": "A",
-        "districtNote": "A-rated Seminole County Schools — Sanford / Lake Mary corridor",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Region 1 / Idyllwilde Elem",
-            "rating": "6/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Markham Woods / Sanford Middle",
-            "rating": "7/10"
-          },
-          {
-            "level": "High",
-            "name": "Seminole High (IB Program)",
-            "rating": "5/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 8.9,
-        "grade": "A",
-        "summary": "Sanford (32771) — Confirmed FHA Assumable · Broad Net Running List",
-        "amenities": [
-          "Confirmed FHA Assumable",
-          "3bd/2ba · 1,456 SF",
-          "NO HOA ($0/mo)",
-          "192 DOM"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-417",
-          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
-          "distanceMi": 3.9,
-          "driveMins": 8
-        },
-        {
-          "name": "I-4",
-          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
-          "distanceMi": 5.6,
-          "driveMins": 11
-        }
-      ],
-      "groceries": [
-        {
-          "name": "Publix at Sanford Marketplace",
-          "detail": "870 Village Oak Ln · Sanford",
-          "distanceMi": 2,
-          "driveMins": 4
-        },
-        {
-          "name": "Target",
-          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
-          "distanceMi": 4.4,
-          "driveMins": 9
-        }
-      ]
-    },
-    "status": "New Lead",
-    "lastChecked": "2026-12-17",
-    "notes": "CONFIRMED FHA ASSUMABLE AT 3.625% IN LIVE MLS REMARKS (192 DOM, $0 HOA)! Just 44 SF under strict 1,500 SF box (1,456 SF), Historic Sanford farmhouse with verified balance $250.5k -> ONLY $1,878/mo all-in & $30.3k gap at Conservative FMV ($280.8k)!"
-  },
-  {
-    "id": "prop-4533-northern-dancer-way",
-    "batch": "Broad Net",
-    "address": "4533 Northern Dancer Way",
-    "city": "Orlando",
-    "area": "Alafaya",
-    "state": "FL",
-    "zip": "32826",
-    "county": "Orange",
-    "propertyType": "Single Family",
-    "isShortSale": false,
-    "interested": false,
-    "askingPrice": 400000,
-    "beds": 4,
-    "baths": 2,
-    "sqft": 1826,
-    "yearBuilt": 2003,
-    "garageSpaces": 2,
-    "waterfront": false,
-    "dom": 57,
-    "hoaMonthly": 69,
-    "mlsId": "O6449824",
-    "listingUrl": "https://www.redfin.com/FL/Orlando/4533-Northern-Dancer-Way-32826/home/46966396",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/824/genMid.O6449824_0.jpg",
-    "apn": "312201779300950",
-    "altKey": "312201779300950",
-    "ownerName": "TROCHEZ HENRY JR & SEYMOUR HEIDI L",
-    "ownerMailingAddress": "4533 NORTHERN DANCER WAY, ORLANDO, FL, 32826",
-    "homesteaded": true,
-    "realtorName": "Stacey Vazquez",
-    "realtorBrokerage": "Keller Williams Realty At The Lakes",
-    "realtorPhone": "(407) 874-5751",
-    "purchaseDate": "2020-05-26",
-    "purchasePrice": 287000,
-    "annualTax": 4262,
-    "loanType": "FHA",
-    "fhaStatus": "Confirmed FHA Assumable",
-    "verifiedInterestRate": 3.33,
-    "verifiedRemainingBalance": 240954,
-    "comps": [
-      {
-        "address": "4232 STONEFIELD DR",
-        "city": "Orlando",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 2170,
-        "yearBuilt": 1999,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 410000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 189
-      },
-      {
-        "address": "4338 STONEFIELD DR",
-        "city": "Orlando",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1491,
-        "yearBuilt": 1999,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 355000,
-        "saleDate": "2026-09",
-        "pricePerSqft": 238
-      },
-      {
-        "address": "14751 SEATTLE SLEW PL",
-        "city": "Orlando",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1823,
-        "yearBuilt": 2002,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 470000,
-        "saleDate": "2026-08",
-        "pricePerSqft": 258
-      },
-      {
-        "address": "4731 WILLAMETTE CIR",
-        "city": "Orlando",
-        "beds": 4,
-        "baths": 2,
-        "sqft": 1874,
-        "yearBuilt": 2002,
-        "garageSpaces": 2,
-        "waterfront": false,
-        "salePrice": 365000,
-        "saleDate": "2026-08",
-        "pricePerSqft": 195
-      }
-    ],
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Orange County Public Schools (OCPS)",
-        "districtGrade": "B+",
-        "districtNote": "Alafaya / UCF / Waterford corridor (32825/32826)",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Cypress Springs / Bonneville Elem",
-            "rating": "7/10"
-          },
-          {
-            "level": "Mid",
-            "name": "Corner Lake / Legacy Middle",
-            "rating": "6/10"
-          },
-          {
-            "level": "High",
-            "name": "East River / University High",
-            "rating": "5/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 8.9,
-        "grade": "A",
-        "summary": "Alafaya (32826) — Confirmed FHA Assumable · Broad Net Running List",
-        "amenities": [
-          "Confirmed FHA Assumable",
-          "4bd/2ba · 1,826 SF",
-          "HOA $69/mo",
-          "57 DOM"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-408",
-          "exit": "East-West Expy · Exit 23 Alafaya Trail",
-          "distanceMi": 7.2,
-          "driveMins": 15
-        },
-        {
-          "name": "SR-417",
-          "exit": "Central FL GreeneWay · Exit 37 University Blvd",
-          "distanceMi": 7.8,
-          "driveMins": 15
-        }
-      ],
-      "groceries": [
-        {
-          "name": "Publix at Waterford Lakes",
-          "detail": "12195 Lake Underhill Rd · Orlando",
-          "distanceMi": 7.8,
-          "driveMins": 16
-        },
-        {
-          "name": "Publix at Avalon Park",
-          "detail": "3400 Avalon Park East Blvd · Orlando",
-          "distanceMi": 10.1,
-          "driveMins": 20
-        }
-      ]
-    },
-    "status": "New Lead",
-    "lastChecked": "2026-12-17",
-    "notes": "CONFIRMED FHA ASSUMABLE AT 3.33% IN LIVE MLS REMARKS (57 DOM, $69 HOA)! 4bd/2ba 1,826 SF SFH in Alafaya 32826 — verified balance $241k -> ONLY $2,173/mo PITI (larger equity gap, included in Broad Net as Confirmed FHA Assumable MLS listing!)."
   },
   {
     "id": "prop-2590-e-state-road-46",
@@ -12321,13 +11771,13 @@
     "propertyType": "Single Family",
     "isShortSale": false,
     "interested": false,
-    "askingPrice": 210000,
+    "askingPrice": 195000,
     "beds": 3,
     "baths": 2,
     "sqft": 1405,
     "yearBuilt": 1938,
     "waterfront": false,
-    "dom": 69,
+    "dom": 82,
     "hoaMonthly": 0,
     "mlsId": "O6448868",
     "listingUrl": "https://www.redfin.com/FL/Sanford/2590-E-State-Road-46-32771/home/46447499",
@@ -12448,7 +11898,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED 2.78% FHA + NO HOA (69 DOM)! 1,405 SF SFH priced at $210k — verified balance $178.3k -> ONLY $1,228/mo all-in & $31.7k gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2590-stateroad-46--O6448868"
   },
@@ -12471,7 +11921,7 @@
     "yearBuilt": 2022,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 260,
+    "dom": 273,
     "hoaMonthly": 205,
     "mlsId": "O6392905",
     "listingUrl": "https://www.redfin.com/FL/Ocoee/2063-Harebell-Ln-34761/home/177529959",
@@ -12609,7 +12059,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED 4.00% FHA SITTING 260 DAYS ON MARKET! 1,485 SF (15 SF under 1,500 SF Snipe box) townhome in Ocoee 34761 — verified balance $257.9k -> ONLY $2,182/mo & $42.6k gap (260 DOM = huge negotiation leverage!).",
     "umeUrl": "https://www.umeprojects.com/homes/ocoee-fl/2063-harebell-lane--O6392905"
   },
@@ -12632,7 +12082,7 @@
     "yearBuilt": 2006,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 42,
+    "dom": 55,
     "hoaMonthly": 315,
     "mlsId": "O6455211",
     "listingUrl": "https://www.redfin.com/FL/Orlando/6187-Chapledale-Dr-32829/home/46599601",
@@ -12768,7 +12218,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET CLOSE-TO-FMV GEM (42 DOM)! 1,403 SF townhome in Lee Vista 32829 — bought May 2022 (~4.95%) -> Bal ~$304.4k vs Ask $305k = ONLY $639 gap & ~$2,755/mo!"
   },
   {
@@ -12789,7 +12239,7 @@
     "sqft": 1425,
     "yearBuilt": 1981,
     "waterfront": false,
-    "dom": 300,
+    "dom": 313,
     "hoaMonthly": 373,
     "mlsId": "G5108558",
     "listingUrl": "https://www.redfin.com/FL/Winter-Springs/600-Northern-Way-32708/unit-1608/home/46366071",
@@ -12910,7 +12360,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED 5.70% FHA IN A-RATED WINTER SPRINGS (300 DOM)! Sitting 10 months — verified balance $227.2k -> ~$2,204/mo & $44.8k gap (300 DOM negotiation target!).",
     "umeUrl": "https://www.umeprojects.com/homes/wintersprings-fl/600-northern-way-unit-1608--G5108558"
   },
@@ -12932,7 +12382,7 @@
     "sqft": 1501,
     "yearBuilt": 2013,
     "waterfront": false,
-    "dom": 210,
+    "dom": 223,
     "hoaMonthly": 356,
     "mlsId": "O6408702",
     "listingUrl": "https://www.redfin.com/FL/Clermont/17349-Serenidad-Blvd-34714/home/45778653",
@@ -13051,7 +12501,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET $0 GAP SNIPE (210 DOM)! Clermont 34714 townhome (HOA $356/mo — $6 over strict cap) — Bal ~$284.2k vs Conservative FMV $271.8k = $0 gap & ~$2,662/mo!"
   },
   {
@@ -13072,7 +12522,7 @@
     "sqft": 1501,
     "yearBuilt": 2018,
     "waterfront": false,
-    "dom": 136,
+    "dom": 149,
     "hoaMonthly": 385,
     "mlsId": "1084037",
     "listingUrl": "https://www.redfin.com/FL/Clermont/1653-Retreat-Cir-34714/home/45778753",
@@ -13191,7 +12641,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "BROAD NET $0 GAP SNIPE (136 DOM)! Clermont 34714 townhome (HOA $385/mo) — Bal ~$295.2k (~5.75%) vs Conservative FMV $271.8k = $0 gap & ~$2,672/mo!"
   },
   {
@@ -13213,7 +12663,7 @@
     "yearBuilt": 2003,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 63,
+    "dom": 76,
     "hoaMonthly": 258,
     "mlsId": "O6449266",
     "listingUrl": "https://www.redfin.com/FL/Orlando/13015-Lexington-Summit-St-32828/home/46971453",
@@ -13349,7 +12799,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "A-RATED AVALON PARK (8/10 TIMBER CREEK HS, 63 DOM)! 1,476 SF townhome — Bal ~$294.1k vs Conservative FMV $318.4k = $24.3k gap & ~$2,835/mo!"
   },
   {
@@ -13371,7 +12821,7 @@
     "yearBuilt": 1997,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 62,
+    "dom": 75,
     "hoaMonthly": 16,
     "mlsId": "O6450101",
     "listingUrl": "https://www.redfin.com/FL/Maitland/2122-Korat-Ln-32751/home/46869474",
@@ -13509,7 +12959,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA IN MAITLAND 32751 ($16/MO HOA, 62 DOM)! 4bd/2ba 1,800 SF SFH — verified FHA balance $320.9k @ 6.27% (principal well under $330k!).",
     "umeUrl": "https://www.umeprojects.com/homes/maitland-fl/2122-korat-lane--O6450101"
   },
@@ -13532,7 +12982,7 @@
     "yearBuilt": 1992,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 39,
+    "dom": 52,
     "hoaMonthly": 17,
     "mlsId": "O6455935",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10221-Winding-Creek-Ln-32825/home/46906800",
@@ -13670,7 +13120,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA + $17 HOA IN ALAFAYA 32825 (39 DOM)! Principal ($380.6k) exceeds Conservative FMV ($342.1k) -> $0 equity gap! Confirm if seller has buydown or concessions.",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10221-windingcreek-lane--O6455935"
   },
@@ -13693,7 +13143,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 1,
     "waterfront": false,
-    "dom": 245,
+    "dom": 258,
     "hoaMonthly": 305,
     "mlsId": "O6398933",
     "listingUrl": "https://www.redfin.com/FL/Orlando/896-Spring-Palms-Loop-32828/home/174050276",
@@ -13831,7 +13281,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA IN A-RATED AVALON PARK (245 DOM)! Verified balance $377.9k vs Conservative FMV $378k -> ONLY $67 equity gap after 8 months on market!",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/896-springpalms-loop--O6398933"
   },
@@ -13853,7 +13303,7 @@
     "sqft": 1802,
     "yearBuilt": 2023,
     "waterfront": false,
-    "dom": 290,
+    "dom": 303,
     "hoaMonthly": 239,
     "mlsId": "O6384208",
     "listingUrl": "https://www.redfin.com/FL/Sanford/1371-Captiva-Cv-32771/home/177302221",
@@ -13965,7 +13415,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED 6.27% FHA IN A-RATED SEMINOLE COUNTY (290 DOM)! Sitting nearly 10 months — verified balance $368.1k vs Ask $385k = $16.9k gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1371-captiva-cove--O6384208"
   },
@@ -13987,7 +13437,7 @@
     "sqft": 1846,
     "yearBuilt": 2019,
     "waterfront": false,
-    "dom": 15,
+    "dom": 28,
     "hoaMonthly": 75,
     "mlsId": "O6460722",
     "listingUrl": "https://www.redfin.com/FL/Sanford/4162-Looking-Glass-Pl-32771/home/148371612",
@@ -14108,7 +13558,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED 6.12% FHA 4BD SFH IN WEST SANFORD ($75 HOA)! Verified balance $378.3k vs Conservative FMV $339.4k = $0 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/4162-lookingglass-place--O6460722"
   },
@@ -14131,7 +13581,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 199,
+    "dom": 212,
     "hoaMonthly": 0,
     "mlsId": "O6412730",
     "listingUrl": "https://www.redfin.com/FL/Sanford/801-Pecan-Ave-32771/home/46430412",
@@ -14243,7 +13693,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA + NO HOA 4BD/3BA 2,142 SF IN SANFORD (199 DOM)! Verified balance $389.8k vs Conservative FMV $375.8k = $0 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/801-pecan-avenue--O6412730"
   },
@@ -14266,7 +13716,7 @@
     "yearBuilt": 2023,
     "garageSpaces": 2,
     "waterfront": false,
-    "dom": 44,
+    "dom": 57,
     "hoaMonthly": 266,
     "mlsId": "S5160638",
     "listingUrl": "https://www.redfin.com/FL/Orlando/10923-Leafshore-Loop-32829/home/183362169",
@@ -14404,7 +13854,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA 4BD/3BA TOWNHOME IN LEE VISTA (44 DOM)! Verified balance $376.0k vs Conservative FMV $378.1k -> ONLY $2,169 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10923-leafshore-loop--S5160638"
   },
@@ -14426,7 +13876,7 @@
     "sqft": 1828,
     "yearBuilt": 2022,
     "waterfront": true,
-    "dom": 193,
+    "dom": 206,
     "hoaMonthly": 141,
     "mlsId": "O6414437",
     "listingUrl": "https://www.redfin.com/FL/Sanford/3198-Eastgrove-Ter-32771/home/177307325",
@@ -14547,7 +13997,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (193 DOM)! Verified balance $366.3k vs Conservative FMV $375.5k -> ONLY $9,276 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/3198-eastgrove-terrace--O6414437"
   },
@@ -14569,7 +14019,7 @@
     "sqft": 1815,
     "yearBuilt": 2024,
     "waterfront": false,
-    "dom": 78,
+    "dom": 91,
     "hoaMonthly": 130,
     "mlsId": "O6446113",
     "listingUrl": "https://www.redfin.com/FL/Sanford/4171-Basinside-Ct-32771/home/188779977",
@@ -14690,7 +14140,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-30",
     "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (78 DOM)! Verified balance $363.7k vs Conservative FMV $374.3k -> ONLY $10,521 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/4171-basinside-court--O6446113"
   }
