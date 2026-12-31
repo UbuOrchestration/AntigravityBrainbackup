@@ -1,23 +1,25 @@
 {
-  "generatedAt": "2026-12-24T12:31:30.758Z",
-  "dateEt": "2026-12-24",
-  "subject": "🗺️ Garage Sale Sleuth (Thu, Dec 24, 2026): 3 Close Stops (≤20m) + 1 Multi-Stop Clusters",
-  "reportPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\garage-sale-sleuth\\reports\\garage-sales-2026-12-24.md",
+  "generatedAt": "2026-12-31T02:02:20.585Z",
+  "dateEt": "2026-12-30",
+  "subject": "🗺️ Garage Sale Sleuth (Wed, Dec 30, 2026): 5 Close Stops (≤20m) + 4 Multi-Stop Clusters",
+  "reportPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\garage-sale-sleuth\\reports\\garage-sales-2026-12-30.md",
   "counts": {
-    "rawCombined": 37,
-    "uniqueDeduped": 25,
-    "within35Min": 5,
+    "rawCombined": 67,
+    "uniqueDeduped": 44,
+    "within35Min": 18,
     "tcgAlerts": 0,
-    "zone1Close": 3,
-    "zone2Clusters": 1,
-    "zone2StopsTotal": 2,
-    "droppedSoloFarCount": 0
+    "zone1Close": 5,
+    "zone2Clusters": 4,
+    "zone2StopsTotal": 11,
+    "droppedSoloFarCount": 2
   },
   "sourcesChecked": [
     "EstateSales.NET (32825)",
     "YardSaleSearch / EstateSales.org",
     "GSALR (Orlando/Oviedo/Winter Park)",
     "GarageSaleFinder",
-    "YardSales.net"
+    "YardSales.net",
+    "Facebook Marketplace (32825 Public)",
+    "Orlando Craigslist (gms)"
   ]
 }

@@ -300,7 +300,7 @@ function deduplicateListings(rawList) {
 
   for (const raw of rawList) {
     if (!raw.title && !raw.street) continue;
-    if (/\bonline\s+only\s+auction\b/i.test(`${raw.saleType} ${raw.title}`)) continue;
+    if (/\b(?:online\s+only\s+auction|online\s*(?:&|and)\s*absentee\s+bidding\s+only)\b/i.test(`${raw.saleType} ${raw.title} ${raw.description || ''}`)) continue;
 
     const streetKey = normalizeStreetCore(raw.street || '');
     const hasHouseNum = /^\d{2,}/.test(streetKey) && streetKey.length >= 6;

@@ -30,12 +30,12 @@
     "ownerMailingAddress": "1664 PETERSON PL, SANFORD, FL, 32773",
     "homesteaded": true,
     "realtorName": "Frank Benevento",
-    "realtorBrokerage": "",
-    "realtorPhone": "",
+    "realtorBrokerage": "Coldwell Banker Realty",
+    "realtorPhone": "(407) 492-5153",
     "purchaseDate": "2021-04-07",
     "purchasePrice": 282878,
     "loanType": "FHA",
-    "fhaStatus": "uME Assumable (Verify FHA)",
+    "fhaStatus": "Verified FHA (Loan Index)",
     "comps": [
       {
         "address": "150 GOLFSIDE CIR",
@@ -76,7 +76,72 @@
     ],
     "status": "New Lead",
     "lastChecked": "2026-12-31",
-    "notes": "BROAD NET OPPORTUNITY (2026-12-31)! Remaining principal (~$241,712) @ 2.85% vs Conservative FMV ($296,501) = $54,789 gap (uME Assumable (Verify FHA) · Indexed on uME)."
+    "notes": "VERIFIED 2.81% ASSUMABLE FHA IN A-RATED SEMINOLE COUNTY (125 DOM)! Verified uME balance $201,587 (Est. Monthly ~$1,804/mo; conservative FMV $296.5k -> larger equity gap unless heavily negotiated or bridged). Contact Frank Benevento (Coldwell Banker Realty) at (407) 492-5153.",
+    "verifiedInterestRate": 2.81,
+    "verifiedRemainingBalance": 201587,
+    "locationMetrics": {
+      "schoolDistrict": {
+        "district": "Seminole County Public Schools (SCPS)",
+        "districtGrade": "A",
+        "districtNote": "A-rated Seminole County Public Schools — Sanford / Lake Mary corridor (32773)",
+        "schools": [
+          {
+            "level": "Elem",
+            "name": "Region 1 Choice / Wilson Elem",
+            "rating": "7/10"
+          },
+          {
+            "level": "Mid",
+            "name": "Sanford Middle (Magnet)",
+            "rating": "6/10"
+          },
+          {
+            "level": "High",
+            "name": "Seminole High (IB Program)",
+            "rating": "5/10"
+          }
+        ]
+      },
+      "lifestyle": {
+        "rating": 8.5,
+        "grade": "A-",
+        "summary": "Sanford (32773) — A-rated Seminole County townhome sitting 125 DOM with VERIFIED 2.81% FHA!",
+        "amenities": [
+          "Verified 2.81% FHA (uME Index)",
+          "125 DOM High Leverage",
+          "A-Rated Seminole County Schools",
+          "Est. Monthly ONLY ~$1,804/mo"
+        ]
+      },
+      "highways": [
+        {
+          "name": "SR-417",
+          "exit": "Central FL GreeneWay · Exit 52 US-17/92",
+          "distanceMi": 2.1,
+          "driveMins": 5
+        },
+        {
+          "name": "I-4",
+          "exit": "Exit 101C · SR-46 Sanford/Lake Mary",
+          "distanceMi": 4.5,
+          "driveMins": 9
+        }
+      ],
+      "groceries": [
+        {
+          "name": "Publix at Sanford Marketplace",
+          "detail": "870 Village Oak Ln · Sanford",
+          "distanceMi": 1.9,
+          "driveMins": 5
+        },
+        {
+          "name": "Target",
+          "detail": "1201 WP Ball Blvd · Seminole Towne Center",
+          "distanceMi": 4.2,
+          "driveMins": 9
+        }
+      ]
+    }
   },
   {
     "id": "prop-6021-blissful-st",

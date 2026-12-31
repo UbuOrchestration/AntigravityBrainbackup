@@ -15,4 +15,4 @@ No new entries today.
 
 | Address | Area | Specs | Ask | Cons. FMV | Est. Bal | Rate | Gap @ FMV | Est. Mo | HOA | DOM | FHA / uME Status | Realtor |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- |
-| 1664 Peterson Pl | Sanford (32773) | 3/2.5 · 1653 SF | $320,000 | $296,501 | $241,712 | 2.85% | $54,789 | $2,042 | $284 | 125 | uME Assumable (Verify FHA) ([uME](https://www.umeprojects.com/homes/sanford-fl/1664-peterson-place--O6435802)) | Frank Benevento |
+| 1664 Peterson Pl | Sanford (32773) | 3/2.5 · 1653 SF | $320,000 | $296,501 | $241,712 | 2.85% | $54,789 | $2,042 | $284 | 125 | uME Assumable (Verify FHA) ([uME](https://www.umeprojects.com/homes/sanford-fl/1664-peterson-place--O6435802)) | Frank Benevento · Coldwell Banker Realty · (407) 492-5153 |

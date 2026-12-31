@@ -68,5 +68,35 @@
     "lat": 28.589407173781,
     "lon": -81.36846048873,
     "precision": "street"
+  },
+  "1500 jacobs road, deland, fl, 32724": {
+    "lat": 29.054699352053,
+    "lon": -81.281324303636,
+    "precision": "street"
+  },
+  "2742 sherbrooke ln unit a, palm harbor, fl, 34684": {
+    "lat": 28.080608530342,
+    "lon": -82.733504380413,
+    "precision": "street"
+  },
+  "3619 lithia pinecrest rd, valrico, fl, 33596": {
+    "lat": 27.888527546482,
+    "lon": -82.238256986972,
+    "precision": "street"
+  },
+  "1505 e. 27th ave, tampa, fl, 33605": {
+    "lat": 27.975002523184,
+    "lon": -82.442806358396,
+    "precision": "street"
+  },
+  "615 dromedary ct, kissimmee, fl, 34759": {
+    "lat": 28.121503695443,
+    "lon": -81.461984398727,
+    "precision": "street"
+  },
+  "7478 south orange blossom trail, orlando, fl, 32809": {
+    "lat": 28.458412587793,
+    "lon": -81.398582655833,
+    "precision": "street"
   }
 }

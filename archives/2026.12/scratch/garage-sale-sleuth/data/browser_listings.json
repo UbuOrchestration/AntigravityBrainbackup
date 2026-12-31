@@ -1,15 +1,201 @@
 {
-  "fetchedDateEt": "2026-12-24",
-  "sourcesChecked": [],
-  "blockedSources": [
+  "fetchedDateEt": "2026-12-30",
+  "sourcesChecked": [
+    "Facebook Marketplace (32825 Public)",
+    "Orlando Craigslist (gms)"
+  ],
+  "listings": [
     {
-      "source": "Facebook Marketplace (32825 Public)",
-      "reason": "Browser unavailable: conversation is not open in a Hub window"
+      "source": "Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "HUGE Whole-House Garage Sale – Sat Jan 2, 8 AM–1 PM – College Park",
+      "url": "https://www.craigslist.org/view/d/orlando-huge-whole-house-garage-sale/eVG8e8KA5J7CHCFKvpJvsq",
+      "street": "536 West Winter Park Street",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32804",
+      "dateLabel": "Sat 1/2 8:00 AM-1:00 PM",
+      "description": "Whole-house garage sale in College Park (clearing out previous home): furniture, home decor, children's toys and items, household goods, and more. Cash/Zelle accepted.",
+      "lat": 28.575178,
+      "lon": -81.385909
     },
     {
-      "source": "Orlando Craigslist (gms)",
-      "reason": "Browser unavailable: conversation is not open in a Hub window"
+      "source": "Facebook Marketplace",
+      "saleType": "Garage/Yard Sale",
+      "title": "HUGE Whole-House Garage Sale – College Park, Orlando – Sat Jan 2, 8 AM–1 PM",
+      "url": "https://www.facebook.com/marketplace/item/1717090833288235/",
+      "street": "536 West Winter Park Street",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32804",
+      "dateLabel": "Sat 1/2 8:00 AM-1:00 PM",
+      "description": "One-day whole-house garage sale in College Park: furniture (sofa + loveseat set, green rocking chair, glass end table), home decor, children's toys and items (kids tricycle), household goods. Cash/Zelle, no holds, early birds welcome."
+    },
+    {
+      "source": "Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "College Park Garage Sale",
+      "url": "https://www.craigslist.org/view/d/orlando-college-park-garage-sale/p4sZN6Be9MPZnnzyeGqY9J",
+      "street": "Stetson St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32804",
+      "dateLabel": "Sat 1/2 8:00 AM",
+      "description": "Household goods, sporting goods (golf clubs, balls, golf gear), Basketball Arcade Game (Two Shooting Clock), sporting equipment balls & racks, 26-inch bike, Proform bike.",
+      "lat": 28.568878,
+      "lon": -81.389492
+    },
+    {
+      "source": "Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "Great stuff left-come make offers! Oviedo",
+      "url": "https://www.craigslist.org/view/d/oviedo-great-stuff-left-come-make/bkFmDwrXcQMMnC2Y8g883d",
+      "street": "306 Clonts St",
+      "city": "Oviedo",
+      "state": "FL",
+      "zip": "32765",
+      "dateLabel": "Sat 1/2 9:00 AM-1:00 PM",
+      "description": "Near Lake Jessup. Final reductions ($5 and $10 tables, nothing over $25): antique cut glass, crystal, decanters, paperweights, antique lamps, oils/watercolors/signed prints, collectibles (painted ponies, Franklin Mint hummingbirds, Longaberger baskets, Antique snowbabies), steel Tonka Trucks, camo hunting clothes. Cash only.",
+      "lat": 28.657341,
+      "lon": -81.214027
+    },
+    {
+      "source": "Craigslist",
+      "saleType": "Moving Sale",
+      "title": "MOVING SALE (Walden Grove)",
+      "url": "https://www.craigslist.org/view/d/orlando-moving-sale/x7FripArwkfd6gZHKmbfep",
+      "street": "Rush Ct & Torrey Dr",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32818",
+      "dateLabel": "Thu 12/31 & Sat 1/2 starting 9:00 AM",
+      "description": "Furniture moving sale & lots of free stuff: loft bed frame w/ desk & shelving, modern sleeper sofa, retro floral loveseat, wooden bookshelf, round glass dining table & 4 chairs, 2 twin bed frames, 2 heavy wooden dressers, litter box cabinet.",
+      "lat": 28.5801,
+      "lon": -81.4846
+    },
+    {
+      "source": "Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "Bookshelf, filing cabinet, paddleboard, office chair, outdoor furniture",
+      "url": "https://www.craigslist.org/view/d/orlando-bookshelf-filing-cabinet/xvNkde5NLWesTvwKfoJfUC",
+      "street": "Lower Gateway Loop",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32827",
+      "dateLabel": "Sun 1/3",
+      "description": "Furniture & household items: inflatable paddleboard ($110), 5-drawer cabinet ($30), bookshelf ($25), office chairs ($35), outdoor furniture ($25), artwork, books, Peloton row machine, unused watch repair kit ($15).",
+      "lat": 28.4317,
+      "lon": -81.343
+    },
+    {
+      "source": "Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "Yard & Garage Sale (Storage Warehouse Unit) Thrift-Surplus-Flea-Market",
+      "url": "https://www.craigslist.org/view/d/longwood-yard-garage-sale-storage/xzX8pUxc8NgQSt5zdQHFCh",
+      "street": "530 South Ronald Reagan Blvd",
+      "city": "Longwood",
+      "state": "FL",
+      "zip": "32750",
+      "dateLabel": "Sat 1/2 - Sun 1/3 9:00 AM-5:00 PM",
+      "description": "Giant yard & garage sale / thrift-surplus-flea-market at storage warehouse unit. Cash only.",
+      "lat": 28.694335,
+      "lon": -81.346107
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Garage/Yard Sale",
+      "title": "One-Day Garage Sale — Everything Must Go! Sun Jan 3, 9 AM–5 PM, Poinciana",
+      "url": "https://www.facebook.com/marketplace/item/2675139642914017/",
+      "street": "615 Dromedary Ct",
+      "city": "Kissimmee",
+      "state": "FL",
+      "zip": "34759",
+      "dateLabel": "Sun 1/3 9:00 AM-5:00 PM",
+      "description": "Poinciana (off Dromedary near Tiger Rd and Walnut St). Rescheduled one-day garage sale: furniture, dressers, armoires, benches, chairs, light-wood dining table, lamps, curtains, decorations, household items. No early birds."
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Moving Sale",
+      "title": "Union Park Moving Sale",
+      "url": "https://www.facebook.com/marketplace/item/1699302158302974/",
+      "street": "",
+      "city": "Union Park",
+      "state": "FL",
+      "zip": "32825",
+      "dateLabel": "This Weekend (listed 12/30)",
+      "description": "Moving sale in Union Park near 32825; multiple household items available by best offer (message seller on listing for exact street)."
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Garage/Yard Sale",
+      "title": "Fire Yard Sale — Tools, Bldg. Materials & Construction Supplies",
+      "url": "https://www.facebook.com/marketplace/item/1189095126856919/",
+      "street": "",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "dateLabel": "This Weekend (listed 12/30)",
+      "description": "Fire yard sale: lots of tools, building materials, construction supplies, drums, valuable items, some brand new, contractor special."
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Moving Sale",
+      "title": "Lightstyle Showroom Moving Sale (70–75% Off)",
+      "url": "https://www.facebook.com/marketplace/item/1850360046174885/",
+      "street": "7478 South Orange Blossom Trail",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32809",
+      "dateLabel": "Ends Thu 12/31 10:00 AM-7:00 PM",
+      "description": "Showroom moving sale north of The Florida Mall (70-75% off storewide): furniture, chandeliers, ceiling fans, wall art, home decor."
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Moving Sale",
+      "title": "Maitland Moving Sale — Furniture, Appliances & Toolbox with Tools",
+      "url": "https://www.facebook.com/marketplace/item/2971566589889546/",
+      "street": "",
+      "city": "Maitland",
+      "state": "FL",
+      "zip": "32751",
+      "dateLabel": "This Weekend (listed 12/30)",
+      "description": "Moving sale with furniture, appliances, and tools: beds, freezer, dressers, toolbox with tools, dishes, pots, silverware."
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Moving Sale",
+      "title": "Moving Sale: Furniture From $80 (Oakland / Ocoee)",
+      "url": "https://www.facebook.com/marketplace/item/4677832749173086/",
+      "street": "",
+      "city": "Ocoee",
+      "state": "FL",
+      "zip": "34761",
+      "dateLabel": "This Weekend (listed 12/30)",
+      "description": "Furniture moving sale: bar cabinet ($80), IKEA daybed ($90), dining table set ($130), farmhouse TV cabinet ($150), IKEA full bed set ($175), armoire desk ($650)."
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Garage/Yard Sale",
+      "title": "171 Thompson Ave Yard Sale",
+      "url": "https://www.facebook.com/marketplace/item/1445813207342838/",
+      "street": "171 Thompson Ave",
+      "city": "Osteen",
+      "state": "FL",
+      "zip": "32764",
+      "dateLabel": "This Weekend (listed 12/30)",
+      "description": "Huge yard sale with furniture, home decor (country, Christmas), pet items, and new-in-box items."
+    },
+    {
+      "source": "Facebook Marketplace",
+      "saleType": "Moving Sale",
+      "title": "Oviedo Moving Sale — Guitar, Monitor, Record Player & Household Items",
+      "url": "https://www.facebook.com/marketplace/item/1493091539653809/",
+      "street": "",
+      "city": "Oviedo",
+      "state": "FL",
+      "zip": "32765",
+      "dateLabel": "This Weekend (listed 12/30)",
+      "description": "Oviedo moving sale: Martin Backpacker guitar ($225), ASUS 27-inch monitor ($50), Crosley record player ($20), travel bag, household items."
     }
-  ],
-  "listings": []
+  ]
 }
