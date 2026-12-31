@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T01:54:02.305Z",
+  "fetchedAt": "2026-12-31T12:30:27.071Z",
   "window": {
-    "todayStr": "2026-12-30",
+    "todayStr": "2026-12-31",
     "endStr": "2027-01-03"
   },
   "counts": {
-    "EstateSales.NET": 14,
+    "EstateSales.NET": 12,
     "YardSaleSearch": 15,
     "GSALR (Orlando/Oviedo/WP)": 15,
     "GarageSaleFinder": 0,
@@ -56,21 +56,6 @@
       "dateLabel": "2026-12-17 to 2027-01-03",
       "description": "(34) KEYPORT ESTATE Auction on Jan 3, 2027 by Emanon Auctions and Estate Sales in NJ",
       "organizer": "Emanon Auctions Fl"
-    },
-    {
-      "source": "EstateSales.NET",
-      "saleType": "Estate Sale",
-      "title": "Berner's Weekly Auction",
-      "url": "https://www.estatesales.net/FL/Deland/32724/5197875",
-      "street": "1500 Jacobs Road",
-      "city": "Deland",
-      "state": "FL",
-      "zip": "32724",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-31",
-      "dateLabel": "2026-12-30 to 2026-12-31",
-      "description": "Berner's weekly auction. Every Wednesday beginning at 6:30. We have an assortment of nice furniture, home decor, jewelry, antiques, artwork, collectibles, and more! Featuring items from estates through out Florida! Registration begins at 5:30, sale starts at 6:30. Must bring drivers license to register and get a bid card.",
-      "organizer": "Berner's Auction, Inc"
     },
     {
       "source": "EstateSales.NET",
@@ -206,21 +191,6 @@
       "dateLabel": "2027-01-02 to 2027-01-03",
       "description": "Moved Offsite To Warehouse",
       "organizer": "Estate Sales by Southern Trading Company"
-    },
-    {
-      "source": "EstateSales.NET",
-      "saleType": "Estate Sale",
-      "title": "Ybor City Cottage",
-      "url": "https://www.estatesales.net/FL/Tampa/33605/5195781",
-      "street": "1505 E. 27th Ave",
-      "city": "Tampa",
-      "state": "FL",
-      "zip": "33605",
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-03",
-      "dateLabel": "2027-01-02 to 2027-01-03",
-      "description": "!! Packed Cottage Estate Sale !! Fine jewelry, Rolex, Tiffany, vintage & costume jewelry, sterling silver & silver plate, antiques, rugs, crystal, china, artwork, decorative modern furniture, linens, bedding, clothing, electronics, appliances, & so much more! Everything must GO! A cottage full of treasures. Don't miss it!",
-      "organizer": "Bayshore Estate Sales"
     },
     {
       "source": "YardSaleSearch",
@@ -407,8 +377,8 @@
       "city": "Lake Wales",
       "state": "FL",
       "zip": "33898",
-      "lat": 27.95184,
-      "lon": -81.58318,
+      "lat": 27.95094,
+      "lon": -81.58338,
       "startDate": "2026-12-22",
       "endDate": "2027-01-12",
       "dateLabel": "2026-12-22 to 2027-01-12",
@@ -423,8 +393,8 @@
       "city": "Melbourne",
       "state": "FL",
       "zip": "32904",
-      "lat": 28.06539,
-      "lon": -80.63982,
+      "lat": 28.0655,
+      "lon": -80.64021,
       "startDate": "2026-12-22",
       "endDate": "2027-01-04",
       "dateLabel": "2026-12-22 to 2027-01-04",
@@ -449,18 +419,18 @@
     {
       "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
-      "title": "Moving Sale! Everything Must Go! Great Prices!",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486771",
-      "street": "3 Westlee Pl",
-      "city": "Palm Coast",
+      "title": "Three Day Yard Sale",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486917",
+      "street": "1631 S Forbes Rd",
+      "city": "Plant City",
       "state": "FL",
-      "zip": "32164",
-      "lat": 29.53408,
-      "lon": -81.246034,
-      "startDate": "2027-01-03",
-      "endDate": "2027-01-03",
-      "dateLabel": "2027-01-03",
-      "description": "Patio furniture and Umbrellas, like new kitchen table & 4 chairs, almost..."
+      "zip": "33566",
+      "lat": 27.99757,
+      "lon": -82.187471,
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "dateLabel": "2026-12-31",
+      "description": "Yard sale Thursday dec 31, Jan 2 and Jan 3 1631 south Forbes rd. Plant city..."
     },
     {
       "source": "GSALR",
