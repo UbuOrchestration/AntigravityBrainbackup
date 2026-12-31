@@ -1,5 +1,13 @@
 [
   {
+    "id": "backup-2026-12-31T08-03-50-319Z",
+    "timestamp": "2026-12-31T08:03:50.332Z",
+    "formattedDate": "12/31/2026, 3:03:50 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\accountant\\archives\\backup-2026-12-31T08-03-50-319Z",
+    "status": "SUCCESS",
+    "filesCount": 7
+  },
+  {
     "id": "backup-2026-12-30T20-03-49-289Z",
     "timestamp": "2026-12-30T20:03:49.302Z",
     "formattedDate": "12/30/2026, 3:03:49 PM",
