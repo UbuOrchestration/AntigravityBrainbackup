@@ -449,6 +449,12 @@
       "id": "aos_06",
       "category": "acts_of_service",
       "title": "Midnight Wake-up Duty Pass"
+    },
+    {
+      "date": "2026-12-31T22:30:01.656Z",
+      "id": "woa_03",
+      "category": "words_of_affirmation",
+      "title": "Mid-Afternoon Encouragement Text"
     }
   ],
   "date_ideas_proposed": [
@@ -604,6 +610,13 @@
       "ideas": [
         "Low-Carb Thai Feast & Thriller Movie Night",
         "The 2-Hour Weekend Sleep Gift Swap"
+      ]
+    },
+    {
+      "date": "2026-12-31T22:30:01.656Z",
+      "ideas": [
+        "The 2-Hour Weekend Sleep Gift Swap",
+        "Low-Carb Thai Feast & Thriller Movie Night"
       ]
     }
   ],
