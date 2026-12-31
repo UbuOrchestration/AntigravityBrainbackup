@@ -291,6 +291,12 @@ function mergeIntoExisting(existing, raw) {
   if ((!existing.dateLabel || existing.dateLabel === 'This Weekend') && raw.dateLabel) {
     existing.dateLabel = raw.dateLabel;
   }
+  existing.photos = existing.photos || [];
+  for (const p of raw.photos || []) {
+    if (p && !existing.photos.includes(p) && existing.photos.length < 10) {
+      existing.photos.push(p);
+    }
+  }
 }
 
 function deduplicateListings(rawList) {
@@ -878,6 +884,63 @@ async function main() {
     sourcesChecked: allSourcesChecked
   };
   fs.writeFileSync(path.join(DATA_DIR, 'latest_report.json'), JSON.stringify(summaryJson, null, 2));
+
+  // Export structured dashboard dataset for the interactive map UI
+  const dashboardListings = candidates
+    .slice()
+    .sort((a, b) => a.driveMinutes - b.driveMinutes)
+    .map((c, idx) => {
+      const idSource = `${c.street || ''}|${c.city || ''}|${c.title || ''}|${c.lat?.toFixed(4)}|${c.lon?.toFixed(4)}`;
+      let hash = 0;
+      for (let i = 0; i < idSource.length; i++) {
+        hash = ((hash << 5) - hash + idSource.charCodeAt(i)) | 0;
+      }
+      const id = `sale_${Math.abs(hash).toString(36)}_${idx}`;
+      // Extract time hints from description/dateLabel if present
+      const timeMatch = `${c.dateLabel || ''} ${c.description || ''}`.match(/\b(\d{1,2}(?::\d{2})?\s*(?:am|pm)?\s*(?:-|–|to)\s*\d{1,2}(?::\d{2})?\s*(?:am|pm))\b/i);
+      return {
+        id,
+        title: c.title || 'Garage Sale',
+        saleType: c.saleType || 'Garage/Yard Sale',
+        street: c.street || '',
+        city: c.city || 'Orlando',
+        state: c.state || 'FL',
+        zip: c.zip || '',
+        addressDisplay: formatAddressDisplay(c),
+        lat: c.lat,
+        lon: c.lon,
+        coordPrecision: c.coordPrecision,
+        driveMinutes: c.driveMinutes,
+        straightMiles: c.straightMiles,
+        startDate: c.startDate || '',
+        endDate: c.endDate || '',
+        dateLabel: c.dateLabel || 'This Weekend',
+        times: timeMatch ? timeMatch[1] : '',
+        description: c.description || '',
+        photos: c.photos || [],
+        sources: c.sources || [],
+        urls: c.urls || [],
+        mapsUrl: c.mapsUrl,
+        score: c.score
+      };
+    });
+
+  fs.writeFileSync(
+    path.join(DATA_DIR, 'dashboard_data.json'),
+    JSON.stringify({
+      generatedAt: new Date().toISOString(),
+      dateEt: nowEtDate,
+      prettyDay,
+      home: {
+        address: config.homeAddress,
+        lat: HOME.lat,
+        lon: HOME.lon
+      },
+      counts: summaryJson.counts,
+      sourcesChecked: allSourcesChecked,
+      listings: dashboardListings
+    }, null, 2)
+  );
 
   console.log(`[Sleuth] Report written to ${reportPath}`);
   console.log(`[Sleuth] Counts:`, summaryJson.counts);

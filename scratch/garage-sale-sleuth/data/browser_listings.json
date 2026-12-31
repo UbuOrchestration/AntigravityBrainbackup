@@ -1,5 +1,213 @@
 {
   "fetchedDateEt": "2026-12-31",
-  "sourcesChecked": [],
-  "listings": []
+  "sourcesChecked": [
+    "Facebook Groups, Events & Recent Posts",
+    "Orlando Craigslist (gms)"
+  ],
+  "notes": [
+    "Facebook Marketplace returned /marketplace/ineligible/ ('Marketplace isn't available to you') on the logged-in personal profile."
+  ],
+  "listings": [
+    {
+      "source": "Orlando Craigslist",
+      "saleType": "Moving Sale",
+      "title": "MOVING SALE (Walden Grove)",
+      "url": "https://www.craigslist.org/view/d/orlando-moving-sale/x7FripArwkfd6gZHKmbfep",
+      "street": "Rush Court near Torrey Drive",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "dateLabel": "Thu 12/31 & Sat 1/2 9am",
+      "description": "Everything must go, pick up only. Furniture: loft bed frame w/ desk & shelving, modern brown sleeper sofa, floral retro love seat, wooden bookshelf, round glass dining table & 4 chairs, 2 chestnut twin bed frames, black & chestnut heavy wooden dressers, black litter box cabinet, plus lots of free stuff. Text for exact address.",
+      "photos": [
+        "https://images.craigslist.org/00Y0Y_35EZnNJQU0X_0hq0fV_600x450.jpg"
+      ]
+    },
+    {
+      "source": "Orlando Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "Great stuff left-come make offers! Oviedo",
+      "url": "https://www.craigslist.org/view/d/oviedo-great-stuff-left-come-make/bkFmDwrXcQMMnC2Y8g883d",
+      "street": "306 Clonts St",
+      "city": "Oviedo",
+      "state": "FL",
+      "zip": "",
+      "dateLabel": "Sat 1/2 9am-1pm",
+      "description": "Final reductions, $5 & $10 tables, nothing over $25. Antique cut glass, crystal decanters, paperweights, antique lamps, oil/watercolor/signed print artwork, collectibles (painted ponies, Franklin Mint hummingbirds, Longaberger baskets, Antique Snowbabies), steel Tonka trucks, never-worn camo hunting clothes (L, XL). Cash only.",
+      "photos": []
+    },
+    {
+      "source": "Orlando Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "Yard & Garage Sale (Storage Warehouse Unit) Thrift-Surplus-Flea-Market",
+      "url": "https://www.craigslist.org/view/d/longwood-yard-garage-sale-storage/xzX8pUxc8NgQSt5zdQHFCh",
+      "street": "530 South Ronald Reagan Blvd",
+      "city": "Longwood",
+      "state": "FL",
+      "zip": "32750",
+      "dateLabel": "Sat 1/2 - Sun 1/3 9am-5pm",
+      "description": "Giant yard & garage sale at storage warehouse unit (thrift/surplus/flea market items). Cash only.",
+      "photos": [
+        "https://images.craigslist.org/00o0o_gIGbh9BsAYs_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00404_8abLx3yYvxx_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00X0X_6tG1ZIpXTEv_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00A0A_bLVQ4tMxXtP_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00Q0Q_Qxg80URDQf_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00L0L_1Nen6b9h3Cu_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00d0d_lzKFBLRwVcR_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00E0E_8viPAmEs5ah_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00505_f6OBryplL8S_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00a0a_giyQN1DSVsA_0lM0t2_600x450.jpg"
+      ]
+    },
+    {
+      "source": "Orlando Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "College Park Garage Sale",
+      "url": "https://www.craigslist.org/view/d/orlando-college-park-garage-sale/p4sZN6Be9MPZnnzyeGqY9J",
+      "street": "Stetson Street",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "dateLabel": "Sat 1/2 8am",
+      "description": "Household items, sporting goods (golf clubs, balls, golf gear), basketball arcade game with two shooting clocks, sporting equipment ball racks, 26-inch bike, ProForm bike.",
+      "photos": []
+    },
+    {
+      "source": "Orlando Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "HUGE Whole-House Garage Sale - College Park",
+      "url": "https://www.craigslist.org/view/d/orlando-huge-whole-house-garage-sale/eVG8e8KA5J7CHCFKvpJvsq",
+      "street": "536 West Winter Park Street",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32804",
+      "dateLabel": "Sat 1/2 8am-1pm",
+      "description": "Whole-house moving/garage sale clearing out previous home. Furniture, home decor, children's toys and items, household goods, and much more. Cash/Zelle accepted.",
+      "photos": [
+        "https://images.craigslist.org/00202_9f2wVV4Z7lE_0li0so_600x450.jpg",
+        "https://images.craigslist.org/00202_cNBdNN2xZv4_0li0fY_600x450.jpg",
+        "https://images.craigslist.org/00u0u_gDSrhACueHF_0li0so_600x450.jpg",
+        "https://images.craigslist.org/00X0X_dnQt2wukEhq_0li0so_600x450.jpg",
+        "https://images.craigslist.org/00j0j_e0Oa4M5gNR8_0li0fY_600x450.jpg"
+      ]
+    },
+    {
+      "source": "Orlando Craigslist",
+      "saleType": "Garage/Yard Sale",
+      "title": "Bookshelf, filing cabinet, paddleboard, office chair, outdoor furniture",
+      "url": "https://www.craigslist.org/view/d/orlando-bookshelf-filing-cabinet/xvNkde5NLWesTvwKfoJfUC",
+      "street": "Lower Gateway Loop near Lake Nona",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "dateLabel": "Thu 12/31 - Sun 1/3",
+      "description": "Inflatable paddleboard $110, 5-drawer cabinet $30, bookshelf $25, office chair $35, outdoor furniture $25, Renoir print $55, abstract art $5, Mensa magazines, books, Loop Quiet 2 earplugs $20, Peloton Row $2,900, unused complete watch repair kit $15.",
+      "photos": [
+        "https://images.craigslist.org/00l0l_6aYFEfor7a7_0pO0jq_600x450.jpg",
+        "https://images.craigslist.org/00B0B_iCV19vpnlqV_0pO0jq_600x450.jpg",
+        "https://images.craigslist.org/00K0K_7MZSpNlq6JE_0jq0pO_600x450.jpg",
+        "https://images.craigslist.org/00606_8oyhqPbkfDv_0jq0pO_600x450.jpg",
+        "https://images.craigslist.org/00606_3DXx1YQ2T21_0jq0pO_600x450.jpg",
+        "https://images.craigslist.org/01515_lFnWkQ10PIO_0pO0jq_600x450.jpg",
+        "https://images.craigslist.org/00L0L_aYBdR8l52La_0jq0pO_600x450.jpg",
+        "https://images.craigslist.org/00L0L_2uIiufMdcu7_0jq0pO_600x450.jpg",
+        "https://images.craigslist.org/00l0l_9iTMK9INQck_0jq0pO_600x450.jpg",
+        "https://images.craigslist.org/00L0L_58fb6AwRp5J_0jq0pO_600x450.jpg"
+      ]
+    },
+    {
+      "source": "Facebook Event",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage sale on Hoffner",
+      "url": "https://www.facebook.com/events/1713875463728532/",
+      "street": "Hoffner Ave",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32812",
+      "dateLabel": "Tue 12/29 - Fri 1/1 5pm",
+      "description": "Garage sale on Hoffner Ave in Conway/Orlando. Everything must go! Cash, Cash App, Zelle. Everything in great condition.",
+      "photos": [
+        "https://scontent-mia3-3.xx.fbcdn.net/v/t39.30808-6/981277479_4677681795842968_4988752711681293006_n.jpg?stp=dst-jpg_tt6&cstp=mx1199x1312&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=75d36f&_nc_ohc=etEPk7iXn-gQ7kNvwFysRrK&_nc_oc=Adp-h--yFYvG2BYE-ure1eo1HGaGFK0LL1JFcL4FccWw5rn2Z8bxX8hnzaXUSINaXxQvrNJvZes9yK_7vtRMBhA7&_nc_zt=23&_nc_ht=scontent-mia3-3.xx&_nc_gid=VuyeWGMP_UcVQorI5HZ8tA&_nc_ss=793a8&oh=00_AQYnuqcS3K9yoJxzCdrUURwTEszD3oIT34CxWakDdBZnYQ&oe=6B3C378E"
+      ]
+    },
+    {
+      "source": "Facebook Event",
+      "saleType": "Moving Sale",
+      "title": "FREE STUFF! (32803 Moving Clearout)",
+      "url": "https://www.facebook.com/events/1564231842264823/",
+      "street": "Address posts night before (32803)",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32803",
+      "dateLabel": "Sat 1/2 9am",
+      "description": "Moving clearout - everything pictured is free (optional moving tips via Venmo/Zelle). Coffee maker, travel mugs, Black+Decker rice cooker, champagne flutes, pitcher, cake stand, salt & pepper shakers, meat tools, card game, and more. First come, first served.",
+      "photos": [
+        "https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/989661684_10244685018524859_3076503583594883246_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=75d36f&_nc_ohc=Z__k0bKPXy0Q7kNvwEDtFQO&_nc_oc=AdqY8XeEOacpcN2GAMtXqw6_ANJNl33hi9Gop6lcexSQ7JMkk8l2EUz6tWkzmTLb9_xP7cny-Hd2xxiHZcKQrKO0&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&_nc_gid=wuIPhUK0ooiKQwriJPJ4WA&_nc_ss=793a8&oh=00_AQaBd9-CS1vz7e_zYtXQoX32K7DzqSWhOM6sdl85ITxPKg&oe=6B3C35CC"
+      ]
+    },
+    {
+      "source": "Facebook Event",
+      "saleType": "Estate Sale",
+      "title": "Estate Sale (2427 Gallery View Dr)",
+      "url": "https://www.facebook.com/events/1156257107283018/",
+      "street": "2427 Gallery View Dr",
+      "city": "Winter Park",
+      "state": "FL",
+      "zip": "32792",
+      "dateLabel": "Sat 1/2 12pm-6pm",
+      "description": "Selling all furniture pieces in pictures only. No trinkets or electronics on furniture are for sale.",
+      "photos": [
+        "https://scontent-mia5-2.xx.fbcdn.net/v/t39.30808-6/989496664_10246968735889247_7147288775618481868_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx835x1022&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=75d36f&_nc_ohc=nB4-7ZmotDwQ7kNvwE-2QsK&_nc_oc=AdoHKA8d3OoKk313y3W-jT-7pc-SW7Zb3Lrc_L43qJNDB717rUxd_RID3mvh8IEZJoZBpRV0-_b9J7YKmm1YM8zf&_nc_zt=23&_nc_ht=scontent-mia5-2.xx&_nc_gid=-V7I3DXd19xqlULR4EkGng&_nc_ss=793a8&oh=00_AQY5Su47ZVle6W53z6inFyIv9xwZ4KDSPjMDf7WzrP-dhw&oe=6B3C48AE"
+      ]
+    },
+    {
+      "source": "Facebook Event",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage Sale (The Store312 Hotel Liquidation Warehouse)",
+      "url": "https://www.facebook.com/events/1826277021988707/",
+      "street": "",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "dateLabel": "Through Thu 12/31 5pm",
+      "description": "Garage Sale all must go / Hotel Liquidation Warehouse in Orlando. Photo shows microwaves, mini-fridges, credenzas, coffee makers.",
+      "photos": [
+        "https://scontent-mia5-1.xx.fbcdn.net/v/t39.30808-6/962345751_1677350200515734_4707250221212304317_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=75d36f&_nc_ohc=03jGC1kVMDIQ7kNvwG26ytl&_nc_oc=Adpo-lpDHno_VKO9guFcrXAYIeRtww108VuYTYA7thQsFKV7UTeXmB9nOOshX5wBTjTrtg5SLeWh7R_PUtC2YY4c&_nc_zt=23&_nc_ht=scontent-mia5-1.xx&_nc_gid=Y_adI30GkhDB8wt6SCQtMw&_nc_ss=793a8&oh=00_AQaPO7EzlPNA27zhWH74vFxrP4UdvX9JuI6feFBRbrGNpA&oe=6B3C4C05"
+      ]
+    },
+    {
+      "source": "Facebook Page",
+      "saleType": "Estate Sale",
+      "title": "Hathaway Estate Sales - Orlando (32837)",
+      "url": "https://www.facebook.com/hathawayestatesales/posts/pfbid02cSFKC3EigS6o1hqb5Qo6SMgR7soxSZR3GzixMcKpMyMc7AKWwNqFTEFF9fvLVKVXl",
+      "street": "Address posts Jan 1 at 9am",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32837",
+      "dateLabel": "Sat 1/2 9am-2:45pm & Sun 1/3 10am-2:45pm",
+      "description": "Hathaway Estate Sales first sale of 2027 in Orlando 32837. 1997 Mercedes 320 (25,000 miles), Lladro figurines, Disney items, furniture, home decor, kitchen and garage items, lamps, and more.",
+      "photos": [
+        "https://scontent-mia3-2.xx.fbcdn.net/v/t39.30808-6/936119502_1780333697429194_8232640966744053284_n.jpg?stp=dst-jpg_tt6&cstp=mx2160x892&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=HISh8UwWbBgQ7kNvwEGtvNN&_nc_oc=AdosH5ZopHEsIJOo6YACIgoGT43NZJ4g_INiBtNDh1p3qtWBt1Wm17yf0eQMF9G7pAXZzdnuO6DVe4Mzhdj0uv7V&_nc_zt=23&_nc_ht=scontent-mia3-2.xx&_nc_gid=KDOc-Cx7_UjRHiFqDWFEEw&_nc_ss=793a8&oh=00_AQZq_jPwTWekkf3kL2XXFhFPdwKdL5BsLy5VU78KBJjiWQ&oe=6B3C3D17"
+      ]
+    },
+    {
+      "source": "Facebook Page",
+      "saleType": "Estate Sale",
+      "title": "Orlando Estate Auction - Public Estate Auction",
+      "url": "https://www.facebook.com/orlandoestateauction",
+      "street": "2573 Silver Star Rd",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32804",
+      "dateLabel": "Fri 1/1 8am-4pm preview & Sat 1/2 3pm preview / 4pm auction",
+      "description": "Open to the public estate auction. Photos show Craftsman tool chest, pressure washer, lawnmowers, mid-century/credenza furniture, jukebox, appliances, antiques, and outdoor tables.",
+      "photos": [
+        "https://scontent-mia3-2.xx.fbcdn.net/v/t39.30808-6/981390771_1647225464114608_7096083690573335665_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx2048x1536&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=vnXPDQZ-35gQ7kNvwGQqpkI&_nc_oc=Adomt3Xv-YuGkXkGlp5b-irbEeTuckRtYDtrHKjBvweEoD7wzn4SyfjqVw4VAaKUOqZGDySYXeKj6us8yK2nQDzz&_nc_zt=23&_nc_ht=scontent-mia3-2.xx&_nc_gid=utMU5Z01kClALHx-ndpnsg&_nc_ss=793a8&oh=00_AQY4BKpFwLEpbO1INy8m1G72cuoPIQXJtkqo5leU-DsKbA&oe=6B3C53A0",
+        "https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/990961585_1647225457447942_3812075853297904518_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ekRy0WB6-lkQ7kNvwF5YtGH&_nc_oc=AdrJCXRks-qXhqI62RPznsDm2CptwRlfcL4uHdlryXxCXh3iKnmG18CJG63l7lmTsiIoDExaM_OTug7mwefIPOjM&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&_nc_gid=utMU5Z01kClALHx-ndpnsg&_nc_ss=793a8&oh=00_AQbhg_E_AziBaE6VssKzsljSyjgDpedGJOBTcoZnDoIbTA&oe=6B3C2E30",
+        "https://scontent-mia5-2.xx.fbcdn.net/v/t39.30808-6/984303160_1647225504114604_7177246693289553700_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=f63z0Jg612cQ7kNvwGkE4nN&_nc_oc=AdpL8-twUbWIeQx_ueeFAqN25agTLucn3kJFDTF8iWYXGoAQEnhmOsTJocH3ERwhVMwVCxTDrp4VwyQQ6GI2xfxO&_nc_zt=23&_nc_ht=scontent-mia5-2.xx&_nc_gid=utMU5Z01kClALHx-ndpnsg&_nc_ss=793a8&oh=00_AQae9JyrSIsKD_a1p1aIcJwrBnd2U3TapXme0y9D_-0ocg&oe=6B3C3A66",
+        "https://scontent-mia3-3.xx.fbcdn.net/v/t39.30808-6/982397761_1647225454114609_7229177635129777002_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aoKSqzBw9kMQ7kNvwH88dxw&_nc_oc=AdrKh1UUQTraKBb9R61mxJKzd85KbJKPtlRrB-Sq_V0_PBM2ixZvCnJDugRwqWDYEpPz7VQqAvzFnt2r4aV44ed6&_nc_zt=23&_nc_ht=scontent-mia3-3.xx&_nc_gid=utMU5Z01kClALHx-ndpnsg&_nc_ss=793a8&oh=00_AQYsXx1U4yUTK6YcLfGkLuFn2px7LTA_aPm6ndCoU0PSNw&oe=6B3C47CE"
+      ]
+    }
+  ]
 }

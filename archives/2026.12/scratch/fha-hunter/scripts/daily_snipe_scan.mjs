@@ -448,6 +448,7 @@ async function main() {
         id: `prop-${slug}`,
         batch: 'Broad Net',
         address: c.address, city: c.city, area: c.area, state: 'FL', zip: c.zip, county: c.county,
+        ...(typeof c.lat === 'number' && typeof c.lng === 'number' ? { lat: Number(c.lat.toFixed(6)), lng: Number(c.lng.toFixed(6)) } : {}),
         propertyType: c.propertyType, isShortSale: false, interested: false,
         askingPrice: c.askingPrice, beds: c.beds, baths: c.baths, sqft: c.sqft, yearBuilt: c.yearBuilt,
         garageSpaces: c.garageSpaces ?? undefined, waterfront: Boolean(c.waterfront),

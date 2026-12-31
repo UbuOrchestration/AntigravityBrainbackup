@@ -98,5 +98,30 @@
     "lat": 28.458412587793,
     "lon": -81.398582655833,
     "precision": "street"
+  },
+  "3980 whispering pines court, mascotte, fl, 34753": {
+    "lat": 28.592299944255,
+    "lon": -81.890361260731,
+    "precision": "street"
+  },
+  "530 south ronald reagan blvd, longwood, fl, 32750": {
+    "lat": 28.691953314304,
+    "lon": -81.346112340684,
+    "precision": "street"
+  },
+  "536 west winter park street, orlando, fl, 32804": {
+    "lat": 28.57528822564,
+    "lon": -81.385751874512,
+    "precision": "street"
+  },
+  "2427 gallery view dr, winter park, fl, 32792": {
+    "lat": 28.60337801132,
+    "lon": -81.320594797413,
+    "precision": "street"
+  },
+  "2573 silver star rd, orlando, fl, 32804": {
+    "lat": 28.578202398807,
+    "lon": -81.414184977309,
+    "precision": "street"
   }
 }

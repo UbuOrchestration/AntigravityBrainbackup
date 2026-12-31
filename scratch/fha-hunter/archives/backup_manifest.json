@@ -1,5 +1,13 @@
 [
   {
+    "id": "backup-2026-12-31T14-50-54-815Z",
+    "timestamp": "2026-12-31T14:50:54.821Z",
+    "formattedDate": "12/31/2026, 9:50:54 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-31T14-50-54-815Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
     "id": "backup-2026-12-31T02-50-53-780Z",
     "timestamp": "2026-12-31T02:50:53.786Z",
     "formattedDate": "12/30/2026, 9:50:53 PM",

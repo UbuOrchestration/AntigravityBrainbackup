@@ -3,16 +3,30 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  const CURRENT_HOME = {
+    address: '10134 Willow Grove Ct, Orlando, FL 32825',
+    lat: 28.518082,
+    lng: -81.238343
+  };
+  const VIEW_MODE_KEY = 'fha_hunter_view_mode_v1';
+
   let state = {
     properties: [],
     criteria: {},
     activePropId: null,
+    selectedMapId: null,
+    viewMode: (localStorage.getItem(VIEW_MODE_KEY) || 'split'),
     interestedOnly: false,
     allAreas: [],
     selectedAreas: new Set(),
     areasInitialized: false,
     draftComps: []
   };
+
+  let map = null;
+  let homeMarker = null;
+  const mapMarkers = new Map();
+  let lastFilteredList = [];
 
   const $ = (id) => document.getElementById(id);
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -22,8 +36,20 @@ document.addEventListener('DOMContentLoaded', () => {
     return (v >= 0 ? '+' : '-') + '$' + Math.abs(v).toLocaleString('en-US');
   };
   const safeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : '#';
+  const hasValidCoord = (p) => typeof p?.lat === 'number' && typeof p?.lng === 'number' && Number.isFinite(p.lat) && Number.isFinite(p.lng);
+
+  function haversineMiles(lat1, lng1, lat2, lng2) {
+    const R = 3958.8;
+    const dLat = ((lat2 - lat1) * Math.PI) / 180;
+    const dLng = ((lng2 - lng1) * Math.PI) / 180;
+    const a = Math.sin(dLat / 2) ** 2 +
+      Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLng / 2) ** 2;
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
 
   // ---------------- INIT ----------------
+  initMap();
+  applyViewMode(state.viewMode, false);
   initEventListeners();
   loadProperties();
 
@@ -217,10 +243,316 @@ document.addEventListener('DOMContentLoaded', () => {
     return list;
   }
 
+  // ---------------- INTERACTIVE PIN MAP (GARAGE SALE SLEUTH STYLE) ----------------
+  function initMap() {
+    if (typeof L === 'undefined' || !$('fha-map')) return;
+    map = L.map('fha-map', {
+      zoomControl: false,
+      attributionControl: true
+    }).setView([CURRENT_HOME.lat, CURRENT_HOME.lng], 10);
+
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors',
+      maxZoom: 19
+    }).addTo(map);
+
+    const homeIcon = L.divIcon({
+      className: 'home-pin-wrapper',
+      html: `
+        <svg width="34" height="38" viewBox="0 0 34 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17 36C17 36 31 24.4 31 14.5C31 6.77 24.73 1 17 1C9.27 1 3 6.77 3 14.5C3 24.4 17 36 17 36Z" fill="#0b1224" stroke="#38bdf8" stroke-width="2.2"/>
+          <path d="M10.5 15.2L17 9.8L23.5 15.2V22H19.3V17.5H14.7V22H10.5V15.2Z" fill="#38bdf8"/>
+        </svg>
+      `,
+      iconSize: [34, 38],
+      iconAnchor: [17, 36]
+    });
+
+    homeMarker = L.marker([CURRENT_HOME.lat, CURRENT_HOME.lng], {
+      icon: homeIcon,
+      zIndexOffset: 900
+    })
+      .addTo(map)
+      .bindTooltip(`Current Home: ${CURRENT_HOME.address}`, {
+        direction: 'top',
+        offset: [0, -32],
+        className: 'fha-map-tooltip'
+      });
+  }
+
+  function createPropertyPinIcon(p, isSelected) {
+    const stLower = String(p.fhaStatus || '').toLowerCase();
+    const isConfirmedMls = stLower.includes('confirmed fha assumable');
+    const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
+    const cls = ['fha-pin-dot'];
+    let size = 14;
+    if (isConfirmedMls) {
+      cls.push('pin-verified');
+      size = 17;
+    } else if (pBatch === 'Snipe List') {
+      cls.push('pin-snipe');
+      size = 14;
+    } else if (pBatch === 'Broad Net') {
+      cls.push('pin-broad');
+      size = 13;
+    } else {
+      cls.push('pin-fav');
+      size = 13;
+    }
+    if (p.interested) cls.push('is-hearted');
+    if (isSelected) cls.push('is-selected');
+    return L.divIcon({
+      className: '',
+      html: `<div class="${cls.join(' ')}"></div>`,
+      iconSize: [size, size],
+      iconAnchor: [Math.round(size / 2), Math.round(size / 2)]
+    });
+  }
+
+  function getPinZIndex(p, isSelected) {
+    if (isSelected) return 850;
+    const stLower = String(p.fhaStatus || '').toLowerCase();
+    if (stLower.includes('confirmed fha assumable')) return 720;
+    if (p.interested) return 650;
+    const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
+    if (pBatch === 'Snipe List') return 500;
+    return 300;
+  }
+
+  function renderMapPins(list, gapBasis, autoFit = true) {
+    if (!map) return;
+    for (const m of mapMarkers.values()) map.removeLayer(m);
+    mapMarkers.clear();
+
+    const mappable = list.filter(hasValidCoord);
+    const pinCountEl = $('map-pin-count');
+    if (pinCountEl) {
+      pinCountEl.innerHTML = `<i class="fa-solid fa-location-dot"></i> ${mappable.length} ${mappable.length === 1 ? 'Home' : 'Homes'} Pinned`;
+    }
+
+    // If selected pin is no longer in filtered list, close preview card
+    if (state.selectedMapId && !mappable.some(p => p.id === state.selectedMapId)) {
+      closeMapDetailCard();
+    }
+
+    for (const p of mappable) {
+      const c = p.computed;
+      const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
+      const isSelected = state.selectedMapId === p.id;
+      const isConfirmedMls = String(p.fhaStatus || '').toLowerCase().includes('confirmed fha assumable');
+      const marker = L.marker([p.lat, p.lng], {
+        icon: createPropertyPinIcon(p, isSelected),
+        zIndexOffset: getPinZIndex(p, isSelected)
+      }).addTo(map);
+
+      const badgeTxt = isConfirmedMls ? '✓ Verified · ' : '';
+      const tipHtml = `${badgeTxt}${esc(p.address)} · ${money(p.askingPrice)} · ${money(c.estimatedMonthlyCost)}/mo · ${c.interestRate.toFixed(2)}% · Gap ${gapVal === 0 ? '$0' : money(gapVal)}`;
+      marker.bindTooltip(tipHtml, {
+        direction: 'top',
+        offset: [0, -10],
+        className: 'fha-map-tooltip'
+      });
+
+      marker.on('click', () => openMapDetailCard(p.id, gapBasis));
+      mapMarkers.set(p.id, marker);
+    }
+
+    if (autoFit && mappable.length > 0 && state.viewMode !== 'grid') {
+      fitMapToPins(mappable);
+    }
+
+    renderMapSidebar(mappable, gapBasis);
+
+    if (state.selectedMapId) {
+      const selProp = state.properties.find(x => x.id === state.selectedMapId);
+      if (selProp) populateMapDetailCard(selProp, gapBasis);
+    }
+  }
+
+  function fitMapToPins(mappable = null) {
+    if (!map) return;
+    const pts = (mappable || lastFilteredList.filter(hasValidCoord)).map(p => [p.lat, p.lng]);
+    if (pts.length === 0) {
+      map.setView([CURRENT_HOME.lat, CURRENT_HOME.lng], 10);
+      return;
+    }
+    if (pts.length === 1) {
+      map.setView(pts[0], 13, { animate: true });
+      return;
+    }
+    const bounds = L.latLngBounds(pts);
+    map.fitBounds(bounds, { padding: [46, 46], maxZoom: 13 });
+  }
+
+  function updateSingleMarkerStyle(propId) {
+    const marker = mapMarkers.get(propId);
+    const prop = state.properties.find(x => x.id === propId);
+    if (!marker || !prop) return;
+    const isSelected = state.selectedMapId === propId;
+    marker.setIcon(createPropertyPinIcon(prop, isSelected));
+    marker.setZIndexOffset(getPinZIndex(prop, isSelected));
+  }
+
+  function populateMapDetailCard(p, gapBasis = $('filter-gap-basis')?.value || 'fmv') {
+    const c = p.computed;
+    const stLower = String(p.fhaStatus || '').toLowerCase();
+    const isConfirmedMls = stLower.includes('confirmed fha assumable');
+    const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
+    const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
+    const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
+    const gapClass = gapVal <= 15000 ? 'text-green' : (gapVal <= 35000 ? 'text-teal' : 'text-amber');
+
+    const img = $('map-detail-img');
+    img.src = p.photoUrl || 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80';
+    img.onerror = () => { img.src = 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80'; };
+
+    $('map-detail-badges').innerHTML = `
+      ${isConfirmedMls ? '<span class="badge badge-confirmed-fha"><i class="fa-solid fa-circle-check"></i> Verified FHA</span>' : ''}
+      <span class="badge ${pBatch === 'Snipe List' ? 'badge-teal' : (pBatch === 'Broad Net' ? 'badge-blue' : 'badge-dark')}">${esc(pBatch)}</span>
+      <span class="badge ${p.dom >= 75 ? 'badge-amber' : 'badge-green'}">${p.dom} DOM</span>
+    `;
+
+    $('map-detail-address').textContent = p.address;
+    $('map-detail-verified').classList.toggle('hidden', !isConfirmedMls);
+    $('map-detail-sub').textContent = `${p.city}, FL ${p.zip} • ${p.beds} bd / ${p.baths} ba • ${Number(p.sqft).toLocaleString()} SF`;
+
+    const heartBtn = $('btn-map-detail-heart');
+    heartBtn.classList.toggle('is-interested', Boolean(p.interested));
+    heartBtn.innerHTML = `<i class="${p.interested ? 'fa-solid' : 'fa-regular'} fa-heart"></i>`;
+
+    $('map-detail-ask').textContent = money(p.askingPrice);
+    const mEl = $('map-detail-monthly');
+    mEl.textContent = `${money(c.estimatedMonthlyCost)}/mo`;
+    mEl.className = `mdm-val ${monthlyClass}`;
+    $('map-detail-rate').textContent = `${c.interestRate.toFixed(2)}%`;
+    const gEl = $('map-detail-gap');
+    gEl.textContent = gapVal === 0 ? '$0' : money(gapVal);
+    gEl.className = `mdm-val ${gapClass}`;
+
+    const distMi = hasValidCoord(p) ? haversineMiles(CURRENT_HOME.lat, CURRENT_HOME.lng, p.lat, p.lng).toFixed(1) : null;
+    const hoaTxt = p.hoaMonthly > 0 ? `HOA ${money(p.hoaMonthly)}/mo` : 'No HOA';
+    $('map-detail-meta').innerHTML = `
+      <span><i class="fa-solid fa-house text-teal"></i> ${esc(p.propertyType)}</span>
+      <span>• ${esc(hoaTxt)}</span>
+      ${distMi ? `<span>• <strong class="mono">${distMi} mi</strong> from Home</span>` : ''}
+    `;
+
+    $('btn-map-detail-gmaps').href = hasValidCoord(p)
+      ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.address}, ${p.city}, FL ${p.zip}`)}`
+      : '#';
+  }
+
+  function openMapDetailCard(propId, gapBasis = $('filter-gap-basis')?.value || 'fmv', zoomIn = false) {
+    const prevId = state.selectedMapId;
+    state.selectedMapId = propId;
+    if (prevId && prevId !== propId) updateSingleMarkerStyle(prevId);
+    updateSingleMarkerStyle(propId);
+
+    const prop = state.properties.find(x => x.id === propId);
+    if (!prop) return;
+
+    populateMapDetailCard(prop, gapBasis);
+    $('map-detail-card')?.classList.remove('hidden');
+
+    if (map && hasValidCoord(prop)) {
+      if (zoomIn) {
+        map.setView([prop.lat, prop.lng], Math.max(map.getZoom(), 13), { animate: true });
+      } else {
+        map.panTo([prop.lat, prop.lng], { animate: true });
+      }
+    }
+
+    document.querySelectorAll('.map-sidebar-item').forEach(el => {
+      el.classList.toggle('is-selected', el.dataset.id === propId);
+    });
+  }
+
+  function closeMapDetailCard() {
+    const prevId = state.selectedMapId;
+    state.selectedMapId = null;
+    if (prevId) updateSingleMarkerStyle(prevId);
+    $('map-detail-card')?.classList.add('hidden');
+    document.querySelectorAll('.map-sidebar-item.is-selected').forEach(el => el.classList.remove('is-selected'));
+  }
+
+  function renderMapSidebar(mappable, gapBasis) {
+    const listEl = $('map-sidebar-list');
+    if (!listEl) return;
+    const countEl = $('map-sidebar-count');
+    const heartNumEl = $('sidebar-hearted-num');
+    const heartToggleBtn = $('btn-sidebar-hearted-toggle');
+    if (countEl) countEl.textContent = mappable.length;
+    if (heartNumEl) heartNumEl.textContent = state.properties.filter(p => p.interested).length;
+    if (heartToggleBtn) heartToggleBtn.classList.toggle('active', state.interestedOnly);
+
+    if (mappable.length === 0) {
+      listEl.innerHTML = `<div class="empty-state" style="padding:1.5rem 1rem;"><p style="margin:0;">No pinned homes match your active filters.</p></div>`;
+      return;
+    }
+
+    listEl.innerHTML = mappable.map(p => {
+      const c = p.computed;
+      const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
+      const isConfirmedMls = String(p.fhaStatus || '').toLowerCase().includes('confirmed fha assumable');
+      return `
+        <div class="map-sidebar-item ${state.selectedMapId === p.id ? 'is-selected' : ''}" data-id="${esc(p.id)}">
+          <img class="map-sidebar-thumb" src="${esc(p.photoUrl)}" alt="" loading="lazy"
+               onerror="this.src='https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=400&q=70'">
+          <div class="map-sidebar-main">
+            <div class="map-sidebar-addr">
+              ${isConfirmedMls ? '<i class="fa-solid fa-circle-check" style="color:#22c55e;margin-right:3px;" title="Verified FHA Assumable"></i>' : ''}
+              ${p.interested ? '<i class="fa-solid fa-heart" style="color:#ff4d6d;margin-right:3px;" title="Hearted"></i>' : ''}
+              ${esc(p.address)}
+            </div>
+            <div class="map-sidebar-city">${esc(p.city)}, FL ${esc(p.zip)} • ${p.beds}bd/${p.baths}ba • ${p.dom} DOM</div>
+            <div class="map-sidebar-stats">${money(p.askingPrice)} · ${money(c.estimatedMonthlyCost)}/mo · ${c.interestRate.toFixed(2)}% · Gap ${gapVal === 0 ? '$0' : money(gapVal)}</div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    listEl.querySelectorAll('.map-sidebar-item').forEach(item => {
+      item.addEventListener('click', () => openMapDetailCard(item.dataset.id, gapBasis, true));
+    });
+  }
+
+  function applyViewMode(mode, shouldFit = true) {
+    const valid = ['split', 'map', 'grid'].includes(mode) ? mode : 'split';
+    state.viewMode = valid;
+    try { localStorage.setItem(VIEW_MODE_KEY, valid); } catch {}
+    document.body.classList.remove('view-mode-split', 'view-mode-map', 'view-mode-grid');
+    document.body.classList.add(`view-mode-${valid}`);
+    document.querySelectorAll('.view-mode-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.view === valid);
+    });
+    if (map && valid !== 'grid') {
+      requestAnimationFrame(() => {
+        map.invalidateSize();
+        if (shouldFit) fitMapToPins();
+      });
+    }
+  }
+
+  function jumpToPropertyOnMap(propId) {
+    if (state.viewMode === 'grid') applyViewMode('split', false);
+    $('map-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    setTimeout(() => {
+      map?.invalidateSize();
+      openMapDetailCard(propId, $('filter-gap-basis')?.value || 'fmv', true);
+    }, 180);
+  }
+
   // ---------------- RENDER DASHBOARD ----------------
-  function renderDashboard() {
+  function renderDashboard(options = {}) {
+    const autoFitMap = options.autoFitMap !== false;
     const list = getFilteredProperties();
+    lastFilteredList = list;
     const gapBasis = $('filter-gap-basis').value;
+
+    // Update Interactive Map Pins & Sidebar
+    renderMapPins(list, gapBasis, autoFitMap);
 
     // Update Interested List pill count & active state
     const interestedTotal = state.properties.filter(p => p.interested).length;
@@ -267,6 +599,15 @@ document.addEventListener('DOMContentLoaded', () => {
     empty.classList.add('hidden');
     grid.innerHTML = list.map(p => renderPropertyCard(p, gapBasis)).join('');
 
+    // Wire pin-locate buttons on photos (stopPropagation so popup doesn't open)
+    grid.querySelectorAll('.card-pin-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.closest('.property-card').dataset.id;
+        jumpToPropertyOnMap(id);
+      });
+    });
+
     // Wire heart buttons on photos (stopPropagation so popup doesn't open)
     grid.querySelectorAll('.heart-btn').forEach(btn => {
       btn.addEventListener('click', (e) => {
@@ -290,9 +631,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const prop = state.properties.find(x => x.id === propId);
     if (!prop) return;
     const nextVal = !Boolean(prop.interested);
-    // Optimistic update for instant response
+    // Optimistic update for instant response (keep map pan/zoom steady)
     prop.interested = nextVal;
-    renderDashboard();
+    renderDashboard({ autoFitMap: false });
     if (state.activePropId === propId) renderDetailModal(prop);
     try {
       await fetch(`/api/properties/${propId}`, {
@@ -303,7 +644,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (err) {
       console.error('Failed to save interested state:', err);
       prop.interested = !nextVal;
-      renderDashboard();
+      renderDashboard({ autoFitMap: false });
       if (state.activePropId === propId) renderDetailModal(prop);
     }
   }
@@ -342,6 +683,11 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="media-top-right">
               ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
+              ${hasValidCoord(p) ? `
+                <button class="card-pin-btn" type="button" aria-label="Locate ${esc(p.address)} on map" title="Locate on Map">
+                  <i class="fa-solid fa-location-crosshairs"></i>
+                </button>
+              ` : ''}
               <button class="heart-btn ${isInterested ? 'is-interested' : ''}" type="button"
                       aria-label="${isInterested ? 'Remove from Interested List' : 'Save to Interested List'}"
                       aria-pressed="${isInterested}"
@@ -932,6 +1278,30 @@ document.addEventListener('DOMContentLoaded', () => {
       renderDashboard();
     });
 
+    // View mode switcher (Map + Cards / Full Map / Cards)
+    document.querySelectorAll('.view-mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyViewMode(btn.dataset.view, true));
+    });
+
+    // Map controls & floating detail drawer buttons
+    $('btn-map-fit')?.addEventListener('click', () => fitMapToPins());
+    $('btn-map-home')?.addEventListener('click', () => {
+      if (map) map.setView([CURRENT_HOME.lat, CURRENT_HOME.lng], 12, { animate: true });
+    });
+    $('btn-close-map-detail')?.addEventListener('click', closeMapDetailCard);
+    $('btn-map-detail-heart')?.addEventListener('click', () => {
+      if (state.selectedMapId) toggleInterested(state.selectedMapId);
+    });
+    $('btn-map-detail-analyze')?.addEventListener('click', () => {
+      if (!state.selectedMapId) return;
+      const prop = state.properties.find(x => x.id === state.selectedMapId);
+      if (prop) openDetailModal(prop);
+    });
+    $('btn-sidebar-hearted-toggle')?.addEventListener('click', () => {
+      state.interestedOnly = !state.interestedOnly;
+      renderDashboard();
+    });
+
     $('btn-sync').addEventListener('click', loadProperties);
     $('brand-home').addEventListener('click', resetFilters);
     $('btn-reset-filters').addEventListener('click', resetFilters);
@@ -990,6 +1360,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.key === 'Escape') {
         closeDetailModal();
         closeAddModal();
+        closeMapDetailCard();
         $('area-dropdown-wrap')?.classList.remove('open');
         $('area-dropdown-btn')?.setAttribute('aria-expanded', 'false');
       }

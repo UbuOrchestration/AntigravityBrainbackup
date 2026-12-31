@@ -92,6 +92,10 @@ async function fetchEstateSalesNet(todayStr, endStr) {
         const endDate = obj.endDate ? obj.endDate.slice(0, 10) : startDate;
         if (!isSaleActiveInWindow(startDate, endDate, todayStr, endStr)) continue;
         const addr = obj.location?.address || {};
+        const rawImgs = Array.isArray(obj.image) ? obj.image : (obj.image ? [obj.image] : []);
+        const photos = rawImgs
+          .map((img) => (typeof img === 'string' ? img : img?.url || ''))
+          .filter((u) => /^https?:\/\//i.test(u));
         candidates.push({
           source: 'EstateSales.NET',
           saleType: 'Estate Sale',
@@ -105,7 +109,8 @@ async function fetchEstateSalesNet(todayStr, endStr) {
           endDate,
           dateLabel: startDate === endDate ? startDate : `${startDate} to ${endDate}`,
           description: decodeHtml(obj.description || ''),
-          organizer: decodeHtml(obj.organizer?.name || '')
+          organizer: decodeHtml(obj.organizer?.name || ''),
+          photos
         });
       } catch {
         // ignore malformed block
@@ -130,6 +135,17 @@ async function fetchEstateSalesNet(todayStr, endStr) {
             if (dAddr?.streetAddress && !item.street) {
               item.street = decodeHtml(dAddr.streetAddress);
             }
+            const dImgs = Array.isArray(detailObj.image) ? detailObj.image : (detailObj.image ? [detailObj.image] : []);
+            for (const img of dImgs) {
+              const u = typeof img === 'string' ? img : img?.url || '';
+              if (/^https?:\/\//i.test(u) && !item.photos.includes(u)) item.photos.push(u);
+            }
+          }
+          // Also scrape up to 8 gallery photo URLs from EstateSales.NET detail HTML
+          const galleryMatches = [...detailHtml.matchAll(/https:\/\/picturescdn\.estatesales\.net\/[^\s"'<>]+\.(?:jpg|jpeg|png|webp)/gi)];
+          for (const gm of galleryMatches) {
+            const u = gm[0];
+            if (!item.photos.includes(u) && item.photos.length < 8) item.photos.push(u);
           }
         } catch {
           // keep summary description
@@ -185,6 +201,18 @@ function parseSchemaEventBlocks(html, sourceName, defaultBaseUrl) {
     const lat = latMatch ? parseFloat(latMatch[1]) : null;
     const lon = lonMatch ? parseFloat(lonMatch[1]) : null;
 
+    const photos = [];
+    const imgMatches = [...chunk.matchAll(/<img[^>]+(?:src|data-src)=["']([^"']+)["']/gi)];
+    for (const im of imgMatches) {
+      let src = im[1].trim();
+      if (!src || /placeholder|spacer|icon|ico_|logo|avatar|pixel|blank/i.test(src)) continue;
+      if (src.startsWith('//')) src = 'https:' + src;
+      else if (src.startsWith('/')) src = defaultBaseUrl.replace(/\/$/, '') + src;
+      if (/^https?:\/\//i.test(src) && !photos.includes(src) && photos.length < 6) {
+        photos.push(src);
+      }
+    }
+
     results.push({
       source: sourceName,
       saleType: decodeHtml(typeMatch ? typeMatch[1] : 'Garage/Yard Sale') || 'Garage/Yard Sale',
@@ -201,7 +229,8 @@ function parseSchemaEventBlocks(html, sourceName, defaultBaseUrl) {
       dateLabel: startMatch ? (endMatch && endMatch[1].slice(0, 10) !== startMatch[1].slice(0, 10)
         ? `${startMatch[1].slice(0, 10)} to ${endMatch[1].slice(0, 10)}`
         : startMatch[1].slice(0, 10)) : '',
-      description: decodeHtml(descMatch ? descMatch[1] : '')
+      description: decodeHtml(descMatch ? descMatch[1] : ''),
+      photos
     });
   }
   return results;
@@ -239,7 +268,8 @@ async function fetchYardSalesNet(todayStr, endStr) {
           startDate,
           endDate,
           dateLabel: dom?.dateLabel || 'This Weekend',
-          description: dom?.description || ''
+          description: dom?.description || '',
+          photos: dom?.photos || (s.image ? [s.image] : [])
         });
       }
     } else {
