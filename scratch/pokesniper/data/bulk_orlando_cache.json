@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-01T08:54:52.639Z",
+  "scannedAt": "2027-01-01T13:44:43.601Z",
   "facebookNote": "Antigravity built-in browser profile redirected to facebook.com/marketplace/ineligible/ (daily limit / account ineligible). Use the 1-Click Orlando 32825 Facebook Marketplace buttons in your regular signed-in browser, alongside the live automated eBay 32825 Local Pickup & Orlando Craigslist 32825 feeds below.",
   "facebookOrlandoHub": {
     "zipCode": "32825",
@@ -51,10 +51,10 @@
     ]
   },
   "counts": {
-    "totalBulkAndCollections": 137,
-    "childhoodCount": 13,
-    "vintageCount": 62,
-    "binderCount": 36,
+    "totalBulkAndCollections": 141,
+    "childhoodCount": 14,
+    "vintageCount": 64,
+    "binderCount": 38,
     "orlandoLocalCount": 51
   },
   "bulkItems": [
@@ -362,6 +362,35 @@
       "sellerUsername": "jyal99",
       "location": "484** US",
       "listedAt": "2026-10-12T21:41:41.000Z"
+    },
+    {
+      "id": "depop-bulk-44kss8les-childhood-pokemon-cards-conditions-vary-51af",
+      "marketplace": "Depop",
+      "title": "Childhood Pokemon cards collection (conditions vary)",
+      "productUrl": "https://www.depop.com/products/44kss8les-childhood-pokemon-cards-conditions-vary-51af/",
+      "imageUrl": "https://media-photos.depop.com/b1/320244416/4379682908_ae144d987a224c7e8787bcf5ff14121d/P0.jpg",
+      "price": 25,
+      "shipping": 5.99,
+      "shippingEstimated": true,
+      "landedPrice": 30.99,
+      "estCards": null,
+      "pricePerCard": null,
+      "isChildhood": true,
+      "isVintage": false,
+      "isBinder": false,
+      "isBulk": true,
+      "isSealedBox": false,
+      "isOrlandoLocal": false,
+      "flags": [
+        "CHILDHOOD",
+        "BULK"
+      ],
+      "priorityScore": 81,
+      "acceptsBestOffer": true,
+      "recommendedOffer": 20.5,
+      "sellerUsername": "@44kss8les",
+      "location": "US",
+      "listedAt": null
     },
     {
       "id": "ebay-306835301283",
@@ -775,6 +804,36 @@
       "sellerUsername": "@thriftgoblin",
       "location": "US",
       "listedAt": "2026-12-15T10:20:07-08:00"
+    },
+    {
+      "id": "depop-bulk-nzrk0-full-pokemon-binder-with-vintage-acd2",
+      "marketplace": "Depop",
+      "title": "Full Pokemon binder with vintage cards collection",
+      "productUrl": "https://www.depop.com/products/nzrk0-full-pokemon-binder-with-vintage-acd2/",
+      "imageUrl": "https://media-photos.depop.com/r1/290578104/4257476018_34b0d1023b99421da1abc5c7976cc7b2/P0.jpg",
+      "price": 65,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "landedPrice": 71.99,
+      "estCards": null,
+      "pricePerCard": null,
+      "isChildhood": false,
+      "isVintage": true,
+      "isBinder": true,
+      "isBulk": true,
+      "isSealedBox": false,
+      "isOrlandoLocal": false,
+      "flags": [
+        "VINTAGE",
+        "BINDER",
+        "BULK"
+      ],
+      "priorityScore": 82,
+      "acceptsBestOffer": true,
+      "recommendedOffer": 53.3,
+      "sellerUsername": "@nzrk0",
+      "location": "US",
+      "listedAt": null
     },
     {
       "id": "ebay-227685651860",
@@ -1396,6 +1455,35 @@
       "acceptsBestOffer": true,
       "recommendedOffer": 12.3,
       "sellerUsername": "@zbraluv",
+      "location": "US",
+      "listedAt": null
+    },
+    {
+      "id": "depop-bulk-zoralu6-vintage-pokemon-trading-cards-9-1d16",
+      "marketplace": "Depop",
+      "title": "Vintage Pokemon trading cards 9 card lot",
+      "productUrl": "https://www.depop.com/products/zoralu6-vintage-pokemon-trading-cards-9-1d16/",
+      "imageUrl": "https://media-photos.depop.com/r1/46309304/5637891004_2398c3b1c93f4396b26a52b5ba250250/P0.jpg",
+      "price": 15,
+      "shipping": 4.99,
+      "shippingEstimated": true,
+      "landedPrice": 19.99,
+      "estCards": null,
+      "pricePerCard": null,
+      "isChildhood": false,
+      "isVintage": true,
+      "isBinder": false,
+      "isBulk": true,
+      "isSealedBox": false,
+      "isOrlandoLocal": false,
+      "flags": [
+        "VINTAGE",
+        "BULK"
+      ],
+      "priorityScore": 70,
+      "acceptsBestOffer": true,
+      "recommendedOffer": 12.3,
+      "sellerUsername": "@zoralu6",
       "location": "US",
       "listedAt": null
     },
@@ -2613,6 +2701,35 @@
       "sellerUsername": "@cdumas4024",
       "location": "US",
       "listedAt": "2026-10-16T00:47:09-07:00"
+    },
+    {
+      "id": "depop-bulk-ruizse1ls1-pokemon-trading-cards-in-a-1408",
+      "marketplace": "Depop",
+      "title": "Pokemon trading cards in a binder collection",
+      "productUrl": "https://www.depop.com/products/ruizse1ls1-pokemon-trading-cards-in-a-1408/",
+      "imageUrl": "https://media-photos.depop.com/r1/223780532/4753128101_5732ab4501094c4eaa3bd4363f8d4d41/P0.jpg",
+      "price": 27,
+      "shipping": 5.99,
+      "shippingEstimated": true,
+      "landedPrice": 32.99,
+      "estCards": null,
+      "pricePerCard": null,
+      "isChildhood": false,
+      "isVintage": false,
+      "isBinder": true,
+      "isBulk": true,
+      "isSealedBox": false,
+      "isOrlandoLocal": false,
+      "flags": [
+        "BINDER",
+        "BULK"
+      ],
+      "priorityScore": 58,
+      "acceptsBestOffer": true,
+      "recommendedOffer": 22.14,
+      "sellerUsername": "@ruizse1ls1",
+      "location": "US",
+      "listedAt": null
     },
     {
       "id": "ebay-407419616542",
@@ -4319,10 +4436,10 @@
       "listedAt": null
     },
     {
-      "id": "cl32825-1AQGkiJ12hXSNfoAKBvgk4",
+      "id": "cl32825-bfY4URNQcwT3BwodTVmVqa",
       "marketplace": "Craigslist 32825",
-      "title": "2023 Pokemon TCG - Annihilape ex Box - 3 Promo Foils &amp; 4 Booster Packs",
-      "productUrl": "https://www.craigslist.org/view/d/orlando-2023-pokemon-tcg-annihilape-ex/1AQGkiJ12hXSNfoAKBvgk4",
+      "title": "Pokemon Trading Card Games Hops Zacian EX Box",
+      "productUrl": "https://www.craigslist.org/view/d/orlando-pokemon-trading-card-games-hops/bfY4URNQcwT3BwodTVmVqa",
       "imageUrl": null,
       "price": 45,
       "shipping": 0,
@@ -4347,10 +4464,10 @@
       "listedAt": null
     },
     {
-      "id": "cl32825-bfY4URNQcwT3BwodTVmVqa",
+      "id": "cl32825-1AQGkiJ12hXSNfoAKBvgk4",
       "marketplace": "Craigslist 32825",
-      "title": "Pokemon Trading Card Games Hops Zacian EX Box",
-      "productUrl": "https://www.craigslist.org/view/d/orlando-pokemon-trading-card-games-hops/bfY4URNQcwT3BwodTVmVqa",
+      "title": "2023 Pokemon TCG - Annihilape ex Box - 3 Promo Foils &amp; 4 Booster Packs",
+      "productUrl": "https://www.craigslist.org/view/d/orlando-2023-pokemon-tcg-annihilape-ex/1AQGkiJ12hXSNfoAKBvgk4",
       "imageUrl": null,
       "price": 45,
       "shipping": 0,
@@ -4462,10 +4579,10 @@
       "listedAt": "2026-11-24T07:54:29.000Z"
     },
     {
-      "id": "cl32825-dJMGCR5kkaS7EamJGQDktK",
+      "id": "cl32825-1abw4uXDgD4AoeE9qdVBXC",
       "marketplace": "Craigslist 32825",
-      "title": "Pokemon TCG Mega Evolution Ascended Heroes Tin Mega Feraligatr ex",
-      "productUrl": "https://www.craigslist.org/view/d/kissimmee-pokemon-tcg-mega-evolution/dJMGCR5kkaS7EamJGQDktK",
+      "title": "Pokemon TCG Mega Evolution Ascended Heroes Tin Mega Meganium ex",
+      "productUrl": "https://www.craigslist.org/view/d/kissimmee-pokemon-tcg-mega-evolution/1abw4uXDgD4AoeE9qdVBXC",
       "imageUrl": null,
       "price": 65,
       "shipping": 0,
@@ -4490,10 +4607,10 @@
       "listedAt": null
     },
     {
-      "id": "cl32825-1abw4uXDgD4AoeE9qdVBXC",
+      "id": "cl32825-dJMGCR5kkaS7EamJGQDktK",
       "marketplace": "Craigslist 32825",
-      "title": "Pokemon TCG Mega Evolution Ascended Heroes Tin Mega Meganium ex",
-      "productUrl": "https://www.craigslist.org/view/d/kissimmee-pokemon-tcg-mega-evolution/1abw4uXDgD4AoeE9qdVBXC",
+      "title": "Pokemon TCG Mega Evolution Ascended Heroes Tin Mega Feraligatr ex",
+      "productUrl": "https://www.craigslist.org/view/d/kissimmee-pokemon-tcg-mega-evolution/dJMGCR5kkaS7EamJGQDktK",
       "imageUrl": null,
       "price": 65,
       "shipping": 0,

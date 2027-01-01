@@ -1,12 +1,12 @@
 {
-  "collectedAt": "2027-01-01T07:57:04.000Z",
+  "collectedAt": "2027-01-01T13:44:38.745Z",
   "facebookMarketplaceNote": "Antigravity built-in browser profile redirected to facebook.com/marketplace/ineligible/ (daily limit / account ineligible). Use the 1-Click Orlando 32825 Facebook Marketplace buttons in your regular signed-in browser, alongside the live automated eBay 32825 Local Pickup & Orlando Craigslist 32825 feeds below.",
   "listings": [
     {
       "marketplace": "Depop",
       "itemId": "nzai0-pokemon-card-binder-full-with-d75e",
       "title": "Pokemon card binder full with vintage cards from childhood collection",
-      "price": 80.0,
+      "price": 80,
       "shipping": 6.99,
       "shippingEstimated": true,
       "sellerUsername": "@nzai0",
@@ -17,7 +17,7 @@
       "marketplace": "Depop",
       "itemId": "nifty_theifty-old-school-pokemon-collection-in-9b55",
       "title": "old school pokemon collection in mini binder about 29 vintage cards",
-      "price": 25.0,
+      "price": 25,
       "shipping": 5.99,
       "shippingEstimated": true,
       "sellerUsername": "@nifty_theifty",
@@ -39,7 +39,7 @@
       "marketplace": "Depop",
       "itemId": "heruy-binder-completely-full-of-ex-7444",
       "title": "binder completely full of ex/ full arts pokemon",
-      "price": 20.0,
+      "price": 20,
       "shipping": 6.99,
       "shippingEstimated": true,
       "sellerUsername": "@heruy",
@@ -50,7 +50,7 @@
       "marketplace": "Depop",
       "itemId": "adrianlapole19-pokemon-card-collection-gold-9fea",
       "title": "Pokémon Card Collection + Gold Pikachu Binder (200+ cards)",
-      "price": 125.0,
+      "price": 125,
       "shipping": 7.99,
       "shippingEstimated": true,
       "sellerUsername": "@adrianlapole19",
@@ -83,7 +83,7 @@
       "marketplace": "Depop",
       "itemId": "zoralu7-pokemon-trading-cards-vintage-pokemon-43c7",
       "title": "Pokemon trading cards Vintage pokemon cards and McDonald’s promo cards from 2023",
-      "price": 18.0,
+      "price": 18,
       "shipping": 4.99,
       "shippingEstimated": true,
       "sellerUsername": "@zoralu7",
@@ -94,7 +94,7 @@
       "marketplace": "Depop",
       "itemId": "zbraluv-vintage-90s-pokemon-trading-cards-f3be",
       "title": "Vintage 90s Pokémon trading cards 10 cards total",
-      "price": 15.0,
+      "price": 15,
       "shipping": 4.99,
       "shippingEstimated": true,
       "sellerUsername": "@zbraluv",
@@ -232,6 +232,50 @@
       "shippingEstimated": true,
       "itemWebUrl": "https://www.mercari.com/us/item/m87955112422/",
       "imageUrl": "https://u-mercari-images.mercdn.net/photos/m87955112422_1.jpg?width=2560&quality=75&_=1798675343"
+    },
+    {
+      "marketplace": "Depop",
+      "itemId": "44kss8les-childhood-pokemon-cards-conditions-vary-51af",
+      "title": "Childhood Pokemon cards collection (conditions vary)",
+      "price": 25,
+      "shipping": 5.99,
+      "shippingEstimated": true,
+      "sellerUsername": "@44kss8les",
+      "itemWebUrl": "https://www.depop.com/products/44kss8les-childhood-pokemon-cards-conditions-vary-51af/",
+      "imageUrl": "https://media-photos.depop.com/b1/320244416/4379682908_ae144d987a224c7e8787bcf5ff14121d/P0.jpg"
+    },
+    {
+      "marketplace": "Depop",
+      "itemId": "nzrk0-full-pokemon-binder-with-vintage-acd2",
+      "title": "Full Pokemon binder with vintage cards collection",
+      "price": 65,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "sellerUsername": "@nzrk0",
+      "itemWebUrl": "https://www.depop.com/products/nzrk0-full-pokemon-binder-with-vintage-acd2/",
+      "imageUrl": "https://media-photos.depop.com/r1/290578104/4257476018_34b0d1023b99421da1abc5c7976cc7b2/P0.jpg"
+    },
+    {
+      "marketplace": "Depop",
+      "itemId": "zoralu6-vintage-pokemon-trading-cards-9-1d16",
+      "title": "Vintage Pokemon trading cards 9 card lot",
+      "price": 15,
+      "shipping": 4.99,
+      "shippingEstimated": true,
+      "sellerUsername": "@zoralu6",
+      "itemWebUrl": "https://www.depop.com/products/zoralu6-vintage-pokemon-trading-cards-9-1d16/",
+      "imageUrl": "https://media-photos.depop.com/r1/46309304/5637891004_2398c3b1c93f4396b26a52b5ba250250/P0.jpg"
+    },
+    {
+      "marketplace": "Depop",
+      "itemId": "ruizse1ls1-pokemon-trading-cards-in-a-1408",
+      "title": "Pokemon trading cards in a binder collection",
+      "price": 27,
+      "shipping": 5.99,
+      "shippingEstimated": true,
+      "sellerUsername": "@ruizse1ls1",
+      "itemWebUrl": "https://www.depop.com/products/ruizse1ls1-pokemon-trading-cards-in-a-1408/",
+      "imageUrl": "https://media-photos.depop.com/r1/223780532/4753128101_5732ab4501094c4eaa3bd4363f8d4d41/P0.jpg"
     }
   ]
 }

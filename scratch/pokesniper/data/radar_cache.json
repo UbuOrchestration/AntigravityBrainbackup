@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2027-01-01T07:45:26.096Z",
+  "scannedAt": "2027-01-01T13:45:18.888Z",
   "scannedSetsCount": 23,
-  "rawEvaluatedCount": 1389,
+  "rawEvaluatedCount": 1393,
   "radarCount": 101,
   "marketWatchCount": 220,
   "blockedCount": 60,
@@ -52,8 +52,57 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
+    },
+    {
+      "id": "depop-spacecityfin9s77-pokemon-tcg-30th-celebration-booster-663c",
+      "title": "Pokemon TCG 30th Celebration Booster Bundle 6 Packs Sealed",
+      "marketplace": "Depop",
+      "productUrl": "https://www.depop.com/products/spacecityfin9s77-pokemon-tcg-30th-celebration-booster-663c/",
+      "imageUrl": "https://media-photos.depop.com/r1/228005809/5123896451_39a40a0b30a041c1a0a2701feb9016b0/P0.jpg",
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "era": "Mega Evolution",
+      "isSpecialSet": true,
+      "formatId": "BOOSTER_BUNDLE",
+      "formatName": "Booster Bundle (6-Pack)",
+      "formatShort": "Booster Bundle (6pk)",
+      "formatTier": "A",
+      "packs": 6,
+      "price": 34,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "landedPrice": 40.99,
+      "pricePerPack": 6.83,
+      "msrp": 26.94,
+      "completedSoldPrice": 68.27,
+      "ebayLowestLanded": 59.95,
+      "ebayLowestUrl": "https://www.ebay.com/itm/206731405495",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 59.95,
+      "vsMsrpPct": 52.2,
+      "vsSoldPct": -40,
+      "vsMarketPct": -31.6,
+      "savingsVsMarket": 18.96,
+      "estResaleAfterFees": 18.23,
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "acceptsBestOffer": true,
+      "isAuction": false,
+      "recommendedOffer": 29.92,
+      "verdict": "GRAIL_SNIPE",
+      "verdictLabel": "-31.6% vs SOLD",
+      "snipeScore": 99,
+      "sellerUsername": "@spacecityfin9s77",
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 25,
+      "itemLocation": "US",
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.887Z"
     },
     {
       "id": "900132751978",
@@ -98,59 +147,58 @@
       "snipeScore": 99,
       "sellerUsername": "eurekakart",
       "sellerFeedbackPct": 96.7,
-      "sellerFeedbackScore": 6970,
+      "sellerFeedbackScore": 6975,
       "itemLocation": "US",
       "listedAt": "2026-11-29T21:35:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
-      "id": "mercari-m62901790331",
-      "title": "Pokemon 30th Celebration Elite Trainer Box",
-      "marketplace": "Mercari",
-      "productUrl": "https://www.mercari.com/us/item/m62901790331/",
-      "imageUrl": "https://u-mercari-images.mercdn.net/photos/m62901790331_1.jpg?width=2560&quality=75&_=1798764643",
-      "setCode": "ME30",
-      "setName": "30th Celebration",
+      "id": "920293106104",
+      "title": "POKEMON TCG SCARLET & VIOLET 151 BOOSTER BUNDLE BOX FACTORY SEALED NEW",
+      "marketplace": "eBay US",
+      "productUrl": "https://www.ebay.com/itm/920293106104",
+      "imageUrl": "https://i.ebayimg.com/images/g/cvsAAeSwGLFrEeAV/s-l800.jpg",
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
       "setTier": "S",
-      "era": "Mega Evolution",
+      "era": "Scarlet & Violet",
       "isSpecialSet": true,
-      "formatId": "STANDARD_ETB",
-      "formatName": "Standard Elite Trainer Box (ETB)",
-      "formatShort": "Standard ETB (9pk)",
-      "formatTier": "B",
-      "packs": 9,
-      "price": 71.78,
-      "shipping": 6.99,
-      "shippingEstimated": true,
-      "landedPrice": 78.77,
-      "pricePerPack": 8.75,
-      "msrp": 49.99,
-      "completedSoldPrice": 129.03,
-      "ebayLowestLanded": 109.99,
-      "ebayLowestUrl": "https://www.ebay.com/itm/366898939254",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 109.99,
-      "vsMsrpPct": 57.6,
-      "vsSoldPct": -39,
-      "vsMarketPct": -28.4,
-      "savingsVsMarket": 31.22,
-      "estResaleAfterFees": 33.16,
+      "formatId": "BOOSTER_BUNDLE",
+      "formatName": "Booster Bundle (6-Pack)",
+      "formatShort": "Booster Bundle (6pk)",
+      "formatTier": "A",
+      "packs": 6,
+      "price": 129.99,
+      "shipping": 0,
+      "shippingEstimated": false,
+      "landedPrice": 129.99,
+      "pricePerPack": 21.67,
+      "msrp": 26.94,
+      "completedSoldPrice": 180.41,
+      "ebayLowestLanded": 127.69,
+      "ebayLowestUrl": "https://www.ebay.com/itm/900132751978",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20151%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 180.41,
+      "vsMsrpPct": 382.5,
+      "vsSoldPct": -27.9,
+      "vsMarketPct": -27.9,
+      "savingsVsMarket": 50.42,
+      "estResaleAfterFees": 26.52,
       "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
+        "FIXED_PRICE"
       ],
-      "acceptsBestOffer": true,
+      "acceptsBestOffer": false,
       "isAuction": false,
-      "recommendedOffer": 63.17,
+      "recommendedOffer": null,
       "verdict": "GRAIL_SNIPE",
-      "verdictLabel": "-28.4% vs SOLD",
+      "verdictLabel": "-27.9% vs SOLD",
       "snipeScore": 99,
-      "sellerUsername": "Mercari Seller",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 25,
+      "sellerUsername": "andaman-trading",
+      "sellerFeedbackPct": 95.3,
+      "sellerFeedbackScore": 153,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2026-12-25T23:28:07.000Z",
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
       "id": "407462781820",
@@ -195,58 +243,10 @@
       "snipeScore": 99,
       "sellerUsername": "itwazzapokemart",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 86,
+      "sellerFeedbackScore": 83,
       "itemLocation": "US",
       "listedAt": "2026-12-29T01:08:03.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
-    },
-    {
-      "id": "336956232930",
-      "title": "POKEMON TCG SCARLET & VIOLET 151 BOOSTER BUNDLE BOX FACTORY SEALED NEW",
-      "marketplace": "eBay US",
-      "productUrl": "https://www.ebay.com/itm/336956232930",
-      "imageUrl": "https://i.ebayimg.com/images/g/m~MAAeSwMaRrKv-G/s-l800.jpg",
-      "setCode": "SV03.5",
-      "setName": "Pokémon 151",
-      "setTier": "S",
-      "era": "Scarlet & Violet",
-      "isSpecialSet": true,
-      "formatId": "BOOSTER_BUNDLE",
-      "formatName": "Booster Bundle (6-Pack)",
-      "formatShort": "Booster Bundle (6pk)",
-      "formatTier": "A",
-      "packs": 6,
-      "price": 124.99,
-      "shipping": 6.87,
-      "shippingEstimated": false,
-      "landedPrice": 131.86,
-      "pricePerPack": 21.98,
-      "msrp": 26.94,
-      "completedSoldPrice": 180.41,
-      "ebayLowestLanded": 127.69,
-      "ebayLowestUrl": "https://www.ebay.com/itm/900132751978",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20151%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 180.41,
-      "vsMsrpPct": 389.5,
-      "vsSoldPct": -26.9,
-      "vsMarketPct": -26.9,
-      "savingsVsMarket": 48.55,
-      "estResaleAfterFees": 24.65,
-      "buyingOptions": [
-        "FIXED_PRICE"
-      ],
-      "acceptsBestOffer": false,
-      "isAuction": false,
-      "recommendedOffer": null,
-      "verdict": "GRAIL_SNIPE",
-      "verdictLabel": "-26.9% vs SOLD",
-      "snipeScore": 99,
-      "sellerUsername": "blazhydrate",
-      "sellerFeedbackPct": 96.1,
-      "sellerFeedbackScore": 13431,
-      "itemLocation": "US",
-      "listedAt": "2026-12-22T22:33:58.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
       "id": "860272954000",
@@ -291,10 +291,10 @@
       "snipeScore": 99,
       "sellerUsername": "jscollectibles_9",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 923,
+      "sellerFeedbackScore": 924,
       "itemLocation": "US",
       "listedAt": "2026-12-28T23:18:23.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.865Z"
     },
     {
       "id": "820402629738",
@@ -340,10 +340,10 @@
       "snipeScore": 99,
       "sellerUsername": "j.king49",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 417,
+      "sellerFeedbackScore": 418,
       "itemLocation": "US",
       "listedAt": "2026-11-26T20:22:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "801044919509",
@@ -392,7 +392,7 @@
       "sellerFeedbackScore": 222,
       "itemLocation": "US",
       "listedAt": "2026-12-15T09:16:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.865Z"
     },
     {
       "id": "137493794481",
@@ -441,56 +441,7 @@
       "sellerFeedbackScore": 23,
       "itemLocation": "US",
       "listedAt": "2026-07-08T03:49:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
-    },
-    {
-      "id": "366898939254",
-      "title": "Pokemon TCG 30th Celebration Elite Trainer Box ETB Factory Sealed English",
-      "marketplace": "eBay US",
-      "productUrl": "https://www.ebay.com/itm/366898939254",
-      "imageUrl": "https://i.ebayimg.com/images/g/OSQAAeSw0n5rKjkR/s-l800.jpg",
-      "setCode": "ME30",
-      "setName": "30th Celebration",
-      "setTier": "S",
-      "era": "Mega Evolution",
-      "isSpecialSet": true,
-      "formatId": "STANDARD_ETB",
-      "formatName": "Standard Elite Trainer Box (ETB)",
-      "formatShort": "Standard ETB (9pk)",
-      "formatTier": "B",
-      "packs": 9,
-      "price": 109.99,
-      "shipping": 0,
-      "shippingEstimated": false,
-      "landedPrice": 109.99,
-      "pricePerPack": 12.22,
-      "msrp": 49.99,
-      "completedSoldPrice": 129.03,
-      "ebayLowestLanded": 109.99,
-      "ebayLowestUrl": "https://www.ebay.com/itm/366898939254",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 129.03,
-      "vsMsrpPct": 120,
-      "vsSoldPct": -14.8,
-      "vsMarketPct": -14.8,
-      "savingsVsMarket": 19.04,
-      "estResaleAfterFees": 1.94,
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "acceptsBestOffer": true,
-      "isAuction": false,
-      "recommendedOffer": 96.79,
-      "verdict": "GRAIL_SNIPE",
-      "verdictLabel": "-14.8% vs SOLD",
-      "snipeScore": 99,
-      "sellerUsername": "aegis_card_exchange",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 97,
-      "itemLocation": "US",
-      "listedAt": "2026-12-22T15:12:53.000Z",
-      "scannedAt": "2027-01-01T07:45:26.071Z"
+      "scannedAt": "2027-01-01T13:45:18.865Z"
     },
     {
       "id": "820325686127",
@@ -539,7 +490,7 @@
       "sellerFeedbackScore": 36,
       "itemLocation": "US",
       "listedAt": "2026-11-06T22:53:25.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "407465645946",
@@ -585,10 +536,10 @@
       "snipeScore": 99,
       "sellerUsername": "wolfysales",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1586,
+      "sellerFeedbackScore": 1652,
       "itemLocation": "US",
       "listedAt": "2026-12-30T09:00:40.000Z",
-      "scannedAt": "2027-01-01T07:45:26.074Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "128125911031",
@@ -636,7 +587,7 @@
       "sellerFeedbackScore": 12,
       "itemLocation": "US",
       "listedAt": "2026-10-10T04:20:46.000Z",
-      "scannedAt": "2027-01-01T07:45:26.074Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "900180481835",
@@ -681,10 +632,59 @@
       "snipeScore": 98,
       "sellerUsername": "eurekakart",
       "sellerFeedbackPct": 96.7,
-      "sellerFeedbackScore": 6970,
+      "sellerFeedbackScore": 6975,
       "itemLocation": "US",
       "listedAt": "2026-12-18T21:29:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
+    },
+    {
+      "id": "depop-a1eitsuli-pokemon-mega-evolution-booster-bundle-1df4",
+      "title": "Pokemon Mega Evolution Base Booster Bundle Sealed",
+      "marketplace": "Depop",
+      "productUrl": "https://www.depop.com/products/a1eitsuli-pokemon-mega-evolution-booster-bundle-1df4/",
+      "imageUrl": "https://media-photos.depop.com/r1/37525298/5500086744_2d3e6f56510d468caec1b2c544f82518/P0.jpg",
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "era": "Mega Evolution",
+      "isSpecialSet": false,
+      "formatId": "BOOSTER_BUNDLE",
+      "formatName": "Booster Bundle (6-Pack)",
+      "formatShort": "Booster Bundle (6pk)",
+      "formatTier": "A",
+      "packs": 6,
+      "price": 49.99,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "landedPrice": 56.98,
+      "pricePerPack": 9.5,
+      "msrp": 26.94,
+      "completedSoldPrice": 67.14,
+      "ebayLowestLanded": null,
+      "ebayLowestUrl": null,
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20Mega%20Evolution%20Base%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 67.14,
+      "vsMsrpPct": 111.5,
+      "vsSoldPct": -15.1,
+      "vsMarketPct": -15.1,
+      "savingsVsMarket": 10.16,
+      "estResaleAfterFees": 1.26,
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "acceptsBestOffer": true,
+      "isAuction": false,
+      "recommendedOffer": 43.99,
+      "verdict": "BELOW_MARKET",
+      "verdictLabel": "-15.1% vs SOLD",
+      "snipeScore": 95,
+      "sellerUsername": "@a1eitsuli",
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 25,
+      "itemLocation": "US",
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.887Z"
     },
     {
       "id": "mercari-m65333013643",
@@ -732,8 +732,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.885Z"
     },
     {
       "id": "147734092437",
@@ -778,11 +778,11 @@
       "verdictLabel": "-9.3% vs SOLD",
       "snipeScore": 93,
       "sellerUsername": "thespicecabinet",
-      "sellerFeedbackPct": 96.9,
-      "sellerFeedbackScore": 32,
+      "sellerFeedbackPct": 97,
+      "sellerFeedbackScore": 33,
       "itemLocation": "US",
       "listedAt": "2026-12-18T01:12:55.000Z",
-      "scannedAt": "2027-01-01T07:45:26.070Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
       "id": "860144726711",
@@ -831,7 +831,7 @@
       "sellerFeedbackScore": 31,
       "itemLocation": "US",
       "listedAt": "2026-11-15T02:25:17.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "900210314367",
@@ -879,7 +879,56 @@
       "sellerFeedbackScore": 500,
       "itemLocation": "US",
       "listedAt": "2026-12-30T16:56:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.070Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
+    },
+    {
+      "id": "366898939254",
+      "title": "Pokemon TCG 30th Celebration Elite Trainer Box ETB Factory Sealed English",
+      "marketplace": "eBay US",
+      "productUrl": "https://www.ebay.com/itm/366898939254",
+      "imageUrl": "https://i.ebayimg.com/images/g/OSQAAeSw0n5rKjkR/s-l800.jpg",
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "era": "Mega Evolution",
+      "isSpecialSet": true,
+      "formatId": "STANDARD_ETB",
+      "formatName": "Standard Elite Trainer Box (ETB)",
+      "formatShort": "Standard ETB (9pk)",
+      "formatTier": "B",
+      "packs": 9,
+      "price": 115,
+      "shipping": 0,
+      "shippingEstimated": false,
+      "landedPrice": 115,
+      "pricePerPack": 12.78,
+      "msrp": 49.99,
+      "completedSoldPrice": 129.03,
+      "ebayLowestLanded": 110,
+      "ebayLowestUrl": "https://www.ebay.com/itm/407451579768",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 129.03,
+      "vsMsrpPct": 130,
+      "vsSoldPct": -10.9,
+      "vsMarketPct": -10.9,
+      "savingsVsMarket": 14.03,
+      "estResaleAfterFees": -3.07,
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "acceptsBestOffer": true,
+      "isAuction": false,
+      "recommendedOffer": 101.2,
+      "verdict": "BELOW_MARKET",
+      "verdictLabel": "-10.9% vs SOLD",
+      "snipeScore": 92,
+      "sellerUsername": "aegis_card_exchange",
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 97,
+      "itemLocation": "US",
+      "listedAt": "2026-12-22T15:12:53.000Z",
+      "scannedAt": "2027-01-01T13:45:18.863Z"
     },
     {
       "id": "407451579768",
@@ -904,8 +953,8 @@
       "pricePerPack": 12.22,
       "msrp": 49.99,
       "completedSoldPrice": 129.03,
-      "ebayLowestLanded": 109.99,
-      "ebayLowestUrl": "https://www.ebay.com/itm/366898939254",
+      "ebayLowestLanded": 110,
+      "ebayLowestUrl": "https://www.ebay.com/itm/407451579768",
       "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
       "marketEst": 129.03,
       "vsMsrpPct": 120,
@@ -927,7 +976,7 @@
       "sellerFeedbackScore": 10,
       "itemLocation": "US",
       "listedAt": "2026-12-23T03:13:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.071Z"
+      "scannedAt": "2027-01-01T13:45:18.863Z"
     },
     {
       "id": "206731405495",
@@ -972,10 +1021,10 @@
       "snipeScore": 91,
       "sellerUsername": "r.mmro.tzsdzqe",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 597,
+      "sellerFeedbackScore": 584,
       "itemLocation": "US",
       "listedAt": "2026-11-27T23:45:19.000Z",
-      "scannedAt": "2027-01-01T07:45:26.070Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
       "id": "377742387000",
@@ -1020,10 +1069,10 @@
       "snipeScore": 91,
       "sellerUsername": "sjspe-6",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 560,
+      "sellerFeedbackScore": 555,
       "itemLocation": "US",
       "listedAt": "2026-12-17T18:51:52.000Z",
-      "scannedAt": "2027-01-01T07:45:26.070Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
       "id": "860272888887",
@@ -1048,8 +1097,8 @@
       "pricePerPack": 16.67,
       "msrp": 49.99,
       "completedSoldPrice": 167.29,
-      "ebayLowestLanded": 148.98,
-      "ebayLowestUrl": "https://www.ebay.com/itm/940158989853",
+      "ebayLowestLanded": 149.99,
+      "ebayLowestUrl": "https://www.ebay.com/itm/940185307084",
       "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
       "marketEst": 167.29,
       "vsMsrpPct": 200.1,
@@ -1069,10 +1118,10 @@
       "snipeScore": 91,
       "sellerUsername": "jscollectibles_9",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 923,
+      "sellerFeedbackScore": 924,
       "itemLocation": "US",
       "listedAt": "2026-12-28T22:48:40.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.867Z"
     },
     {
       "id": "407258237381",
@@ -1120,7 +1169,7 @@
       "sellerFeedbackScore": 237,
       "itemLocation": "US",
       "listedAt": "2026-09-30T23:59:03.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "960308426141",
@@ -1169,7 +1218,7 @@
       "sellerFeedbackScore": 277,
       "itemLocation": "US",
       "listedAt": "2026-12-13T19:44:02.000Z",
-      "scannedAt": "2027-01-01T07:45:26.075Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "920143681514",
@@ -1214,11 +1263,60 @@
       "verdictLabel": "-11.8% vs SOLD",
       "snipeScore": 89,
       "sellerUsername": "jamsells3",
-      "sellerFeedbackPct": 97.9,
-      "sellerFeedbackScore": 86,
+      "sellerFeedbackPct": 98,
+      "sellerFeedbackScore": 87,
       "itemLocation": "US",
       "listedAt": "2026-11-14T21:37:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.075Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
+    },
+    {
+      "id": "188900411024",
+      "title": "Pokemon Phantasmal Flames Elite Trainer Box New Sealed",
+      "marketplace": "eBay US",
+      "productUrl": "https://www.ebay.com/itm/188900411024",
+      "imageUrl": "https://i.ebayimg.com/images/g/7g4AAeSwQotqnuxM/s-l800.jpg",
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "era": "Mega Evolution",
+      "isSpecialSet": false,
+      "formatId": "STANDARD_ETB",
+      "formatName": "Standard Elite Trainer Box (ETB)",
+      "formatShort": "Standard ETB (9pk)",
+      "formatTier": "B",
+      "packs": 9,
+      "price": 145,
+      "shipping": 6,
+      "shippingEstimated": false,
+      "landedPrice": 151,
+      "pricePerPack": 16.78,
+      "msrp": 49.99,
+      "completedSoldPrice": 167.29,
+      "ebayLowestLanded": 149.99,
+      "ebayLowestUrl": "https://www.ebay.com/itm/940185307084",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 167.29,
+      "vsMsrpPct": 202.1,
+      "vsSoldPct": -9.7,
+      "vsMarketPct": -9.7,
+      "savingsVsMarket": 16.29,
+      "estResaleAfterFees": -5.88,
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "acceptsBestOffer": true,
+      "isAuction": false,
+      "recommendedOffer": 127.6,
+      "verdict": "BELOW_MARKET",
+      "verdictLabel": "-9.7% vs SOLD",
+      "snipeScore": 89,
+      "sellerUsername": "brendodowd0",
+      "sellerFeedbackPct": 95.6,
+      "sellerFeedbackScore": 47,
+      "itemLocation": "US",
+      "listedAt": "2026-09-07T20:28:49.000Z",
+      "scannedAt": "2027-01-01T13:45:18.867Z"
     },
     {
       "id": "286855626004",
@@ -1267,7 +1365,7 @@
       "sellerFeedbackScore": 113,
       "itemLocation": "US",
       "listedAt": "2025-10-03T12:35:17.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "336588257480",
@@ -1316,7 +1414,7 @@
       "sellerFeedbackScore": 424,
       "itemLocation": "US",
       "listedAt": "2026-05-17T18:23:24.000Z",
-      "scannedAt": "2027-01-01T07:45:26.070Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
       "id": "depop-slikv-pokemon-tcg-30th-anniversary-celebration-399d",
@@ -1364,8 +1462,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "377640144381",
@@ -1414,7 +1512,7 @@
       "sellerFeedbackScore": 5,
       "itemLocation": "US",
       "listedAt": "2026-11-12T14:55:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.075Z"
+      "scannedAt": "2027-01-01T13:45:18.867Z"
     },
     {
       "id": "407465649063",
@@ -1459,58 +1557,10 @@
       "snipeScore": 86,
       "sellerUsername": "wolfysales",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1652,
+      "sellerFeedbackScore": 1586,
       "itemLocation": "US",
       "listedAt": "2026-12-30T09:02:11.000Z",
-      "scannedAt": "2027-01-01T07:45:26.070Z"
-    },
-    {
-      "id": "940158989853",
-      "title": "Pokemon TCG Phantasmal Flames ETB Elite Trainer Box Factory Sealed New (English)",
-      "marketplace": "eBay US",
-      "productUrl": "https://www.ebay.com/itm/940158989853",
-      "imageUrl": "https://i.ebayimg.com/images/g/zOIAAeSwznlrGsZw/s-l800.jpg",
-      "setCode": "ME02",
-      "setName": "Phantasmal Flames",
-      "setTier": "S",
-      "era": "Mega Evolution",
-      "isSpecialSet": false,
-      "formatId": "STANDARD_ETB",
-      "formatName": "Standard Elite Trainer Box (ETB)",
-      "formatShort": "Standard ETB (9pk)",
-      "formatTier": "B",
-      "packs": 9,
-      "price": 139.99,
-      "shipping": 8.99,
-      "shippingEstimated": false,
-      "landedPrice": 148.98,
-      "pricePerPack": 16.55,
-      "msrp": 49.99,
-      "completedSoldPrice": 167.29,
-      "ebayLowestLanded": 148.98,
-      "ebayLowestUrl": "https://www.ebay.com/itm/940158989853",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 167.29,
-      "vsMsrpPct": 198,
-      "vsSoldPct": -10.9,
-      "vsMarketPct": -10.9,
-      "savingsVsMarket": 18.31,
-      "estResaleAfterFees": -3.86,
-      "buyingOptions": [
-        "FIXED_PRICE"
-      ],
-      "acceptsBestOffer": false,
-      "isAuction": false,
-      "recommendedOffer": null,
-      "verdict": "BELOW_MARKET",
-      "verdictLabel": "-10.9% vs SOLD",
-      "snipeScore": 85,
-      "sellerUsername": "raydastud84",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 9062,
-      "itemLocation": "US",
-      "listedAt": "2026-12-10T15:35:15.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.864Z"
     },
     {
       "id": "377753150297",
@@ -1535,8 +1585,8 @@
       "pricePerPack": 13.33,
       "msrp": 49.99,
       "completedSoldPrice": 129.03,
-      "ebayLowestLanded": 109.99,
-      "ebayLowestUrl": "https://www.ebay.com/itm/366898939254",
+      "ebayLowestLanded": 110,
+      "ebayLowestUrl": "https://www.ebay.com/itm/407451579768",
       "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
       "marketEst": 129.03,
       "vsMsrpPct": 140,
@@ -1559,7 +1609,7 @@
       "sellerFeedbackScore": 24,
       "itemLocation": "US",
       "listedAt": "2026-12-21T16:59:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.071Z"
+      "scannedAt": "2027-01-01T13:45:18.863Z"
     },
     {
       "id": "318904408621",
@@ -1608,7 +1658,7 @@
       "sellerFeedbackScore": 68,
       "itemLocation": "US",
       "listedAt": "2026-09-22T16:13:47.000Z",
-      "scannedAt": "2027-01-01T07:45:26.075Z"
+      "scannedAt": "2027-01-01T13:45:18.867Z"
     },
     {
       "id": "940185307084",
@@ -1633,8 +1683,8 @@
       "pricePerPack": 16.67,
       "msrp": 49.99,
       "completedSoldPrice": 167.29,
-      "ebayLowestLanded": 148.98,
-      "ebayLowestUrl": "https://www.ebay.com/itm/940158989853",
+      "ebayLowestLanded": 149.99,
+      "ebayLowestUrl": "https://www.ebay.com/itm/940185307084",
       "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
       "marketEst": 167.29,
       "vsMsrpPct": 200,
@@ -1656,7 +1706,7 @@
       "sellerFeedbackScore": 16,
       "itemLocation": "US",
       "listedAt": "2026-12-21T18:48:44.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.867Z"
     },
     {
       "id": "366904687544",
@@ -1705,7 +1755,7 @@
       "sellerFeedbackScore": 800,
       "itemLocation": "US",
       "listedAt": "2026-12-25T18:42:24.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "336969281704",
@@ -1753,7 +1803,7 @@
       "sellerFeedbackScore": 1715,
       "itemLocation": "US",
       "listedAt": "2026-12-30T02:48:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.075Z"
+      "scannedAt": "2027-01-01T13:45:18.867Z"
     },
     {
       "id": "depop-u0it2-pokemon-scarlet-violet-white-aa6c",
@@ -1801,8 +1851,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "336950624916",
@@ -1847,11 +1897,11 @@
       "verdictLabel": "-5.7% vs SOLD",
       "snipeScore": 82,
       "sellerUsername": "ladylairvintage",
-      "sellerFeedbackPct": 96.8,
-      "sellerFeedbackScore": 286,
+      "sellerFeedbackPct": 96.4,
+      "sellerFeedbackScore": 283,
       "itemLocation": "US",
       "listedAt": "2026-12-19T21:16:28.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.871Z"
     },
     {
       "id": "840257441830",
@@ -1896,10 +1946,10 @@
       "snipeScore": 81,
       "sellerUsername": "pfootballpete4dhx",
       "sellerFeedbackPct": 99.4,
-      "sellerFeedbackScore": 813779,
+      "sellerFeedbackScore": 813913,
       "itemLocation": "US",
       "listedAt": "2026-12-28T20:27:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "168954333934",
@@ -1944,10 +1994,10 @@
       "snipeScore": 81,
       "sellerUsername": "pfootballpete4dhx",
       "sellerFeedbackPct": 99.4,
-      "sellerFeedbackScore": 813779,
+      "sellerFeedbackScore": 813913,
       "itemLocation": "US",
       "listedAt": "2026-12-28T20:44:45.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "168552951559",
@@ -1995,7 +2045,7 @@
       "sellerFeedbackScore": 13,
       "itemLocation": "US",
       "listedAt": "2026-07-21T18:44:09.000Z",
-      "scannedAt": "2027-01-01T07:45:26.071Z"
+      "scannedAt": "2027-01-01T13:45:18.862Z"
     },
     {
       "id": "187055498303",
@@ -2044,7 +2094,7 @@
       "sellerFeedbackScore": 179,
       "itemLocation": "US",
       "listedAt": "2025-03-17T22:40:10.000Z",
-      "scannedAt": "2027-01-01T07:45:26.076Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "137849571075",
@@ -2093,7 +2143,7 @@
       "sellerFeedbackScore": 31,
       "itemLocation": "US",
       "listedAt": "2026-10-16T19:53:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.865Z"
     },
     {
       "id": "117571152675",
@@ -2139,10 +2189,10 @@
       "snipeScore": 78,
       "sellerUsername": "championcardsllc",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 23754,
+      "sellerFeedbackScore": 23998,
       "itemLocation": "US",
       "listedAt": "2026-12-16T14:36:55.000Z",
-      "scannedAt": "2027-01-01T07:45:26.071Z"
+      "scannedAt": "2027-01-01T13:45:18.863Z"
     },
     {
       "id": "257613015327",
@@ -2190,7 +2240,7 @@
       "sellerFeedbackScore": 413,
       "itemLocation": "US",
       "listedAt": "2026-07-08T22:55:10.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "267783472657",
@@ -2235,10 +2285,10 @@
       "snipeScore": 77,
       "sellerUsername": "5_star_cards",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 125902,
+      "sellerFeedbackScore": 125938,
       "itemLocation": "US",
       "listedAt": "2026-09-12T19:30:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "307353596049",
@@ -2286,7 +2336,7 @@
       "sellerFeedbackScore": 155,
       "itemLocation": "US",
       "listedAt": "2026-12-26T09:24:42.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "920295288225",
@@ -2332,10 +2382,10 @@
       "snipeScore": 77,
       "sellerUsername": "whatspr-44",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 158,
+      "sellerFeedbackScore": 159,
       "itemLocation": "US",
       "listedAt": "2026-12-26T17:43:27.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "920282948453",
@@ -2384,7 +2434,7 @@
       "sellerFeedbackScore": 817,
       "itemLocation": "US",
       "listedAt": "2026-12-22T16:24:25.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "407359244060",
@@ -2433,7 +2483,7 @@
       "sellerFeedbackScore": 126,
       "itemLocation": "US",
       "listedAt": "2026-11-13T01:35:41.000Z",
-      "scannedAt": "2027-01-01T07:45:26.071Z"
+      "scannedAt": "2027-01-01T13:45:18.863Z"
     },
     {
       "id": "237252828681",
@@ -2482,7 +2532,7 @@
       "sellerFeedbackScore": 152,
       "itemLocation": "US",
       "listedAt": "2026-12-16T18:25:49.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "940201218548",
@@ -2531,7 +2581,7 @@
       "sellerFeedbackScore": 324,
       "itemLocation": "US",
       "listedAt": "2026-12-28T21:37:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "depop-lacedo10-pokemon-tcg-prismatic-evolutions-elite-2d5a",
@@ -2579,8 +2629,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "168803746151",
@@ -2626,10 +2676,10 @@
       "snipeScore": 75,
       "sellerUsername": "andersonauthentics",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 66217,
+      "sellerFeedbackScore": 65875,
       "itemLocation": "US",
       "listedAt": "2026-10-19T19:56:21.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "206538331286",
@@ -2678,7 +2728,7 @@
       "sellerFeedbackScore": 27,
       "itemLocation": "US",
       "listedAt": "2026-09-05T21:36:27.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "940196746109",
@@ -2723,10 +2773,10 @@
       "snipeScore": 73,
       "sellerUsername": "jarkscollectibles",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 323,
+      "sellerFeedbackScore": 324,
       "itemLocation": "US",
       "listedAt": "2026-12-26T22:22:23.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "407319638097",
@@ -2775,7 +2825,7 @@
       "sellerFeedbackScore": 71,
       "itemLocation": "US",
       "listedAt": "2026-10-27T11:11:18.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "depop-stezzyta802-pokemon-30th-anniversary-celebration-booster-39a8",
@@ -2823,8 +2873,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "307309444053",
@@ -2872,7 +2922,7 @@
       "sellerFeedbackScore": 155,
       "itemLocation": "US",
       "listedAt": "2026-11-30T02:22:18.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "257663235593",
@@ -2920,7 +2970,7 @@
       "sellerFeedbackScore": 488,
       "itemLocation": "US",
       "listedAt": "2026-08-05T12:50:42.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "298657586619",
@@ -2969,7 +3019,7 @@
       "sellerFeedbackScore": 3359,
       "itemLocation": "US",
       "listedAt": "2026-09-09T00:45:15.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "198863974795",
@@ -3017,7 +3067,7 @@
       "sellerFeedbackScore": 961,
       "itemLocation": "US",
       "listedAt": "2026-12-12T16:26:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.865Z"
     },
     {
       "id": "128222211024",
@@ -3062,10 +3112,10 @@
       "snipeScore": 71,
       "sellerUsername": "dont.sue.us.shop",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1021,
+      "sellerFeedbackScore": 1022,
       "itemLocation": "US",
       "listedAt": "2026-11-28T17:03:26.000Z",
-      "scannedAt": "2027-01-01T07:45:26.079Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "168912164616",
@@ -3111,10 +3161,10 @@
       "snipeScore": 71,
       "sellerUsername": "andersonauthentics",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 66217,
+      "sellerFeedbackScore": 65875,
       "itemLocation": "US",
       "listedAt": "2026-12-08T00:24:37.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "306517089787",
@@ -3159,10 +3209,10 @@
       "snipeScore": 70,
       "sellerUsername": "mariad123456-2013",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1960,
+      "sellerFeedbackScore": 1961,
       "itemLocation": "US",
       "listedAt": "2025-09-25T22:09:54.000Z",
-      "scannedAt": "2027-01-01T07:45:26.076Z"
+      "scannedAt": "2027-01-01T13:45:18.868Z"
     },
     {
       "id": "960146074688",
@@ -3211,7 +3261,7 @@
       "sellerFeedbackScore": 3453,
       "itemLocation": "US",
       "listedAt": "2026-11-02T20:38:34.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.871Z"
     },
     {
       "id": "117335304473",
@@ -3257,59 +3307,10 @@
       "snipeScore": 70,
       "sellerUsername": "professoroaksshop",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 1224,
+      "sellerFeedbackScore": 1225,
       "itemLocation": "US",
       "listedAt": "2026-08-01T21:53:47.000Z",
-      "scannedAt": "2027-01-01T07:45:26.076Z"
-    },
-    {
-      "id": "depop-kev_t8e-pokemon-30th-anniversary-booster-bundle-5a07",
-      "title": "Pokemon 30th Anniversary Booster Bundle",
-      "marketplace": "Depop",
-      "productUrl": "https://www.depop.com/products/kev_t8e-pokemon-30th-anniversary-booster-bundle-5a07/",
-      "imageUrl": "https://media-photos.depop.com/r1/289834028/5589888437_b9300d7f46f349c5b0bbfe9c07bc0298/P0.jpg",
-      "setCode": "ME30",
-      "setName": "30th Celebration",
-      "setTier": "S",
-      "era": "Mega Evolution",
-      "isSpecialSet": true,
-      "formatId": "BOOSTER_BUNDLE",
-      "formatName": "Booster Bundle (6-Pack)",
-      "formatShort": "Booster Bundle (6pk)",
-      "formatTier": "A",
-      "packs": 6,
-      "price": 55,
-      "shipping": 6.99,
-      "shippingEstimated": true,
-      "landedPrice": 61.99,
-      "pricePerPack": 10.33,
-      "msrp": 26.94,
-      "completedSoldPrice": 68.27,
-      "ebayLowestLanded": 59.95,
-      "ebayLowestUrl": "https://www.ebay.com/itm/206731405495",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 59.95,
-      "vsMsrpPct": 130.1,
-      "vsSoldPct": -9.2,
-      "vsMarketPct": 3.4,
-      "savingsVsMarket": -2.04,
-      "estResaleAfterFees": -2.77,
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "acceptsBestOffer": true,
-      "isAuction": false,
-      "recommendedOffer": 46.97,
-      "verdict": "OFFER_TARGET",
-      "verdictLabel": "OFFER REQ (Ask +3.4%)",
-      "snipeScore": 70,
-      "sellerUsername": "@kev_t8e",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 25,
-      "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "scannedAt": "2027-01-01T13:45:18.868Z"
     },
     {
       "id": "depop-z4yil-pokemon-elite-trainer-box-mega-84c3",
@@ -3357,8 +3358,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "depop-mlo1b6-the-pokemon-tcg-scarlet-f19b",
@@ -3406,8 +3407,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "depop-grifesce-elite-trainer-box-30th-anniversay-3718",
@@ -3432,14 +3433,14 @@
       "pricePerPack": 12.44,
       "msrp": 49.99,
       "completedSoldPrice": 129.03,
-      "ebayLowestLanded": 109.99,
-      "ebayLowestUrl": "https://www.ebay.com/itm/366898939254",
+      "ebayLowestLanded": 110,
+      "ebayLowestUrl": "https://www.ebay.com/itm/407451579768",
       "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 109.99,
+      "marketEst": 110,
       "vsMsrpPct": 124,
       "vsSoldPct": -13.2,
       "vsMarketPct": 1.8,
-      "savingsVsMarket": -2,
+      "savingsVsMarket": -1.99,
       "estResaleAfterFees": -0.06,
       "buyingOptions": [
         "FIXED_PRICE",
@@ -3447,7 +3448,7 @@
       ],
       "acceptsBestOffer": true,
       "isAuction": false,
-      "recommendedOffer": 92,
+      "recommendedOffer": 92.01,
       "verdict": "OFFER_TARGET",
       "verdictLabel": "OFFER REQ (Ask +1.8%)",
       "snipeScore": 69,
@@ -3455,8 +3456,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "posh-6b31b60fbd7d0011d42368d5",
@@ -3505,7 +3506,7 @@
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
       "listedAt": "2026-12-27T17:06:26-08:00",
-      "scannedAt": "2027-01-01T07:45:26.090Z"
+      "scannedAt": "2027-01-01T13:45:18.879Z"
     },
     {
       "id": "mercari-m96398028264",
@@ -3553,8 +3554,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.885Z"
     },
     {
       "id": "267783480745",
@@ -3599,10 +3600,10 @@
       "snipeScore": 68,
       "sellerUsername": "5_star_cards",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 125902,
+      "sellerFeedbackScore": 125938,
       "itemLocation": "US",
       "listedAt": "2026-09-12T19:41:10.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.871Z"
     },
     {
       "id": "840203059514",
@@ -3651,7 +3652,7 @@
       "sellerFeedbackScore": 356,
       "itemLocation": "US",
       "listedAt": "2026-12-08T14:01:19.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.865Z"
     },
     {
       "id": "307335353511",
@@ -3699,7 +3700,7 @@
       "sellerFeedbackScore": 155,
       "itemLocation": "US",
       "listedAt": "2026-12-14T22:04:53.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.871Z"
     },
     {
       "id": "257612992945",
@@ -3748,7 +3749,7 @@
       "sellerFeedbackScore": 413,
       "itemLocation": "US",
       "listedAt": "2026-07-08T22:32:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "depop-dbzk-pokemon-elite-trainer-box-mega-d102",
@@ -3796,8 +3797,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "206577455486",
@@ -3843,10 +3844,10 @@
       "snipeScore": 67,
       "sellerUsername": "d90skid",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 221,
+      "sellerFeedbackScore": 227,
       "itemLocation": "US",
       "listedAt": "2026-09-23T19:24:14.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.871Z"
     },
     {
       "id": "138023511656",
@@ -3894,7 +3895,7 @@
       "sellerFeedbackScore": 69,
       "itemLocation": "US",
       "listedAt": "2026-12-22T05:07:34.000Z",
-      "scannedAt": "2027-01-01T07:45:26.088Z"
+      "scannedAt": "2027-01-01T13:45:18.878Z"
     },
     {
       "id": "407455275459",
@@ -3942,7 +3943,7 @@
       "sellerFeedbackScore": 474,
       "itemLocation": "US",
       "listedAt": "2026-12-25T01:03:22.000Z",
-      "scannedAt": "2027-01-01T07:45:26.074Z"
+      "scannedAt": "2027-01-01T13:45:18.868Z"
     },
     {
       "id": "178357778492",
@@ -3991,7 +3992,7 @@
       "sellerFeedbackScore": 84,
       "itemLocation": "US",
       "listedAt": "2026-07-30T19:54:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "138012228064",
@@ -4037,10 +4038,10 @@
       "snipeScore": 63,
       "sellerUsername": "maplescardshop",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 407,
+      "sellerFeedbackScore": 408,
       "itemLocation": "US",
       "listedAt": "2026-12-16T16:45:58.000Z",
-      "scannedAt": "2027-01-01T07:45:26.087Z"
+      "scannedAt": "2027-01-01T13:45:18.877Z"
     },
     {
       "id": "227118755998",
@@ -4085,10 +4086,10 @@
       "snipeScore": 63,
       "sellerUsername": "legends_lugia",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 28896,
+      "sellerFeedbackScore": 28427,
       "itemLocation": "US",
       "listedAt": "2025-12-06T03:25:28.000Z",
-      "scannedAt": "2027-01-01T07:45:26.076Z"
+      "scannedAt": "2027-01-01T13:45:18.868Z"
     },
     {
       "id": "287795604194",
@@ -4133,10 +4134,10 @@
       "snipeScore": 63,
       "sellerUsername": "thegamesmart",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 6775,
+      "sellerFeedbackScore": 6776,
       "itemLocation": "US",
       "listedAt": "2026-12-12T19:51:17.000Z",
-      "scannedAt": "2027-01-01T07:45:26.074Z"
+      "scannedAt": "2027-01-01T13:45:18.868Z"
     },
     {
       "id": "336958254099",
@@ -4184,7 +4185,7 @@
       "sellerFeedbackScore": 474,
       "itemLocation": "US",
       "listedAt": "2026-12-24T00:43:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.074Z"
+      "scannedAt": "2027-01-01T13:45:18.868Z"
     },
     {
       "id": "398353331823",
@@ -4233,7 +4234,56 @@
       "sellerFeedbackScore": 405,
       "itemLocation": "US",
       "listedAt": "2026-09-03T03:19:34.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
+    },
+    {
+      "id": "posh-6b3696d26c358363ac92c53f",
+      "title": "Phantasmal Flames Mega Evolution Pokemon TCG Sealed Elite Trainer Box",
+      "marketplace": "Poshmark",
+      "productUrl": "https://poshmark.com/listing/Phantasmal-Flames-Mega-Evolution-Pokemon-TCG-Sealed-Elite-Trainer-Box-6b3696d26c358363ac92c53f",
+      "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/31/6b3696d26c358363ac92c53f/l_6b3696d26c358363ac92c540.jpg",
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "era": "Mega Evolution",
+      "isSpecialSet": false,
+      "formatId": "STANDARD_ETB",
+      "formatName": "Standard Elite Trainer Box (ETB)",
+      "formatShort": "Standard ETB (9pk)",
+      "formatTier": "B",
+      "packs": 9,
+      "price": 150,
+      "shipping": 7.97,
+      "shippingEstimated": false,
+      "landedPrice": 157.97,
+      "pricePerPack": 17.55,
+      "msrp": 49.99,
+      "completedSoldPrice": 167.29,
+      "ebayLowestLanded": 149.99,
+      "ebayLowestUrl": "https://www.ebay.com/itm/940185307084",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 149.99,
+      "vsMsrpPct": 216,
+      "vsSoldPct": -5.6,
+      "vsMarketPct": 5.3,
+      "savingsVsMarket": -7.98,
+      "estResaleAfterFees": -12.85,
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "acceptsBestOffer": true,
+      "isAuction": false,
+      "recommendedOffer": 127.02,
+      "verdict": "OFFER_TARGET",
+      "verdictLabel": "OFFER REQ (Ask +5.3%)",
+      "snipeScore": 62,
+      "sellerUsername": "@annalyssaship",
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 25,
+      "itemLocation": "US",
+      "listedAt": "2026-12-31T09:54:32-08:00",
+      "scannedAt": "2027-01-01T13:45:18.880Z"
     },
     {
       "id": "377730196562",
@@ -4282,7 +4332,7 @@
       "sellerFeedbackScore": 24,
       "itemLocation": "US",
       "listedAt": "2026-12-13T22:16:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "mercari-m32349796404",
@@ -4330,57 +4380,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
-    },
-    {
-      "id": "posh-6b3696d26c358363ac92c53f",
-      "title": "Phantasmal Flames Mega Evolution Pokemon TCG Sealed Elite Trainer Box",
-      "marketplace": "Poshmark",
-      "productUrl": "https://poshmark.com/listing/Phantasmal-Flames-Mega-Evolution-Pokemon-TCG-Sealed-Elite-Trainer-Box-6b3696d26c358363ac92c53f",
-      "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/31/6b3696d26c358363ac92c53f/l_6b3696d26c358363ac92c540.jpg",
-      "setCode": "ME02",
-      "setName": "Phantasmal Flames",
-      "setTier": "S",
-      "era": "Mega Evolution",
-      "isSpecialSet": false,
-      "formatId": "STANDARD_ETB",
-      "formatName": "Standard Elite Trainer Box (ETB)",
-      "formatShort": "Standard ETB (9pk)",
-      "formatTier": "B",
-      "packs": 9,
-      "price": 150,
-      "shipping": 7.97,
-      "shippingEstimated": false,
-      "landedPrice": 157.97,
-      "pricePerPack": 17.55,
-      "msrp": 49.99,
-      "completedSoldPrice": 167.29,
-      "ebayLowestLanded": 148.98,
-      "ebayLowestUrl": "https://www.ebay.com/itm/940158989853",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 148.98,
-      "vsMsrpPct": 216,
-      "vsSoldPct": -5.6,
-      "vsMarketPct": 6,
-      "savingsVsMarket": -8.99,
-      "estResaleAfterFees": -12.85,
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "acceptsBestOffer": true,
-      "isAuction": false,
-      "recommendedOffer": 126.11,
-      "verdict": "OFFER_TARGET",
-      "verdictLabel": "OFFER REQ (Ask +6%)",
-      "snipeScore": 61,
-      "sellerUsername": "@annalyssaship",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 25,
-      "itemLocation": "US",
-      "listedAt": "2026-12-31T09:54:32-08:00",
-      "scannedAt": "2027-01-01T07:45:26.089Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.885Z"
     },
     {
       "id": "960242039915",
@@ -4426,10 +4427,10 @@
       "snipeScore": 60,
       "sellerUsername": "andersonauthentics",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 66217,
+      "sellerFeedbackScore": 65875,
       "itemLocation": "US",
       "listedAt": "2026-11-25T19:47:06.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "366863777447",
@@ -4478,7 +4479,7 @@
       "sellerFeedbackScore": 18,
       "itemLocation": "US",
       "listedAt": "2026-12-06T16:11:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.088Z"
+      "scannedAt": "2027-01-01T13:45:18.878Z"
     },
     {
       "id": "820476942190",
@@ -4527,7 +4528,7 @@
       "sellerFeedbackScore": 38,
       "itemLocation": "US",
       "listedAt": "2026-12-13T20:08:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.088Z"
+      "scannedAt": "2027-01-01T13:45:18.878Z"
     },
     {
       "id": "920004712252",
@@ -4576,7 +4577,7 @@
       "sellerFeedbackScore": 19,
       "itemLocation": "US",
       "listedAt": "2026-10-03T18:10:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "posh-6b36a6d11ae1ada7478bbe51",
@@ -4625,7 +4626,7 @@
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
       "listedAt": "2026-12-31T11:05:39-08:00",
-      "scannedAt": "2027-01-01T07:45:26.089Z"
+      "scannedAt": "2027-01-01T13:45:18.880Z"
     },
     {
       "id": "920305932869",
@@ -4673,7 +4674,7 @@
       "sellerFeedbackScore": 282,
       "itemLocation": "US",
       "listedAt": "2026-12-29T21:29:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "407387122012",
@@ -4719,10 +4720,10 @@
       "snipeScore": 56,
       "sellerUsername": "pokelando153",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 198,
+      "sellerFeedbackScore": 192,
       "itemLocation": "US",
       "listedAt": "2026-11-25T04:11:51.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "117556382141",
@@ -4771,7 +4772,7 @@
       "sellerFeedbackScore": 265,
       "itemLocation": "US",
       "listedAt": "2026-12-04T07:49:15.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "800069000854",
@@ -4816,11 +4817,11 @@
       "verdictLabel": "OFFER REQ (Ask +0.9%)",
       "snipeScore": 52,
       "sellerUsername": "respectthepops",
-      "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 34571,
+      "sellerFeedbackPct": 99.8,
+      "sellerFeedbackScore": 34661,
       "itemLocation": "US",
       "listedAt": "2026-05-25T16:34:47.000Z",
-      "scannedAt": "2027-01-01T07:45:26.087Z"
+      "scannedAt": "2027-01-01T13:45:18.877Z"
     },
     {
       "id": "depop-los26y-pokemon-chaos-rising-elite-trainer-855d",
@@ -4868,8 +4869,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "820476951939",
@@ -4918,7 +4919,7 @@
       "sellerFeedbackScore": 38,
       "itemLocation": "US",
       "listedAt": "2026-12-13T20:15:51.000Z",
-      "scannedAt": "2027-01-01T07:45:26.087Z"
+      "scannedAt": "2027-01-01T13:45:18.877Z"
     }
   ],
   "marketWatch": [
@@ -4969,7 +4970,7 @@
       "sellerFeedbackScore": 663,
       "itemLocation": "US",
       "listedAt": "2026-10-28T23:03:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "800901493525",
@@ -5017,7 +5018,7 @@
       "sellerFeedbackScore": 1696,
       "itemLocation": "US",
       "listedAt": "2026-11-10T23:15:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "940158985117",
@@ -5062,10 +5063,10 @@
       "snipeScore": 40,
       "sellerUsername": "raydastud84",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 9062,
+      "sellerFeedbackScore": 8978,
       "itemLocation": "US",
       "listedAt": "2026-12-10T15:31:04.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "168865784181",
@@ -5110,10 +5111,10 @@
       "snipeScore": 62,
       "sellerUsername": "calisweeper",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 6806,
+      "sellerFeedbackScore": 6747,
       "itemLocation": "US",
       "listedAt": "2026-11-16T05:40:31.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "257765663023",
@@ -5158,10 +5159,10 @@
       "snipeScore": 61,
       "sellerUsername": "5_star_cards",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 125902,
+      "sellerFeedbackScore": 125938,
       "itemLocation": "US",
       "listedAt": "2026-09-25T20:28:03.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "407319832455",
@@ -5210,7 +5211,7 @@
       "sellerFeedbackScore": 71,
       "itemLocation": "US",
       "listedAt": "2026-10-27T12:40:57.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "800929808402",
@@ -5259,7 +5260,7 @@
       "sellerFeedbackScore": 128,
       "itemLocation": "US",
       "listedAt": "2026-11-17T13:32:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "227635636292",
@@ -5304,10 +5305,10 @@
       "snipeScore": 50,
       "sellerUsername": "spegri_38",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 5387,
+      "sellerFeedbackScore": 5341,
       "itemLocation": "US",
       "listedAt": "2026-11-27T21:03:49.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "227425984693",
@@ -5352,10 +5353,10 @@
       "snipeScore": 38,
       "sellerUsername": "legends_lugia",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 28896,
+      "sellerFeedbackScore": 28427,
       "itemLocation": "US",
       "listedAt": "2026-07-10T22:41:21.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "147750205158",
@@ -5403,7 +5404,7 @@
       "sellerFeedbackScore": 764,
       "itemLocation": "US",
       "listedAt": "2026-12-30T18:36:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "198500634152",
@@ -5448,10 +5449,10 @@
       "snipeScore": 47,
       "sellerUsername": "dsmotors97",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1335,
+      "sellerFeedbackScore": 1333,
       "itemLocation": "US",
       "listedAt": "2026-07-16T01:03:41.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "940158958954",
@@ -5496,10 +5497,10 @@
       "snipeScore": 56,
       "sellerUsername": "raydastud84",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 9062,
+      "sellerFeedbackScore": 8978,
       "itemLocation": "US",
       "listedAt": "2026-12-10T15:24:57.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "147739275456",
@@ -5547,7 +5548,7 @@
       "sellerFeedbackScore": 1092,
       "itemLocation": "US",
       "listedAt": "2026-12-22T01:02:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "407458958499",
@@ -5596,7 +5597,7 @@
       "sellerFeedbackScore": 43,
       "itemLocation": "US",
       "listedAt": "2026-12-27T02:12:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "168889024339",
@@ -5642,10 +5643,10 @@
       "snipeScore": 62,
       "sellerUsername": "jonastric_96",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 80,
+      "sellerFeedbackScore": 79,
       "itemLocation": "US",
       "listedAt": "2026-11-26T22:36:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "137507080655",
@@ -5694,7 +5695,7 @@
       "sellerFeedbackScore": 246,
       "itemLocation": "US",
       "listedAt": "2026-07-12T21:02:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "920112044020",
@@ -5739,10 +5740,10 @@
       "snipeScore": 55,
       "sellerUsername": "bleacher-seats",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 315551,
+      "sellerFeedbackScore": 314370,
       "itemLocation": "US",
       "listedAt": "2026-11-06T12:33:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "298513654580",
@@ -5787,10 +5788,10 @@
       "snipeScore": 52,
       "sellerUsername": "bleacher-seats",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 315551,
+      "sellerFeedbackScore": 314370,
       "itemLocation": "US",
       "listedAt": "2026-07-18T01:20:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "mercari-m58049390655",
@@ -5838,8 +5839,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "128274747304",
@@ -5888,7 +5889,7 @@
       "sellerFeedbackScore": 77,
       "itemLocation": "US",
       "listedAt": "2026-12-28T22:05:57.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "920292710998",
@@ -5934,10 +5935,10 @@
       "snipeScore": 48,
       "sellerUsername": "chi-town-ripz",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 103,
+      "sellerFeedbackScore": 60,
       "itemLocation": "US",
       "listedAt": "2026-12-25T19:37:26.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "206717794511",
@@ -5983,10 +5984,10 @@
       "snipeScore": 58,
       "sellerUsername": "d90skid",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 227,
+      "sellerFeedbackScore": 221,
       "itemLocation": "US",
       "listedAt": "2026-11-21T14:53:23.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "198807079467",
@@ -6031,10 +6032,10 @@
       "snipeScore": 40,
       "sellerUsername": "hobbiesngoods",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 224,
+      "sellerFeedbackScore": 220,
       "itemLocation": "US",
       "listedAt": "2026-11-19T07:19:19.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "237248602474",
@@ -6079,10 +6080,10 @@
       "snipeScore": 31,
       "sellerUsername": "kretaka",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 5524,
+      "sellerFeedbackScore": 5506,
       "itemLocation": "US",
       "listedAt": "2026-12-14T21:54:28.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "168960444339",
@@ -6127,10 +6128,10 @@
       "snipeScore": 31,
       "sellerUsername": "jay_decoste",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 167,
+      "sellerFeedbackScore": 164,
       "itemLocation": "US",
       "listedAt": "2026-12-31T16:52:57.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "mercari-m26996509509",
@@ -6178,8 +6179,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.885Z"
     },
     {
       "id": "147721604119",
@@ -6228,7 +6229,7 @@
       "sellerFeedbackScore": 322,
       "itemLocation": "US",
       "listedAt": "2026-12-09T18:53:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "406944989946",
@@ -6273,10 +6274,10 @@
       "snipeScore": 38,
       "sellerUsername": "bleacher-seats",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 315551,
+      "sellerFeedbackScore": 314370,
       "itemLocation": "US",
       "listedAt": "2026-05-22T19:57:13.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "377730790074",
@@ -6321,10 +6322,10 @@
       "snipeScore": 31,
       "sellerUsername": "80s90sandmore",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 466,
+      "sellerFeedbackScore": 460,
       "itemLocation": "US",
       "listedAt": "2026-12-14T03:34:09.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "397774309742",
@@ -6369,10 +6370,10 @@
       "snipeScore": 31,
       "sellerUsername": "bleacher-seats",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 315551,
+      "sellerFeedbackScore": 314370,
       "itemLocation": "US",
       "listedAt": "2026-03-29T01:00:26.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "336887486292",
@@ -6417,10 +6418,10 @@
       "snipeScore": 42,
       "sellerUsername": "wheeliegooddealz",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1810,
+      "sellerFeedbackScore": 1763,
       "itemLocation": "US",
       "listedAt": "2026-11-08T23:38:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "158170577000",
@@ -6465,10 +6466,10 @@
       "snipeScore": 41,
       "sellerUsername": "buckivan10",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 3088,
+      "sellerFeedbackScore": 3081,
       "itemLocation": "US",
       "listedAt": "2026-08-09T18:21:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "377384148120",
@@ -6513,11 +6514,11 @@
       "verdictLabel": "+9.5% ABOVE SOLD",
       "snipeScore": 48,
       "sellerUsername": "sire.flippopotamusprime",
-      "sellerFeedbackPct": 98.4,
-      "sellerFeedbackScore": 71,
+      "sellerFeedbackPct": 98.3,
+      "sellerFeedbackScore": 68,
       "itemLocation": "US",
       "listedAt": "2026-07-31T12:45:50.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "257886767154",
@@ -6565,7 +6566,7 @@
       "sellerFeedbackScore": 222,
       "itemLocation": "US",
       "listedAt": "2026-12-05T17:39:51.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "820349427776",
@@ -6610,10 +6611,10 @@
       "snipeScore": 45,
       "sellerUsername": "alexd1591",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 752,
+      "sellerFeedbackScore": 709,
       "itemLocation": "US",
       "listedAt": "2026-11-13T06:36:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "227614327816",
@@ -6659,10 +6660,10 @@
       "snipeScore": 52,
       "sellerUsername": "smol_shop24",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 103,
+      "sellerFeedbackScore": 95,
       "itemLocation": "US",
       "listedAt": "2026-11-14T18:33:45.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "206706721131",
@@ -6707,10 +6708,10 @@
       "snipeScore": 45,
       "sellerUsername": "shew.dtx",
       "sellerFeedbackPct": 97.4,
-      "sellerFeedbackScore": 123,
+      "sellerFeedbackScore": 119,
       "itemLocation": "US",
       "listedAt": "2026-11-17T01:20:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "127887279439",
@@ -6755,10 +6756,10 @@
       "snipeScore": 38,
       "sellerUsername": "hs_tech",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 19958,
+      "sellerFeedbackScore": 19780,
       "itemLocation": "US",
       "listedAt": "2026-05-27T02:05:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "278142524859",
@@ -6806,7 +6807,7 @@
       "sellerFeedbackScore": 897,
       "itemLocation": "US",
       "listedAt": "2026-07-01T03:21:17.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "940147639669",
@@ -6852,10 +6853,10 @@
       "snipeScore": 38,
       "sellerUsername": "srtradingco",
       "sellerFeedbackPct": 99.6,
-      "sellerFeedbackScore": 366,
+      "sellerFeedbackScore": 367,
       "itemLocation": "US",
       "listedAt": "2026-12-05T18:56:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "880068678383",
@@ -6904,7 +6905,7 @@
       "sellerFeedbackScore": 3094,
       "itemLocation": "US",
       "listedAt": "2026-10-31T16:40:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "237180034793",
@@ -6953,7 +6954,7 @@
       "sellerFeedbackScore": 408,
       "itemLocation": "US",
       "listedAt": "2026-11-13T02:48:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "227622038534",
@@ -7002,7 +7003,7 @@
       "sellerFeedbackScore": 227,
       "itemLocation": "US",
       "listedAt": "2026-11-19T17:50:46.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "227622039566",
@@ -7051,7 +7052,7 @@
       "sellerFeedbackScore": 227,
       "itemLocation": "US",
       "listedAt": "2026-11-19T17:51:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "227622040674",
@@ -7100,7 +7101,7 @@
       "sellerFeedbackScore": 227,
       "itemLocation": "US",
       "listedAt": "2026-11-19T17:53:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "168459171227",
@@ -7145,11 +7146,11 @@
       "verdictLabel": "+20.3% ABOVE SOLD",
       "snipeScore": 38,
       "sellerUsername": "fernus.gbg4swesq",
-      "sellerFeedbackPct": 92.9,
+      "sellerFeedbackPct": 93.3,
       "sellerFeedbackScore": 48,
       "itemLocation": "US",
       "listedAt": "2026-06-14T21:20:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "267833693349",
@@ -7197,7 +7198,7 @@
       "sellerFeedbackScore": 635,
       "itemLocation": "US",
       "listedAt": "2026-11-05T00:47:52.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "137940850319",
@@ -7246,7 +7247,7 @@
       "sellerFeedbackScore": 900,
       "itemLocation": "US",
       "listedAt": "2026-11-18T04:10:00.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "860072366625",
@@ -7294,7 +7295,7 @@
       "sellerFeedbackScore": 5,
       "itemLocation": "US",
       "listedAt": "2026-10-22T12:37:52.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "298696673433",
@@ -7342,7 +7343,7 @@
       "sellerFeedbackScore": 677,
       "itemLocation": "US",
       "listedAt": "2026-09-22T02:40:13.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "227544376150",
@@ -7390,7 +7391,7 @@
       "sellerFeedbackScore": 56,
       "itemLocation": "US",
       "listedAt": "2026-09-29T10:30:24.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "117286363546",
@@ -7436,10 +7437,10 @@
       "snipeScore": 45,
       "sellerUsername": "nickcollectibles21",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 26541,
+      "sellerFeedbackScore": 26543,
       "itemLocation": "US",
       "listedAt": "2026-07-05T20:39:31.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "237184654025",
@@ -7484,11 +7485,11 @@
       "verdictLabel": "+16.1% ABOVE SOLD",
       "snipeScore": 52,
       "sellerUsername": "patelbroscollectibles",
-      "sellerFeedbackPct": 97.6,
-      "sellerFeedbackScore": 504,
+      "sellerFeedbackPct": 97.3,
+      "sellerFeedbackScore": 492,
       "itemLocation": "US",
       "listedAt": "2026-11-15T17:47:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "227622013033",
@@ -7537,7 +7538,7 @@
       "sellerFeedbackScore": 227,
       "itemLocation": "US",
       "listedAt": "2026-11-19T17:24:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "227622019049",
@@ -7586,7 +7587,7 @@
       "sellerFeedbackScore": 227,
       "itemLocation": "US",
       "listedAt": "2026-11-19T17:28:18.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "900121416436",
@@ -7631,10 +7632,10 @@
       "snipeScore": 45,
       "sellerUsername": "gameofcards",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 41928,
+      "sellerFeedbackScore": 41932,
       "itemLocation": "US",
       "listedAt": "2026-11-25T17:03:22.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "posh-6b3541191696a7f5725e4fb3",
@@ -7683,7 +7684,7 @@
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
       "listedAt": "2026-12-30T09:39:02-08:00",
-      "scannedAt": "2027-01-01T07:45:26.090Z"
+      "scannedAt": "2027-01-01T13:45:18.881Z"
     },
     {
       "id": "278433282571",
@@ -7731,7 +7732,7 @@
       "sellerFeedbackScore": 1152,
       "itemLocation": "US",
       "listedAt": "2026-10-04T10:34:40.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "257902066699",
@@ -7776,10 +7777,10 @@
       "snipeScore": 45,
       "sellerUsername": "rkrasnos",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 5520,
+      "sellerFeedbackScore": 5522,
       "itemLocation": "US",
       "listedAt": "2026-12-17T15:46:18.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "257852645644",
@@ -7827,7 +7828,7 @@
       "sellerFeedbackScore": 145,
       "itemLocation": "US",
       "listedAt": "2026-11-14T19:31:52.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "287377108573",
@@ -7876,7 +7877,7 @@
       "sellerFeedbackScore": 9,
       "itemLocation": "US",
       "listedAt": "2026-06-06T00:45:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "227658127002",
@@ -7921,10 +7922,10 @@
       "snipeScore": 40,
       "sellerUsername": "haileybellerina6",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 988,
+      "sellerFeedbackScore": 992,
       "itemLocation": "US",
       "listedAt": "2026-12-12T00:34:52.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "880249564060",
@@ -7972,7 +7973,7 @@
       "sellerFeedbackScore": 1328,
       "itemLocation": "US",
       "listedAt": "2026-12-31T00:30:08.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "307309433080",
@@ -8020,7 +8021,7 @@
       "sellerFeedbackScore": 155,
       "itemLocation": "US",
       "listedAt": "2026-11-30T02:09:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "mercari-m99352240603",
@@ -8068,8 +8069,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.885Z"
     },
     {
       "id": "880244097792",
@@ -8118,7 +8119,7 @@
       "sellerFeedbackScore": 1260,
       "itemLocation": "US",
       "listedAt": "2026-12-28T23:44:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "mercari-m68416906164",
@@ -8166,8 +8167,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "227637624400",
@@ -8216,7 +8217,7 @@
       "sellerFeedbackScore": 37,
       "itemLocation": "US",
       "listedAt": "2026-11-29T05:19:00.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "920146630982",
@@ -8264,7 +8265,7 @@
       "sellerFeedbackScore": 181,
       "itemLocation": "US",
       "listedAt": "2026-11-15T21:54:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "840252356340",
@@ -8310,10 +8311,10 @@
       "snipeScore": 41,
       "sellerUsername": "tcousins195",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 493,
+      "sellerFeedbackScore": 496,
       "itemLocation": "US",
       "listedAt": "2026-12-26T21:13:34.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "407373492503",
@@ -8358,10 +8359,10 @@
       "snipeScore": 40,
       "sellerUsername": "bleacher-seats",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 315551,
+      "sellerFeedbackScore": 315572,
       "itemLocation": "US",
       "listedAt": "2026-11-19T03:02:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "900099300570",
@@ -8410,7 +8411,7 @@
       "sellerFeedbackScore": 118,
       "itemLocation": "US",
       "listedAt": "2026-11-17T16:29:27.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "206701235892",
@@ -8455,10 +8456,10 @@
       "snipeScore": 39,
       "sellerUsername": "unentitled",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1083,
+      "sellerFeedbackScore": 1087,
       "itemLocation": "US",
       "listedAt": "2026-11-14T19:23:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "960373848198",
@@ -8504,10 +8505,10 @@
       "snipeScore": 46,
       "sellerUsername": "andersonauthentics",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 66217,
+      "sellerFeedbackScore": 66225,
       "itemLocation": "US",
       "listedAt": "2027-01-01T05:37:19.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "801051061691",
@@ -8555,7 +8556,7 @@
       "sellerFeedbackScore": 105,
       "itemLocation": "US",
       "listedAt": "2026-12-16T22:51:10.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "298396451716",
@@ -8600,10 +8601,10 @@
       "snipeScore": 38,
       "sellerUsername": "gameofcards",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 41928,
+      "sellerFeedbackScore": 41932,
       "itemLocation": "US",
       "listedAt": "2026-06-08T14:33:13.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "318607661139",
@@ -8648,10 +8649,10 @@
       "snipeScore": 31,
       "sellerUsername": "treasureislandusa",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 1543,
+      "sellerFeedbackScore": 1504,
       "itemLocation": "US",
       "listedAt": "2026-07-20T02:25:43.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "407374249887",
@@ -8700,7 +8701,7 @@
       "sellerFeedbackScore": 71,
       "itemLocation": "US",
       "listedAt": "2026-11-19T10:30:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "840130656453",
@@ -8748,7 +8749,7 @@
       "sellerFeedbackScore": 931,
       "itemLocation": "US",
       "listedAt": "2026-11-15T09:36:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "257854306810",
@@ -8797,7 +8798,7 @@
       "sellerFeedbackScore": 753,
       "itemLocation": "US",
       "listedAt": "2026-11-16T00:16:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "257602714660",
@@ -8846,7 +8847,7 @@
       "sellerFeedbackScore": 413,
       "itemLocation": "US",
       "listedAt": "2026-07-03T13:41:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "168954341360",
@@ -8891,10 +8892,10 @@
       "snipeScore": 81,
       "sellerUsername": "pfootballpete4dhx",
       "sellerFeedbackPct": 99.4,
-      "sellerFeedbackScore": 813779,
+      "sellerFeedbackScore": 813913,
       "itemLocation": "US",
       "listedAt": "2026-12-28T20:51:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "178243588957",
@@ -8943,7 +8944,7 @@
       "sellerFeedbackScore": 221,
       "itemLocation": "US",
       "listedAt": "2026-06-21T22:00:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "267733424173",
@@ -8989,10 +8990,10 @@
       "snipeScore": 45,
       "sellerUsername": "valiant_games_llc",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 10579,
+      "sellerFeedbackScore": 10580,
       "itemLocation": "US",
       "listedAt": "2026-07-20T15:35:03.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "198496087574",
@@ -9036,11 +9037,11 @@
       "verdictLabel": "+34% ABOVE SOLD",
       "snipeScore": 31,
       "sellerUsername": "aio_collectibles",
-      "sellerFeedbackPct": 99.1,
-      "sellerFeedbackScore": 143,
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 141,
       "itemLocation": "US",
       "listedAt": "2026-07-14T01:18:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "277947532771",
@@ -9085,10 +9086,10 @@
       "snipeScore": 31,
       "sellerUsername": "retroloverpdx",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 2325,
+      "sellerFeedbackScore": 2326,
       "itemLocation": "US",
       "listedAt": "2026-05-01T19:48:04.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "168730984314",
@@ -9136,7 +9137,7 @@
       "sellerFeedbackScore": 2552,
       "itemLocation": "US",
       "listedAt": "2026-09-27T21:52:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "237248887300",
@@ -9184,7 +9185,7 @@
       "sellerFeedbackScore": 504,
       "itemLocation": "US",
       "listedAt": "2026-12-15T01:36:47.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "407347149705",
@@ -9232,7 +9233,7 @@
       "sellerFeedbackScore": 375,
       "itemLocation": "US",
       "listedAt": "2026-11-07T16:41:57.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "840265909692",
@@ -9281,7 +9282,7 @@
       "sellerFeedbackScore": 147,
       "itemLocation": "US",
       "listedAt": "2026-12-31T21:43:17.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "840265910570",
@@ -9330,7 +9331,7 @@
       "sellerFeedbackScore": 147,
       "itemLocation": "US",
       "listedAt": "2026-12-31T21:44:04.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "267802638234",
@@ -9378,7 +9379,7 @@
       "sellerFeedbackScore": 77,
       "itemLocation": "US",
       "listedAt": "2026-10-03T18:59:11.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "236739802774",
@@ -9426,7 +9427,7 @@
       "sellerFeedbackScore": 3836,
       "itemLocation": "US",
       "listedAt": "2026-04-06T10:52:28.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "336532672376",
@@ -9475,7 +9476,7 @@
       "sellerFeedbackScore": 289,
       "itemLocation": "US",
       "listedAt": "2026-04-13T22:10:15.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "138037656302",
@@ -9524,7 +9525,7 @@
       "sellerFeedbackScore": 11,
       "itemLocation": "US",
       "listedAt": "2026-12-29T02:44:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "178243610941",
@@ -9573,7 +9574,7 @@
       "sellerFeedbackScore": 221,
       "itemLocation": "US",
       "listedAt": "2026-06-21T22:00:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "206720306283",
@@ -9622,7 +9623,7 @@
       "sellerFeedbackScore": 49,
       "itemLocation": "US",
       "listedAt": "2026-11-22T16:23:00.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "920313319819",
@@ -9671,7 +9672,7 @@
       "sellerFeedbackScore": 99,
       "itemLocation": "US",
       "listedAt": "2026-12-31T20:42:15.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "900156893515",
@@ -9720,7 +9721,7 @@
       "sellerFeedbackScore": 917,
       "itemLocation": "US",
       "listedAt": "2026-12-09T04:11:37.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.877Z"
     },
     {
       "id": "147736358085",
@@ -9765,10 +9766,10 @@
       "snipeScore": 46,
       "sellerUsername": "resellhere",
       "sellerFeedbackPct": 99.5,
-      "sellerFeedbackScore": 20113,
+      "sellerFeedbackScore": 20116,
       "itemLocation": "US",
       "listedAt": "2026-12-19T18:27:51.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "227402685881",
@@ -9816,7 +9817,7 @@
       "sellerFeedbackScore": 1450,
       "itemLocation": "US",
       "listedAt": "2026-06-24T20:43:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "336885335003",
@@ -9864,7 +9865,7 @@
       "sellerFeedbackScore": 347,
       "itemLocation": "US",
       "listedAt": "2026-11-07T12:24:34.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "366783570117",
@@ -9913,7 +9914,7 @@
       "sellerFeedbackScore": 1155,
       "itemLocation": "US",
       "listedAt": "2026-11-04T04:39:28.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "188455424687",
@@ -9962,7 +9963,7 @@
       "sellerFeedbackScore": 76,
       "itemLocation": "US",
       "listedAt": "2026-06-02T03:53:10.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "257649343716",
@@ -10010,7 +10011,56 @@
       "sellerFeedbackScore": 742,
       "itemLocation": "US",
       "listedAt": "2026-07-29T14:11:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
+    },
+    {
+      "id": "posh-6b3763bcfc6d1e0ef5d49b5a",
+      "title": "Pokemon TCG 30th Celebration Poster Collection sealed",
+      "marketplace": "Poshmark",
+      "productUrl": "https://poshmark.com/listing/Pokemon-TCG-30th-Celebration-Poster-Collection-sealed-6b3763bcfc6d1e0ef5d49b5a",
+      "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2027/01/01/6b3763bcfc6d1e0ef5d49b5a/l_6b376408ebb1a59f2bb3ccb7.jpeg",
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "era": "Mega Evolution",
+      "isSpecialSet": true,
+      "formatId": "COLLECTION_BOX",
+      "formatName": "Collection / Special Box",
+      "formatShort": "Collection Box (4–6pk)",
+      "formatTier": "C",
+      "packs": 5,
+      "price": 35,
+      "shipping": 7.97,
+      "shippingEstimated": false,
+      "landedPrice": 42.97,
+      "pricePerPack": 8.59,
+      "msrp": 29.99,
+      "completedSoldPrice": 29.85,
+      "ebayLowestLanded": 75,
+      "ebayLowestUrl": "https://www.ebay.com/itm/307348565299",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Poster%20Collection%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 29.85,
+      "vsMsrpPct": 43.3,
+      "vsSoldPct": 44,
+      "vsMarketPct": 44,
+      "savingsVsMarket": -13.12,
+      "estResaleAfterFees": -17.08,
+      "buyingOptions": [
+        "FIXED_PRICE",
+        "BEST_OFFER"
+      ],
+      "acceptsBestOffer": true,
+      "isAuction": false,
+      "recommendedOffer": 18.9,
+      "verdict": "MARKET_WATCH",
+      "verdictLabel": "+44% ABOVE SOLD",
+      "snipeScore": 48,
+      "sellerUsername": "@carnellwilli632",
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 25,
+      "itemLocation": "US",
+      "listedAt": "2027-01-01T00:39:27-08:00",
+      "scannedAt": "2027-01-01T13:45:18.881Z"
     },
     {
       "id": "posh-6af76032c6a0b3b392fe3816",
@@ -10059,7 +10109,7 @@
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
       "listedAt": "2026-11-13T11:49:35-08:00",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "scannedAt": "2027-01-01T13:45:18.885Z"
     },
     {
       "id": "801061934623",
@@ -10108,7 +10158,7 @@
       "sellerFeedbackScore": 50,
       "itemLocation": "US",
       "listedAt": "2026-12-19T21:41:00.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "860230952021",
@@ -10156,7 +10206,7 @@
       "sellerFeedbackScore": 66,
       "itemLocation": "US",
       "listedAt": "2026-12-13T19:24:14.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "287824111888",
@@ -10201,10 +10251,10 @@
       "snipeScore": 74,
       "sellerUsername": "luckycharmstcg",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 92,
+      "sellerFeedbackScore": 96,
       "itemLocation": "US",
       "listedAt": "2026-12-30T01:55:57.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "117520008152",
@@ -10252,7 +10302,7 @@
       "sellerFeedbackScore": 907,
       "itemLocation": "US",
       "listedAt": "2026-11-14T00:44:54.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "227650490070",
@@ -10297,10 +10347,10 @@
       "snipeScore": 61,
       "sellerUsername": "kaelaskollectibles",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 8012,
+      "sellerFeedbackScore": 8000,
       "itemLocation": "US",
       "listedAt": "2026-12-07T06:28:20.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "depop-saylrx-pokemon-mega-evolution-pitch-black-ca07",
@@ -10348,8 +10398,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "depop-cuelw_224-pokemon-tcg-mega-evolution-delta-93ba",
@@ -10397,8 +10447,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.094Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "298671830055",
@@ -10444,10 +10494,10 @@
       "snipeScore": 67,
       "sellerUsername": "tuesdaydigital",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 255,
+      "sellerFeedbackScore": 257,
       "itemLocation": "US",
       "listedAt": "2026-09-13T22:13:37.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "257894763280",
@@ -10496,7 +10546,7 @@
       "sellerFeedbackScore": 753,
       "itemLocation": "US",
       "listedAt": "2026-12-11T23:51:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "389890200773",
@@ -10541,10 +10591,10 @@
       "snipeScore": 41,
       "sellerUsername": "kidicarus2000",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 346760,
+      "sellerFeedbackScore": 346774,
       "itemLocation": "US",
       "listedAt": "2026-04-14T17:52:42.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "407395428967",
@@ -10593,7 +10643,7 @@
       "sellerFeedbackScore": 35,
       "itemLocation": "US",
       "listedAt": "2026-11-28T14:16:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "407395427272",
@@ -10642,7 +10692,7 @@
       "sellerFeedbackScore": 35,
       "itemLocation": "US",
       "listedAt": "2026-11-28T14:15:14.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "407314259311",
@@ -10691,7 +10741,7 @@
       "sellerFeedbackScore": 1652,
       "itemLocation": "US",
       "listedAt": "2026-10-25T00:06:48.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "406991490783",
@@ -10740,7 +10790,7 @@
       "sellerFeedbackScore": 1652,
       "itemLocation": "US",
       "listedAt": "2026-06-10T22:39:28.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "307313125053",
@@ -10785,10 +10835,10 @@
       "snipeScore": 23,
       "sellerUsername": "thequickneasybuy",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 2535,
+      "sellerFeedbackScore": 2539,
       "itemLocation": "US",
       "listedAt": "2026-12-01T23:27:26.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "168857723000",
@@ -10834,10 +10884,10 @@
       "snipeScore": 52,
       "sellerUsername": "variant616",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 3249,
+      "sellerFeedbackScore": 3135,
       "itemLocation": "US",
       "listedAt": "2026-11-12T17:44:09.000Z",
-      "scannedAt": "2027-01-01T07:45:26.078Z"
+      "scannedAt": "2027-01-01T13:45:18.870Z"
     },
     {
       "id": "168731074079",
@@ -10882,10 +10932,10 @@
       "snipeScore": 59,
       "sellerUsername": "michaelmarinepartsandmore",
       "sellerFeedbackPct": 99.5,
-      "sellerFeedbackScore": 2552,
+      "sellerFeedbackScore": 2483,
       "itemLocation": "US",
       "listedAt": "2026-09-27T22:40:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "801061935976",
@@ -10934,7 +10984,7 @@
       "sellerFeedbackScore": 50,
       "itemLocation": "US",
       "listedAt": "2026-12-19T21:42:17.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "168477869066",
@@ -10979,10 +11029,10 @@
       "snipeScore": 58,
       "sellerUsername": "dtd-pavilion",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 1953,
+      "sellerFeedbackScore": 1929,
       "itemLocation": "US",
       "listedAt": "2026-06-21T03:54:06.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "407450447518",
@@ -11030,7 +11080,7 @@
       "sellerFeedbackScore": 1411,
       "itemLocation": "US",
       "listedAt": "2026-12-22T14:38:22.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "336968380085",
@@ -11079,7 +11129,7 @@
       "sellerFeedbackScore": 98,
       "itemLocation": "US",
       "listedAt": "2026-12-29T14:33:21.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "318651889041",
@@ -11128,7 +11178,7 @@
       "sellerFeedbackScore": 7,
       "itemLocation": "US",
       "listedAt": "2026-07-29T17:17:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "900194924534",
@@ -11176,7 +11226,7 @@
       "sellerFeedbackScore": 2708,
       "itemLocation": "US",
       "listedAt": "2026-12-24T17:27:27.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "267884989038",
@@ -11225,7 +11275,7 @@
       "sellerFeedbackScore": 1071,
       "itemLocation": "US",
       "listedAt": "2026-12-29T03:02:26.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "860156047855",
@@ -11271,10 +11321,10 @@
       "snipeScore": 63,
       "sellerUsername": "supremee_63",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 30,
+      "sellerFeedbackScore": 28,
       "itemLocation": "US",
       "listedAt": "2026-11-18T19:40:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "860236256924",
@@ -11319,10 +11369,10 @@
       "snipeScore": 70,
       "sellerUsername": "radiantforgetcg",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 4561,
+      "sellerFeedbackScore": 4563,
       "itemLocation": "US",
       "listedAt": "2026-12-15T15:07:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "407366949468",
@@ -11367,10 +11417,10 @@
       "snipeScore": 73,
       "sellerUsername": "bleacher-seats",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 314370,
+      "sellerFeedbackScore": 315572,
       "itemLocation": "US",
       "listedAt": "2026-11-16T11:42:37.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "940169959680",
@@ -11416,10 +11466,10 @@
       "snipeScore": 63,
       "sellerUsername": "otterfossil",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 346,
+      "sellerFeedbackScore": 336,
       "itemLocation": "US",
       "listedAt": "2026-12-15T01:53:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "327492190372",
@@ -11467,7 +11517,7 @@
       "sellerFeedbackScore": 629,
       "itemLocation": "US",
       "listedAt": "2026-12-04T11:42:15.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "940189930882",
@@ -11516,7 +11566,7 @@
       "sellerFeedbackScore": 346,
       "itemLocation": "US",
       "listedAt": "2026-12-23T17:41:53.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "267874527881",
@@ -11561,10 +11611,10 @@
       "snipeScore": 23,
       "sellerUsername": "azgoodsandcollectibles",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 292,
+      "sellerFeedbackScore": 293,
       "itemLocation": "US",
       "listedAt": "2026-12-16T21:43:46.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "960307951078",
@@ -11612,7 +11662,7 @@
       "sellerFeedbackScore": 155,
       "itemLocation": "US",
       "listedAt": "2026-12-13T16:55:42.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "900093944114",
@@ -11657,58 +11707,10 @@
       "snipeScore": 34,
       "sellerUsername": "superdtwins",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 3700,
+      "sellerFeedbackScore": 3701,
       "itemLocation": "US",
       "listedAt": "2026-11-15T18:17:03.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
-    },
-    {
-      "id": "227686754025",
-      "title": "Pokemon TCG Mega Evolution PITCH BLACK Booster Bundle 6 Packs New Factory Sealed",
-      "marketplace": "eBay US",
-      "productUrl": "https://www.ebay.com/itm/227686754025",
-      "imageUrl": "https://i.ebayimg.com/images/g/flgAAeSw8vRrGtWD/s-l800.jpg",
-      "setCode": "ME05",
-      "setName": "Pitch Black",
-      "setTier": "B",
-      "era": "Mega Evolution",
-      "isSpecialSet": false,
-      "formatId": "BOOSTER_BUNDLE",
-      "formatName": "Booster Bundle (6-Pack)",
-      "formatShort": "Booster Bundle (6pk)",
-      "formatTier": "A",
-      "packs": 6,
-      "price": 39.95,
-      "shipping": 0,
-      "shippingEstimated": false,
-      "landedPrice": 39.95,
-      "pricePerPack": 6.66,
-      "msrp": 26.94,
-      "completedSoldPrice": 35.7,
-      "ebayLowestLanded": 35,
-      "ebayLowestUrl": "https://www.ebay.com/itm/178357778492",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 35.7,
-      "vsMsrpPct": 48.3,
-      "vsSoldPct": 11.9,
-      "vsMarketPct": 11.9,
-      "savingsVsMarket": -4.25,
-      "estResaleAfterFees": -8.98,
-      "buyingOptions": [
-        "FIXED_PRICE"
-      ],
-      "acceptsBestOffer": false,
-      "isAuction": false,
-      "recommendedOffer": null,
-      "verdict": "MARKET_WATCH",
-      "verdictLabel": "+11.9% ABOVE SOLD",
-      "snipeScore": 34,
-      "sellerUsername": "tweek255",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 2519,
-      "itemLocation": "US",
-      "listedAt": "2026-12-31T18:47:04.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "407422920867",
@@ -11757,7 +11759,7 @@
       "sellerFeedbackScore": 35,
       "itemLocation": "US",
       "listedAt": "2026-12-09T22:19:01.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "287797127576",
@@ -11806,7 +11808,7 @@
       "sellerFeedbackScore": 207,
       "itemLocation": "US",
       "listedAt": "2026-12-13T21:24:13.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "147731344798",
@@ -11852,10 +11854,10 @@
       "snipeScore": 80,
       "sellerUsername": "cometfootball41",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 1731,
+      "sellerFeedbackScore": 1733,
       "itemLocation": "US",
       "listedAt": "2026-12-16T00:34:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "880243998418",
@@ -11901,10 +11903,10 @@
       "snipeScore": 80,
       "sellerUsername": "kingoftheearth",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 156,
+      "sellerFeedbackScore": 158,
       "itemLocation": "US",
       "listedAt": "2026-12-28T22:53:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "327509895632",
@@ -11948,59 +11950,11 @@
       "verdictLabel": "-6.4% vs SOLD",
       "snipeScore": 73,
       "sellerUsername": "balkpatel814",
-      "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 3250,
+      "sellerFeedbackPct": 99.9,
+      "sellerFeedbackScore": 3402,
       "itemLocation": "US",
       "listedAt": "2026-12-15T18:01:31.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
-    },
-    {
-      "id": "168803759196",
-      "title": "POKEMON ME06 DELTA REIGN BOOSTER BUNDLE NEW SEALED",
-      "marketplace": "eBay US",
-      "productUrl": "https://www.ebay.com/itm/168803759196",
-      "imageUrl": "https://i.ebayimg.com/images/g/lzYAAeSwc2lq1nef/s-l800.jpg",
-      "setCode": "ME06",
-      "setName": "Delta Reign",
-      "setTier": "A",
-      "era": "Mega Evolution",
-      "isSpecialSet": false,
-      "formatId": "BOOSTER_BUNDLE",
-      "formatName": "Booster Bundle (6-Pack)",
-      "formatShort": "Booster Bundle (6pk)",
-      "formatTier": "A",
-      "packs": 6,
-      "price": 39.99,
-      "shipping": 0,
-      "shippingEstimated": false,
-      "landedPrice": 39.99,
-      "pricePerPack": 6.67,
-      "msrp": 26.94,
-      "completedSoldPrice": 42.74,
-      "ebayLowestLanded": 36.99,
-      "ebayLowestUrl": "https://www.ebay.com/itm/860144726711",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 42.74,
-      "vsMsrpPct": 48.4,
-      "vsSoldPct": -6.4,
-      "vsMarketPct": -6.4,
-      "savingsVsMarket": 2.75,
-      "estResaleAfterFees": -2.91,
-      "buyingOptions": [
-        "FIXED_PRICE"
-      ],
-      "acceptsBestOffer": false,
-      "isAuction": false,
-      "recommendedOffer": null,
-      "verdict": "BELOW_MARKET",
-      "verdictLabel": "-6.4% vs SOLD",
-      "snipeScore": 73,
-      "sellerUsername": "halloweenandhobby",
-      "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 23590,
-      "itemLocation": "US",
-      "listedAt": "2026-10-19T20:09:06.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "880228276466",
@@ -12048,7 +12002,7 @@
       "sellerFeedbackScore": 956,
       "itemLocation": "US",
       "listedAt": "2026-12-22T15:55:51.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "336958583100",
@@ -12093,10 +12047,10 @@
       "snipeScore": 73,
       "sellerUsername": "hong626",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 11124,
+      "sellerFeedbackScore": 11302,
       "itemLocation": "US",
       "listedAt": "2026-12-24T04:49:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "366913300984",
@@ -12144,7 +12098,7 @@
       "sellerFeedbackScore": 34,
       "itemLocation": "US",
       "listedAt": "2026-12-30T17:17:48.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "128137233611",
@@ -12192,7 +12146,7 @@
       "sellerFeedbackScore": 49,
       "itemLocation": "US",
       "listedAt": "2026-10-15T16:58:15.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "298345673622",
@@ -12237,10 +12191,10 @@
       "snipeScore": 36,
       "sellerUsername": "gameofcards",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 41928,
+      "sellerFeedbackScore": 41932,
       "itemLocation": "US",
       "listedAt": "2026-05-23T12:09:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "820426837843",
@@ -12288,7 +12242,7 @@
       "sellerFeedbackScore": 2296,
       "itemLocation": "US",
       "listedAt": "2026-12-02T15:39:44.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "267872411399",
@@ -12337,7 +12291,7 @@
       "sellerFeedbackScore": 11168,
       "itemLocation": "US",
       "listedAt": "2026-12-19T10:59:00.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "307240313346",
@@ -12385,7 +12339,7 @@
       "sellerFeedbackScore": 155,
       "itemLocation": "US",
       "listedAt": "2026-10-20T08:09:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "880222978856",
@@ -12434,7 +12388,7 @@
       "sellerFeedbackScore": 3245,
       "itemLocation": "US",
       "listedAt": "2026-12-20T15:42:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "336914993932",
@@ -12483,7 +12437,7 @@
       "sellerFeedbackScore": 494,
       "itemLocation": "US",
       "listedAt": "2026-11-24T20:54:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
+      "scannedAt": "2027-01-01T13:45:18.875Z"
     },
     {
       "id": "366894056297",
@@ -12532,7 +12486,7 @@
       "sellerFeedbackScore": 910,
       "itemLocation": "US",
       "listedAt": "2026-12-20T04:53:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "407450442869",
@@ -12577,10 +12531,10 @@
       "snipeScore": 34,
       "sellerUsername": "maximos_14",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 1424,
+      "sellerFeedbackScore": 1425,
       "itemLocation": "US",
       "listedAt": "2026-12-22T14:34:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "147662551968",
@@ -12625,10 +12579,10 @@
       "snipeScore": 27,
       "sellerUsername": "vgs-media",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 5312,
+      "sellerFeedbackScore": 5313,
       "itemLocation": "US",
       "listedAt": "2026-11-02T18:41:30.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "407351577557",
@@ -12676,7 +12630,7 @@
       "sellerFeedbackScore": 105,
       "itemLocation": "US",
       "listedAt": "2026-11-09T20:20:55.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "327508554198",
@@ -12724,7 +12678,7 @@
       "sellerFeedbackScore": 7331,
       "itemLocation": "US",
       "listedAt": "2026-12-14T23:19:03.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "206772311819",
@@ -12773,7 +12727,7 @@
       "sellerFeedbackScore": 84,
       "itemLocation": "US",
       "listedAt": "2026-12-16T02:07:25.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "397955721008",
@@ -12821,7 +12775,7 @@
       "sellerFeedbackScore": 371,
       "itemLocation": "US",
       "listedAt": "2026-05-16T15:28:13.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "880187505803",
@@ -12866,10 +12820,10 @@
       "snipeScore": 34,
       "sellerUsername": "addude",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 32697,
+      "sellerFeedbackScore": 32699,
       "itemLocation": "US",
       "listedAt": "2026-12-07T19:27:02.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "800488062794",
@@ -12917,56 +12871,7 @@
       "sellerFeedbackScore": 58,
       "itemLocation": "US",
       "listedAt": "2026-08-10T21:48:35.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
-    },
-    {
-      "id": "227668549157",
-      "title": "Pokemon TCG Mega Evolution Pitch Black Booster Bundle Sealed",
-      "marketplace": "eBay US",
-      "productUrl": "https://www.ebay.com/itm/227668549157",
-      "imageUrl": "https://i.ebayimg.com/images/g/LBsAAeSwuTNrJfi9/s-l800.jpg",
-      "setCode": "ME05",
-      "setName": "Pitch Black",
-      "setTier": "B",
-      "era": "Mega Evolution",
-      "isSpecialSet": false,
-      "formatId": "BOOSTER_BUNDLE",
-      "formatName": "Booster Bundle (6-Pack)",
-      "formatShort": "Booster Bundle (6pk)",
-      "formatTier": "A",
-      "packs": 6,
-      "price": 40,
-      "shipping": 0,
-      "shippingEstimated": false,
-      "landedPrice": 40,
-      "pricePerPack": 6.67,
-      "msrp": 26.94,
-      "completedSoldPrice": 35.7,
-      "ebayLowestLanded": 35,
-      "ebayLowestUrl": "https://www.ebay.com/itm/178357778492",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 35.7,
-      "vsMsrpPct": 48.5,
-      "vsSoldPct": 12,
-      "vsMarketPct": 12,
-      "savingsVsMarket": -4.3,
-      "estResaleAfterFees": -9.03,
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "acceptsBestOffer": true,
-      "isAuction": false,
-      "recommendedOffer": 32.13,
-      "verdict": "MARKET_WATCH",
-      "verdictLabel": "+12% ABOVE SOLD",
-      "snipeScore": 41,
-      "sellerUsername": "muhaabdul-8318",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 333,
-      "itemLocation": "US",
-      "listedAt": "2026-12-19T03:24:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "158313928259",
@@ -13014,7 +12919,7 @@
       "sellerFeedbackScore": 221,
       "itemLocation": "US",
       "listedAt": "2026-09-20T17:03:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "880053952262",
@@ -13062,7 +12967,7 @@
       "sellerFeedbackScore": 211,
       "itemLocation": "US",
       "listedAt": "2026-10-26T18:04:38.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "960354089320",
@@ -13107,10 +13012,10 @@
       "snipeScore": 23,
       "sellerUsername": "lockerroomdeals",
       "sellerFeedbackPct": 99.6,
-      "sellerFeedbackScore": 1096,
+      "sellerFeedbackScore": 1097,
       "itemLocation": "US",
       "listedAt": "2026-12-26T19:55:49.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "227672221123",
@@ -13159,7 +13064,7 @@
       "sellerFeedbackScore": 104,
       "itemLocation": "US",
       "listedAt": "2026-12-21T21:00:02.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "801101615165",
@@ -13208,7 +13113,7 @@
       "sellerFeedbackScore": 1723,
       "itemLocation": "US",
       "listedAt": "2026-12-31T03:14:44.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "407229760873",
@@ -13253,10 +13158,10 @@
       "snipeScore": 31,
       "sellerUsername": "arcadiacomicsworld",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 5819,
+      "sellerFeedbackScore": 5799,
       "itemLocation": "US",
       "listedAt": "2026-09-19T17:48:57.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.877Z"
     },
     {
       "id": "327480770827",
@@ -13274,22 +13179,22 @@
       "formatShort": "Standard ETB (9pk)",
       "formatTier": "B",
       "packs": 9,
-      "price": 74.94,
+      "price": 74.88,
       "shipping": 0,
       "shippingEstimated": false,
-      "landedPrice": 74.94,
-      "pricePerPack": 8.33,
+      "landedPrice": 74.88,
+      "pricePerPack": 8.32,
       "msrp": 49.99,
       "completedSoldPrice": 79.62,
       "ebayLowestLanded": 63,
       "ebayLowestUrl": "https://www.ebay.com/itm/820402629738",
       "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
       "marketEst": 79.62,
-      "vsMsrpPct": 49.9,
-      "vsSoldPct": -5.9,
-      "vsMarketPct": -5.9,
-      "savingsVsMarket": 4.68,
-      "estResaleAfterFees": -5.87,
+      "vsMsrpPct": 49.8,
+      "vsSoldPct": -6,
+      "vsMarketPct": -6,
+      "savingsVsMarket": 4.74,
+      "estResaleAfterFees": -5.81,
       "buyingOptions": [
         "FIXED_PRICE"
       ],
@@ -13297,14 +13202,14 @@
       "isAuction": false,
       "recommendedOffer": null,
       "verdict": "BELOW_MARKET",
-      "verdictLabel": "-5.9% vs SOLD",
+      "verdictLabel": "-6% vs SOLD",
       "snipeScore": 68,
       "sellerUsername": "balkpatel814",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 3399,
+      "sellerFeedbackScore": 3402,
       "itemLocation": "US",
       "listedAt": "2026-11-27T20:39:21.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "287810823588",
@@ -13349,10 +13254,10 @@
       "snipeScore": 56,
       "sellerUsername": "thegamesmart",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 6775,
+      "sellerFeedbackScore": 6776,
       "itemLocation": "US",
       "listedAt": "2026-12-22T00:35:36.000Z",
-      "scannedAt": "2027-01-01T07:45:26.080Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "880209454100",
@@ -13401,7 +13306,7 @@
       "sellerFeedbackScore": 46,
       "itemLocation": "US",
       "listedAt": "2026-12-15T19:16:41.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "307124968663",
@@ -13446,10 +13351,10 @@
       "snipeScore": 54,
       "sellerUsername": "overtime-reyes",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 4317,
+      "sellerFeedbackScore": 4318,
       "itemLocation": "US",
       "listedAt": "2026-08-13T17:51:14.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "366817224209",
@@ -13495,10 +13400,10 @@
       "snipeScore": 74,
       "sellerUsername": "supermom_111",
       "sellerFeedbackPct": 99.3,
-      "sellerFeedbackScore": 144,
+      "sellerFeedbackScore": 147,
       "itemLocation": "US",
       "listedAt": "2026-11-17T16:36:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "366892908472",
@@ -13544,10 +13449,10 @@
       "snipeScore": 74,
       "sellerUsername": "supermom_111",
       "sellerFeedbackPct": 99.3,
-      "sellerFeedbackScore": 144,
+      "sellerFeedbackScore": 147,
       "itemLocation": "US",
       "listedAt": "2026-12-19T14:22:41.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "840147520368",
@@ -13596,7 +13501,7 @@
       "sellerFeedbackScore": 80,
       "itemLocation": "US",
       "listedAt": "2026-11-20T08:37:03.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "117573581880",
@@ -13645,7 +13550,7 @@
       "sellerFeedbackScore": 622,
       "itemLocation": "US",
       "listedAt": "2026-12-18T14:53:23.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "206755752047",
@@ -13690,10 +13595,10 @@
       "snipeScore": 67,
       "sellerUsername": "thewastelandgaming",
       "sellerFeedbackPct": 99.5,
-      "sellerFeedbackScore": 136316,
+      "sellerFeedbackScore": 136317,
       "itemLocation": "US",
       "listedAt": "2026-12-08T16:57:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "168927367554",
@@ -13741,7 +13646,7 @@
       "sellerFeedbackScore": 421,
       "itemLocation": "US",
       "listedAt": "2026-12-14T19:54:42.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "227619201083",
@@ -13786,10 +13691,10 @@
       "snipeScore": 67,
       "sellerUsername": "betterthanretail2015",
       "sellerFeedbackPct": 99.4,
-      "sellerFeedbackScore": 6128,
+      "sellerFeedbackScore": 6130,
       "itemLocation": "US",
       "listedAt": "2026-11-17T22:19:25.000Z",
-      "scannedAt": "2027-01-01T07:45:26.072Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "860185441528",
@@ -13837,7 +13742,7 @@
       "sellerFeedbackScore": 55,
       "itemLocation": "US",
       "listedAt": "2026-11-28T19:07:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "336693432791",
@@ -13883,10 +13788,10 @@
       "snipeScore": 63,
       "sellerUsername": "twinsvault",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 6902,
+      "sellerFeedbackScore": 6904,
       "itemLocation": "US",
       "listedAt": "2026-07-17T16:55:13.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "920244890794",
@@ -13935,7 +13840,7 @@
       "sellerFeedbackScore": 264,
       "itemLocation": "US",
       "listedAt": "2026-12-11T20:10:53.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "267877242247",
@@ -13984,7 +13889,7 @@
       "sellerFeedbackScore": 170,
       "itemLocation": "US",
       "listedAt": "2026-12-20T00:59:45.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "147443772341",
@@ -14029,10 +13934,10 @@
       "snipeScore": 56,
       "sellerUsername": "paradisecardbreaks",
       "sellerFeedbackPct": 99.8,
-      "sellerFeedbackScore": 16281,
+      "sellerFeedbackScore": 16283,
       "itemLocation": "US",
       "listedAt": "2026-07-18T00:55:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "398349689266",
@@ -14080,7 +13985,7 @@
       "sellerFeedbackScore": 187,
       "itemLocation": "US",
       "listedAt": "2026-09-02T03:39:22.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "860242409054",
@@ -14125,10 +14030,10 @@
       "snipeScore": 56,
       "sellerUsername": "radiantforgetcg",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 4561,
+      "sellerFeedbackScore": 4563,
       "itemLocation": "US",
       "listedAt": "2026-12-17T21:12:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "336733074080",
@@ -14174,10 +14079,10 @@
       "snipeScore": 61,
       "sellerUsername": "twinsvault",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 6902,
+      "sellerFeedbackScore": 6853,
       "itemLocation": "US",
       "listedAt": "2026-08-08T16:59:55.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "377314539470",
@@ -14222,10 +14127,10 @@
       "snipeScore": 54,
       "sellerUsername": "nickstcgshop",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 255,
+      "sellerFeedbackScore": 249,
       "itemLocation": "US",
       "listedAt": "2026-07-03T09:09:09.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "840197823831",
@@ -14270,10 +14175,10 @@
       "snipeScore": 54,
       "sellerUsername": "wusty22",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 291,
+      "sellerFeedbackScore": 292,
       "itemLocation": "US",
       "listedAt": "2026-12-06T19:47:47.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "801015633096",
@@ -14321,7 +14226,7 @@
       "sellerFeedbackScore": 464,
       "itemLocation": "US",
       "listedAt": "2026-12-07T17:09:25.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "377253784933",
@@ -14366,10 +14271,10 @@
       "snipeScore": 54,
       "sellerUsername": "collectors_ends",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 812,
+      "sellerFeedbackScore": 799,
       "itemLocation": "US",
       "listedAt": "2026-06-11T18:09:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "358585387129",
@@ -14417,7 +14322,7 @@
       "sellerFeedbackScore": 15,
       "itemLocation": "US",
       "listedAt": "2026-05-22T10:02:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.082Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "880228186670",
@@ -14461,11 +14366,11 @@
       "verdictLabel": "+17.6% ABOVE SOLD",
       "snipeScore": 23,
       "sellerUsername": "shipcycle",
-      "sellerFeedbackPct": 98.1,
-      "sellerFeedbackScore": 97483,
+      "sellerFeedbackPct": 98.2,
+      "sellerFeedbackScore": 97513,
       "itemLocation": "US",
       "listedAt": "2026-12-22T15:02:10.000Z",
-      "scannedAt": "2027-01-01T07:45:26.085Z"
+      "scannedAt": "2027-01-01T13:45:18.876Z"
     },
     {
       "id": "237058185288",
@@ -14510,10 +14415,10 @@
       "snipeScore": 31,
       "sellerUsername": "gf836812",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 105,
+      "sellerFeedbackScore": 98,
       "itemLocation": "US",
       "listedAt": "2026-09-08T22:22:56.000Z",
-      "scannedAt": "2027-01-01T07:45:26.086Z"
+      "scannedAt": "2027-01-01T13:45:18.877Z"
     },
     {
       "id": "168788009788",
@@ -14561,7 +14466,7 @@
       "sellerFeedbackScore": 4371,
       "itemLocation": "US",
       "listedAt": "2026-10-12T16:46:07.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "840112226591",
@@ -14606,10 +14511,10 @@
       "snipeScore": 69,
       "sellerUsername": "tci_hobby_store",
       "sellerFeedbackPct": 99.9,
-      "sellerFeedbackScore": 24515,
+      "sellerFeedbackScore": 24522,
       "itemLocation": "US",
       "listedAt": "2026-11-09T23:25:16.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "880099822699",
@@ -14658,7 +14563,7 @@
       "sellerFeedbackScore": 1194,
       "itemLocation": "US",
       "listedAt": "2026-11-09T19:15:29.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "147571836670",
@@ -14707,7 +14612,7 @@
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
       "listedAt": "2026-09-14T04:41:34.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "267875967856",
@@ -14756,7 +14661,7 @@
       "sellerFeedbackScore": 1105,
       "itemLocation": "US",
       "listedAt": "2026-12-18T15:26:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.073Z"
+      "scannedAt": "2027-01-01T13:45:18.866Z"
     },
     {
       "id": "168664395740",
@@ -14804,7 +14709,7 @@
       "sellerFeedbackScore": 268,
       "itemLocation": "US",
       "listedAt": "2026-09-04T20:16:41.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "840258634054",
@@ -14850,10 +14755,10 @@
       "snipeScore": 60,
       "sellerUsername": "danielj0220",
       "sellerFeedbackPct": 99.6,
-      "sellerFeedbackScore": 11086,
+      "sellerFeedbackScore": 11091,
       "itemLocation": "US",
       "listedAt": "2026-12-29T07:05:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "287661667212",
@@ -14899,10 +14804,10 @@
       "snipeScore": 60,
       "sellerUsername": "mustangtatas1",
       "sellerFeedbackPct": 99.7,
-      "sellerFeedbackScore": 1353,
+      "sellerFeedbackScore": 1355,
       "itemLocation": "US",
       "listedAt": "2026-10-20T21:38:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "880091199326",
@@ -14951,7 +14856,103 @@
       "sellerFeedbackScore": 2044,
       "itemLocation": "US",
       "listedAt": "2026-11-07T04:22:59.000Z",
-      "scannedAt": "2027-01-01T07:45:26.077Z"
+      "scannedAt": "2027-01-01T13:45:18.869Z"
+    },
+    {
+      "id": "327487487100",
+      "title": "Pokemon TCG Mega Evolution Pitch Black Booster Bundle Sealed",
+      "marketplace": "eBay US",
+      "productUrl": "https://www.ebay.com/itm/327487487100",
+      "imageUrl": "https://i.ebayimg.com/images/g/eksAAeSwRORrDysy/s-l800.jpg",
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "era": "Mega Evolution",
+      "isSpecialSet": false,
+      "formatId": "BOOSTER_BUNDLE",
+      "formatName": "Booster Bundle (6-Pack)",
+      "formatShort": "Booster Bundle (6pk)",
+      "formatTier": "A",
+      "packs": 6,
+      "price": 40.99,
+      "shipping": 0,
+      "shippingEstimated": false,
+      "landedPrice": 40.99,
+      "pricePerPack": 6.83,
+      "msrp": 26.94,
+      "completedSoldPrice": 35.7,
+      "ebayLowestLanded": 35,
+      "ebayLowestUrl": "https://www.ebay.com/itm/178357778492",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 35.7,
+      "vsMsrpPct": 52.2,
+      "vsSoldPct": 14.8,
+      "vsMarketPct": 14.8,
+      "savingsVsMarket": -5.29,
+      "estResaleAfterFees": -10.02,
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "acceptsBestOffer": false,
+      "isAuction": false,
+      "recommendedOffer": null,
+      "verdict": "MARKET_WATCH",
+      "verdictLabel": "+14.8% ABOVE SOLD",
+      "snipeScore": 34,
+      "sellerUsername": "midwesttradellc",
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 563,
+      "itemLocation": "US",
+      "listedAt": "2026-12-01T20:17:29.000Z",
+      "scannedAt": "2027-01-01T13:45:18.873Z"
+    },
+    {
+      "id": "168912538964",
+      "title": "Pokemon TCG ME05 Pitch Black Booster Bundle Sealed New",
+      "marketplace": "eBay US",
+      "productUrl": "https://www.ebay.com/itm/168912538964",
+      "imageUrl": "https://i.ebayimg.com/images/g/cL0AAeSwnbBrB3So/s-l800.jpg",
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "era": "Mega Evolution",
+      "isSpecialSet": false,
+      "formatId": "BOOSTER_BUNDLE",
+      "formatName": "Booster Bundle (6-Pack)",
+      "formatShort": "Booster Bundle (6pk)",
+      "formatTier": "A",
+      "packs": 6,
+      "price": 40.99,
+      "shipping": 0,
+      "shippingEstimated": false,
+      "landedPrice": 40.99,
+      "pricePerPack": 6.83,
+      "msrp": 26.94,
+      "completedSoldPrice": 35.7,
+      "ebayLowestLanded": 35,
+      "ebayLowestUrl": "https://www.ebay.com/itm/178357778492",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 35.7,
+      "vsMsrpPct": 52.2,
+      "vsSoldPct": 14.8,
+      "vsMarketPct": 14.8,
+      "savingsVsMarket": -5.29,
+      "estResaleAfterFees": -10.02,
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "acceptsBestOffer": false,
+      "isAuction": false,
+      "recommendedOffer": null,
+      "verdict": "MARKET_WATCH",
+      "verdictLabel": "+14.8% ABOVE SOLD",
+      "snipeScore": 34,
+      "sellerUsername": "pdxdealz",
+      "sellerFeedbackPct": 100,
+      "sellerFeedbackScore": 1037,
+      "itemLocation": "US",
+      "listedAt": "2026-12-08T04:29:55.000Z",
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "147752046049",
@@ -15000,7 +15001,7 @@
       "sellerFeedbackScore": 1267,
       "itemLocation": "US",
       "listedAt": "2027-01-01T03:19:08.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "posh-6b319d8ea6935807988cbab1",
@@ -15049,7 +15050,7 @@
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
       "listedAt": "2026-12-27T15:23:03-08:00",
-      "scannedAt": "2027-01-01T07:45:26.091Z"
+      "scannedAt": "2027-01-01T13:45:18.882Z"
     },
     {
       "id": "128095138749",
@@ -15097,7 +15098,7 @@
       "sellerFeedbackScore": 726,
       "itemLocation": "US",
       "listedAt": "2026-09-23T20:22:53.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "168548791247",
@@ -15145,7 +15146,7 @@
       "sellerFeedbackScore": 1953,
       "itemLocation": "US",
       "listedAt": "2026-07-20T03:59:33.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.872Z"
     },
     {
       "id": "depop-zkin_pkmn-pokemon-pitch-black-elite-trainer-11ce",
@@ -15193,8 +15194,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "900121809502",
@@ -15242,7 +15243,7 @@
       "sellerFeedbackScore": 433,
       "itemLocation": "US",
       "listedAt": "2026-11-25T21:20:14.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "117454320748",
@@ -15290,7 +15291,7 @@
       "sellerFeedbackScore": 1497,
       "itemLocation": "US",
       "listedAt": "2026-10-08T07:14:39.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     },
     {
       "id": "920313393307",
@@ -15339,7 +15340,55 @@
       "sellerFeedbackScore": 263,
       "itemLocation": "US",
       "listedAt": "2026-12-31T21:15:18.000Z",
-      "scannedAt": "2027-01-01T07:45:26.083Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
+    },
+    {
+      "id": "307298182261",
+      "title": "Pokemon TCG Mega Evolution Delta Reign Booster Bundle (6 Packs) Factory Sealed",
+      "marketplace": "eBay US",
+      "productUrl": "https://www.ebay.com/itm/307298182261",
+      "imageUrl": "https://i.ebayimg.com/images/g/sQEAAeSwtWdrBMrM/s-l800.jpg",
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "era": "Mega Evolution",
+      "isSpecialSet": false,
+      "formatId": "BOOSTER_BUNDLE",
+      "formatName": "Booster Bundle (6-Pack)",
+      "formatShort": "Booster Bundle (6pk)",
+      "formatTier": "A",
+      "packs": 6,
+      "price": 41.9,
+      "shipping": 0,
+      "shippingEstimated": false,
+      "landedPrice": 41.9,
+      "pricePerPack": 6.98,
+      "msrp": 26.94,
+      "completedSoldPrice": 42.74,
+      "ebayLowestLanded": 36.99,
+      "ebayLowestUrl": "https://www.ebay.com/itm/860144726711",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "marketEst": 42.74,
+      "vsMsrpPct": 55.5,
+      "vsSoldPct": -2,
+      "vsMarketPct": -2,
+      "savingsVsMarket": 0.84,
+      "estResaleAfterFees": -4.82,
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "acceptsBestOffer": false,
+      "isAuction": false,
+      "recommendedOffer": null,
+      "verdict": "BELOW_MARKET",
+      "verdictLabel": "-2% vs SOLD",
+      "snipeScore": 65,
+      "sellerUsername": "adumey-goods",
+      "sellerFeedbackPct": 99.3,
+      "sellerFeedbackScore": 867,
+      "itemLocation": "US",
+      "listedAt": "2026-11-24T00:15:57.000Z",
+      "scannedAt": "2027-01-01T13:45:18.869Z"
     },
     {
       "id": "depop-ckrd_stock-pokemon-tcg-mega-evolution-3971",
@@ -15387,8 +15436,8 @@
       "sellerFeedbackPct": 100,
       "sellerFeedbackScore": 25,
       "itemLocation": "US",
-      "listedAt": "2027-01-01T06:52:12.000Z",
-      "scannedAt": "2027-01-01T07:45:26.095Z"
+      "listedAt": "2027-01-01T13:44:38.743Z",
+      "scannedAt": "2027-01-01T13:45:18.886Z"
     },
     {
       "id": "318721503381",
@@ -15433,10 +15482,10 @@
       "snipeScore": 49,
       "sellerUsername": "hlyoursourcellc",
       "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 5072,
+      "sellerFeedbackScore": 5083,
       "itemLocation": "US",
       "listedAt": "2026-08-13T02:41:32.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "188853311815",
@@ -15485,7 +15534,7 @@
       "sellerFeedbackScore": 110,
       "itemLocation": "US",
       "listedAt": "2026-08-28T14:10:05.000Z",
-      "scannedAt": "2027-01-01T07:45:26.081Z"
+      "scannedAt": "2027-01-01T13:45:18.873Z"
     },
     {
       "id": "377772391879",
@@ -15533,109 +15582,60 @@
       "sellerFeedbackScore": 255,
       "itemLocation": "US",
       "listedAt": "2026-12-28T19:15:25.000Z",
-      "scannedAt": "2027-01-01T07:45:26.084Z"
-    },
-    {
-      "id": "posh-6afafefa37ab17647c4cac1d",
-      "title": "Pokémon TCG Mega Evolution Delta Reign Sealed Booster Box 36 Packs English 2025",
-      "marketplace": "Poshmark",
-      "productUrl": "https://poshmark.com/listing/Pok-mon-TCG-Mega-Evolution-Delta-Reign-Sealed-Booster-Box-36-Packs-English--6afafefa37ab17647c4cac1d",
-      "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2026/11/16/6afafefa37ab17647c4cac1d/l_6afaff6028951f0946c001e1.jpeg",
-      "setCode": "ME06",
-      "setName": "Delta Reign",
-      "setTier": "A",
-      "era": "Mega Evolution",
-      "isSpecialSet": false,
-      "formatId": "BOOSTER_BOX",
-      "formatName": "Booster Display Box (36-Pack)",
-      "formatShort": "Booster Box (36pk)",
-      "formatTier": "S",
-      "packs": 36,
-      "price": 250,
-      "shipping": 7.97,
-      "shippingEstimated": false,
-      "landedPrice": 257.97,
-      "pricePerPack": 7.17,
-      "msrp": 161.64,
-      "completedSoldPrice": 177.41,
-      "ebayLowestLanded": 177.95,
-      "ebayLowestUrl": "https://www.ebay.com/itm/168912164616",
-      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
-      "marketEst": 177.41,
-      "vsMsrpPct": 59.6,
-      "vsSoldPct": 45.4,
-      "vsMarketPct": 45.4,
-      "savingsVsMarket": -80.56,
-      "estResaleAfterFees": -104.07,
-      "buyingOptions": [
-        "FIXED_PRICE",
-        "BEST_OFFER"
-      ],
-      "acceptsBestOffer": true,
-      "isAuction": false,
-      "recommendedOffer": 151.7,
-      "verdict": "MARKET_WATCH",
-      "verdictLabel": "+45.4% ABOVE SOLD",
-      "snipeScore": 52,
-      "sellerUsername": "@jasonmorton689",
-      "sellerFeedbackPct": 100,
-      "sellerFeedbackScore": 25,
-      "itemLocation": "US",
-      "listedAt": "2026-11-16T05:04:34-08:00",
-      "scannedAt": "2027-01-01T07:45:26.090Z"
+      "scannedAt": "2027-01-01T13:45:18.874Z"
     }
   ],
   "blockedJunk": [
     {
-      "id": "127886753108",
-      "title": "Pokemon TCG Prismatic Evolutions Booster Bundle SEALED",
-      "productUrl": "https://www.ebay.com/itm/127886753108",
-      "imageUrl": "https://i.ebayimg.com/images/g/dhsAAeSwAU9qFfEQ/s-l800.jpg",
-      "price": 84.99,
+      "id": "377539467081",
+      "title": "Pokemon Scarlet & Violet Prismatic Evolutions Elite Trainer Box ETB SEALED",
+      "productUrl": "https://www.ebay.com/itm/377539467081",
+      "imageUrl": "https://i.ebayimg.com/images/g/RY4AAeSwXFRqwCOt/s-l800.jpg",
+      "price": 140,
       "shipping": 0,
-      "landedPrice": 84.99,
+      "landedPrice": 140,
       "setCode": "SV08.5",
       "setName": "Prismatic Evolutions",
       "tier": "S",
-      "formatId": "BOOSTER_BUNDLE",
+      "formatId": "STANDARD_ETB",
       "blockCode": "LOW_FEEDBACK_RISK",
       "blockBadge": "0-FEEDBACK RISK (0)",
       "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "dil_480293"
+      "sellerUsername": "zandos_store"
     },
     {
-      "id": "407260408812",
-      "title": "Pokemon TCG Prismatic Evolutions Booster Bundle Factory Sealed 6 Packs",
-      "productUrl": "https://www.ebay.com/itm/407260408812",
-      "imageUrl": "https://i.ebayimg.com/images/g/H8sAAeSwU8xqvvTC/s-l800.jpg",
-      "price": 85,
-      "shipping": 0,
-      "landedPrice": 85,
-      "setCode": "SV08.5",
-      "setName": "Prismatic Evolutions",
+      "id": "920186573641",
+      "title": "Pokemon 30th Anniversary Celebration Booster Bundle SEALED | IN HAND",
+      "productUrl": "https://www.ebay.com/itm/920186573641",
+      "imageUrl": "https://i.ebayimg.com/images/g/1IUAAeSwSitrB~ha/s-l800.jpg",
+      "price": 56.99,
+      "shipping": 7.99,
+      "landedPrice": 64.98,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
       "tier": "S",
       "formatId": "BOOSTER_BUNDLE",
       "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (0)",
-      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "abr4013"
+      "blockBadge": "LOW SELLER 91.7%",
+      "blockReason": "Seller feedback (91.7%) is below PokéSniper's 92% sealed authenticity threshold.",
+      "sellerUsername": "soflocardvault"
     },
     {
-      "id": "336668626151",
-      "title": "Pokemon TCG: Prismatic Evolutions Booster Bundle SEALED",
-      "productUrl": "https://www.ebay.com/itm/336668626151",
-      "imageUrl": "https://i.ebayimg.com/images/g/EaMAAeSwSl5qRwqz/s-l800.jpg",
-      "price": 85,
+      "id": "138038904887",
+      "title": "Pokemon TCG Scarlet & Violet 151 Booster Bundle Sealed New (6 packs)",
+      "productUrl": "https://www.ebay.com/itm/138038904887",
+      "imageUrl": "https://i.ebayimg.com/images/g/e2EAAeSwPL5rM99v/s-l800.jpg",
+      "price": 119.99,
       "shipping": 0,
-      "landedPrice": 85,
-      "setCode": "SV08.5",
-      "setName": "Prismatic Evolutions",
+      "landedPrice": 119.99,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
       "tier": "S",
       "formatId": "BOOSTER_BUNDLE",
       "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (-1)",
-      "blockReason": "Unverified burner/new seller (-1 feedback) blocked for sealed box safety.",
-      "sellerUsername": "daldea-53"
+      "blockBadge": "0-FEEDBACK RISK (2)",
+      "blockReason": "Unverified burner/new seller (2 feedback) blocked for sealed box safety.",
+      "sellerUsername": "pkempo-0"
     },
     {
       "id": "377757250964",
@@ -15689,72 +15689,55 @@
       "sellerUsername": "starshi-16"
     },
     {
-      "id": "920186573641",
-      "title": "Pokemon 30th Anniversary Celebration Booster Bundle SEALED | IN HAND",
-      "productUrl": "https://www.ebay.com/itm/920186573641",
-      "imageUrl": "https://i.ebayimg.com/images/g/1IUAAeSwSitrB~ha/s-l800.jpg",
-      "price": 56.99,
-      "shipping": 7.99,
-      "landedPrice": 64.98,
-      "setCode": "ME30",
-      "setName": "30th Celebration",
-      "tier": "S",
-      "formatId": "BOOSTER_BUNDLE",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "LOW SELLER 91.7%",
-      "blockReason": "Seller feedback (91.7%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "soflocardvault"
-    },
-    {
-      "id": "377539467081",
-      "title": "Pokemon Scarlet & Violet Prismatic Evolutions Elite Trainer Box ETB SEALED",
-      "productUrl": "https://www.ebay.com/itm/377539467081",
-      "imageUrl": "https://i.ebayimg.com/images/g/RY4AAeSwXFRqwCOt/s-l800.jpg",
-      "price": 140,
+      "id": "127886753108",
+      "title": "Pokemon TCG Prismatic Evolutions Booster Bundle SEALED",
+      "productUrl": "https://www.ebay.com/itm/127886753108",
+      "imageUrl": "https://i.ebayimg.com/images/g/dhsAAeSwAU9qFfEQ/s-l800.jpg",
+      "price": 84.99,
       "shipping": 0,
-      "landedPrice": 140,
+      "landedPrice": 84.99,
       "setCode": "SV08.5",
       "setName": "Prismatic Evolutions",
       "tier": "S",
-      "formatId": "STANDARD_ETB",
+      "formatId": "BOOSTER_BUNDLE",
       "blockCode": "LOW_FEEDBACK_RISK",
       "blockBadge": "0-FEEDBACK RISK (0)",
       "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "zandos_store"
+      "sellerUsername": "dil_480293"
     },
     {
-      "id": "138038904887",
-      "title": "Pokemon TCG Scarlet & Violet 151 Booster Bundle Sealed New (6 packs)",
-      "productUrl": "https://www.ebay.com/itm/138038904887",
-      "imageUrl": "https://i.ebayimg.com/images/g/e2EAAeSwPL5rM99v/s-l800.jpg",
-      "price": 119.99,
+      "id": "407260408812",
+      "title": "Pokemon TCG Prismatic Evolutions Booster Bundle Factory Sealed 6 Packs",
+      "productUrl": "https://www.ebay.com/itm/407260408812",
+      "imageUrl": "https://i.ebayimg.com/images/g/H8sAAeSwU8xqvvTC/s-l800.jpg",
+      "price": 85,
       "shipping": 0,
-      "landedPrice": 119.99,
-      "setCode": "SV03.5",
-      "setName": "Pokémon 151",
+      "landedPrice": 85,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
       "tier": "S",
       "formatId": "BOOSTER_BUNDLE",
       "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (2)",
-      "blockReason": "Unverified burner/new seller (2 feedback) blocked for sealed box safety.",
-      "sellerUsername": "pkempo-0"
+      "blockBadge": "0-FEEDBACK RISK (0)",
+      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
+      "sellerUsername": "abr4013"
     },
     {
-      "id": "860260065478",
-      "title": "Pokemon TCG Scarlet & Violet 151 Booster Bundle Sealed New (6 packs)",
-      "productUrl": "https://www.ebay.com/itm/860260065478",
-      "imageUrl": "https://i.ebayimg.com/images/g/~J0AAeSwxE9qwRH9/s-l800.jpg",
-      "price": 130,
+      "id": "336668626151",
+      "title": "Pokemon TCG: Prismatic Evolutions Booster Bundle SEALED",
+      "productUrl": "https://www.ebay.com/itm/336668626151",
+      "imageUrl": "https://i.ebayimg.com/images/g/EaMAAeSwSl5qRwqz/s-l800.jpg",
+      "price": 85,
       "shipping": 0,
-      "landedPrice": 130,
-      "setCode": "SV03.5",
-      "setName": "Pokémon 151",
+      "landedPrice": 85,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
       "tier": "S",
       "formatId": "BOOSTER_BUNDLE",
       "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "LOW SELLER 90.3%",
-      "blockReason": "Seller feedback (90.3%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "aussie-deal-hub"
+      "blockBadge": "0-FEEDBACK RISK (-1)",
+      "blockReason": "Unverified burner/new seller (-1 feedback) blocked for sealed box safety.",
+      "sellerUsername": "daldea-53"
     },
     {
       "id": "920211897034",
@@ -15791,23 +15774,6 @@
       "sellerUsername": "global_stellar"
     },
     {
-      "id": "237251561598",
-      "title": "Pokemon TCG Mega Evolution Delta Reign Elite Trainer Box ETB Factory Sealed",
-      "productUrl": "https://www.ebay.com/itm/237251561598",
-      "imageUrl": "https://i.ebayimg.com/images/g/XowAAeSwcVFrIjgZ/s-l800.jpg",
-      "price": 72.99,
-      "shipping": 0,
-      "landedPrice": 72.99,
-      "setCode": "ME06",
-      "setName": "Delta Reign",
-      "tier": "A",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "LOW SELLER 90.9%",
-      "blockReason": "Seller feedback (90.9%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "collectorzvault-8"
-    },
-    {
       "id": "366419574620",
       "title": "Pokemon TCG Mega Evolution Phantasmal Flames Booster Bundle Factory Sealed",
       "productUrl": "https://www.ebay.com/itm/366419574620",
@@ -15842,6 +15808,40 @@
       "sellerUsername": "candicewilson0"
     },
     {
+      "id": "377756685000",
+      "title": "Pokemon TCG Ascended Heroes Booster Bundle - (SEALED)",
+      "productUrl": "https://www.ebay.com/itm/377756685000",
+      "imageUrl": "https://i.ebayimg.com/images/g/ETMAAeSwZi9rKH~P/s-l800.jpg",
+      "price": 69.99,
+      "shipping": 0,
+      "landedPrice": 69.99,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "tier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "LOW SELLER 88.1%",
+      "blockReason": "Seller feedback (88.1%) is below PokéSniper's 92% sealed authenticity threshold.",
+      "sellerUsername": "mococoins"
+    },
+    {
+      "id": "237251561598",
+      "title": "Pokemon TCG Mega Evolution Delta Reign Elite Trainer Box ETB Factory Sealed",
+      "productUrl": "https://www.ebay.com/itm/237251561598",
+      "imageUrl": "https://i.ebayimg.com/images/g/XowAAeSwcVFrIjgZ/s-l800.jpg",
+      "price": 72.99,
+      "shipping": 0,
+      "landedPrice": 72.99,
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "tier": "A",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "LOW SELLER 90.9%",
+      "blockReason": "Seller feedback (90.9%) is below PokéSniper's 92% sealed authenticity threshold.",
+      "sellerUsername": "collectorzvault-8"
+    },
+    {
       "id": "820540799098",
       "title": "Pokemon Center Phantasmal Flames Elite Trainer Box - NEW/SEALED",
       "productUrl": "https://www.ebay.com/itm/820540799098",
@@ -15859,21 +15859,21 @@
       "sellerUsername": "thota4035"
     },
     {
-      "id": "377756685000",
-      "title": "Pokemon TCG Ascended Heroes Booster Bundle - (SEALED)",
-      "productUrl": "https://www.ebay.com/itm/377756685000",
-      "imageUrl": "https://i.ebayimg.com/images/g/ETMAAeSwZi9rKH~P/s-l800.jpg",
-      "price": 69.99,
-      "shipping": 0,
-      "landedPrice": 69.99,
-      "setCode": "ME02.5",
-      "setName": "Ascended Heroes",
+      "id": "236953544065",
+      "title": "Pokemon Phantasmal Flames Elite Trainer Box ETB (Sealed)",
+      "productUrl": "https://www.ebay.com/itm/236953544065",
+      "imageUrl": "https://i.ebayimg.com/images/g/l6QAAeSw2AdqX5rC/s-l800.jpg",
+      "price": 175,
+      "shipping": 6.65,
+      "landedPrice": 181.65,
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
       "tier": "S",
-      "formatId": "BOOSTER_BUNDLE",
+      "formatId": "STANDARD_ETB",
       "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "LOW SELLER 87.5%",
-      "blockReason": "Seller feedback (87.5%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "mococoins"
+      "blockBadge": "0-FEEDBACK RISK (2)",
+      "blockReason": "Unverified burner/new seller (2 feedback) blocked for sealed box safety.",
+      "sellerUsername": "dp_vault"
     },
     {
       "id": "198804035832",
@@ -15893,6 +15893,40 @@
       "sellerUsername": "sprrra"
     },
     {
+      "id": "167519092933",
+      "title": "Pokemon Scarlet & Violet: Surging Sparks ETB Factory Sealed Elite Trainer Box",
+      "productUrl": "https://www.ebay.com/itm/167519092933",
+      "imageUrl": "https://i.ebayimg.com/images/g/JdwAAOSwAfxoJ-F1/s-l800.jpg",
+      "price": 150,
+      "shipping": 0,
+      "landedPrice": 150,
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "tier": "A",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "0-FEEDBACK RISK (0)",
+      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
+      "sellerUsername": "co.wi-32"
+    },
+    {
+      "id": "317752373967",
+      "title": "Pokemon - Scarlet & Violet - Surging Sparks - Elite Trainer Box (ETB) - Sealed",
+      "productUrl": "https://www.ebay.com/itm/317752373967",
+      "imageUrl": "https://i.ebayimg.com/images/g/FokAAeSwVB5pYyE6/s-l800.jpg",
+      "price": 160.99,
+      "shipping": 0,
+      "landedPrice": 160.99,
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "tier": "A",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "0-FEEDBACK RISK (0)",
+      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
+      "sellerUsername": "seanboi93"
+    },
+    {
       "id": "407253348585",
       "title": "Pokemon Destined Rivals Scarlet & Violet Booster Bundle Sealed",
       "productUrl": "https://www.ebay.com/itm/407253348585",
@@ -15908,6 +15942,23 @@
       "blockBadge": "0-FEEDBACK RISK (0)",
       "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
       "sellerUsername": "7j9m279"
+    },
+    {
+      "id": "407380630185",
+      "title": "Pokemon TCG Mega Evolution Delta Reign Booster Box Factory Sealed 36 Packs",
+      "productUrl": "https://www.ebay.com/itm/407380630185",
+      "imageUrl": "https://i.ebayimg.com/images/g/GzgAAeSwP~RrAogs/s-l800.jpg",
+      "price": 206,
+      "shipping": 10.5,
+      "landedPrice": 216.5,
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "tier": "A",
+      "formatId": "BOOSTER_BOX",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "LOW SELLER 83.3%",
+      "blockReason": "Seller feedback (83.3%) is below PokéSniper's 92% sealed authenticity threshold.",
+      "sellerUsername": "shoplolis"
     },
     {
       "id": "236910608942",
@@ -15961,55 +16012,21 @@
       "sellerUsername": "gursahi_80"
     },
     {
-      "id": "167519092933",
-      "title": "Pokemon Scarlet & Violet: Surging Sparks ETB Factory Sealed Elite Trainer Box",
-      "productUrl": "https://www.ebay.com/itm/167519092933",
-      "imageUrl": "https://i.ebayimg.com/images/g/JdwAAOSwAfxoJ-F1/s-l800.jpg",
-      "price": 150,
+      "id": "377713668203",
+      "title": "Pokemon TCG Paldean Fates Great Tusk Premium Collection Box Factory Sealed",
+      "productUrl": "https://www.ebay.com/itm/377713668203",
+      "imageUrl": "https://i.ebayimg.com/images/g/3PQAAeSwWiJrF2TK/s-l800.jpg",
+      "price": 300,
       "shipping": 0,
-      "landedPrice": 150,
-      "setCode": "SV08",
-      "setName": "Surging Sparks",
+      "landedPrice": 300,
+      "setCode": "SV04.5",
+      "setName": "Paldean Fates",
       "tier": "A",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (0)",
-      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "co.wi-32"
-    },
-    {
-      "id": "317752373967",
-      "title": "Pokemon - Scarlet & Violet - Surging Sparks - Elite Trainer Box (ETB) - Sealed",
-      "productUrl": "https://www.ebay.com/itm/317752373967",
-      "imageUrl": "https://i.ebayimg.com/images/g/FokAAeSwVB5pYyE6/s-l800.jpg",
-      "price": 160.99,
-      "shipping": 0,
-      "landedPrice": 160.99,
-      "setCode": "SV08",
-      "setName": "Surging Sparks",
-      "tier": "A",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (0)",
-      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "seanboi93"
-    },
-    {
-      "id": "407380630185",
-      "title": "Pokemon TCG Mega Evolution Delta Reign Booster Box Factory Sealed 36 Packs",
-      "productUrl": "https://www.ebay.com/itm/407380630185",
-      "imageUrl": "https://i.ebayimg.com/images/g/GzgAAeSwP~RrAogs/s-l800.jpg",
-      "price": 206,
-      "shipping": 10.5,
-      "landedPrice": 216.5,
-      "setCode": "ME06",
-      "setName": "Delta Reign",
-      "tier": "A",
-      "formatId": "BOOSTER_BOX",
+      "formatId": "COLLECTION_BOX",
       "blockCode": "LOW_FEEDBACK_RISK",
       "blockBadge": "LOW SELLER 90.9%",
       "blockReason": "Seller feedback (90.9%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "shoplolis"
+      "sellerUsername": "empirecardcollective"
     },
     {
       "id": "257923523018",
@@ -16029,40 +16046,6 @@
       "sellerUsername": "jwineburg2011"
     },
     {
-      "id": "920301546830",
-      "title": "Pokemon Unova Heavy Hitters Premium Collection Black Bolt White Flare Sealed",
-      "productUrl": "https://www.ebay.com/itm/920301546830",
-      "imageUrl": "https://i.ebayimg.com/images/g/1oYAAeSwaRVrMoI1/s-l800.jpg",
-      "price": 119.99,
-      "shipping": 4.99,
-      "landedPrice": 124.98,
-      "setCode": "SV10.5",
-      "setName": "Black Bolt & White Flare",
-      "tier": "A",
-      "formatId": "COLLECTION_BOX",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "LOW SELLER 90.5%",
-      "blockReason": "Seller feedback (90.5%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "bloxverseshop"
-    },
-    {
-      "id": "377713668203",
-      "title": "Pokemon TCG Paldean Fates Great Tusk Premium Collection Box Factory Sealed",
-      "productUrl": "https://www.ebay.com/itm/377713668203",
-      "imageUrl": "https://i.ebayimg.com/images/g/3PQAAeSwWiJrF2TK/s-l800.jpg",
-      "price": 300,
-      "shipping": 0,
-      "landedPrice": 300,
-      "setCode": "SV04.5",
-      "setName": "Paldean Fates",
-      "tier": "A",
-      "formatId": "COLLECTION_BOX",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "LOW SELLER 88.9%",
-      "blockReason": "Seller feedback (88.9%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "empirecardcollective"
-    },
-    {
       "id": "900182711262",
       "title": "「US SELLER」Pokemon Black Bolt & White Flare Jumbo Booster Box Bundle CN Sealed",
       "productUrl": "https://www.ebay.com/itm/900182711262",
@@ -16080,21 +16063,21 @@
       "sellerUsername": "ig_slabspaceirvine"
     },
     {
-      "id": "267785361298",
-      "title": "Pokemon TCG Chaos Rising Elite Trainer Box ETB DICE SET FACTORY SEALED 20 TOTAL ",
-      "productUrl": "https://www.ebay.com/itm/267785361298",
-      "imageUrl": "https://i.ebayimg.com/images/g/UwQAAeSwkOJqqFgX/s-l800.jpg",
-      "price": 24.99,
-      "shipping": 0,
-      "landedPrice": 24.99,
-      "setCode": "ME04",
-      "setName": "Chaos Rising",
-      "tier": "B",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "OPEN_NO_PACKS",
-      "blockBadge": "PROMO / ACCESSORY ONLY",
-      "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon TCG Chaos Rising Elite Trainer Box ETB DICE SET FACTORY SEALED 2\")",
-      "sellerUsername": "1upization"
+      "id": "920301546830",
+      "title": "Pokemon Unova Heavy Hitters Premium Collection Black Bolt White Flare Sealed",
+      "productUrl": "https://www.ebay.com/itm/920301546830",
+      "imageUrl": "https://i.ebayimg.com/images/g/1oYAAeSwaRVrMoI1/s-l800.jpg",
+      "price": 119.99,
+      "shipping": 4.99,
+      "landedPrice": 124.98,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "tier": "A",
+      "formatId": "COLLECTION_BOX",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "LOW SELLER 90.5%",
+      "blockReason": "Seller feedback (90.5%) is below PokéSniper's 92% sealed authenticity threshold.",
+      "sellerUsername": "bloxverseshop"
     },
     {
       "id": "168954224219",
@@ -16114,21 +16097,21 @@
       "sellerUsername": "collectors_cove1"
     },
     {
-      "id": "167421958803",
-      "title": "Pokemon Scarlet & Violet Journey Together Enhanced Booster box 36 pack sealed",
-      "productUrl": "https://www.ebay.com/itm/167421958803",
-      "imageUrl": "https://i.ebayimg.com/images/g/LNUAAeSwuIVn7NTC/s-l800.jpg",
-      "price": 320,
-      "shipping": 31.93,
-      "landedPrice": 351.93,
-      "setCode": "SV09",
-      "setName": "Journey Together",
+      "id": "267785361298",
+      "title": "Pokemon TCG Chaos Rising Elite Trainer Box ETB DICE SET FACTORY SEALED 20 TOTAL ",
+      "productUrl": "https://www.ebay.com/itm/267785361298",
+      "imageUrl": "https://i.ebayimg.com/images/g/UwQAAeSwkOJqqFgX/s-l800.jpg",
+      "price": 24.99,
+      "shipping": 0,
+      "landedPrice": 24.99,
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
       "tier": "B",
-      "formatId": "BOOSTER_BOX",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "LOW SELLER 0%",
-      "blockReason": "Seller feedback (0%) is below PokéSniper's 92% sealed authenticity threshold.",
-      "sellerUsername": "southwick671"
+      "formatId": "STANDARD_ETB",
+      "blockCode": "OPEN_NO_PACKS",
+      "blockBadge": "PROMO / ACCESSORY ONLY",
+      "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon TCG Chaos Rising Elite Trainer Box ETB DICE SET FACTORY SEALED 2\")",
+      "sellerUsername": "1upization"
     },
     {
       "id": "388235025864",
@@ -16148,21 +16131,38 @@
       "sellerUsername": "shdur_9993"
     },
     {
-      "id": "800711829472",
-      "title": "Pokemon Chaos Rising Booster Bundle Brand New Factory Sealed",
-      "productUrl": "https://www.ebay.com/itm/800711829472",
-      "imageUrl": "https://i.ebayimg.com/images/g/mbsAAeSwV~VqtdDb/s-l800.jpg",
-      "price": 39,
+      "id": "307348480496",
+      "title": "Pokemon TCG Scarlet & Violet Chaos Rising Booster Box Sealed 36 Packs",
+      "productUrl": "https://www.ebay.com/itm/307348480496",
+      "imageUrl": "https://i.ebayimg.com/images/g/uaUAAeSw8ZRrKtpO/s-l800.jpg",
+      "price": 199.99,
       "shipping": 0,
-      "landedPrice": 39,
+      "landedPrice": 199.99,
       "setCode": "ME04",
       "setName": "Chaos Rising",
       "tier": "B",
-      "formatId": "BOOSTER_BUNDLE",
+      "formatId": "BOOSTER_BOX",
       "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (2)",
-      "blockReason": "Unverified burner/new seller (2 feedback) blocked for sealed box safety.",
-      "sellerUsername": "suppliesnw"
+      "blockBadge": "0-FEEDBACK RISK (0)",
+      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
+      "sellerUsername": "primepick-sj"
+    },
+    {
+      "id": "167421958803",
+      "title": "Pokemon Scarlet & Violet Journey Together Enhanced Booster box 36 pack sealed",
+      "productUrl": "https://www.ebay.com/itm/167421958803",
+      "imageUrl": "https://i.ebayimg.com/images/g/LNUAAeSwuIVn7NTC/s-l800.jpg",
+      "price": 320,
+      "shipping": 31.93,
+      "landedPrice": 351.93,
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "tier": "B",
+      "formatId": "BOOSTER_BOX",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "LOW SELLER 0%",
+      "blockReason": "Seller feedback (0%) is below PokéSniper's 92% sealed authenticity threshold.",
+      "sellerUsername": "southwick671"
     },
     {
       "id": "820104604186",
@@ -16199,38 +16199,21 @@
       "sellerUsername": "jeals-84"
     },
     {
-      "id": "307348480496",
-      "title": "Pokemon TCG Scarlet & Violet Chaos Rising Booster Box Sealed 36 Packs",
-      "productUrl": "https://www.ebay.com/itm/307348480496",
-      "imageUrl": "https://i.ebayimg.com/images/g/uaUAAeSw8ZRrKtpO/s-l800.jpg",
-      "price": 199.99,
+      "id": "800711829472",
+      "title": "Pokemon Chaos Rising Booster Bundle Brand New Factory Sealed",
+      "productUrl": "https://www.ebay.com/itm/800711829472",
+      "imageUrl": "https://i.ebayimg.com/images/g/mbsAAeSwV~VqtdDb/s-l800.jpg",
+      "price": 39,
       "shipping": 0,
-      "landedPrice": 199.99,
+      "landedPrice": 39,
       "setCode": "ME04",
       "setName": "Chaos Rising",
       "tier": "B",
-      "formatId": "BOOSTER_BOX",
+      "formatId": "BOOSTER_BUNDLE",
       "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (0)",
-      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "primepick-sj"
-    },
-    {
-      "id": "116864545465",
-      "title": "Pokemon Scarlet Violet Temporal Forces Elite Trainer Box-NON SEALED BOX-SEE PICS",
-      "productUrl": "https://www.ebay.com/itm/116864545465",
-      "imageUrl": "https://i.ebayimg.com/images/g/fAIAAeSwiC1pDCGS/s-l800.jpg",
-      "price": 50,
-      "shipping": 0,
-      "landedPrice": 50,
-      "setCode": "SV05",
-      "setName": "Temporal Forces",
-      "tier": "C",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "OPEN_NO_PACKS",
-      "blockBadge": "OPEN · USED",
-      "blockReason": "Listing condition is \"Used\" instead of Factory Sealed New",
-      "sellerUsername": "almost_batman"
+      "blockBadge": "0-FEEDBACK RISK (2)",
+      "blockReason": "Unverified burner/new seller (2 feedback) blocked for sealed box safety.",
+      "sellerUsername": "suppliesnw"
     },
     {
       "id": "178515319628",
@@ -16284,6 +16267,23 @@
       "sellerUsername": "jwineburg2011"
     },
     {
+      "id": "178417973212",
+      "title": "Pokemon Perfect Order Sealed Booster Bundle Box Factory Sealed",
+      "productUrl": "https://www.ebay.com/itm/178417973212",
+      "imageUrl": "https://i.ebayimg.com/images/g/mTkAAeSw2DJqg5tu/s-l800.jpg",
+      "price": 39,
+      "shipping": 0,
+      "landedPrice": 39,
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "tier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "0-FEEDBACK RISK (0)",
+      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
+      "sellerUsername": "zayed33"
+    },
+    {
       "id": "167423641386",
       "title": "Pokemon TCG Stellar Crown Booster Box & Elite Trainer COMBO Sealed",
       "productUrl": "https://www.ebay.com/itm/167423641386",
@@ -16318,23 +16318,6 @@
       "sellerUsername": "zymoon"
     },
     {
-      "id": "178417973212",
-      "title": "Pokemon Perfect Order Sealed Booster Bundle Box Factory Sealed",
-      "productUrl": "https://www.ebay.com/itm/178417973212",
-      "imageUrl": "https://i.ebayimg.com/images/g/mTkAAeSw2DJqg5tu/s-l800.jpg",
-      "price": 39,
-      "shipping": 0,
-      "landedPrice": 39,
-      "setCode": "ME03",
-      "setName": "Perfect Order",
-      "tier": "C",
-      "formatId": "BOOSTER_BUNDLE",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (0)",
-      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "zayed33"
-    },
-    {
       "id": "900202533926",
       "title": "Pokemon Mega Evolution Perfect Order Factory Sealed 36 Pack Booster Box",
       "productUrl": "https://www.ebay.com/itm/900202533926",
@@ -16361,6 +16344,40 @@
       "landedPrice": 189.99,
       "setCode": "ME03",
       "setName": "Perfect Order",
+      "tier": "C",
+      "formatId": "BOOSTER_BOX",
+      "blockCode": "LOW_FEEDBACK_RISK",
+      "blockBadge": "0-FEEDBACK RISK (0)",
+      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
+      "sellerUsername": "primepick-sj"
+    },
+    {
+      "id": "116864545465",
+      "title": "Pokemon Scarlet Violet Temporal Forces Elite Trainer Box-NON SEALED BOX-SEE PICS",
+      "productUrl": "https://www.ebay.com/itm/116864545465",
+      "imageUrl": "https://i.ebayimg.com/images/g/fAIAAeSwiC1pDCGS/s-l800.jpg",
+      "price": 50,
+      "shipping": 0,
+      "landedPrice": 50,
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "tier": "C",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "OPEN_NO_PACKS",
+      "blockBadge": "OPEN · USED",
+      "blockReason": "Listing condition is \"Used\" instead of Factory Sealed New",
+      "sellerUsername": "almost_batman"
+    },
+    {
+      "id": "307340801910",
+      "title": "Pokemon TCG Scarlet & Violet Stellar Crown Booster Box 36 Packs Factory Sealed",
+      "productUrl": "https://www.ebay.com/itm/307340801910",
+      "imageUrl": "https://i.ebayimg.com/images/g/bIAAAeSwko5rJG6S/s-l800.jpg",
+      "price": 199.99,
+      "shipping": 0,
+      "landedPrice": 199.99,
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
       "tier": "C",
       "formatId": "BOOSTER_BOX",
       "blockCode": "LOW_FEEDBACK_RISK",
@@ -16454,23 +16471,6 @@
       "sellerUsername": "schri-64"
     },
     {
-      "id": "307340801910",
-      "title": "Pokemon TCG Scarlet & Violet Stellar Crown Booster Box 36 Packs Factory Sealed",
-      "productUrl": "https://www.ebay.com/itm/307340801910",
-      "imageUrl": "https://i.ebayimg.com/images/g/bIAAAeSwko5rJG6S/s-l800.jpg",
-      "price": 199.99,
-      "shipping": 0,
-      "landedPrice": 199.99,
-      "setCode": "SV07",
-      "setName": "Stellar Crown",
-      "tier": "C",
-      "formatId": "BOOSTER_BOX",
-      "blockCode": "LOW_FEEDBACK_RISK",
-      "blockBadge": "0-FEEDBACK RISK (0)",
-      "blockReason": "Unverified burner/new seller (0 feedback) blocked for sealed box safety.",
-      "sellerUsername": "primepick-sj"
-    },
-    {
       "id": "287699809781",
       "title": "Pokemon TCG Scarlet & Violet Obsidian Flames Booster Bundle 🔥 SEALED 🔥",
       "productUrl": "https://www.ebay.com/itm/287699809781",
@@ -16486,6 +16486,74 @@
       "blockBadge": "0-FEEDBACK RISK (1)",
       "blockReason": "Unverified burner/new seller (1 feedback) blocked for sealed box safety.",
       "sellerUsername": "colladoa"
+    },
+    {
+      "id": "366116394378",
+      "title": "Pokemon Prismatic Evolutions ETB Elite Trainer Box EMPTY (No Packs) ",
+      "productUrl": "https://www.ebay.com/itm/366116394378",
+      "imageUrl": "https://i.ebayimg.com/images/g/0f8AAeSwAX1pYv08/s-l800.jpg",
+      "price": 25,
+      "shipping": 0,
+      "landedPrice": 25,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "tier": "S",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "OPEN_NO_PACKS",
+      "blockBadge": "OPEN · No/Partial Packs",
+      "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon Prismatic Evolutions ETB Elite Trainer Box EMPTY (No Packs)\")",
+      "sellerUsername": "spototheshow"
+    },
+    {
+      "id": "187898524642",
+      "title": "Opened Pokemon Prismatic Evolutions Elite Trainer Box Without Promo NO Packs",
+      "productUrl": "https://www.ebay.com/itm/187898524642",
+      "imageUrl": "https://i.ebayimg.com/images/g/Uy8AAeSwng5pVKfQ/s-l800.jpg",
+      "price": 20,
+      "shipping": 20,
+      "landedPrice": 40,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "tier": "S",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "OPEN_NO_PACKS",
+      "blockBadge": "OPEN · No/Partial Packs",
+      "blockReason": "Excluded open/empty/no-pack listing (\"Opened Pokemon Prismatic Evolutions Elite Trainer Box Without Promo NO P\")",
+      "sellerUsername": "superbo-7708"
+    },
+    {
+      "id": "820116266927",
+      "title": "Opened Pokemon Prismatic Evolutions Elite Trainer Box (ETB)  NO PACKS",
+      "productUrl": "https://www.ebay.com/itm/820116266927",
+      "imageUrl": "https://i.ebayimg.com/images/g/N6kAAeSwJYxqpKBw/s-l800.jpg",
+      "price": 10,
+      "shipping": 0,
+      "landedPrice": 10,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "tier": "S",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "OPEN_NO_PACKS",
+      "blockBadge": "OPEN · No/Partial Packs",
+      "blockReason": "Excluded open/empty/no-pack listing (\"Opened Pokemon Prismatic Evolutions Elite Trainer Box (ETB)  NO PACKS\")",
+      "sellerUsername": "cambercards"
+    },
+    {
+      "id": "198873708783",
+      "title": "Empty ETB. No packs or promo. Pokémon TCG Scarlet & Violet Prismatic Evolutions ",
+      "productUrl": "https://www.ebay.com/itm/198873708783",
+      "imageUrl": "https://i.ebayimg.com/images/g/WSEAAeSwnqprI0A0/s-l800.jpg",
+      "price": 10,
+      "shipping": 0,
+      "landedPrice": 10,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "tier": "S",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "OPEN_NO_PACKS",
+      "blockBadge": "OPEN · No/Partial Packs",
+      "blockReason": "Excluded open/empty/no-pack listing (\"Empty ETB. No packs or promo. Pokémon TCG Scarlet & Violet Prismatic Evo\")",
+      "sellerUsername": "flamingdiamonds"
     },
     {
       "id": "327413789772",
@@ -16537,74 +16605,6 @@
       "blockBadge": "EMPTY BOX",
       "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon TCG S&V Destined Rivals ETB Storage EMPTY Box (a)\")",
       "sellerUsername": "bitterblossom-games"
-    },
-    {
-      "id": "920150733249",
-      "title": "Pokemon TCG S&V Destined Rivals ETB Storage EMPTY Box (b)",
-      "productUrl": "https://www.ebay.com/itm/920150733249",
-      "imageUrl": "https://i.ebayimg.com/images/g/xHwAAeSwJVlq-7BU/s-l800.jpg",
-      "price": 14.99,
-      "shipping": 7.99,
-      "landedPrice": 22.98,
-      "setCode": "SV10",
-      "setName": "Destined Rivals",
-      "tier": "A",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "EMPTY_BOX",
-      "blockBadge": "EMPTY BOX",
-      "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon TCG S&V Destined Rivals ETB Storage EMPTY Box (b)\")",
-      "sellerUsername": "bitterblossom-games"
-    },
-    {
-      "id": "920150733869",
-      "title": "Pokemon TCG S&V Destined Rivals ETB Storage EMPTY Box (c)",
-      "productUrl": "https://www.ebay.com/itm/920150733869",
-      "imageUrl": "https://i.ebayimg.com/images/g/w3UAAeSwGEVq-7GN/s-l800.jpg",
-      "price": 14.99,
-      "shipping": 7.99,
-      "landedPrice": 22.98,
-      "setCode": "SV10",
-      "setName": "Destined Rivals",
-      "tier": "A",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "EMPTY_BOX",
-      "blockBadge": "EMPTY BOX",
-      "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon TCG S&V Destined Rivals ETB Storage EMPTY Box (c)\")",
-      "sellerUsername": "bitterblossom-games"
-    },
-    {
-      "id": "920150735415",
-      "title": "Pokemon TCG S&V Destined Rivals ETB Storage EMPTY Box (d)",
-      "productUrl": "https://www.ebay.com/itm/920150735415",
-      "imageUrl": "https://i.ebayimg.com/images/g/Qq4AAeSwJzhq-7G2/s-l800.jpg",
-      "price": 14.99,
-      "shipping": 7.99,
-      "landedPrice": 22.98,
-      "setCode": "SV10",
-      "setName": "Destined Rivals",
-      "tier": "A",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "EMPTY_BOX",
-      "blockBadge": "EMPTY BOX",
-      "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon TCG S&V Destined Rivals ETB Storage EMPTY Box (d)\")",
-      "sellerUsername": "bitterblossom-games"
-    },
-    {
-      "id": "227633700671",
-      "title": "Pokemon TCG Destined Rivals ETB Storage Box Empty Box + Empty Deck box",
-      "productUrl": "https://www.ebay.com/itm/227633700671",
-      "imageUrl": "https://i.ebayimg.com/images/g/Gu0AAeSwxPdrCGnP/s-l800.jpg",
-      "price": 9.99,
-      "shipping": 0,
-      "landedPrice": 9.99,
-      "setCode": "SV10",
-      "setName": "Destined Rivals",
-      "tier": "A",
-      "formatId": "STANDARD_ETB",
-      "blockCode": "EMPTY_BOX",
-      "blockBadge": "EMPTY BOX",
-      "blockReason": "Excluded open/empty/no-pack listing (\"Pokemon TCG Destined Rivals ETB Storage Box Empty Box + Empty Deck box\")",
-      "sellerUsername": "brickfanatics1"
     }
   ]
 }
