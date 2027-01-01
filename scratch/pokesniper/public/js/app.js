@@ -15,6 +15,7 @@ const state = {
   modalSetCode: null,
   filters: {
     q: '',
+    marketplace: 'ALL',
     tier: 'ALL',
     setCode: 'ALL',
     formatId: 'ALL',
@@ -24,6 +25,20 @@ const state = {
     sort: 'score-desc'
   }
 };
+
+function mktBadgeClass(mkt) {
+  const m = String(mkt || '').toLowerCase();
+  if (m.includes('posh')) return 'mkt-badge-poshmark';
+  if (m.includes('merc')) return 'mkt-badge-mercari';
+  if (m.includes('depop')) return 'mkt-badge-depop';
+  return 'mkt-badge-ebay';
+}
+
+function mktShortLabel(mkt) {
+  const m = String(mkt || '');
+  if (m.toLowerCase().includes('ebay')) return 'eBay';
+  return m || 'eBay';
+}
 
 function fmtUsd(val) {
   const n = Number(val);
@@ -80,7 +95,7 @@ async function fetchAllData() {
     const dot = document.getElementById('api-dot');
     const txt = document.getElementById('api-status-text');
     dot.classList.toggle('online', Boolean(health.ebayConfigured));
-    txt.textContent = health.ebayConfigured ? 'EBAY LIVE :8767' : 'OFFLINE CACHE';
+    txt.textContent = health.ebayConfigured ? '4-MKT LIVE :8767' : 'OFFLINE CACHE';
 
     populateDropdowns();
     renderAll();
@@ -135,10 +150,18 @@ function renderKpisAndBadges() {
   const kpis = state.radarData.kpis || {};
   const totalRadar = state.tiersData.totalRadarCount || 0;
   const blockedTotal = state.tiersData.totalBlockedCount || 0;
+  const mc = state.tiersData.marketplaceCounts || {};
 
   document.getElementById('badge-tier-radar').textContent = totalRadar;
   document.getElementById('badge-grid-radar').textContent = totalRadar;
   document.getElementById('badge-junk-count').textContent = blockedTotal;
+
+  const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+  setTxt('mkt-cnt-all', `(${totalRadar})`);
+  setTxt('mkt-cnt-ebay', `(${mc['eBay US'] || 0})`);
+  setTxt('mkt-cnt-posh', `(${mc['Poshmark'] || 0})`);
+  setTxt('mkt-cnt-merc', `(${mc['Mercari'] || 0})`);
+  setTxt('mkt-cnt-depop', `(${mc['Depop'] || 0})`);
 
   document.getElementById('kpi-radar-total').textContent = totalRadar;
   document.getElementById('kpi-sub-msrp').textContent = kpis.subMsrpCount ?? 0;
@@ -175,9 +198,10 @@ function renderTierList() {
   const ftbody = document.getElementById('format-priority-tbody');
   ftbody.innerHTML = formats.map(f => {
     const hasLive = f.radarCount > 0;
+    const mktTag = mktShortLabel(f.bestMarketplace);
     const directLinkHtml = hasLive && f.bestProductUrl
       ? `<a href="${esc(f.bestProductUrl)}" target="_blank" rel="noopener" class="direct-buy-chip" onclick="event.stopPropagation();" title="${esc(f.bestTitle)}">
-           <i class="fa-solid fa-cart-shopping"></i> From ${fmtUsd(f.bestLandedPrice)} landed · Buy/Offer ↗
+           <span class="mkt-badge ${mktBadgeClass(f.bestMarketplace)}">${esc(mktTag)}</span> From ${fmtUsd(f.bestLandedPrice)} landed · Buy/Offer ↗
          </a>`
       : `<a href="${esc(f.huntLinks.ebayBestOffer)}" target="_blank" rel="noopener" class="hunt-pill offer" onclick="event.stopPropagation();">
            Hunt Best Offers ↗
@@ -220,8 +244,8 @@ function renderTierList() {
         : `<span class="muted mono" style="font-size:10.5px;">${s.isSpecialSet ? 'Special Set' : 'Mainline'} · ${s.releaseYear}</span>`;
 
       const bestDealHtml = hasLive && s.bestDeal
-        ? `<a href="${esc(s.bestDeal.productUrl)}" target="_blank" rel="noopener" class="direct-buy-chip" onclick="event.stopPropagation();" title="${esc(s.bestDeal.title)}">
-             ${esc(s.bestDeal.formatShort)}: ${fmtUsd(s.bestDeal.landedPrice)} ${s.bestDeal.acceptsBestOffer ? '· Offer ↗' : '· Buy ↗'}
+        ? `<a href="${esc(s.bestDeal.productUrl)}" target="_blank" rel="noopener" class="direct-buy-chip" onclick="event.stopPropagation();" title="[${esc(s.bestDeal.marketplace)}] ${esc(s.bestDeal.title)}">
+             <span class="mkt-badge ${mktBadgeClass(s.bestDeal.marketplace)}">${esc(mktShortLabel(s.bestDeal.marketplace))}</span> ${esc(s.bestDeal.formatShort)}: ${fmtUsd(s.bestDeal.landedPrice)} ${s.bestDeal.acceptsBestOffer ? '· Offer ↗' : '· Buy ↗'}
            </a>`
         : `<button class="btn btn-sm btn-ghost" data-open-hunt="${esc(s.code)}" onclick="event.stopPropagation();">
              <i class="fa-solid fa-bolt text-amber"></i> 1-Click Snipe Links
@@ -287,10 +311,11 @@ function renderTierList() {
   });
 }
 
-function applyFilterAndJump({ tier = 'ALL', setCode = 'ALL', formatId = 'ALL' }) {
+function applyFilterAndJump({ tier = 'ALL', setCode = 'ALL', formatId = 'ALL', marketplace = 'ALL' }) {
   state.filters.tier = tier;
   state.filters.setCode = setCode;
   state.filters.formatId = formatId;
+  state.filters.marketplace = marketplace;
   state.filters.verdict = 'ALL';
   state.filters.q = '';
 
@@ -298,11 +323,20 @@ function applyFilterAndJump({ tier = 'ALL', setCode = 'ALL', formatId = 'ALL' })
   document.getElementById('filter-tier').value = tier;
   document.getElementById('filter-set').value = setCode;
   document.getElementById('filter-format').value = formatId;
+  const mSel = document.getElementById('filter-marketplace');
+  if (mSel) mSel.value = marketplace;
+  syncMarketPillUi();
   document.getElementById('filter-verdict').value = 'ALL';
 
   switchTab('radar');
   renderRadarGrid();
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function syncMarketPillUi() {
+  document.querySelectorAll('.mkt-filter-pill').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.mkt === state.filters.marketplace);
+  });
 }
 
 function getFilteredRadarItems() {
@@ -314,6 +348,7 @@ function getFilteredRadarItems() {
   let list = base;
   const f = state.filters;
 
+  if (f.marketplace && f.marketplace !== 'ALL') list = list.filter(i => (i.marketplace || 'eBay US') === f.marketplace);
   if (f.tier !== 'ALL') list = list.filter(i => i.setTier === f.tier);
   if (f.setCode !== 'ALL') list = list.filter(i => i.setCode === f.setCode);
   if (f.formatId !== 'ALL') list = list.filter(i => i.formatId === f.formatId);
@@ -326,6 +361,7 @@ function getFilteredRadarItems() {
       i.setName.toLowerCase().includes(q) ||
       i.setCode.toLowerCase().includes(q) ||
       i.formatName.toLowerCase().includes(q) ||
+      (i.marketplace || '').toLowerCase().includes(q) ||
       (i.sellerUsername || '').toLowerCase().includes(q)
     );
   }
@@ -345,12 +381,13 @@ function renderRadarGrid() {
   const grid = document.getElementById('radar-grid');
   const banner = document.getElementById('active-filter-banner');
 
-  const hasFilter = state.filters.tier !== 'ALL' || state.filters.setCode !== 'ALL' ||
+  const hasFilter = state.filters.marketplace !== 'ALL' || state.filters.tier !== 'ALL' || state.filters.setCode !== 'ALL' ||
     state.filters.formatId !== 'ALL' || state.filters.verdict !== 'ALL' ||
     state.filters.bestOfferOnly || Boolean(state.filters.q.trim());
 
   if (hasFilter) {
     const parts = [];
+    if (state.filters.marketplace !== 'ALL') parts.push(state.filters.marketplace);
     if (state.filters.tier !== 'ALL') parts.push(`Tier ${state.filters.tier}`);
     if (state.filters.setCode !== 'ALL') parts.push(`Set #${state.filters.setCode}`);
     if (state.filters.formatId !== 'ALL') parts.push(`Format ${state.filters.formatId}`);
@@ -379,45 +416,51 @@ function renderRadarGrid() {
   }
 
   grid.innerHTML = items.map(item => {
-    const shipText = item.shipping > 0 ? `${fmtUsd(item.price)} + ${fmtUsd(item.shipping)} ship` : `${fmtUsd(item.price)} · FREE ship`;
+    const shipPrefix = item.shippingEstimated ? '~' : '';
+    const shipSuffix = item.shippingEstimated ? ' est. ship' : ' ship';
+    const shipText = item.shipping > 0
+      ? `${fmtUsd(item.price)} + ${shipPrefix}${fmtUsd(item.shipping)}${shipSuffix}`
+      : `${fmtUsd(item.price)} · FREE ship`;
     const mktClass = item.vsMarketPct <= -8 ? 'text-green' : (item.vsMarketPct <= 0 ? 'text-teal' : 'text-amber');
     const msrpClass = item.vsMsrpPct <= 0 ? 'text-green' : 'muted';
     const imgHtml = item.imageUrl
       ? `<img src="${esc(item.imageUrl)}" alt="${esc(item.setName)}" loading="lazy" />`
       : `<i class="fa-solid fa-box-open text-teal" style="font-size:26px;"></i>`;
 
+    const mktLabel = mktShortLabel(item.marketplace);
     const offerBanner = item.acceptsBestOffer && item.recommendedOffer
       ? `<div class="snipe-offer-hint">
-           <span><i class="fa-solid fa-hand-holding-dollar"></i> <strong>Best Offer Active</strong> — Target Offer:</span>
+           <span><i class="fa-solid fa-hand-holding-dollar"></i> <strong>Make Offer Active</strong> — Target Offer:</span>
            <span class="mono"><strong>${fmtUsd(item.recommendedOffer)}</strong></span>
          </div>`
       : '';
 
     const ctaBtnClass = item.acceptsBestOffer ? 'btn btn-offer btn-main-cta' : 'btn btn-buy btn-main-cta';
     const ctaBtnLabel = item.acceptsBestOffer
-      ? `<i class="fa-solid fa-bolt"></i> Offer / Buy on eBay ↗`
-      : `<i class="fa-solid fa-cart-shopping"></i> Buy Now (${fmtUsd(item.landedPrice)}) ↗`;
+      ? `<i class="fa-solid fa-bolt"></i> Offer / Buy on ${esc(mktLabel)} ↗`
+      : `<i class="fa-solid fa-cart-shopping"></i> Buy on ${esc(mktLabel)} (${fmtUsd(item.landedPrice)}) ↗`;
 
     return `
       <article class="snipe-card">
         <div>
           <div class="snipe-card-top">
-            <a href="${esc(item.productUrl)}" target="_blank" rel="noopener" class="snipe-thumb-link" title="Open direct product sales page">
+            <a href="${esc(item.productUrl)}" target="_blank" rel="noopener" class="snipe-thumb-link" title="Open direct ${esc(mktLabel)} product sales page">
               ${imgHtml}
             </a>
             <div class="snipe-info">
               <div class="snipe-badges-row">
                 <span class="tier-pill tier-${esc(item.setTier)}">${esc(item.setTier)}</span>
+                <span class="mkt-badge ${mktBadgeClass(item.marketplace)}">${esc(mktLabel)}</span>
                 <span class="verdict-chip verdict-${esc(item.verdict)}">${esc(item.verdictLabel)}</span>
                 <span class="mono muted" style="font-size:11px;">#${esc(item.setCode)}</span>
               </div>
-              <a href="${esc(item.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link" title="Open live product sales page to buy or offer">
+              <a href="${esc(item.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link" title="Open live ${esc(mktLabel)} listing page to buy or offer">
                 ${esc(item.title)}
               </a>
               <div class="snipe-seller">
                 <span><i class="fa-solid fa-box"></i> ${esc(item.formatShort)}</span>
                 <span>·</span>
-                <span><i class="fa-solid fa-user-check"></i> ${esc(item.sellerUsername)} (${item.sellerFeedbackPct}%)</span>
+                <span><i class="fa-solid fa-store"></i> ${esc(item.sellerUsername)}${item.marketplace === 'eBay US' ? ` (${item.sellerFeedbackPct}%)` : ''}</span>
               </div>
             </div>
           </div>
@@ -602,7 +645,7 @@ async function triggerLiveScan(setCode = null) {
   } finally {
     btn.disabled = false;
     icon.classList.remove('fa-spin');
-    lbl.textContent = 'Scan Live eBay';
+    lbl.textContent = 'Reload All Snipes';
   }
 }
 
@@ -637,6 +680,7 @@ async function restoreFromJunk(id) {
 function resetAllFilters() {
   state.filters = {
     q: '',
+    marketplace: 'ALL',
     tier: 'ALL',
     setCode: 'ALL',
     formatId: 'ALL',
@@ -646,6 +690,9 @@ function resetAllFilters() {
     sort: 'score-desc'
   };
   document.getElementById('radar-search').value = '';
+  const mSel = document.getElementById('filter-marketplace');
+  if (mSel) mSel.value = 'ALL';
+  syncMarketPillUi();
   document.getElementById('filter-tier').value = 'ALL';
   document.getElementById('filter-set').value = 'ALL';
   document.getElementById('filter-format').value = 'ALL';
@@ -672,6 +719,22 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('radar-search').addEventListener('input', e => {
     state.filters.q = e.target.value;
     renderRadarGrid();
+  });
+  const mktSel = document.getElementById('filter-marketplace');
+  if (mktSel) {
+    mktSel.addEventListener('change', e => {
+      state.filters.marketplace = e.target.value;
+      syncMarketPillUi();
+      renderRadarGrid();
+    });
+  }
+  document.querySelectorAll('.mkt-filter-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.filters.marketplace = btn.dataset.mkt;
+      if (mktSel) mktSel.value = btn.dataset.mkt;
+      syncMarketPillUi();
+      renderRadarGrid();
+    });
   });
   document.getElementById('filter-tier').addEventListener('change', e => {
     state.filters.tier = e.target.value;

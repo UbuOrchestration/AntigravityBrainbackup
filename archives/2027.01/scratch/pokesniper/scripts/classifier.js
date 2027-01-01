@@ -14,9 +14,9 @@ const { SEALED_FORMATS, MODERN_SETS, getFormatById } = require('./catalog');
 const OPEN_OR_EMPTY_PATTERNS = [
   { re: /\b(no\s+packs?|without\s+packs?|packs?\s+not\s+included|packs?\s+removed|no\s+booster\s+packs?|0\s+packs?|with\s+[1-3]\s+pok[eé]mon\s+packs?)\b/i, code: 'OPEN_NO_PACKS', label: 'OPEN · No/Partial Packs' },
   { re: /\b(empty\s+box|empty\s+etb|empty\s+tin|empty\s+case|empty\s+display|box\s+only|storage\s+box\s+only|etb\s+box\s+only)\b/i, code: 'EMPTY_BOX', label: 'EMPTY BOX' },
-  { re: /\b(sleeves?\s+(and\s+dice\s+)?only|dice\s+only|dice\s+set|damage\s+counters?|65\s+sleeves|card\s+sleeves\s+pack|energy\s+cards?\s+pack|accessories\s+only|dividers?\s+only|player'?s?\s+guide(\s+only)?|binder\s+only|poster\s+only|playmat\s+only|coins?\s+only|promo\s+card(\s+only)?|promo\s+only|no\s+promo|black\s+star\s+promo|\bsvp\s*\d+|\bpromo\s+svp\d*)\b/i, code: 'OPEN_NO_PACKS', label: 'PROMO / ACCESSORY ONLY' },
+  { re: /\b(sleeves?\s+(and\s+dice\s+)?only|dice\s+only|dice\s+set|damage\s+counters?|65\s+sleeves|card\s+sleeves\s+pack|energy\s+cards?\s+pack|accessories\s+only|dividers?\s+only|player'?s?\s+guide(\s+only)?|binder\s+only|poster\s+only|playmat\s+only|coins?\s+only|promo\s+card(\s+only)?|promo\s+holo|promo\s+only|no\s+promo|black\s+star|from\s+[a-z0-9\s&'-]+\s+(etb|elite\s+trainer\s+box|upc)|\bsvp\s*\d+|\bpromo\s+svp\d*)\b/i, code: 'OPEN_NO_PACKS', label: 'PROMO / ACCESSORY ONLY' },
   { re: /\b(opened|open\s+box|unsealed|resealed|ripped\s+seal|torn\s+seal|broken\s+seal|with\s+rip|small\s+rip|small\s+tear|minor\s+tear|with\s+tear|tear\s+in\s+(plastic|seal|wrap)|damaged\s+seal)\b/i, code: 'OPEN_NO_PACKS', label: 'OPEN / DAMAGED SEAL' },
-  { re: /\b(acrylic\s+case(\s+only)?|protector\s+case\s+only|display\s+case\s+only|pet\s+protector|box\s+protector|magnetic\s+acrylic|no\s+etb\s+included|box\s+not\s+included)\b/i, code: 'EMPTY_BOX', label: 'PROTECTOR CASE ONLY' },
+  { re: /\b(acrylic\s+case\s+only|protector\s+case\s+only|display\s+case\s+only|pet\s+protector|box\s+protector\s+only|magnetic\s+acrylic\s+case|no\s+etb\s+included|box\s+not\s+included)\b/i, code: 'EMPTY_BOX', label: 'PROTECTOR CASE ONLY' },
   { re: /\b(code\s+cards?|digital\s+code|ptcgl|tcg\s+live\s+code|online\s+code)\b/i, code: 'JUNK_NON_SEALED', label: 'DIGITAL CODE CARD' },
   { re: /\b(rip\s*(and|&|n)\s*ship|live\s+break|box\s+break|mystery\s+box|mystery\s+pack|repack|custom\s+pack)\b/i, code: 'JUNK_NON_SEALED', label: 'BREAK / MYSTERY REPACK' }
 ];
@@ -27,8 +27,8 @@ const COUNTERFEIT_KEYWORD_RE = /\b(proxy|replica|reproduction|fan\s*made|custom\
 // 3. Foreign Language Patterns (prevent $38 Korean/Japanese 30-pack boxes from polluting English US MSRP radar)
 const FOREIGN_LANGUAGE_RE = /\b(japanese|korean|chinese|s-chinese|t-chinese|simplified\s+chinese|traditional\s+chinese|thai|indonesian|spanish|french|german|italian|portuguese|jpn\s+ver|kor\s+ver|sv2a|sv4a|sv6a|sv7a|sv8a|sv9a|s12a)\b/i;
 
-// 4. Multi-Unit Wholesale Cases / Lots (exclude from single-box MSRP comparison)
-const MULTI_UNIT_CASE_RE = /\b(sealed\s+case|case\s+of\s+\d+|\d+\s+box\s+case|10\s*box|6\s*box|4\s*box|lot\s+of\s+[2-9]|lot\s+of\s+\d{2}|bundle\s+of\s+[2-9]|set\s+of\s+[2-9]|art\s+set\s+of|[2-9]x\s+|x[2-9]\b|x10\b|pair\s+of\s+etb|both\s+etbs?)\b/i;
+// 4. Multi-Unit Wholesale Cases / Lots / Costco 2-Packs (exclude from single-box MSRP comparison)
+const MULTI_UNIT_CASE_RE = /\b(sealed\s+case|case\s+of\s+\d+|\d+\s+box\s+case|10\s*box|6\s*box|4\s*box|10\s*lots?|\blot\b|2[\s-]*pack|two[\s-]*pack|selling\s+both|w\/\s*booster\s+bundle|\+\s*booster\s+bundle|and\s+booster\s+bundle|booster\s+bundles\b|lot\s+of\s+[2-9]|lot\s+of\s+\d{2}|bundle\s+of\s+[2-9]|set\s+of\s+[2-9]|art\s+set\s+of|[2-9]x\s+|x[2-9]\b|x10\b|pair\s+of\s+etb|both\s+etbs?)\b/i;
 
 // 5. Single Cards / Slabs / Loose 1-Pack Blisters / Multi-Choice Variation Dropdowns
 const SINGLE_CARD_OR_LOOSE_PACK_RE = /\b(psa\s*\d+|bgs\s*\d+|cgc\s*\d+|sgc\s*\d+|tag\s*\d+|graded\s+card|single\s+card|sleeved\s+booster\s+pack|1\s+booster\s+pack|single\s+booster\s+pack|checklane\s+blister|coin\s+blister|3\s+pack\s+blister|three\s+pack\s+blister|mini\s+tin|poke\s*ball\s+tin|build\s*&\s*battle\s+box|build\s+and\s+battle\s+box|half\s+booster\s+box|18\s+packs?|pick\s+your|choose\s+your|you\s+pick|select\s+your)\b/i;
@@ -50,7 +50,7 @@ function detectSealedFormat(title) {
   }
 
   // Check Pokémon Center Exclusive ETB BEFORE Standard ETB
-  if (/\b(pok[eé]mon\s+center)\b/i.test(t) && /\b(elite\s+trainer\s+box|\betb\b)\b/i.test(t)) {
+  if (/\b(pok[eé]mon\s+center|\bpkc\b|\bpc\s+etb\b|\bpc\s+exclusive\b)\b/i.test(t) && /\b(elite\s+trainer\s+box|\betb\b)\b/i.test(t)) {
     return 'PC_ETB';
   }
 
@@ -427,6 +427,7 @@ function classifySealedListing(rawItem, hintedSet = null, userDismissedIds = new
       packs,
       price,
       shipping,
+      shippingEstimated: Boolean(rawItem.shippingEstimated),
       landedPrice,
       pricePerPack,
       msrp,

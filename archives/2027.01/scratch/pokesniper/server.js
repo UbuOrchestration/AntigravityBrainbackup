@@ -82,6 +82,15 @@ function getActiveCache() {
   };
 }
 
+function computeMarketplaceCounts(items) {
+  const counts = { 'eBay US': 0, 'Poshmark': 0, 'Mercari': 0, 'Depop': 0 };
+  for (const it of (items || [])) {
+    const m = it.marketplace || 'eBay US';
+    counts[m] = (counts[m] || 0) + 1;
+  }
+  return counts;
+}
+
 /**
  * Builds the complete Desirability Tier List response with live (#) Snipe Radar availability counts
  * (Open/No-Pack Junk & Counterfeit Traps are strictly excluded from all (#) counts!)
@@ -89,6 +98,7 @@ function getActiveCache() {
 function buildTiersPayload(state) {
   const radar = state.radar || [];
   const blocked = state.blockedJunk || [];
+  const marketplaceCounts = computeMarketplaceCounts(radar);
 
   // 1. Sealed Box / Pack Format Priority Table
   const formatsWithCounts = SEALED_FORMATS.map(fmt => {
@@ -100,6 +110,7 @@ function buildTiersPayload(state) {
       ...fmt,
       radarCount: matching.length,
       bestLandedPrice: bestDeal ? bestDeal.landedPrice : null,
+      bestMarketplace: bestDeal ? bestDeal.marketplace : null,
       bestProductUrl: bestDeal ? bestDeal.productUrl : null,
       bestTitle: bestDeal ? bestDeal.title : null,
       huntLinks: buildHuntLinks(null, fmt)
@@ -144,8 +155,11 @@ function buildTiersPayload(state) {
       bestDeal: bestDeal ? {
         id: bestDeal.id,
         title: bestDeal.title,
+        marketplace: bestDeal.marketplace,
         formatShort: bestDeal.formatShort,
         landedPrice: bestDeal.landedPrice,
+        price: bestDeal.price,
+        shippingEstimated: bestDeal.shippingEstimated,
         pricePerPack: bestDeal.pricePerPack,
         vsMarketPct: bestDeal.vsMarketPct,
         vsMsrpPct: bestDeal.vsMsrpPct,
@@ -180,6 +194,7 @@ function buildTiersPayload(state) {
     scannedAt: state.scannedAt,
     totalRadarCount: radar.length,
     totalBlockedCount: blocked.length,
+    marketplaceCounts,
     formats: formatsWithCounts,
     setTiers: tierGroups,
     allSets: setsWithCounts
@@ -200,6 +215,7 @@ app.get('/api/health', (req, res) => {
     scannedAt: state.scannedAt,
     rawEvaluatedCount: state.rawEvaluatedCount,
     radarCount: state.radar.length,
+    marketplaceCounts: computeMarketplaceCounts(state.radar),
     marketWatchCount: state.marketWatch.length,
     blockedJunkCount: state.blockedJunk.length,
     setsCatalogCount: MODERN_SETS.length,
@@ -220,11 +236,12 @@ app.get('/api/radar', (req, res) => {
     items = [...items, ...state.marketWatch];
   }
 
-  const { tier, setCode, formatId, verdict, bestOfferOnly, starredOnly, q } = req.query;
+  const { tier, setCode, formatId, verdict, marketplace, bestOfferOnly, starredOnly, q } = req.query;
   if (tier && tier !== 'ALL') items = items.filter(i => i.setTier === tier.toUpperCase());
   if (setCode && setCode !== 'ALL') items = items.filter(i => i.setCode.toUpperCase() === setCode.toUpperCase());
   if (formatId && formatId !== 'ALL') items = items.filter(i => i.formatId === formatId);
   if (verdict && verdict !== 'ALL') items = items.filter(i => i.verdict === verdict);
+  if (marketplace && marketplace !== 'ALL') items = items.filter(i => (i.marketplace || '').toLowerCase() === marketplace.toLowerCase());
   if (bestOfferOnly === 'true') items = items.filter(i => i.acceptsBestOffer);
   if (starredOnly === 'true') items = items.filter(i => i.starred);
   if (q && String(q).trim()) {
@@ -247,6 +264,7 @@ app.get('/api/radar', (req, res) => {
     scannedAt: state.scannedAt,
     rawEvaluatedCount: state.rawEvaluatedCount,
     totalRadarCount: state.radar.length,
+    marketplaceCounts: computeMarketplaceCounts(state.radar),
     filteredCount: items.length,
     kpis: {
       totalRadar: state.radar.length,

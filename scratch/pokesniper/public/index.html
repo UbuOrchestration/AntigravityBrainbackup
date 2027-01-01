@@ -66,7 +66,7 @@
       </div>
       <button class="btn btn-primary" id="btn-live-scan" title="Run fresh live eBay US scan across all 23 modern sets">
         <i class="fa-solid fa-satellite-dish" id="scan-icon"></i>
-        <span id="scan-btn-label">Scan Live eBay</span>
+        <span id="scan-btn-label">Reload All Snipes</span>
       </button>
     </div>
   </header>
@@ -167,12 +167,29 @@
 
     <!-- ==================== TAB 2: SNIPEDEX GRID (LIVE RADAR) ==================== -->
     <section id="view-radar" class="tab-view">
+      <!-- Quick Marketplace Filter Pills -->
+      <div class="market-tabs-row" id="market-tabs-row">
+        <button class="mkt-filter-pill active" data-mkt="ALL">All 4 Marketplaces <span class="mono" id="mkt-cnt-all">(0)</span></button>
+        <button class="mkt-filter-pill mkt-ebay" data-mkt="eBay US">eBay US <span class="mono" id="mkt-cnt-ebay">(0)</span></button>
+        <button class="mkt-filter-pill mkt-posh" data-mkt="Poshmark">Poshmark <span class="mono" id="mkt-cnt-posh">(0)</span></button>
+        <button class="mkt-filter-pill mkt-merc" data-mkt="Mercari">Mercari <span class="mono" id="mkt-cnt-merc">(0)</span></button>
+        <button class="mkt-filter-pill mkt-depop" data-mkt="Depop">Depop <span class="mono" id="mkt-cnt-depop">(0)</span></button>
+      </div>
+
       <!-- Filter & Search Controls -->
       <div class="filter-bar">
         <div class="search-box">
           <i class="fa-solid fa-magnifying-glass"></i>
-          <input type="text" id="radar-search" placeholder="Search set, code (#SV08.5, #ME02), box format, seller..." autocomplete="off" />
+          <input type="text" id="radar-search" placeholder="Search set, code (#SV08.5, #ME02), marketplace, seller..." autocomplete="off" />
         </div>
+
+        <select id="filter-marketplace" class="filter-select" aria-label="Filter by Marketplace">
+          <option value="ALL">All Marketplaces</option>
+          <option value="eBay US">eBay US</option>
+          <option value="Poshmark">Poshmark</option>
+          <option value="Mercari">Mercari</option>
+          <option value="Depop">Depop</option>
+        </select>
 
         <select id="filter-tier" class="filter-select" aria-label="Filter by Tier">
           <option value="ALL">All Tiers (S–C)</option>

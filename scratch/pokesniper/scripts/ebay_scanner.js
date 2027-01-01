@@ -10,6 +10,37 @@ const fs = require('fs');
 const path = require('path');
 const { MODERN_SETS, SEALED_FORMATS, getSetByCode } = require('./catalog');
 const { classifySealedListing } = require('./classifier');
+const { scanLivePoshmark } = require('./poshmark_scanner');
+
+const BROWSER_LISTINGS_FILE = path.join(__dirname, '..', 'data', 'browser_market_listings.json');
+
+function loadExternalBrowserListings() {
+  try {
+    if (!fs.existsSync(BROWSER_LISTINGS_FILE)) return [];
+    const parsed = JSON.parse(fs.readFileSync(BROWSER_LISTINGS_FILE, 'utf8'));
+    const arr = Array.isArray(parsed) ? parsed : (parsed.listings || []);
+    return arr.map(raw => ({
+      itemId: `${String(raw.marketplace || 'ext').toLowerCase()}-${raw.itemId}`,
+      marketplace: raw.marketplace || 'Mercari',
+      title: raw.title || '',
+      price: Number(raw.price || 0),
+      shipping: raw.shipping !== null && raw.shipping !== undefined ? Number(raw.shipping) : 6.99,
+      shippingEstimated: raw.shippingEstimated !== false,
+      condition: raw.condition || 'New',
+      buyingOptions: raw.buyingOptions || ['FIXED_PRICE', 'BEST_OFFER'], // Mercari & Depop both support Make Offer
+      itemWebUrl: raw.itemWebUrl,
+      imageUrl: raw.imageUrl || null,
+      sellerUsername: raw.sellerUsername || `${raw.marketplace || 'Closet'} Seller`,
+      sellerFeedbackPct: 100,
+      sellerFeedbackScore: 25,
+      itemLocation: 'US',
+      itemCreationDate: raw.itemCreationDate || parsed.collectedAt || null
+    }));
+  } catch (err) {
+    console.warn('[EXTERNAL] Failed reading browser_market_listings.json:', err.message);
+    return [];
+  }
+}
 
 let cachedToken = null;
 let cachedTokenExpiry = 0;
@@ -217,6 +248,7 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
   const collectedPairs = [];
   let rawFetchedCount = 0;
 
+  // 1. Live eBay US Browse API Sweep
   const CONCURRENCY = 8;
   for (let i = 0; i < jobs.length; i += CONCURRENCY) {
     const slice = jobs.slice(i, i + CONCURRENCY);
@@ -231,6 +263,27 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
         console.warn(`[SCANNER] Query warning (${job.setObj.code}):`, err.message);
       }
     }));
+  }
+
+  // 2. Live Poshmark US Closet Sweep + Browser-Verified Mercari & Depop Listings
+  const targetSetFilter = setCode ? setCode.toUpperCase() : null;
+  let poshItems = [];
+  try {
+    poshItems = await scanLivePoshmark();
+  } catch (err) {
+    console.warn('[POSHMARK] Live scan warning:', err.message);
+  }
+  const externalItems = loadExternalBrowserListings();
+
+  for (const raw of [...poshItems, ...externalItems]) {
+    rawFetchedCount += 1;
+    const hinted = targetSetFilter ? getSetByCode(targetSetFilter) : null;
+    if (targetSetFilter) {
+      // Only include matching set when doing single-set scan
+      collectedPairs.push({ raw, setObj: hinted });
+    } else {
+      collectedPairs.push({ raw, setObj: null });
+    }
   }
 
   // Pass 1: Identify clean items & compute live dynamic market median per (setCode + formatId)
@@ -306,7 +359,8 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
 
   const seenBlockedIds = blockedMap;
 
-  // Cap per-set+format duplicate flooding on Radar (keep top 4 best deals per Set+Format so 1 set doesn't drown out all 23 sets)
+  // Cap per-(Set + Format + Marketplace) duplicate flooding (top 3 per marketplace per Set+Format)
+  // so eBay, Poshmark, Mercari, and Depop are all fairly represented on the Snipe Radar!
   const allRadar = Array.from(seenRadarIds.values()).sort((a, b) => {
     if (a.vsMarketPct !== b.vsMarketPct) return a.vsMarketPct - b.vsMarketPct;
     return b.snipeScore - a.snipeScore;
@@ -317,9 +371,9 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
   const overflowWatch = Array.from(seenWatchIds.values());
 
   for (const item of allRadar) {
-    const bucketKey = `${item.setCode}::${item.formatId}`;
+    const bucketKey = `${item.setCode}::${item.formatId}::${item.marketplace}`;
     bucketCounts[bucketKey] = (bucketCounts[bucketKey] || 0) + 1;
-    if (bucketCounts[bucketKey] <= 4) {
+    if (bucketCounts[bucketKey] <= 3) {
       curatedRadar.push(item);
     } else {
       overflowWatch.push(item);

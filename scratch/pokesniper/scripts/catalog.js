@@ -167,7 +167,7 @@ const MODERN_SETS = [
     tier: 'S',
     isSpecialSet: true,
     headliner: 'Mewtwo & Mew 30th Classic Collection Grail ($850+)',
-    aliases: ['30th celebration', '30th anniversary', 'celebrations 30th', 'me30'],
+    aliases: ['30th celebration', '30th anniversary', '30th anniversay', 'celebrations 30th', 'me30'],
     japaneseTrapTerms: ['japanese 30th'],
     marketEst: {
       PC_ETB: 195.00,
@@ -186,7 +186,7 @@ const MODERN_SETS = [
     tier: 'S',
     isSpecialSet: true,
     headliner: 'Mega Dragonite ex & Mega Charizard Y ex SIR ($580+)',
-    aliases: ['ascended heroes', 'me02.5', 'me2.5'],
+    aliases: ['ascended heroes', 'ascended heros', "ascended hero's", 'ascended hero’s', 'me02.5', 'me2.5'],
     japaneseTrapTerms: ['mega dream ex'],
     marketEst: {
       PC_ETB: 175.00,
@@ -230,11 +230,11 @@ const MODERN_SETS = [
     aliases: ['delta reign', 'me06', 'me6'],
     japaneseTrapTerms: ['storm emeralda'],
     marketEst: {
-      PC_ETB: 135.00,
-      BOOSTER_BOX: 188.00,
-      BOOSTER_BUNDLE: 34.00,
-      STANDARD_ETB: 58.00,
-      COLLECTION_BOX: 30.00
+      PC_ETB: 185.00,
+      BOOSTER_BOX: 198.00,
+      BOOSTER_BUNDLE: 44.00,
+      STANDARD_ETB: 72.00,
+      COLLECTION_BOX: 32.00
     }
   },
   {
@@ -287,11 +287,11 @@ const MODERN_SETS = [
     aliases: ['black bolt', 'white flare', 'sv10.5'],
     japaneseTrapTerms: ['sv11b', 'sv11w'],
     marketEst: {
-      PC_ETB: 155.00,
-      BOOSTER_BUNDLE: 44.00,
-      UPC_SPC: 155.00,
-      STANDARD_ETB: 72.00,
-      COLLECTION_BOX: 35.00
+      PC_ETB: 210.00,
+      BOOSTER_BUNDLE: 86.00,
+      UPC_SPC: 175.00,
+      STANDARD_ETB: 165.00,
+      COLLECTION_BOX: 55.00
     }
   },
   {
@@ -340,7 +340,7 @@ const MODERN_SETS = [
     tier: 'A',
     isSpecialSet: false,
     headliner: 'Mega Lucario ex & Mega Gardevoir ex SIR ($245+)',
-    aliases: ['mega evolution base', 'mega evolution etb', 'mega evolution booster', 'me01', 'me1'],
+    aliases: ['mega evolution base', 'mega evolution etb', 'mega evolution booster', 'mega evolution mega lucario', 'mega evolution mega gardevoir', 'me01', 'me1'],
     japaneseTrapTerms: ['mega brave', 'mega symphonia'],
     marketEst: {
       PC_ETB: 135.00,
@@ -383,11 +383,11 @@ const MODERN_SETS = [
     aliases: ['chaos rising', 'me04', 'me4'],
     japaneseTrapTerms: ['ninja spinner'],
     marketEst: {
-      PC_ETB: 115.00,
-      BOOSTER_BOX: 158.00,
-      BOOSTER_BUNDLE: 28.00,
-      STANDARD_ETB: 49.99,
-      COLLECTION_BOX: 27.00
+      PC_ETB: 155.00,
+      BOOSTER_BOX: 195.00,
+      BOOSTER_BUNDLE: 42.00,
+      STANDARD_ETB: 68.00,
+      COLLECTION_BOX: 29.00
     }
   },
   {

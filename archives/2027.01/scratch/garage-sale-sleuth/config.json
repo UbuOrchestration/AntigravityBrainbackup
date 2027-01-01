@@ -24,6 +24,21 @@
     "garageSaleFinder": "https://garagesalefinder.com/yard-sales/orlando-fl/",
     "yardSalesNet": "https://www.yardsales.net/orlando-fl/",
     "craigslistGms": "https://orlando.craigslist.org/search/gms?postal=32825&search_distance=20",
-    "facebookMarketplace32825": "https://www.facebook.com/marketplace/113943771949098/search/?daysSinceListed=7&deliveryMethod=local_pick_up&sortBy=creation_time_descend&query=garage%20sale&exact=false&radius=32"
+    "facebookMarketplace32825": "https://www.facebook.com/marketplace/113943771949098/search/?daysSinceListed=7&deliveryMethod=local_pick_up&sortBy=creation_time_descend&query=garage%20sale&exact=false&radius=32",
+    "facebookGroups": [
+      "https://www.facebook.com/groups/1431624140473124/",
+      "https://www.facebook.com/groups/31892806907034408/",
+      "https://www.facebook.com/groups/1440913836217771/",
+      "https://www.facebook.com/groups/1470762483547017/",
+      "https://www.facebook.com/groups/OTDSalesOrlando/",
+      "https://www.facebook.com/groups/433280423453103/",
+      "https://www.facebook.com/groups/220865508392948/",
+      "https://www.facebook.com/groups/391274241237370/",
+      "https://www.facebook.com/groups/orlandofm/",
+      "https://www.facebook.com/groups/612687676287092/",
+      "https://www.facebook.com/groups/2560086130808174/",
+      "https://www.facebook.com/groups/497097033720054/",
+      "https://www.facebook.com/groups/384872535023709/"
+    ]
   }
 }
