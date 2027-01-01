@@ -123,5 +123,10 @@
     "lat": 28.578202398807,
     "lon": -81.414184977309,
     "precision": "street"
+  },
+  "1105 lake shore dr, the villages, fl, 32162": {
+    "lat": 28.908862872033,
+    "lon": -81.976331466149,
+    "precision": "street"
   }
 }

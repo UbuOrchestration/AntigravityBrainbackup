@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-31T14:19:36.309Z",
+  "fetchedAt": "2027-01-01T12:30:31.699Z",
   "window": {
-    "todayStr": "2026-12-31",
-    "endStr": "2027-01-03"
+    "todayStr": "2027-01-01",
+    "endStr": "2027-01-04"
   },
   "counts": {
-    "EstateSales.NET": 12,
-    "YardSaleSearch": 16,
-    "GSALR (Orlando/Oviedo/WP)": 18,
+    "EstateSales.NET": 9,
+    "YardSaleSearch": 18,
+    "GSALR (Orlando/Oviedo/WP)": 26,
     "GarageSaleFinder": 0,
-    "YardSales.net": 9
+    "YardSales.net": 11
   },
   "listings": [
     {
@@ -83,31 +83,6 @@
         "https://picturescdn.estatesales.net/5196189/1-1/794e89e3-0519-439f-aa0f-df57649feaa2.jpg",
         "https://picturescdn.estatesales.net/5196189/1-1/cdf725f1-70d3-49e8-af43-f22ce1ff3b45.jpg",
         "https://picturescdn.estatesales.net/5196189/1-1/5e745d8c-2831-4cf7-9a6a-aa935fb7779e.jpg"
-      ]
-    },
-    {
-      "source": "EstateSales.NET",
-      "saleType": "Estate Sale",
-      "title": "Renee's Estate Sales",
-      "url": "https://www.estatesales.net/FL/Palm-Harbor/34684/5200116",
-      "street": "2742 Sherbrooke Ln Unit A",
-      "city": "Palm Harbor",
-      "state": "FL",
-      "zip": "34684",
-      "startDate": "2026-12-30",
-      "endDate": "2027-01-02",
-      "dateLabel": "2026-12-30 to 2027-01-02",
-      "description": "WEDNESDAY, THURSDAY AND SATURDAY MOVING SALE Wednesday, Thursday & Saturday December 30, 31 & January 2, 2027 9:00 – 2:00 Highland Lakes 2742 Sherbrooke Lane, Unit A Palm Harbor, FL 34684 *****Please Park ONLY on one side of the road, not in front of mailboxes, fire hydrants or driveways and only in visitor parking. Also please bring your own muscle for heavier items. Thank you in advance***** Hi everyone! I hope everyone had a fabulous Merry Christmas! So, this week we will take January 1, 2027 off but back on Saturday for half off. We will be going through...",
-      "organizer": "Renee's Estate Sales, LLC",
-      "photos": [
-        "https://picturescdn.estatesales.net/5200116/1-2/dde3cb1b-6dad-4e21-a703-9067a70ad14c.jpg",
-        "https://picturescdn.estatesales.net/5200116/1-2/39298ef7-c4bf-41ce-8e06-b1565370efaf.jpg",
-        "https://picturescdn.estatesales.net/5200116/1-2/1ba3e6df-3265-444f-85a0-97f8319864d0.jpg",
-        "https://picturescdn.estatesales.net/5200116/1-2/f213ae9f-d6cb-4a1b-b996-1380f7fc863f.jpg",
-        "https://picturescdn.estatesales.net/5200116/1-2/1527d12f-ef79-43f2-ae5a-d2c402adca6b.jpg",
-        "https://picturescdn.estatesales.net/5200116/1-1/6f1602fd-6384-4f0b-8ee4-d7e571a4bdc9.jpg",
-        "https://picturescdn.estatesales.net/5200116/1-1/a25c271a-9878-48e9-85e6-7c4f901d5997.jpg",
-        "https://picturescdn.estatesales.net/5200116/1-1/b79cfe27-bd7d-4b42-8e80-de0f0b12474f.jpg"
       ]
     },
     {
@@ -259,56 +234,6 @@
       ]
     },
     {
-      "source": "EstateSales.NET",
-      "saleType": "Estate Sale",
-      "title": "Over stocked and proud of it. Lots to sell.",
-      "url": "https://www.estatesales.net/FL/Melbourne/32901/5199750",
-      "street": "",
-      "city": "Melbourne",
-      "state": "FL",
-      "zip": "32901",
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-03",
-      "dateLabel": "2027-01-02 to 2027-01-03",
-      "description": "Moved Offsite To Warehouse",
-      "organizer": "Estate Sales by Southern Trading Company",
-      "photos": [
-        "https://picturescdn.estatesales.net/5199750/1-2/22347099-36ce-4cd9-9925-d717bf925e19.jpg",
-        "https://picturescdn.estatesales.net/5199750/1-2/103db2c8-d467-47b6-9d17-70d2e3ffebbb.jpg",
-        "https://picturescdn.estatesales.net/5199750/1-2/f14f6c95-1129-4777-bac7-ddbaf93c56f4.jpg",
-        "https://picturescdn.estatesales.net/5199750/1-2/2a0945a6-52ba-48df-a783-99307efc4492.jpg",
-        "https://picturescdn.estatesales.net/5199750/1-2/eb2cf51b-e5c8-4409-9b98-7cf1ad3a6084.jpg",
-        "https://picturescdn.estatesales.net/5199750/1-1/d4fbff35-b370-49f1-9001-2b4c8f35aab0.jpg",
-        "https://picturescdn.estatesales.net/5199750/1-1/e686aeb2-ab70-41c4-b47f-55d15907b99c.jpg",
-        "https://picturescdn.estatesales.net/5199750/1-1/1d6116c3-4f24-41c0-97b5-4f2879228e90.jpg"
-      ]
-    },
-    {
-      "source": "EstateSales.NET",
-      "saleType": "Estate Sale",
-      "title": "Ybor City Cottage",
-      "url": "https://www.estatesales.net/FL/Tampa/33605/5195781",
-      "street": "1505 E. 27th Ave",
-      "city": "Tampa",
-      "state": "FL",
-      "zip": "33605",
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-03",
-      "dateLabel": "2027-01-02 to 2027-01-03",
-      "description": "!! Packed Cottage Estate Sale !! Fine jewelry, Rolex, Tiffany, vintage & costume jewelry, sterling silver & silver plate, antiques, rugs, crystal, china, artwork, decorative modern furniture, linens, bedding, clothing, electronics, appliances, & so much more! Everything must GO! A cottage full of treasures. Don't miss it!",
-      "organizer": "Bayshore Estate Sales",
-      "photos": [
-        "https://picturescdn.estatesales.net/5195781/1-2/1c6e2d41-e4f3-4b15-b01b-4e12558b7273.jpg",
-        "https://picturescdn.estatesales.net/5195781/1-2/c9f0c6be-cb6f-41cc-99fa-b3bb3fd1c51d.jpg",
-        "https://picturescdn.estatesales.net/5195781/1-2/4f10cb0f-9b37-4ad9-bc32-dd0368e29a36.jpg",
-        "https://picturescdn.estatesales.net/5195781/1-2/c9262050-b56e-4a36-9d85-1492ce563ffc.jpg",
-        "https://picturescdn.estatesales.net/5195781/1-2/a4397a63-4963-4486-a3ed-c96187b89c47.jpg",
-        "https://picturescdn.estatesales.net/5195781/1-1/bb2b429c-aa59-48da-ab23-45ced4bf5615.jpg",
-        "https://picturescdn.estatesales.net/5195781/1-1/e52bafc8-fd48-4dbe-8b8e-ba78334515b7.jpg",
-        "https://picturescdn.estatesales.net/5195781/1-1/93930356-1fb1-4a42-a1f4-9ac326e8e2aa.jpg"
-      ]
-    },
-    {
       "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
       "title": "Central Florida Food Service Company",
@@ -349,6 +274,25 @@
     {
       "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
+      "title": "New Year, New Closet (Because Ours Is Moving Out!) 🎉",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486743",
+      "street": "2716 Coventry Ln",
+      "city": "Ocoee",
+      "state": "FL",
+      "zip": "34761",
+      "lat": 28.582861,
+      "lon": -81.504213,
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-01 to 2027-01-02",
+      "description": "Skip the gym for one morning and get your cardio in by digging through some...",
+      "photos": [
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c100:70/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+      ]
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
       "title": "Yard Sale New Year's Weekend Sanford Jan. 1St-3Rd Fri/Sat/Sun 10Am-3Pm",
       "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486937",
       "street": "1610 S Park Ave",
@@ -363,6 +307,44 @@
       "description": "Large time capsule house yard sale at 1610 S. Park Avenue in Sanford (corner of...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/8/9/21852189/OonJ-0.jpeg"
+      ]
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
+      "title": "Huge Estate Sale In Winter Springs Fri-Sat 9Am-2Pm",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487061",
+      "street": "610 Fruitwood Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.681609,
+      "lon": -81.309231,
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-01 to 2027-01-03",
+      "description": "Massive estate sale every room is full. Everything is for sale except for large...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/1/1/21852311/X9Uuf-0.jpeg"
+      ]
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
+      "title": "Furniture, Appliances, Electronics",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487025",
+      "street": "1000 Plantation Lakes Cir",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "lat": 28.792678,
+      "lon": -81.338363,
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "dateLabel": "2026-12-31 to 2027-01-03",
+      "description": "MUST CALL FROM VISITOR CALL BOX FOR UNIT NUMBER (even if gate open). Dial gate...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/7/5/21852275/BYhP-0.jpeg"
       ]
     },
     {
@@ -404,19 +386,21 @@
     {
       "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
-      "title": "New Year, New Closet (Because Ours Is Moving Out!) 🎉",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486743",
-      "street": "2716 Coventry Ln",
-      "city": "Ocoee",
+      "title": "Huge Garage Sale",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486959",
+      "street": "228 Hubbell St",
+      "city": "Edgewater",
       "state": "FL",
-      "zip": "34761",
-      "lat": 28.582861,
-      "lon": -81.504213,
-      "startDate": "2027-01-01",
+      "zip": "32132",
+      "lat": 28.995863,
+      "lon": -80.908087,
+      "startDate": "2026-12-31",
       "endDate": "2027-01-02",
-      "dateLabel": "2027-01-01 to 2027-01-02",
-      "description": "Skip the gym for one morning and get your cardio in by digging through some...",
-      "photos": []
+      "dateLabel": "2026-12-31 to 2027-01-02",
+      "description": "Massive storage clean out!...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/1/1/21852211/THSf-0.jpeg"
+      ]
     },
     {
       "source": "YardSaleSearch",
@@ -503,9 +487,9 @@
       "zip": "33884",
       "lat": 28.021529,
       "lon": -81.675299,
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-31",
-      "dateLabel": "2026-12-29 to 2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Stop by Rick's Thrifty Picks at Ney Ney's Attic for cool...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/27/s/5/3/21851353/XjXct-0.jpeg"
@@ -522,10 +506,10 @@
       "zip": "33884",
       "lat": 28.021529,
       "lon": -81.675299,
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-31",
-      "dateLabel": "2026-12-29 to 2026-12-31",
-      "description": "Get 20% OFF our quality vintage treasures that are always priced below market....",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "OUR SALE CONTINUES! GET 20% OFF our quality vintage treasures that are always...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/27/s/5/5/21851355/XUHLo-0.jpeg"
       ]
@@ -539,8 +523,8 @@
       "city": "Lake Wales",
       "state": "FL",
       "zip": "33898",
-      "lat": 27.9509,
-      "lon": -81.58311,
+      "lat": 27.9519,
+      "lon": -81.58313,
       "startDate": "2026-12-22",
       "endDate": "2027-01-12",
       "dateLabel": "2026-12-22 to 2027-01-12",
@@ -558,8 +542,8 @@
       "city": "Melbourne",
       "state": "FL",
       "zip": "32904",
-      "lat": 28.06503,
-      "lon": -80.63979,
+      "lat": 28.06545,
+      "lon": -80.63993,
       "startDate": "2026-12-22",
       "endDate": "2027-01-04",
       "dateLabel": "2026-12-22 to 2027-01-04",
@@ -570,40 +554,21 @@
     },
     {
       "source": "YardSaleSearch",
-      "saleType": "Estate Sale",
-      "title": "New Year’S Day | The Villages, Fl -Distressed Estate Auction | Fine Art, Jewelry & Luxury Watches | Waterfront Inn",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486673",
-      "street": "1105 Lake Shore Dr",
-      "city": "The Villages",
-      "state": "FL",
-      "zip": "32162",
-      "lat": 28.9095343,
-      "lon": -81.9778578,
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
-      "dateLabel": "2027-01-01",
-      "description": "WHY PAY RETAIL WHEN YOU CAN WIN AT AUCTION? Start the New Year with an...",
-      "photos": [
-        "https://eso-cdn.tlcdn.workers.dev/a-130015192-aobvfepoxpmr3uy5-t.jpg"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
-      "title": "Three Day Yard Sale",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486917",
-      "street": "1631 S Forbes Rd",
-      "city": "Plant City",
+      "title": "Garage Sale Saturday Jan 02 9-12",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487031",
+      "street": "624 Georgia Ave",
+      "city": "Melbourne",
       "state": "FL",
-      "zip": "33566",
-      "lat": 27.99757,
-      "lon": -82.187471,
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
-      "dateLabel": "2026-12-31",
-      "description": "Yard sale Thursday dec 31, Jan 2 and Jan 3 1631 south Forbes rd. Plant city...",
+      "zip": "32901",
+      "lat": 28.062545,
+      "lon": -80.632467,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "New mattresses in box $25+, bed frames $25+, Cummins Onan propane generator...",
       "photos": [
-        "https://dop6twngijzdg.cloudfront.net/image/w100-c100:70/2026/12/30/s/A/J/7HeAJ/XLL2M-0.jpeg",
+        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/8/1/21852281/5djB-0.jpeg",
         "https://sl.tlstatic.com/media/2026/12/05/i/p/Q/NwpQ/XrT0r-1.jpeg"
       ]
     },
@@ -679,7 +644,28 @@
       "endDate": "2027-01-02",
       "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Skip the gym for one morning and get your cardio in by digging through some great deals instead. We’re clearing out the house to start the year fresh, and our clutter is your treasure. ​When:...",
-      "photos": []
+      "photos": [
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Huge Estate Sale in Winter Springs Fri-Sat 9am-2pm",
+      "url": "https://gsalr.com/huge-estate-sale-in-winter-springs-fl-39022907.html",
+      "street": "610 Fruitwood Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.681609,
+      "lon": -81.309231,
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-01 to 2027-01-03",
+      "description": "Massive estate sale every room is full. Everything is for sale except for large appliances. Garage full of tools, shop vacs and so much more, King Sleep Number bed, Queen bed with Beautyrest...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852311/X9Uuf-0.jpeg"
+      ]
     },
     {
       "source": "GSALR",
@@ -697,6 +683,25 @@
       "dateLabel": "2027-01-02",
       "description": "Final reductions, $5 Tables, $10 Tables and the rest has been drastically reduced!! Come and find your treasures!! Antique cut glass, crystal, crystal decanters, paper weights, antique lamps,...",
       "photos": []
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Furniture, appliances, electronics",
+      "url": "https://gsalr.com/furniture-appliances-electronics-sanford-fl-39022871.html",
+      "street": "1000 Plantation Lakes Cir",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "lat": 28.792678,
+      "lon": -81.338363,
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "dateLabel": "2026-12-31 to 2027-01-03",
+      "description": "MUST CALL FROM VISITOR CALL BOX FOR UNIT NUMBER (even if gate open). Dial gate code 621 - 8 ft beige three cushion couch/sofa - Queen size futon with storage drawers - Kenmore washer & dryer set -...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/7/5/21852275/BYhP-0.jpeg"
+      ]
     },
     {
       "source": "GSALR",
@@ -775,6 +780,25 @@
     {
       "source": "GSALR",
       "saleType": "Garage/Yard Sale",
+      "title": "Huge Estate Sale in Winter Springs Fri-Sat 9am-2pm",
+      "url": "https://gsalr.com/huge-estate-sale-in-winter-springs-fl-39022907.html",
+      "street": "610 Fruitwood Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.681609,
+      "lon": -81.309231,
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-01 to 2027-01-03",
+      "description": "Massive estate sale every room is full. Everything is for sale except for large appliances. Garage full of tools, shop vacs and so much more, King Sleep Number bed, Queen bed with Beautyrest...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852311/X9Uuf-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
       "title": "Yard sale New Year's weekend Sanford Jan. 1st-3rd Fri/Sat/Sun 10am-3pm",
       "url": "https://gsalr.com/yard-sale-new-years-sanford-fl-39022783.html",
       "street": "1610 S Park Ave",
@@ -789,6 +813,25 @@
       "description": "Large time capsule house yard sale at 1610 S. Park Avenue in Sanford (corner of Park Avenue and 17th Street, just past the railroad tracks near the Sanford Church of Christ). Friday January 1st...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/8/9/21852189/OonJ-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Furniture, appliances, electronics",
+      "url": "https://gsalr.com/furniture-appliances-electronics-sanford-fl-39022871.html",
+      "street": "1000 Plantation Lakes Cir",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "lat": 28.792678,
+      "lon": -81.338363,
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "dateLabel": "2026-12-31 to 2027-01-03",
+      "description": "MUST CALL FROM VISITOR CALL BOX FOR UNIT NUMBER (even if gate open). Dial gate code 621 - 8 ft beige three cushion couch/sofa - Queen size futon with storage drawers - Kenmore washer & dryer set -...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/7/5/21852275/BYhP-0.jpeg"
       ]
     },
     {
@@ -825,7 +868,30 @@
       "endDate": "2027-01-02",
       "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Skip the gym for one morning and get your cardio in by digging through some great deals instead. We’re clearing out the house to start the year fresh, and our clutter is your treasure. ​When:...",
-      "photos": []
+      "photos": [
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Huge garage sale",
+      "url": "https://gsalr.com/huge-garage-sale-edgewater-fl-39022805.html",
+      "street": "228 Hubbell St",
+      "city": "Edgewater",
+      "state": "FL",
+      "zip": "32132",
+      "lat": 28.995863,
+      "lon": -80.908087,
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-02",
+      "dateLabel": "2026-12-31 to 2027-01-02",
+      "description": "Massive storage clean out!",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852211/THSf-0.jpeg",
+        "https://sl.tlstatic.com/media/2026/12/05/i/p/Q/NwpQ/XrT0r-1.jpeg",
+        "https://sl.tlstatic.com/media/2026/12/05/i/p/H/NwpH/4fVU-1.jpeg"
+      ]
     },
     {
       "source": "GSALR",
@@ -863,6 +929,25 @@
       "description": "Huge yard sale with something for everyone! Outdoor gear, girls’ clothing, shoes, home goods, tools, and so much more! Lots of great deals and everything priced to sell. Come check it out and find...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/28/s/7/1/21851571/XOwXe-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Huge Estate Sale in Winter Springs Fri-Sat 9am-2pm",
+      "url": "https://gsalr.com/huge-estate-sale-in-winter-springs-fl-39022907.html",
+      "street": "610 Fruitwood Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.681609,
+      "lon": -81.309231,
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-01 to 2027-01-03",
+      "description": "Massive estate sale every room is full. Everything is for sale except for large appliances. Garage full of tools, shop vacs and so much more, King Sleep Number bed, Queen bed with Beautyrest...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852311/X9Uuf-0.jpeg"
       ]
     },
     {
@@ -916,7 +1001,28 @@
       "endDate": "2027-01-02",
       "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Skip the gym for one morning and get your cardio in by digging through some great deals instead. We’re clearing out the house to start the year fresh, and our clutter is your treasure. ​When:...",
-      "photos": []
+      "photos": [
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Furniture, appliances, electronics",
+      "url": "https://gsalr.com/furniture-appliances-electronics-sanford-fl-39022871.html",
+      "street": "1000 Plantation Lakes Cir",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "lat": 28.792678,
+      "lon": -81.338363,
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-03",
+      "dateLabel": "2026-12-31 to 2027-01-03",
+      "description": "MUST CALL FROM VISITOR CALL BOX FOR UNIT NUMBER (even if gate open). Dial gate code 621 - 8 ft beige three cushion couch/sofa - Queen size futon with storage drawers - Kenmore washer & dryer set -...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/7/5/21852275/BYhP-0.jpeg"
+      ]
     },
     {
       "source": "GSALR",
@@ -934,7 +1040,26 @@
       "dateLabel": "2027-01-01 to 2027-01-03",
       "description": "Large time capsule house yard sale at 1610 S. Park Avenue in Sanford (corner of Park Avenue and 17th Street, just past the railroad tracks near the Sanford Church of Christ). Friday January 1st...",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/8/9/21852189/OonJ-0.jpeg",
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/8/9/21852189/OonJ-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Huge garage sale",
+      "url": "https://gsalr.com/huge-garage-sale-edgewater-fl-39022805.html",
+      "street": "228 Hubbell St",
+      "city": "Edgewater",
+      "state": "FL",
+      "zip": "32132",
+      "lat": 28.995863,
+      "lon": -80.908087,
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-02",
+      "dateLabel": "2026-12-31 to 2027-01-02",
+      "description": "Massive storage clean out!",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852211/THSf-0.jpeg",
         "https://sl.tlstatic.com/media/2026/12/05/i/p/Q/NwpQ/XrT0r-1.jpeg",
         "https://sl.tlstatic.com/media/2026/12/05/i/p/H/NwpH/4fVU-1.jpeg"
       ]
@@ -967,6 +1092,40 @@
       "zip": "",
       "lat": 28.88644,
       "lon": -81.290164,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "Huge Estate Sale in Winter Springs Fri-Sat 9am-2pm",
+      "url": "https://www.yardsales.net/s/7Hi7o",
+      "street": "610 Fruitwood Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.681609,
+      "lon": -81.309231,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "Furniture, appliances, electronics",
+      "url": "https://www.yardsales.net/s/7HiZC",
+      "street": "1000 Plantation Lakes Cir",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.792678,
+      "lon": -81.338363,
       "startDate": "",
       "endDate": "",
       "dateLabel": "This Weekend",
