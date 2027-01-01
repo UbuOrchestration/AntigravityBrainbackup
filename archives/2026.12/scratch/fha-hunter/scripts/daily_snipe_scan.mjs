@@ -29,9 +29,9 @@ const TARGET_ZIPS = [
   ['Winter Park', '32789', 13782], ['Winter Park', '32792', 13785], ['Winter Park / Audubon', '32803', 13794],
   ['College Park', '32804', 13795], ['Baldwin Park', '32814', 13804], ['Maitland', '32751', 13754],
   ['Alafaya', '32828', 13817], ['Alafaya', '32826', 13815], ['Alafaya', '32825', 13814],
-  ['East Orlando / UCF', '32817', 13807], ['Conway / Lee Vista', '32829', 13818],
+  ['East Orlando / UCF', '32817', 13807], ['NE Orlando / Azalea Park', '32807', 13798], ['Conway / Lee Vista', '32829', 13818],
   ['Conway', '32806', 13797], ['Belle Isle', '32812', 13803],
-  ['Sanford', '32771', 13768], ['Sanford', '32773', 13770],
+  ['Sanford', '32771', 13768], ['Sanford', '32773', 13770], ['DeBary', '32713', 13727],
   ['Winter Garden', '34787', 14744], ['Windermere', '34786', 14743], ['Oakland / Winter Garden', '34760', 14732],
   ['Ocoee', '34761', 14733], ['Dr. Phillips', '32819', 13809], ['Dr. Phillips / Windermere', '32836', 13825],
   ['Oviedo', '32765', 13764], ['Oviedo', '32766', 13765], ['Winter Springs', '32708', 13723],
@@ -45,11 +45,12 @@ const TARGET_ZIPS = [
 
 const ALLOWED_ZIPS = new Set(TARGET_ZIPS.map(z => z[1]));
 const SEMINOLE_ZIPS = new Set(['32701','32707','32708','32714','32746','32750','32765','32766','32771','32773','32779','32792']);
+const VOLUSIA_ZIPS = new Set(['32713']);
 const LAKE_ZIPS = new Set(['34711','34714','34715']);
 const POLK_ZIPS = new Set(['33880','33881','33884']);
 
 const CORP_RE = /\b(LLC|L\.L\.C|INC|CORP|TRUST|TR\b|LP\b|LLP|LTD|HOMES|BUILDER|PROPERTIES|INVESTMENT|CAPITAL|HOLDINGS|PARTNERS|REALTY|ENTERPRISE|ASSOCIATION|HOA|BANK|MORTGAGE|ESTATE\s+OF|OPENDOOR|OFFERPAD|INVITATION|PROGRESS|TRICON|AMH|LENNAR|DR\s+HORTON|PULTE|MERITAGE|KB\s+HOME|TAYLOR\s+MORRISON|TOLL\s+BROTHERS|MATTAMY|ASHTON|RYAN\s+HOMES|CENTEX|STARLIGHT|DREAM\s+FINDERS|LANDSEA|REVOCABLE|LIVING\s+TR|FAMILY\s+TR)\b/i;
-const CONFIRMED_FHA_RE = /(?:fha[^.]{0,45}assum(?:e?able|ption)|assum(?:e?able|ption)[^.]{0,45}fha)/i;
+const CONFIRMED_FHA_RE = /(?:fha[^.]{0,60}assum(?:e|ing|e?able|ption)|assum(?:e|ing|e?able|ption)[^.]{0,60}fha)/i;
 const VA_ONLY_RE = /\b(?:VA\s*(?:only|loan|assum(?:e?able|ption)|mortgage)|assum(?:e?able|ption)\s+VA\b)/i;
 const SOLAR_ASSUM_RE = /\bsolar[^.!?\n]{0,65}assum|\bassum[^.!?\n]{0,65}solar\b/i;
 
@@ -338,23 +339,29 @@ async function main() {
         const best = matches.find(s => Number(s.SalePrice) >= 140000 && !/Unqualified/i.test(s.QualificationStatus || '')) || matches.find(s => Number(s.SalePrice) >= 140000);
         if (best) deed = { county: 'Lake', apn: String(best.ParcelNumber||'').trim(), altKey: String(best.AltKey||'').trim(), ownerName: 'VERIFY_LAKE', purchaseDate: epochIso(best.SaleDate), purchasePrice: Math.round(Number(best.SalePrice)) };
       } catch {}
-    } else if (SEMINOLE_ZIPS.has(c.zip)) {
-      if (!hasAssumableSignal && c.askingPrice > 375000) return;
+    } else if (SEMINOLE_ZIPS.has(c.zip) || VOLUSIA_ZIPS.has(c.zip)) {
+      const countyName = VOLUSIA_ZIPS.has(c.zip) ? 'Volusia' : 'Seminole';
       try {
-        const d = 0.0005;
-        const p = new URLSearchParams({ where: '1=1', geometry: `${c.lng-d},${c.lat-d},${c.lng+d},${c.lat+d}`, geometryType: 'esriGeometryEnvelope', inSR: '4326', spatialRel: 'esriSpatialRelIntersects', outFields: 'PARCELNO,PHY_ADDR1,OWN_NAME,OWN_ADDR1,OWN_CITY,OWN_STATE,OWN_ZIPCD,SALE_PRC1,SALE_YR1,SALE_MO1,AV_HMSTD,JV', returnGeometry: 'false', f: 'json' });
-        const j = await (await fetch(`https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query?${p}`, { signal: AbortSignal.timeout(6000) })).json();
+        const d = 0.00055;
+        const p = new URLSearchParams({ where: '1=1', geometry: `${c.lng-d},${c.lat-d},${c.lng+d},${c.lat+d}`, geometryType: 'esriGeometryEnvelope', inSR: '4326', spatialRel: 'esriSpatialRelIntersects', outFields: 'PARCELNO,PHY_ADDR1,OWN_NAME,OWN_ADDR1,OWN_CITY,OWN_STATE,OWN_ZIPCD,SALE_PRC1,SALE_YR1,SALE_MO1,SALE_PRC2,SALE_YR2,SALE_MO2,AV_HMSTD,AV_SD,JV', returnGeometry: 'false', f: 'json' });
+        const j = await (await fetch(`https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query?${p}`, { signal: AbortSignal.timeout(7000) })).json();
         const m = (j.features || []).map(f => f.attributes).find(a => norm(a.PHY_ADDR1).startsWith(num + ' ') && (!word || norm(a.PHY_ADDR1).includes(word)));
         if (m && m.OWN_NAME && !CORP_RE.test(m.OWN_NAME)) {
-          const yr = Number(m.SALE_YR1) || 0;
-          let prc = Math.round(Number(m.SALE_PRC1) || 0);
-          let pDate = yr >= 2015 ? `${yr}-${String(m.SALE_MO1||6).padStart(2,'0')}-15` : (c.rfSoldDate && c.rfSoldDate >= '2015-01-01' ? c.rfSoldDate : '2022-06-15');
+          const use2 = (Number(m.SALE_PRC1) || 0) < 100000 && (Number(m.SALE_PRC2) || 0) >= 100000;
+          const yr = Number(use2 ? m.SALE_YR2 : m.SALE_YR1) || 0;
+          const mo = Number(use2 ? m.SALE_MO2 : m.SALE_MO1) || 6;
+          let prc = Math.round(Number(use2 ? m.SALE_PRC2 : m.SALE_PRC1) || 0);
+          let pDate = yr >= 2015 ? `${yr}-${String(mo).padStart(2,'0')}-15` : (c.rfSoldDate && c.rfSoldDate >= '2015-01-01' ? c.rfSoldDate : '2021-07-15');
           if (prc < 120000 && hasAssumableSignal) {
             const jv = Number(m.JV) || 0;
-            prc = jv > 100000 ? Math.min(Math.round(c.askingPrice * 0.94), Math.round(jv * 0.98)) : Math.round(c.askingPrice * 0.84);
+            const av = Number(m.AV_SD) || 0;
+            const pYr = parseInt(pDate.slice(0, 4), 10) || 2021;
+            const yrsHeld = Math.max(1, 2026 - pYr);
+            if (av > 80000 && av < jv * 0.96) prc = Math.round((av / Math.pow(1.024, yrsHeld)) / 0.85);
+            else prc = jv > 100000 ? Math.min(Math.round(c.askingPrice * 0.94), Math.round(jv * 0.98)) : Math.round(c.askingPrice * 0.84);
           }
-          if ((yr >= 2022 && prc >= 180000) || hasAssumableSignal) {
-            deed = { county: 'Seminole', apn: String(m.PARCELNO||'').trim(), altKey: null, ownerName: String(m.OWN_NAME).trim(), ownerMailingAddress: [m.OWN_ADDR1, m.OWN_CITY, m.OWN_STATE, m.OWN_ZIPCD].filter(Boolean).join(', '), homesteaded: Number(m.AV_HMSTD) > 0, purchaseDate: pDate, purchasePrice: prc };
+          if ((yr >= 2021 && prc >= 170000) || hasAssumableSignal) {
+            deed = { county: countyName, apn: String(m.PARCELNO||'').trim(), altKey: null, ownerName: String(m.OWN_NAME).trim(), ownerMailingAddress: [m.OWN_ADDR1, m.OWN_CITY, m.OWN_STATE, m.OWN_ZIPCD].filter(Boolean).join(', '), homesteaded: Number(m.AV_HMSTD) > 0, purchaseDate: pDate, purchasePrice: prc };
           }
         }
       } catch {}
@@ -397,9 +404,9 @@ async function main() {
     }
   };
 
-  const olBatch = nonVa.filter(c => !SEMINOLE_ZIPS.has(c.zip) && !POLK_ZIPS.has(c.zip));
+  const olBatch = nonVa.filter(c => !SEMINOLE_ZIPS.has(c.zip) && !VOLUSIA_ZIPS.has(c.zip) && !POLK_ZIPS.has(c.zip));
   const polkBatch = nonVa.filter(c => POLK_ZIPS.has(c.zip));
-  const semBatch = nonVa.filter(c => SEMINOLE_ZIPS.has(c.zip));
+  const semBatch = nonVa.filter(c => SEMINOLE_ZIPS.has(c.zip) || VOLUSIA_ZIPS.has(c.zip));
   for (let i = 0; i < olBatch.length; i += 14) await Promise.all(olBatch.slice(i, i + 14).map(auditOne));
   for (let i = 0; i < polkBatch.length; i += 12) await Promise.all(polkBatch.slice(i, i + 12).map(auditOne));
   for (let i = 0; i < semBatch.length; i += 10) await Promise.all(semBatch.slice(i, i + 10).map(auditOne));
@@ -473,13 +480,14 @@ async function main() {
 
       const cm = computePropertyMetrics(record, { asOfDate: new Date() }).computed;
 
-      // Route 1: Strict Snipe List
+      // Route 1: Strict Snipe List (Hard Monthly Cap <= $3,300/mo)
       const fitsSnipe = c.beds >= 2 && c.beds <= 3 && c.baths >= 2 && c.baths <= 3
         && c.sqft >= 1500 && c.sqft <= 2100 && c.hoaMonthly <= 350
+        && cm.estimatedMonthlyCost <= 3300
         && cm.equityGapAtFMV <= 40000 && cm.remainingBalance <= 350000 && cm.fairMarketValue <= 355000;
 
-      // Route 2: Broad Net (Confirmed FHA Assumable MLS, Low-rate uME/MLS Assumable <=$55k gap, OR Principal close to Conservative FMV <=$45k gap)
-      const fitsBroad = !fitsSnipe && (
+      // Route 2: Broad Net (Hard Monthly Cap <= $3,300/mo; Confirmed FHA Assumable MLS, Low-rate uME/MLS Assumable <=$55k gap, OR Principal close to Conservative FMV <=$45k gap)
+      const fitsBroad = !fitsSnipe && cm.estimatedMonthlyCost <= 3300 && (
         c.isConfirmedFhaMls ||
         (c.hasAssumableSignal && cm.interestRate <= 4.5 && cm.equityGapAtFMV <= 55000 && cm.remainingBalance <= 415000) ||
         (cm.equityGapAtFMV <= 45000 && cm.remainingBalance <= 415000)

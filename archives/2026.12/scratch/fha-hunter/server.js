@@ -21,6 +21,21 @@ if (!fs.existsSync(archivesDir)) fs.mkdirSync(archivesDir, { recursive: true });
 
 const PROPS_FILE = path.join(dataDir, 'properties.json');
 const CRITERIA_FILE = path.join(dataDir, 'criteria.json');
+const DISMISSED_FILE = path.join(dataDir, 'dismissed.json');
+
+function syncDismissedAddress(address, shouldDismiss) {
+  if (!address) return;
+  const key = String(address).toUpperCase().trim();
+  if (!key) return;
+  const dismissed = readJson(DISMISSED_FILE, []);
+  const exists = dismissed.some(a => String(a).toUpperCase().trim() === key);
+  if (shouldDismiss && !exists) {
+    dismissed.push(key);
+    writeJson(DISMISSED_FILE, dismissed);
+  } else if (!shouldDismiss && exists) {
+    writeJson(DISMISSED_FILE, dismissed.filter(a => String(a).toUpperCase().trim() !== key));
+  }
+}
 
 const DEFAULT_CRITERIA = {
   cities: ['Winter Park', 'Alafaya', 'Sanford', 'Winter Garden', 'Oviedo', 'Clermont', 'Lake Mary', 'Winter Haven'],
@@ -32,7 +47,7 @@ const DEFAULT_CRITERIA = {
   minSqft: 1500,
   maxSqft: 2100,
   maxHoa: 350,
-  maxMonthlyCost: 3000,
+  maxMonthlyCost: 3300,
   targetMonthlyLow: 2500,
   targetMonthlyHigh: 2800,
   maxEquityGap: 40000,
@@ -108,7 +123,14 @@ app.put('/api/properties/:id', (req, res) => {
   const criteria = { ...DEFAULT_CRITERIA, ...readJson(CRITERIA_FILE, DEFAULT_CRITERIA) };
   const idx = props.findIndex(p => p.id === req.params.id);
   if (idx === -1) return res.status(404).json({ error: 'Property not found' });
+  const prevStatus = String(props[idx].status || '').toLowerCase();
   props[idx] = { ...props[idx], ...req.body, id: props[idx].id, lastChecked: new Date().toISOString().split('T')[0] };
+  const nextStatus = String(props[idx].status || '').toLowerCase();
+  if (nextStatus === 'passed') {
+    syncDismissedAddress(props[idx].address, true);
+  } else if (prevStatus === 'passed' && nextStatus !== 'passed') {
+    syncDismissedAddress(props[idx].address, false);
+  }
   writeJson(PROPS_FILE, props);
   res.json(computePropertyMetrics(props[idx], { currentMarketRate: criteria.currentMarketRate }));
 });
@@ -117,13 +139,7 @@ app.delete('/api/properties/:id', (req, res) => {
   const props = readJson(PROPS_FILE, []);
   const removed = props.find(p => p.id === req.params.id);
   if (removed && removed.address) {
-    const DISMISSED_FILE = path.join(dataDir, 'dismissed.json');
-    const dismissed = readJson(DISMISSED_FILE, []);
-    const key = removed.address.toUpperCase().trim();
-    if (!dismissed.includes(key)) {
-      dismissed.push(key);
-      writeJson(DISMISSED_FILE, dismissed);
-    }
+    syncDismissedAddress(removed.address, true);
   }
   writeJson(PROPS_FILE, props.filter(p => p.id !== req.params.id));
   res.json({ success: true });

@@ -21,7 +21,7 @@
   "minSqft": 1500,
   "maxSqft": 2100,
   "maxHoa": 350,
-  "maxMonthlyCost": 3000,
+  "maxMonthlyCost": 3300,
   "targetMonthlyLow": 2500,
   "targetMonthlyHigh": 2800,
   "maxEquityGap": 40000,

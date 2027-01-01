@@ -37,6 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   const safeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : '#';
   const hasValidCoord = (p) => typeof p?.lat === 'number' && typeof p?.lng === 'number' && Number.isFinite(p.lat) && Number.isFinite(p.lng);
+  const isPassed = (p) => String(p?.status || '').trim().toLowerCase() === 'passed';
 
   function haversineMiles(lat1, lng1, lat2, lng2) {
     const R = 3958.8;
@@ -83,6 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const counts = {};
     const areaSet = new Set(DEFAULT_TARGET_AREAS);
     for (const p of state.properties) {
+      if (isPassed(p)) continue;
       const a = (p.area || p.city || '').trim();
       if (!a) continue;
       areaSet.add(a);
@@ -178,6 +180,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const isBroad = pBatch === 'Broad Net';
       // Core criteria enforcement (strictly FHA only, NO short sales; Broad Net allows wider beds/sqft/HOA)
       if (p.isShortSale) return false;
+      const passed = isPassed(p);
+      if (batch === 'PASSED' && !state.interestedOnly) {
+        if (!passed) return false;
+      } else {
+        if (passed) return false;
+      }
       if (isBroad) {
         if (p.beds < 2 || p.beds > 4) return false;
         if (p.baths < 2 || p.baths > 4) return false;
@@ -195,7 +203,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (state.interestedOnly) {
         if (!p.interested) return false;
       } else {
-        if (batch !== 'ALL' && pBatch !== batch) return false;
+        if (batch !== 'ALL' && batch !== 'PASSED' && pBatch !== batch) return false;
       }
       const propArea = (p.area || p.city || '').trim();
       if (state.areasInitialized && !state.selectedAreas.has(propArea)) return false;
@@ -326,7 +334,8 @@ document.addEventListener('DOMContentLoaded', () => {
     for (const m of mapMarkers.values()) map.removeLayer(m);
     mapMarkers.clear();
 
-    const mappable = list.filter(hasValidCoord);
+    // Never plot "Passed" homes on the map
+    const mappable = list.filter(p => hasValidCoord(p) && !isPassed(p));
     const pinCountEl = $('map-pin-count');
     if (pinCountEl) {
       pinCountEl.innerHTML = `<i class="fa-solid fa-location-dot"></i> ${mappable.length} ${mappable.length === 1 ? 'Home' : 'Homes'} Pinned`;
@@ -401,7 +410,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const isConfirmedMls = stLower.includes('confirmed fha assumable');
     const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
     const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
-    const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
+    const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3300 ? 'text-teal' : 'text-amber');
     const gapClass = gapVal <= 15000 ? 'text-green' : (gapVal <= 35000 ? 'text-teal' : 'text-amber');
 
     const img = $('map-detail-img');
@@ -484,7 +493,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const heartNumEl = $('sidebar-hearted-num');
     const heartToggleBtn = $('btn-sidebar-hearted-toggle');
     if (countEl) countEl.textContent = mappable.length;
-    if (heartNumEl) heartNumEl.textContent = state.properties.filter(p => p.interested).length;
+    if (heartNumEl) heartNumEl.textContent = state.properties.filter(p => p.interested && !isPassed(p)).length;
     if (heartToggleBtn) heartToggleBtn.classList.toggle('active', state.interestedOnly);
 
     if (mappable.length === 0) {
@@ -554,8 +563,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // Update Interactive Map Pins & Sidebar
     renderMapPins(list, gapBasis, autoFitMap);
 
-    // Update Interested List pill count & active state
-    const interestedTotal = state.properties.filter(p => p.interested).length;
+    // Update Interested List pill count & active state (exclude Passed)
+    const activeTotal = state.properties.filter(p => !isPassed(p)).length;
+    const passedTotal = state.properties.length - activeTotal;
+    const interestedTotal = state.properties.filter(p => p.interested && !isPassed(p)).length;
     const intCountEl = $('interested-count');
     const intBtnEl = $('btn-interested-filter');
     if (intCountEl) intCountEl.textContent = interestedTotal;
@@ -565,7 +576,9 @@ document.addEventListener('DOMContentLoaded', () => {
     $('kpi-count').textContent = list.length;
     $('kpi-total-sub').textContent = state.interestedOnly
       ? `in your Interested List (${interestedTotal} saved)`
-      : `of ${state.properties.length} tracked FHA homes`;
+      : ($('filter-batch')?.value === 'PASSED'
+          ? `passed (hidden from map & future scans)`
+          : `of ${activeTotal} active FHA homes${passedTotal > 0 ? ` (${passedTotal} passed)` : ''}`);
 
     if (list.length > 0) {
       const avgMonthly = Math.round(list.reduce((s, p) => s + p.computed.estimatedMonthlyCost, 0) / list.length);
@@ -649,6 +662,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  async function markPropertyPassed(propId) {
+    const prop = state.properties.find(x => x.id === propId);
+    if (!prop) return;
+    prop.status = 'Passed';
+    if (state.selectedMapId === propId) closeMapDetailCard();
+    if (state.activePropId === propId) closeDetailModal();
+    syncAreaCheckboxes();
+    renderDashboard({ autoFitMap: false });
+    try {
+      await fetch(`/api/properties/${propId}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ status: 'Passed' })
+      });
+    } catch (err) {
+      console.error('Failed to mark property Passed:', err);
+      await loadProperties();
+    }
+  }
+
   function renderPropertyCard(p, gapBasis) {
     const c = p.computed;
     const stLower = String(p.fhaStatus || '').toLowerCase();
@@ -657,7 +690,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const isUmeIndexed = Boolean(p.umeUrl) || stLower.includes('ume');
     const pBatch = p.batch === 'Round 3 Snipes' ? 'Snipe List' : (p.batch || 'Snipe List');
     const gapVal = gapBasis === 'ask' ? c.equityGapAtAsk : c.equityGapAtFMV;
-    const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
+    const monthlyClass = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3300 ? 'text-teal' : 'text-amber');
     const gapClass = gapVal <= 15000 ? 'text-green' : (gapVal <= 35000 ? 'text-teal' : 'text-amber');
     const domBadgeClass = p.dom >= 75 ? 'badge-amber' : (p.dom >= 30 ? 'badge-green' : 'badge-dark');
 
@@ -683,7 +716,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="media-top-right">
               ${c.askVsFmv > 5000 ? `<span class="badge badge-amber" title="Asking price is above neighborhood Fair Market Value — room to negotiate">Over FMV ${money(c.askVsFmv)}</span>` : ''}
-              ${hasValidCoord(p) ? `
+              ${hasValidCoord(p) && !isPassed(p) ? `
                 <button class="card-pin-btn" type="button" aria-label="Locate ${esc(p.address)} on map" title="Locate on Map">
                   <i class="fa-solid fa-location-crosshairs"></i>
                 </button>
@@ -763,7 +796,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderDetailModal(p) {
     const c = p.computed;
     const comps = p.comps || [];
-    const monthlyStatusColor = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3000 ? 'text-teal' : 'text-amber');
+    const monthlyStatusColor = c.estimatedMonthlyCost <= 2800 ? 'text-green' : (c.estimatedMonthlyCost <= 3300 ? 'text-teal' : 'text-amber');
     const gapFmvClass = c.equityGapAtFMV <= 15000 ? 'text-green' : (c.equityGapAtFMV <= 40000 ? 'text-teal' : 'text-amber');
     const gapAskClass = c.equityGapAtAsk <= 40000 ? 'text-teal' : 'text-amber';
     const isConfirmedMls = String(p.fhaStatus || '').toLowerCase().includes('confirmed fha assumable');
@@ -905,8 +938,8 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="panel-card highlight-teal">
             <div class="panel-title">
               <span><i class="fa-solid fa-calculator"></i> Estimated Monthly Cost for Me</span>
-              <span class="badge ${c.estimatedMonthlyCost <= 2800 ? 'badge-green' : (c.estimatedMonthlyCost <= 3000 ? 'badge-teal' : 'badge-amber')}">
-                ${c.estimatedMonthlyCost <= 2800 ? 'In Sweet Spot' : (c.estimatedMonthlyCost <= 3000 ? 'Under $3k Cap' : 'Over $3k Cap')}
+              <span class="badge ${c.estimatedMonthlyCost <= 2800 ? 'badge-green' : (c.estimatedMonthlyCost <= 3300 ? 'badge-teal' : 'badge-amber')}">
+                ${c.estimatedMonthlyCost <= 2800 ? 'In Sweet Spot' : (c.estimatedMonthlyCost <= 3300 ? 'Under $3.3k Cap' : 'Over $3.3k Cap')}
               </span>
             </div>
 
@@ -956,7 +989,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <div style="margin-top:0.55rem; padding:0.55rem 0.75rem; border-radius:8px; background:rgba(0,10,102,0.35); border:1px solid rgba(56,189,248,0.28); font-size:0.76rem; color:var(--color-text-muted);">
                 <strong style="color:#fff;"><i class="fa-solid fa-bridge text-teal"></i> $10k Cash + 2nd Lien Bridge (if paying FMV):</strong>
                 Bring <strong>$10,000</strong> cash + <strong>${money(c.bridgeLienAmount)}</strong> 2nd lien (~8.25%/15yr = +${money(c.bridgeLienMonthly)}/mo) →
-                Blended total <strong class="${c.blendedMonthlyWithBridge <= 3000 ? 'text-green' : 'text-amber'}">${money(c.blendedMonthlyWithBridge)}/mo</strong>
+                Blended total <strong class="${c.blendedMonthlyWithBridge <= 3300 ? 'text-green' : 'text-amber'}">${money(c.blendedMonthlyWithBridge)}/mo</strong>
                 ${c.blendedSavingsVsMarket > 0 ? ` (still saves <strong>${money(c.blendedSavingsVsMarket)}/mo</strong> vs. new loan!)` : ''}
               </div>
             ` : ''}
@@ -1097,11 +1130,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Wire status change
     $('detail-status-select').addEventListener('change', async (e) => {
+      const nextStatus = e.target.value;
       await fetch(`/api/properties/${p.id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ status: e.target.value })
+        body: JSON.stringify({ status: nextStatus })
       });
+      if (String(nextStatus).toLowerCase() === 'passed') {
+        if (state.selectedMapId === p.id) closeMapDetailCard();
+        closeDetailModal();
+      }
       await loadProperties();
     });
 
@@ -1297,6 +1335,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const prop = state.properties.find(x => x.id === state.selectedMapId);
       if (prop) openDetailModal(prop);
     });
+    $('btn-map-detail-pass')?.addEventListener('click', () => {
+      if (state.selectedMapId) markPropertyPassed(state.selectedMapId);
+    });
     $('btn-sidebar-hearted-toggle')?.addEventListener('click', () => {
       state.interestedOnly = !state.interestedOnly;
       renderDashboard();
@@ -1374,7 +1415,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';
     $('filter-type').value = 'ALL';
     if ($('filter-era')) $('filter-era').value = 'ALL';
-    $('filter-max-monthly').value = '99999';
+    $('filter-max-monthly').value = '3300';
     $('filter-max-gap').value = '999999';
     $('filter-gap-basis').value = 'fmv';
     $('filter-min-dom').value = '0';

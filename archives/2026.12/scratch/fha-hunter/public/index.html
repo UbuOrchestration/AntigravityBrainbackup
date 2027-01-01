@@ -47,6 +47,7 @@
           <option value="Broad Net">Broad Net (Principal ≈ FMV / Expanded)</option>
           <option value="Tabled Favorites">Tabled Favorites (Saved)</option>
           <option value="ALL">All Running Lists</option>
+          <option value="PASSED">Passed (Hidden from Map)</option>
         </select>
       </div>
 
@@ -91,7 +92,8 @@
           <option value="2500">≤ $2,500</option>
           <option value="2800">≤ $2,800</option>
           <option value="3000">≤ $3,000</option>
-          <option value="99999" selected>Any</option>
+          <option value="3300" selected>≤ $3,300 (Cap)</option>
+          <option value="99999">Any</option>
         </select>
       </div>
 
@@ -201,8 +203,8 @@
         <div class="criteria-chips">
           <span class="chip">FHA Only</span>
           <span class="chip">No Short Sales</span>
-          <span class="chip">$10k Cash Plan</span>
-          <span class="chip">Gap ≤ $50k</span>
+          <span class="chip">Cap ≤ $3,300/mo</span>
+          <span class="chip">Gap ≤ $40k</span>
           <span class="chip">HOA ≤ $350</span>
         </div>
       </div>
@@ -274,11 +276,14 @@
 
               <div class="map-detail-actions">
                 <button type="button" class="btn btn-primary btn-sm" id="btn-map-detail-analyze">
-                  <i class="fa-solid fa-calculator"></i> Analyze Assumption
+                  <i class="fa-solid fa-calculator"></i> Analyze
                 </button>
                 <a class="btn btn-outline btn-sm" id="btn-map-detail-gmaps" href="#" target="_blank" rel="noopener noreferrer">
-                  <i class="fa-solid fa-diamond-turn-right"></i> Google Maps
+                  <i class="fa-solid fa-diamond-turn-right"></i> Maps
                 </a>
+                <button type="button" class="btn btn-pass-sm btn-sm" id="btn-map-detail-pass" title="Mark Passed — removes pin from map and blocks from future searches">
+                  <i class="fa-solid fa-ban"></i> Pass
+                </button>
               </div>
             </div>
           </aside>
