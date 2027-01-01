@@ -14,6 +14,8 @@ const state = {
   radarData: null,
   soldData: null,
   marginsData: null,
+  bulkData: null,
+  bulkFlagFilter: 'ALL',
   modalSetCode: null,
   filters: {
     q: '',
@@ -30,6 +32,7 @@ const state = {
 
 function mktBadgeClass(mkt) {
   const m = String(mkt || '').toLowerCase();
+  if (m.includes('32825') || m.includes('craigslist') || m.includes('facebook')) return 'mkt-badge-local';
   if (m.includes('posh')) return 'mkt-badge-poshmark';
   if (m.includes('merc')) return 'mkt-badge-mercari';
   if (m.includes('depop')) return 'mkt-badge-depop';
@@ -84,11 +87,12 @@ function switchTab(tabName) {
 async function fetchAllData() {
   try {
     const maxWin = document.getElementById('margins-window-filter')?.value || '6';
-    const [tiersRes, radarRes, soldRes, marginsRes, healthRes] = await Promise.all([
+    const [tiersRes, radarRes, soldRes, marginsRes, bulkRes, healthRes] = await Promise.all([
       fetch(`${API_BASE}/api/tiers`),
       fetch(`${API_BASE}/api/radar?includeWatch=true`),
       fetch(`${API_BASE}/api/sold-comps`),
       fetch(`${API_BASE}/api/margins?maxSoldPct=${encodeURIComponent(maxWin)}`),
+      fetch(`${API_BASE}/api/bulk-orlando`),
       fetch(`${API_BASE}/api/health`)
     ]);
     if (!tiersRes.ok || !radarRes.ok) throw new Error('API unavailable');
@@ -97,6 +101,7 @@ async function fetchAllData() {
     state.radarData = await radarRes.json();
     state.soldData = soldRes.ok ? await soldRes.json() : { rows: [] };
     state.marginsData = marginsRes.ok ? await marginsRes.json() : { items: [] };
+    state.bulkData = bulkRes.ok ? await bulkRes.json() : { bulkItems: [], orlandoItems: [], counts: {} };
     const health = await healthRes.json();
 
     const dot = document.getElementById('api-dot');
@@ -116,6 +121,7 @@ async function fetchAllData() {
         state.radarData = snap.radarData;
         state.soldData = snap.soldData || { rows: [] };
         state.marginsData = snap.marginsData || { items: [] };
+        state.bulkData = snap.bulkData || { bulkItems: [], orlandoItems: [], counts: {} };
         document.getElementById('api-status-text').textContent = 'SNAPSHOT MODE';
         populateDropdowns();
         renderAll();
@@ -152,6 +158,7 @@ function renderAll() {
   renderMarginsBoard();
   renderTierList();
   renderRadarGrid();
+  renderBulkAndOrlandoViews();
   renderSoldCompsTable();
   renderHuntMatrix();
   renderBlockedJunk();
@@ -170,6 +177,10 @@ function renderKpisAndBadges() {
   if (soldBadge) soldBadge.textContent = (state.soldData?.rows || []).length;
   const marginsBadge = document.getElementById('badge-margins-count');
   if (marginsBadge) marginsBadge.textContent = (state.marginsData?.items || []).length;
+  const bulkBadge = document.getElementById('badge-bulk-count');
+  if (bulkBadge) bulkBadge.textContent = state.bulkData?.counts?.totalBulkAndCollections || 0;
+  const orlBadge = document.getElementById('badge-orlando-count');
+  if (orlBadge) orlBadge.textContent = state.bulkData?.counts?.orlandoLocalCount || 0;
 
   const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
   setTxt('mkt-cnt-all', `(${totalRadar})`);
@@ -678,6 +689,181 @@ function renderRadarGrid() {
   });
 }
 
+function renderFlagChipsHtml(flags) {
+  return (flags || []).map(fl => {
+    if (fl === 'CHILDHOOD') return `<span class="flag-chip flag-CHILDHOOD">🔥 CHILDHOOD</span>`;
+    if (fl === 'VINTAGE') return `<span class="flag-chip flag-VINTAGE">⚡ VINTAGE</span>`;
+    if (fl === 'BINDER') return `<span class="flag-chip flag-BINDER">📒 BINDER</span>`;
+    if (fl === 'ORLANDO 32825') return `<span class="flag-chip flag-ORLANDO">📍 ORLANDO 32825</span>`;
+    if (fl === 'SEALED') return `<span class="flag-chip flag-SEALED">🎯 SEALED</span>`;
+    return `<span class="flag-chip flag-BULK">📦 BULK</span>`;
+  }).join('');
+}
+
+function renderBulkItemCardHtml(it) {
+  const mktLbl = mktShortLabel(it.marketplace);
+  const shipStr = it.shipping === 0
+    ? `${fmtUsd(it.price)} · $0 Pickup / Free Ship`
+    : `${fmtUsd(it.price)} + ${it.shippingEstimated ? '~' : ''}${fmtUsd(it.shipping)} ship`;
+  const cardsTelemetry = it.estCards
+    ? `~${it.estCards.toLocaleString()} cards (${fmtUsd(it.pricePerCard)}/card)`
+    : (it.isBinder ? 'Full Binder / Collection' : 'Multi-Card Bulk Lot');
+  const imgHtml = it.imageUrl
+    ? `<img src="${esc(it.imageUrl)}" alt="${esc(it.title)}" loading="lazy" />`
+    : `<i class="fa-solid fa-book-open text-amber" style="font-size:24px;"></i>`;
+
+  return `
+    <article class="snipe-card" style="${it.isChildhood ? 'border-color:rgba(245,158,11,0.55);' : (it.isVintage ? 'border-color:rgba(168,85,247,0.42);' : '')}">
+      <div>
+        <div class="snipe-card-top">
+          <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-thumb-link">
+            ${imgHtml}
+          </a>
+          <div class="snipe-info">
+            <div class="snipe-badges-row">
+              <span class="mkt-badge ${mktBadgeClass(it.marketplace)}">${esc(mktLbl)}</span>
+              ${renderFlagChipsHtml(it.flags)}
+            </div>
+            <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link">
+              ${esc(it.title)}
+            </a>
+            <div class="snipe-seller">
+              <span><i class="fa-solid fa-location-dot"></i> ${esc(it.location)}</span>
+              <span>·</span>
+              <span>${esc(it.sellerUsername)}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="snipe-metrics">
+          <div class="metric-box">
+            <span class="metric-lbl">Total Cost</span>
+            <span class="metric-val text-teal">${fmtUsd(it.landedPrice)}</span>
+            <span class="metric-sub">${esc(shipStr)}</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-lbl">Est. Volume</span>
+            <span class="metric-val">${it.estCards ? `${it.estCards.toLocaleString()} cards` : (it.isBinder ? 'Binder' : 'Lot')}</span>
+            <span class="metric-sub">${esc(cardsTelemetry)}</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-lbl">Pickup Priority</span>
+            <span class="metric-val ${it.isChildhood ? 'text-amber' : 'text-green'}">${it.priorityScore}/99</span>
+            <span class="metric-sub">${it.isChildhood ? 'Eager Childhood' : (it.isVintage ? 'Vintage Era' : 'Bulk Pickup')}</span>
+          </div>
+        </div>
+        ${it.recommendedOffer ? `<div class="snipe-offer-hint"><span><i class="fa-solid fa-hand-holding-dollar"></i> <strong>Suggested Opening Offer:</strong></span><span class="mono"><strong>${fmtUsd(it.recommendedOffer)}</strong></span></div>` : ''}
+      </div>
+
+      <div class="snipe-actions">
+        <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="btn ${it.isChildhood ? 'btn-offer' : 'btn-buy'} btn-main-cta">
+          <i class="fa-solid fa-bolt"></i> ${it.acceptsBestOffer ? 'Offer / Buy' : 'View & Buy'} on ${esc(mktLbl)} ↗
+        </a>
+        <button class="btn btn-danger-ghost" data-junk-bulk="${esc(it.id)}" title="Dismiss to Junk">
+          <i class="fa-solid fa-trash-can"></i>
+        </button>
+      </div>
+    </article>
+  `;
+}
+
+function renderBulkAndOrlandoViews() {
+  const bd = state.bulkData;
+  if (!bd) return;
+
+  const counts = bd.counts || {};
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setTxt('bulk-summary-pill', `${counts.childhoodCount || 0} Childhood · ${counts.vintageCount || 0} Vintage · ${counts.binderCount || 0} Binders`);
+  setTxt('bf-cnt-all', `(${counts.totalBulkAndCollections || 0})`);
+  setTxt('bf-cnt-child', `(${counts.childhoodCount || 0})`);
+  setTxt('bf-cnt-vint', `(${counts.vintageCount || 0})`);
+  setTxt('bf-cnt-bind', `(${counts.binderCount || 0})`);
+  setTxt('bf-cnt-orl', `(${(bd.bulkItems || []).filter(i => i.isOrlandoLocal).length})`);
+
+  // Filter Bulk & Collections Grid
+  const bq = (document.getElementById('bulk-search')?.value || '').trim().toLowerCase();
+  const bmkt = document.getElementById('bulk-mkt-filter')?.value || 'ALL';
+  const bsort = document.getElementById('bulk-sort')?.value || 'priority';
+
+  let blist = [...(bd.bulkItems || [])].filter(it => {
+    if (state.bulkFlagFilter === 'CHILDHOOD' && !it.isChildhood) return false;
+    if (state.bulkFlagFilter === 'VINTAGE' && !it.isVintage) return false;
+    if (state.bulkFlagFilter === 'BINDER' && !it.isBinder) return false;
+    if (state.bulkFlagFilter === 'ORLANDO' && !it.isOrlandoLocal) return false;
+    if (bmkt !== 'ALL' && it.marketplace !== bmkt) return false;
+    if (bq && !(it.title.toLowerCase().includes(bq) || (it.location || '').toLowerCase().includes(bq) || it.flags.join(' ').toLowerCase().includes(bq))) return false;
+    return true;
+  });
+
+  if (bsort === 'ppc-asc') {
+    blist.sort((a, b) => (a.pricePerCard ?? 999) - (b.pricePerCard ?? 999) || a.landedPrice - b.landedPrice);
+  } else if (bsort === 'price-asc') {
+    blist.sort((a, b) => a.landedPrice - b.landedPrice);
+  } else if (bsort === 'cards-desc') {
+    blist.sort((a, b) => (b.estCards || 0) - (a.estCards || 0));
+  } else {
+    blist.sort((a, b) => (b.isChildhood ? 1 : 0) - (a.isChildhood ? 1 : 0) || b.priorityScore - a.priorityScore || a.landedPrice - b.landedPrice);
+  }
+
+  const bulkGrid = document.getElementById('bulk-cards-grid');
+  if (bulkGrid) {
+    bulkGrid.innerHTML = blist.length > 0
+      ? blist.map(renderBulkItemCardHtml).join('')
+      : `<div class="empty-state"><p class="muted">No bulk, vintage, or childhood lots match the current filter.</p></div>`;
+
+    bulkGrid.querySelectorAll('[data-junk-bulk]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.junkBulk;
+        const item = (bd.bulkItems || []).find(x => String(x.id) === String(id));
+        moveListingToJunk(id, item);
+      });
+    });
+  }
+
+  // Render Facebook Marketplace Orlando 32825 Hub + Live Orlando 32825 Local Pickups
+  const hub = bd.facebookOrlandoHub;
+  if (hub) {
+    const fbNote = document.getElementById('fb-orlando-note');
+    if (fbNote && bd.facebookNote) fbNote.textContent = bd.facebookNote;
+
+    const fbSearches = document.getElementById('fb-orlando-searches');
+    if (fbSearches) {
+      fbSearches.innerHTML = (hub.marketplaceSearches || []).map(s => `
+        <div class="spotlight-mini-card">
+          <div>
+            <span class="flag-chip ${s.tag === 'CHILDHOOD' ? 'flag-CHILDHOOD' : (s.tag === 'VINTAGE' ? 'flag-VINTAGE' : 'flag-ORLANDO')}" style="margin-bottom:6px;">${esc(s.tag)} · 32825</span>
+            <div style="font-weight:700;font-size:13px;margin-bottom:4px;">${esc(s.label)}</div>
+            <div class="muted" style="font-size:11px;">Orlando 32825 · ~25 mi Local Pickup · Newly Listed</div>
+          </div>
+          <a href="${esc(s.url)}" target="_blank" rel="noopener" class="btn btn-sm btn-primary" style="margin-top:6px;">
+            <i class="fa-brands fa-facebook"></i> Open FB Marketplace 32825 ↗
+          </a>
+        </div>
+      `).join('');
+    }
+
+    const fbGroups = document.getElementById('fb-orlando-groups');
+    if (fbGroups) {
+      fbGroups.innerHTML = (hub.localGroups || []).map(g => `
+        <a href="${esc(g.url)}" target="_blank" rel="noopener" class="hunt-pill ebay">
+          <i class="fa-brands fa-facebook"></i> ${esc(g.name)} ↗
+        </a>
+      `).join('');
+    }
+  }
+
+  const oq = (document.getElementById('orlando-search')?.value || '').trim().toLowerCase();
+  const olist = (bd.orlandoItems || []).filter(it =>
+    !oq || it.title.toLowerCase().includes(oq) || (it.location || '').toLowerCase().includes(oq) || it.flags.join(' ').toLowerCase().includes(oq)
+  );
+  const orlGrid = document.getElementById('orlando-local-grid');
+  if (orlGrid) {
+    orlGrid.innerHTML = olist.length > 0
+      ? olist.map(renderBulkItemCardHtml).join('')
+      : `<div class="empty-state"><p class="muted">No local 32825 listings match that filter.</p></div>`;
+  }
+}
+
 function renderSoldCompsTable() {
   const tbody = document.getElementById('sold-comps-tbody');
   if (!tbody) return;
@@ -1030,6 +1216,22 @@ document.addEventListener('DOMContentLoaded', () => {
   if (mWin) mWin.addEventListener('change', reloadMarginsWindow);
   const jumpBtn = document.getElementById('btn-jump-full-margins');
   if (jumpBtn) jumpBtn.addEventListener('click', () => switchTab('margins'));
+
+  document.querySelectorAll('#bulk-flag-pills .mkt-filter-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.bulkFlagFilter = btn.dataset.bflag;
+      document.querySelectorAll('#bulk-flag-pills .mkt-filter-pill').forEach(b => b.classList.toggle('active', b === btn));
+      renderBulkAndOrlandoViews();
+    });
+  });
+  const bSearch = document.getElementById('bulk-search');
+  if (bSearch) bSearch.addEventListener('input', renderBulkAndOrlandoViews);
+  const bMkt = document.getElementById('bulk-mkt-filter');
+  if (bMkt) bMkt.addEventListener('change', renderBulkAndOrlandoViews);
+  const bSort = document.getElementById('bulk-sort');
+  if (bSort) bSort.addEventListener('change', renderBulkAndOrlandoViews);
+  const oSearch = document.getElementById('orlando-search');
+  if (oSearch) oSearch.addEventListener('input', renderBulkAndOrlandoViews);
 
   document.getElementById('modal-close-btn').addEventListener('click', () => {
     document.getElementById('hunt-modal').classList.add('hidden');

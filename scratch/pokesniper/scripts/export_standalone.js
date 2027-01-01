@@ -15,12 +15,14 @@ async function buildStandalone() {
   const radarRes = await fetch('http://localhost:8767/api/radar?includeWatch=true');
   const soldRes = await fetch('http://localhost:8767/api/sold-comps');
   const marginsRes = await fetch('http://localhost:8767/api/margins?maxSoldPct=6');
+  const bulkRes = await fetch('http://localhost:8767/api/bulk-orlando');
   const tiersData = await tiersRes.json();
   const radarData = await radarRes.json();
   const soldData = await soldRes.json();
   const marginsData = await marginsRes.json();
+  const bulkData = await bulkRes.json();
 
-  const snapshotJson = JSON.stringify({ tiersData, radarData, soldData, marginsData }).replace(/<\/script>/gi, '<\\/script>');
+  const snapshotJson = JSON.stringify({ tiersData, radarData, soldData, marginsData, bulkData }).replace(/<\/script>/gi, '<\\/script>');
 
   let out = htmlRaw
     .replace('<link rel="stylesheet" href="css/style.css" />', `<style>\n${cssRaw}\n</style>`)

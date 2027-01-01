@@ -11,6 +11,7 @@ const path = require('path');
 const { SEALED_FORMATS, SET_TIER_META, MODERN_SETS, getSetByCode, getFormatById, buildHuntLinks } = require('./scripts/catalog');
 const { getEbayCredentials, runLiveSealedScan } = require('./scripts/ebay_scanner');
 const { readCompletedSalesCache, refreshCompletedSalesCache, buildEbaySoldUrl } = require('./scripts/sold_comps');
+const { runBulkAndOrlandoScan, buildOrlando32825FacebookLinks } = require('./scripts/bulk_orlando_scanner');
 const { runBackup } = require('./scripts/archiver');
 
 const app = express();
@@ -24,6 +25,7 @@ const DATA_DIR = path.join(__dirname, 'data');
 if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 
 const RADAR_CACHE_FILE = path.join(DATA_DIR, 'radar_cache.json');
+const BULK_ORLANDO_CACHE_FILE = path.join(DATA_DIR, 'bulk_orlando_cache.json');
 const OVERRIDES_FILE = path.join(DATA_DIR, 'user_overrides.json');
 
 function readJson(filePath, fallback) {
@@ -227,6 +229,37 @@ app.get('/api/health', (req, res) => {
 app.get('/api/tiers', (req, res) => {
   const state = getActiveCache();
   res.json(buildTiersPayload(state));
+});
+
+// Bulk Cards (VINTAGE & CHILDHOOD Flags) + Orlando 32825 Local Pickup & Facebook Hub
+app.get('/api/bulk-orlando', async (req, res) => {
+  try {
+    let data = readJson(BULK_ORLANDO_CACHE_FILE, null);
+    if (!data || !Array.isArray(data.bulkItems)) {
+      data = await runBulkAndOrlandoScan();
+      writeJson(BULK_ORLANDO_CACHE_FILE, data);
+    }
+    const dismissed = new Set(getOverrides().dismissedIds);
+    const bulkItems = (data.bulkItems || []).filter(i => !dismissed.has(String(i.id)));
+    const orlandoItems = (data.orlandoItems || []).filter(i => !dismissed.has(String(i.id)));
+
+    res.json({
+      scannedAt: data.scannedAt,
+      facebookNote: data.facebookNote,
+      facebookOrlandoHub: data.facebookOrlandoHub || buildOrlando32825FacebookLinks(),
+      counts: {
+        totalBulkAndCollections: bulkItems.length,
+        childhoodCount: bulkItems.filter(i => i.isChildhood).length,
+        vintageCount: bulkItems.filter(i => i.isVintage).length,
+        binderCount: bulkItems.filter(i => i.isBinder).length,
+        orlandoLocalCount: orlandoItems.length
+      },
+      bulkItems,
+      orlandoItems
+    });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
 });
 
 /**
@@ -435,11 +468,14 @@ app.post('/api/scan', async (req, res) => {
 
     if (!targetSetCode) {
       if (!activeScanPromise) {
-        activeScanPromise = runLiveSealedScan({ userDismissedIds: overrides.dismissedIds })
-          .finally(() => { activeScanPromise = null; });
+        activeScanPromise = Promise.all([
+          runLiveSealedScan({ userDismissedIds: overrides.dismissedIds }),
+          runBulkAndOrlandoScan()
+        ]).finally(() => { activeScanPromise = null; });
       }
-      const scanResult = await activeScanPromise;
+      const [scanResult, bulkOrlandoResult] = await activeScanPromise;
       writeJson(RADAR_CACHE_FILE, scanResult);
+      writeJson(BULK_ORLANDO_CACHE_FILE, bulkOrlandoResult);
       runBackup('full-live-scan');
       const state = getActiveCache();
       return res.json({

@@ -52,6 +52,16 @@
         <span>Snipedex Grid</span>
         <span class="nav-badge mono" id="badge-grid-radar">0</span>
       </button>
+      <button class="nav-tab" data-tab="bulk" id="tab-btn-bulk">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>Bulk · Vintage · Childhood</span>
+        <span class="nav-badge mono" id="badge-bulk-count" style="background:rgba(245,158,11,0.22);color:#fcd34d;">0</span>
+      </button>
+      <button class="nav-tab" data-tab="orlando" id="tab-btn-orlando">
+        <i class="fa-solid fa-location-dot"></i>
+        <span>Orlando 32825 (FB &amp; Local)</span>
+        <span class="nav-badge mono" id="badge-orlando-count" style="background:rgba(16,185,129,0.22);color:#34d399;">0</span>
+      </button>
       <button class="nav-tab" data-tab="sold" id="tab-btn-sold">
         <i class="fa-solid fa-gavel"></i>
         <span>eBay Recent Sales</span>
@@ -340,6 +350,81 @@
       <!-- Snipedex Product Cards Grid -->
       <div id="radar-grid" class="snipe-grid">
         <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB: BULK CARDS · VINTAGE · CHILDHOOD COLLECTIONS ==================== -->
+    <section id="view-bulk" class="tab-view">
+      <div class="info-banner">
+        <div class="info-banner-left">
+          <i class="fa-solid fa-fire text-amber"></i>
+          <div>
+            <strong>Eager Pickup Radar — Bulk Cards, Vintage Binders &amp; Childhood Collections:</strong>
+            Scans <strong>eBay, Depop, Mercari, Poshmark, and Orlando 32825</strong> for personal bulk lots, binders, 1999/WOTC vintage collections, and childhood/attic cleanouts while automatically blocking commercial mystery repacks.
+          </div>
+        </div>
+        <div class="scan-timestamp mono" id="bulk-summary-pill">0 Childhood · 0 Vintage</div>
+      </div>
+
+      <!-- Quick Priority Flag Filter Pills -->
+      <div class="market-tabs-row" id="bulk-flag-pills">
+        <button class="mkt-filter-pill active" data-bflag="ALL">All Bulk &amp; Collections <span class="mono" id="bf-cnt-all">(0)</span></button>
+        <button class="mkt-filter-pill" data-bflag="CHILDHOOD">🔥 CHILDHOOD Flag <span class="mono" id="bf-cnt-child">(0)</span></button>
+        <button class="mkt-filter-pill" data-bflag="VINTAGE">⚡ VINTAGE Flag <span class="mono" id="bf-cnt-vint">(0)</span></button>
+        <button class="mkt-filter-pill" data-bflag="BINDER">📒 Full Binders <span class="mono" id="bf-cnt-bind">(0)</span></button>
+        <button class="mkt-filter-pill" data-bflag="ORLANDO">📍 Orlando 32825 Area <span class="mono" id="bf-cnt-orl">(0)</span></button>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="bulk-search" placeholder="Search WOTC, Base Set, childhood, binder, 1000 cards..." autocomplete="off" />
+        </div>
+        <select id="bulk-mkt-filter" class="filter-select">
+          <option value="ALL">All Marketplaces</option>
+          <option value="eBay US">eBay US</option>
+          <option value="Depop">Depop</option>
+          <option value="Mercari">Mercari</option>
+          <option value="Poshmark">Poshmark</option>
+          <option value="eBay Local 32825">eBay Local 32825</option>
+          <option value="Craigslist 32825">Craigslist 32825</option>
+        </select>
+        <select id="bulk-sort" class="filter-select">
+          <option value="priority">Sort: Childhood &amp; Vintage Priority First</option>
+          <option value="ppc-asc">Sort: Lowest $/Card</option>
+          <option value="price-asc">Sort: Lowest Landed $</option>
+          <option value="cards-desc">Sort: Largest Card Count</option>
+        </select>
+      </div>
+
+      <div id="bulk-cards-grid" class="snipe-grid"></div>
+    </section>
+
+    <!-- ==================== TAB: ORLANDO 32825 (FACEBOOK MARKETPLACE & LOCAL PICKUPS) ==================== -->
+    <section id="view-orlando" class="tab-view">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-brands fa-facebook text-blue"></i> Facebook Marketplace &amp; Local Groups — East Orlando <span class="mono text-teal">32825</span> (~25-Mile Radius)</h2>
+            <p class="muted" id="fb-orlando-note">Pre-tuned to Orlando city ID <code class="mono">113943771949098</code> around <code class="mono">32825</code> (Local Pickup · Newly Listed). Click any card to open live Orlando Facebook Marketplace results directly in your regular signed-in browser.</p>
+          </div>
+        </div>
+        <div id="fb-orlando-searches" class="spotlight-mini-grid" style="margin-bottom:14px;"></div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span class="mono muted" style="font-size:11px;">ORLANDO BUY/SELL FB GROUPS:</span>
+          <div id="fb-orlando-groups" class="hunt-pills"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-solid fa-location-dot text-green"></i> Live Automated Orlando <span class="mono text-teal">32825</span> Area Pickups ($0 Local Pickup &amp; 328xx/327xx/347xx Sellers)</h2>
+            <p class="muted">Real-time local listings within ~30–35 miles of 32825 (East Orlando, Winter Park, Oviedo, Winter Springs, Kissimmee) across eBay Local Pickup and Orlando Craigslist.</p>
+          </div>
+          <input type="text" id="orlando-search" class="compact-search" placeholder="Filter Orlando 32825 pickups..." />
+        </div>
+        <div id="orlando-local-grid" class="snipe-grid"></div>
       </div>
     </section>
 
