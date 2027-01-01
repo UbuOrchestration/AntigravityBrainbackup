@@ -1069,6 +1069,25 @@
         "Harry P. Leu Gardens Weekend Exploration (Saturday & Sunday, Dec 26 – Dec 27 (9:00 AM – 5:00 PM))",
         "Orlando Farmers Market at Lake Eola (Sunday, Dec 27 (10:00 AM – 3:00 PM))"
       ]
+    },
+    {
+      "date": "2027-01-01T18:00:05.522Z",
+      "subjectWeekend": "Jan 1 – Jan 3, 2027",
+      "weekendDates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "liveEvents": [
+        "K-Wave Festival (Sat, Jan 2)",
+        "DAY TWO: Artist Market & Musician Flea Market (Sun, Jan 3)",
+        "DAY ONE: Artist Market & Musician Flea Market (Sat, Jan 2)"
+      ],
+      "staples": [
+        "Boxi Park Open-Air Family Lawn (Lake Nona) (Saturday & Sunday, Jan 2 – Jan 3 (Opens 12:00 PM))",
+        "Blue Spring State Park Boardwalk (Saturday & Sunday (8:00 AM – Sundown, $6/vehicle))",
+        "Harry P. Leu Gardens (Saturday & Sunday, Jan 2 – Jan 3 (9:00 AM – 5:00 PM))"
+      ]
     }
   ]
 }
