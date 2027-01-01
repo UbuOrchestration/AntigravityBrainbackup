@@ -1,6 +1,66 @@
 {
-  "collectedAt": "2027-01-01T13:44:38.743Z",
+  "collectedAt": "2027-01-01T16:36:30.000Z",
   "listings": [
+    {
+      "marketplace": "Mercari",
+      "itemId": "m78037964689",
+      "title": "Pokemon Mega Evolution Delta Reign Trading Card Booster Box Sealed 36 Packs",
+      "price": 181.61,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "itemWebUrl": "https://www.mercari.com/us/item/m78037964689/",
+      "imageUrl": null
+    },
+    {
+      "marketplace": "Mercari",
+      "itemId": "m87254102009",
+      "title": "Pokemon Chaos Rising Booster Bundle Box Sealed",
+      "price": 41.72,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "itemWebUrl": "https://www.mercari.com/us/item/m87254102009/",
+      "imageUrl": null
+    },
+    {
+      "marketplace": "Mercari",
+      "itemId": "m39596084141",
+      "title": "Pokemon 30th Anniversary Celebration Elite Trainer Box ETB Sealed",
+      "price": 124.63,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "itemWebUrl": "https://www.mercari.com/us/item/m39596084141/",
+      "imageUrl": null
+    },
+    {
+      "marketplace": "Mercari",
+      "itemId": "m85118295893",
+      "title": "Pokemon TCG: Mega Evolution Enhanced Booster Display Box (36 Packs & Promo Card) Sealed",
+      "price": 285.2,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "itemWebUrl": "https://www.mercari.com/us/item/m85118295893/",
+      "imageUrl": null
+    },
+    {
+      "marketplace": "Mercari",
+      "itemId": "m13382825908",
+      "title": "Pokemon Surging Sparks Booster Box 36 Packs Sealed",
+      "price": 325.6,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "itemWebUrl": "https://www.mercari.com/us/item/m13382825908/",
+      "imageUrl": null
+    },
+    {
+      "marketplace": "Mercari",
+      "itemId": "m35046665303",
+      "title": "Pokemon Scarlet and Violet 151 Elite Trainer Box Pokémon Center Sealed",
+      "price": 1554.3,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "itemWebUrl": "https://www.mercari.com/us/item/m35046665303/",
+      "imageUrl": null
+    },
     {
       "marketplace": "Mercari",
       "itemId": "m97081468396",
@@ -33,16 +93,6 @@
     },
     {
       "marketplace": "Mercari",
-      "itemId": "m90731805512",
-      "title": "10 Lots-Pokemon Costco 30th Celebrations ETB and Booster Bundle 2-Pack SEALED",
-      "price": 1773.03,
-      "shipping": 6.99,
-      "shippingEstimated": true,
-      "itemWebUrl": "https://www.mercari.com/us/item/m90731805512/",
-      "imageUrl": "https://u-mercari-images.mercdn.net/photos/m90731805512_1.jpg?width=2560&quality=75&_=1798756268"
-    },
-    {
-      "marketplace": "Mercari",
       "itemId": "m84424190098",
       "title": "Pokemon TCG: 30th Celebration ETB",
       "price": 119.45,
@@ -50,16 +100,6 @@
       "shippingEstimated": true,
       "itemWebUrl": "https://www.mercari.com/us/item/m84424190098/",
       "imageUrl": "https://u-mercari-images.mercdn.net/photos/m84424190098_1.jpg?width=2560&quality=75&_=1798752334"
-    },
-    {
-      "marketplace": "Mercari",
-      "itemId": "m11906412958",
-      "title": "Pokemon Pitch Black Elite Trainer Box Lot",
-      "price": 570.13,
-      "shipping": 6.99,
-      "shippingEstimated": true,
-      "itemWebUrl": "https://www.mercari.com/us/item/m11906412958/",
-      "imageUrl": "https://u-mercari-images.mercdn.net/photos/m11906412958_1.jpg?width=2560&quality=75&_=1798751580"
     },
     {
       "marketplace": "Mercari",
@@ -110,16 +150,6 @@
       "shippingEstimated": true,
       "itemWebUrl": "https://www.mercari.com/us/item/m51519609542/",
       "imageUrl": "https://u-mercari-images.mercdn.net/photos/m51519609542_1.jpg?width=2560&quality=75&_=1798779985"
-    },
-    {
-      "marketplace": "Mercari",
-      "itemId": "m62335695922",
-      "title": "Pokemon Scarlet & Violet White Flare Booster Bundle x5 Boxes",
-      "price": 430.24,
-      "shipping": 6.99,
-      "shippingEstimated": true,
-      "itemWebUrl": "https://www.mercari.com/us/item/m62335695922/",
-      "imageUrl": "https://u-mercari-images.mercdn.net/photos/m62335695922_1.jpg?width=2560&quality=75&_=1798776071"
     },
     {
       "marketplace": "Mercari",
@@ -222,6 +252,26 @@
       "imageUrl": "https://u-mercari-images.mercdn.net/photos/m68416906164_1.jpg?width=2560&quality=75&_=1797862143"
     },
     {
+      "marketplace": "Mercari",
+      "itemId": "m24041716230",
+      "title": "Pokémon Ascended Heroes ETB Elite Trainer Box Sealed",
+      "price": 134.98,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "itemWebUrl": "https://www.mercari.com/us/item/m24041716230/",
+      "imageUrl": null
+    },
+    {
+      "marketplace": "Mercari",
+      "itemId": "m37499439996",
+      "title": "Sealed Prismatic Evolutions Elite Trainer Box ETB Free Shipping",
+      "price": 155.4,
+      "shipping": 0,
+      "shippingEstimated": false,
+      "itemWebUrl": "https://www.mercari.com/us/item/m37499439996/",
+      "imageUrl": null
+    },
+    {
       "marketplace": "Depop",
       "itemId": "cuelw_224-pokemon-tcg-mega-evolution-delta-93ba",
       "title": "Pokemon TCG Mega Evolution Delta Reign Elite Trainer Box (ETB) trading card set",
@@ -264,6 +314,17 @@
       "sellerUsername": "@los26y",
       "itemWebUrl": "https://www.depop.com/products/los26y-pokemon-chaos-rising-elite-trainer-855d/",
       "imageUrl": "https://media-photos.depop.com/b1/50394205/5587683111_fe0ff670d1d94705b616d0a0101d47d7/P0.jpg"
+    },
+    {
+      "marketplace": "Depop",
+      "itemId": "futcre_flotus-pokemon-tcg-mega-evolution-perfect-df95",
+      "title": "Pokemon TCG Mega Evolution Perfect Order Elite Trainer Box Sealed",
+      "price": 87.99,
+      "shipping": 6.99,
+      "shippingEstimated": true,
+      "sellerUsername": "@futcre_flotus",
+      "itemWebUrl": "https://www.depop.com/products/futcre_flotus-pokemon-tcg-mega-evolution-perfect-df95/",
+      "imageUrl": "https://media-photos.depop.com/b1/472457371/5293319472_2b666fe5b7c94a90a27591439c0dbbc4/P0.jpg"
     },
     {
       "marketplace": "Depop",
@@ -346,7 +407,7 @@
       "marketplace": "Depop",
       "itemId": "z4yil-pokemon-elite-trainer-box-mega-84c3",
       "title": "Pokemon Elite Trainer Box Mega Evolution Ascended Heroes",
-      "price": 125,
+      "price": 130,
       "shipping": 6.99,
       "shippingEstimated": true,
       "sellerUsername": "@z4yil",
@@ -473,26 +534,6 @@
       "sellerUsername": "@spacecityfin9s77",
       "itemWebUrl": "https://www.depop.com/products/spacecityfin9s77-pokemon-tcg-30th-celebration-booster-663c/",
       "imageUrl": "https://media-photos.depop.com/r1/228005809/5123896451_39a40a0b30a041c1a0a2701feb9016b0/P0.jpg"
-    },
-    {
-      "marketplace": "Mercari",
-      "itemId": "m24041716230",
-      "title": "Pokémon Ascended Heroes ETB Elite Trainer Box Sealed",
-      "price": 134.98,
-      "shipping": 6.99,
-      "shippingEstimated": true,
-      "itemWebUrl": "https://www.mercari.com/us/item/m24041716230/",
-      "imageUrl": null
-    },
-    {
-      "marketplace": "Mercari",
-      "itemId": "m37499439996",
-      "title": "Sealed Prismatic Evolutions Elite Trainer Box ETB Free Shipping",
-      "price": 155.4,
-      "shipping": 0,
-      "shippingEstimated": false,
-      "itemWebUrl": "https://www.mercari.com/us/item/m37499439996/",
-      "imageUrl": null
     },
     {
       "marketplace": "Depop",
