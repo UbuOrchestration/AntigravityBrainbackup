@@ -12,6 +12,8 @@ const { SEALED_FORMATS, SET_TIER_META, MODERN_SETS, getSetByCode, getFormatById,
 const { getEbayCredentials, runLiveSealedScan } = require('./scripts/ebay_scanner');
 const { readCompletedSalesCache, refreshCompletedSalesCache, buildEbaySoldUrl } = require('./scripts/sold_comps');
 const { runBulkAndOrlandoScan, buildOrlando32825FacebookLinks } = require('./scripts/bulk_orlando_scanner');
+const { processOrlandoFacebookSkim } = require('./scripts/ingest_facebook_orlando');
+const { attachSellerProfiles } = require('./scripts/seller_profiler');
 const { runBackup } = require('./scripts/archiver');
 
 const app = express();
@@ -26,6 +28,8 @@ if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 
 const RADAR_CACHE_FILE = path.join(DATA_DIR, 'radar_cache.json');
 const BULK_ORLANDO_CACHE_FILE = path.join(DATA_DIR, 'bulk_orlando_cache.json');
+const FB_ORLANDO_FILE = path.join(DATA_DIR, 'facebook_orlando_listings.json');
+const RAW_FB_ORLANDO_FILE = path.join(DATA_DIR, 'facebook_orlando_raw.json');
 const OVERRIDES_FILE = path.join(DATA_DIR, 'user_overrides.json');
 
 function readJson(filePath, fallback) {
@@ -62,13 +66,17 @@ function getActiveCache() {
   const dismissedSet = new Set(overrides.dismissedIds);
   const starredSet = new Set(overrides.starredIds);
 
-  const activeRadar = (cache.radar || [])
+  const rawRadar = (cache.radar || [])
     .filter(item => !dismissedSet.has(String(item.id)))
     .map(item => ({ ...item, starred: starredSet.has(String(item.id)) }));
 
-  const activeWatch = (cache.marketWatch || [])
+  const rawWatch = (cache.marketWatch || [])
     .filter(item => !dismissedSet.has(String(item.id)))
     .map(item => ({ ...item, starred: starredSet.has(String(item.id)) }));
+
+  const combinedPool = [...rawRadar, ...rawWatch];
+  const activeRadar = attachSellerProfiles(rawRadar, combinedPool);
+  const activeWatch = attachSellerProfiles(rawWatch, combinedPool);
 
   const blockedMap = new Map();
   for (const b of (overrides.manualJunkItems || [])) blockedMap.set(String(b.id), b);
@@ -114,6 +122,8 @@ function buildTiersPayload(state) {
       radarCount: matching.length,
       bestLandedPrice: bestDeal ? bestDeal.landedPrice : null,
       bestMarketplace: bestDeal ? bestDeal.marketplace : null,
+      bestIsRegularPerson: bestDeal ? Boolean(bestDeal.isRegularPerson) : false,
+      bestSellerBadge: bestDeal ? bestDeal.sellerBadge : null,
       bestProductUrl: bestDeal ? bestDeal.productUrl : null,
       bestTitle: bestDeal ? bestDeal.title : null,
       huntLinks: buildHuntLinks(null, fmt)
@@ -159,6 +169,9 @@ function buildTiersPayload(state) {
         id: bestDeal.id,
         title: bestDeal.title,
         marketplace: bestDeal.marketplace,
+        isRegularPerson: Boolean(bestDeal.isRegularPerson),
+        sellerBadge: bestDeal.sellerBadge,
+        sellerUsername: bestDeal.sellerUsername,
         formatShort: bestDeal.formatShort,
         landedPrice: bestDeal.landedPrice,
         price: bestDeal.price,
@@ -231,6 +244,52 @@ app.get('/api/tiers', (req, res) => {
   res.json(buildTiersPayload(state));
 });
 
+// Dedicated Local Orlando FL (32825) Facebook Marketplace Hourly Skim Feed
+app.get('/api/facebook-orlando', (req, res) => {
+  const dismissed = new Set(getOverrides().dismissedIds);
+  const raw = readJson(FB_ORLANDO_FILE, {
+    lastSkimmedAt: null,
+    scheduleLabel: 'Hourly Skim · 6:00 AM – 2:00 AM ET (Orlando, FL 32825 · ~25 mi)',
+    statusMessage: 'Pending hourly Orlando FL Facebook Marketplace skim.',
+    listings: []
+  });
+  const listings = attachSellerProfiles(
+    (raw.listings || []).filter(i => !dismissed.has(String(i.id))),
+    raw.listings || []
+  );
+
+  res.json({
+    lastSkimmedAt: raw.lastSkimmedAt,
+    scheduleLabel: raw.scheduleLabel || 'Hourly Skim · 6:00 AM – 2:00 AM ET (Orlando, FL 32825 · ~25 mi)',
+    statusMessage: raw.statusMessage || '',
+    facebookOrlandoHub: buildOrlando32825FacebookLinks(),
+    counts: {
+      total: listings.length,
+      newThisHour: listings.filter(x => x.isNewThisHour).length,
+      regularPerson: listings.filter(x => x.isRegularPerson).length,
+      childhood: listings.filter(x => x.isChildhood).length,
+      vintage: listings.filter(x => x.isVintage).length,
+      sealedBelowSold: listings.filter(x => x.vsSoldPct !== null && x.vsSoldPct <= 0).length
+    },
+    listings
+  });
+});
+
+// Endpoint for hourly skim jobs to push fresh raw Orlando Facebook Marketplace items directly
+app.post('/api/facebook-orlando/ingest', (req, res) => {
+  try {
+    writeJson(RAW_FB_ORLANDO_FILE, {
+      skimmedAt: new Date().toISOString(),
+      statusMessage: req.body?.statusMessage || null,
+      listings: Array.isArray(req.body?.listings) ? req.body.listings : []
+    });
+    const out = processOrlandoFacebookSkim();
+    res.json({ ok: true, counts: out.counts, lastSkimmedAt: out.lastSkimmedAt });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
 // Bulk Cards (VINTAGE & CHILDHOOD Flags) + Orlando 32825 Local Pickup & Facebook Hub
 app.get('/api/bulk-orlando', async (req, res) => {
   try {
@@ -240,8 +299,16 @@ app.get('/api/bulk-orlando', async (req, res) => {
       writeJson(BULK_ORLANDO_CACHE_FILE, data);
     }
     const dismissed = new Set(getOverrides().dismissedIds);
-    const bulkItems = (data.bulkItems || []).filter(i => !dismissed.has(String(i.id)));
-    const orlandoItems = (data.orlandoItems || []).filter(i => !dismissed.has(String(i.id)));
+    const rawBulk = (data.bulkItems || []).filter(i => !dismissed.has(String(i.id)));
+    const rawOrlando = (data.orlandoItems || []).filter(i => !dismissed.has(String(i.id)));
+    const bulkPool = [...rawBulk, ...rawOrlando];
+
+    const bulkItems = attachSellerProfiles(rawBulk, bulkPool).map(it => ({
+      ...it,
+      priorityScore: Math.min(99, it.priorityScore + (it.isRegularPerson ? 10 : -8))
+    })).sort((a, b) => (b.isChildhood ? 1 : 0) - (a.isChildhood ? 1 : 0) || (b.isRegularPerson ? 1 : 0) - (a.isRegularPerson ? 1 : 0) || b.priorityScore - a.priorityScore);
+
+    const orlandoItems = attachSellerProfiles(rawOrlando, bulkPool).sort((a, b) => (b.isRegularPerson ? 1 : 0) - (a.isRegularPerson ? 1 : 0) || b.priorityScore - a.priorityScore);
 
     res.json({
       scannedAt: data.scannedAt,
@@ -252,7 +319,9 @@ app.get('/api/bulk-orlando', async (req, res) => {
         childhoodCount: bulkItems.filter(i => i.isChildhood).length,
         vintageCount: bulkItems.filter(i => i.isVintage).length,
         binderCount: bulkItems.filter(i => i.isBinder).length,
-        orlandoLocalCount: orlandoItems.length
+        regularPersonBulkCount: bulkItems.filter(i => i.isRegularPerson).length,
+        orlandoLocalCount: orlandoItems.length,
+        regularPersonOrlandoCount: orlandoItems.filter(i => i.isRegularPerson).length
       },
       bulkItems,
       orlandoItems
@@ -271,6 +340,7 @@ app.get('/api/margins', (req, res) => {
   const state = getActiveCache();
   const maxSoldPct = req.query.maxSoldPct !== undefined ? Number(req.query.maxSoldPct) : 6.0;
   const marketplace = req.query.marketplace || 'ALL';
+  const regularOnly = req.query.regularOnly === 'true';
   const sortMode = req.query.sort || 'msrp-closest';
 
   const byId = new Map();
@@ -284,6 +354,7 @@ app.get('/api/margins', (req, res) => {
     if (soldPrice <= 0) continue;
     const vsSoldPct = Math.round(((it.landedPrice - soldPrice) / soldPrice) * 1000) / 10;
     if (vsSoldPct > maxSoldPct) continue;
+    if (regularOnly && !it.isRegularPerson) continue;
     if (marketplace !== 'ALL' && (it.marketplace || 'eBay US').toLowerCase() !== marketplace.toLowerCase()) continue;
 
     const msrpDiffDollar = Math.round((it.landedPrice - it.msrp) * 100) / 100;
@@ -325,6 +396,7 @@ app.get('/api/margins', (req, res) => {
   const nearMsrpCount = deduped.filter(x => x.vsMsrpPct <= 25).length;
   const subMsrpCount = deduped.filter(x => x.vsMsrpPct <= 0).length;
   const belowSoldCount = deduped.filter(x => x.vsSoldPct <= 0).length;
+  const regularPersonCount = deduped.filter(x => x.isRegularPerson).length;
 
   res.json({
     scannedAt: state.scannedAt,
@@ -334,6 +406,7 @@ app.get('/api/margins', (req, res) => {
     subMsrpCount,
     nearMsrpCount,
     belowSoldCount,
+    regularPersonCount,
     marketplaceCounts: computeMarketplaceCounts(deduped),
     items: deduped
   });
@@ -413,13 +486,14 @@ app.get('/api/radar', (req, res) => {
     items = [...items, ...state.marketWatch];
   }
 
-  const { tier, setCode, formatId, verdict, marketplace, bestOfferOnly, starredOnly, q } = req.query;
+  const { tier, setCode, formatId, verdict, marketplace, bestOfferOnly, regularOnly, starredOnly, q } = req.query;
   if (tier && tier !== 'ALL') items = items.filter(i => i.setTier === tier.toUpperCase());
   if (setCode && setCode !== 'ALL') items = items.filter(i => i.setCode.toUpperCase() === setCode.toUpperCase());
   if (formatId && formatId !== 'ALL') items = items.filter(i => i.formatId === formatId);
   if (verdict && verdict !== 'ALL') items = items.filter(i => i.verdict === verdict);
   if (marketplace && marketplace !== 'ALL') items = items.filter(i => (i.marketplace || '').toLowerCase() === marketplace.toLowerCase());
   if (bestOfferOnly === 'true') items = items.filter(i => i.acceptsBestOffer);
+  if (regularOnly === 'true') items = items.filter(i => i.isRegularPerson);
   if (starredOnly === 'true') items = items.filter(i => i.starred);
   if (q && String(q).trim()) {
     const needle = String(q).trim().toLowerCase();
@@ -433,6 +507,7 @@ app.get('/api/radar', (req, res) => {
 
   const subMsrpCount = state.radar.filter(i => i.landedPrice <= i.msrp).length;
   const bestOfferCount = state.radar.filter(i => i.acceptsBestOffer).length;
+  const regularPersonCount = state.radar.filter(i => i.isRegularPerson).length;
   const bestPackDeal = state.radar.length > 0
     ? [...state.radar].sort((a, b) => a.pricePerPack - b.pricePerPack)[0]
     : null;
@@ -445,6 +520,7 @@ app.get('/api/radar', (req, res) => {
     filteredCount: items.length,
     kpis: {
       totalRadar: state.radar.length,
+      regularPersonCount,
       subMsrpCount,
       bestOfferCount,
       blockedJunkCount: state.blockedJunk.length,

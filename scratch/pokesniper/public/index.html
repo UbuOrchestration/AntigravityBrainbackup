@@ -102,6 +102,13 @@
         </div>
       </div>
       <div class="kpi-card">
+        <div class="kpi-label">👤 REGULAR PERSON SNIPES</div>
+        <div class="kpi-val mono text-green">
+          <span id="kpi-regular-person">0</span>
+          <span class="kpi-sub">non-shop / non-scalper</span>
+        </div>
+      </div>
+      <div class="kpi-card">
         <div class="kpi-label">AT / BELOW OFFICIAL MSRP</div>
         <div class="kpi-val mono text-green">
           <span id="kpi-sub-msrp">0</span>
@@ -170,6 +177,10 @@
               <option value="sold-deepest">Rank: Biggest % Below eBay SOLD</option>
               <option value="pack-asc">Rank: Lowest $/Pack</option>
             </select>
+            <label class="toggle-chip" title="Hide card shops, pro storefronts, and multi-box scalpers — show only average regular people">
+              <input type="checkbox" id="margins-regular-only" />
+              <span>👤 Regular Person Only</span>
+            </label>
             <input type="text" id="margins-search" class="compact-search" placeholder="Filter set or box..." />
           </div>
         </div>
@@ -179,7 +190,7 @@
             <thead>
               <tr>
                 <th>#</th>
-                <th>Market &amp; Set</th>
+                <th>Market &amp; Seller Type</th>
                 <th>Sealed Listing (Direct Link)</th>
                 <th>Official MSRP</th>
                 <th>Proximity to MSRP</th>
@@ -193,6 +204,40 @@
             </tbody>
           </table>
         </div>
+      </div>
+
+      <!-- NEW SUBSECTION: FACEBOOK MARKETPLACE — LOCAL TO ORLANDO, FL (HOURLY 6AM-2AM SKIM) -->
+      <div class="panel" id="home-fb-orlando-subsection">
+        <div class="panel-header">
+          <div>
+            <h2>
+              <i class="fa-brands fa-facebook text-blue"></i>
+              Facebook Marketplace — Local to Orlando, FL (<span class="mono text-teal">32825</span>)
+              <span class="nav-badge mono" id="home-fb-count">0</span>
+            </h2>
+            <p class="muted">
+              <span class="mono text-teal">Hourly Skim: 6:00 AM – 2:00 AM ET</span> · Tracks local East Orlando / Central FL sealed boxes, bulk lots, vintage binders, and childhood collections (<span class="mono" id="home-fb-last-skim">Last Skim: —</span>).
+            </p>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <label class="toggle-chip" title="Only show regular private Orlando sellers (hide local shops/scalpers)">
+              <input type="checkbox" id="home-fb-regular-only" />
+              <span>👤 Regular Person Only</span>
+            </label>
+            <select id="home-fb-flag-filter" class="filter-select">
+              <option value="ALL">All Orlando FB Items</option>
+              <option value="NEW">✨ New This Hour</option>
+              <option value="CHILDHOOD">🔥 Childhood Flag</option>
+              <option value="VINTAGE">⚡ Vintage Flag</option>
+              <option value="SEALED">🎯 Sealed Boxes</option>
+              <option value="BULK">📦 Bulk / Binders</option>
+            </select>
+            <button class="btn btn-sm btn-secondary" id="btn-jump-orlando-tab">
+              Orlando 32825 Hub &amp; Search Links →
+            </button>
+          </div>
+        </div>
+        <div id="home-fb-orlando-grid" class="snipe-grid"></div>
       </div>
     </section>
 
@@ -313,6 +358,11 @@
           <option value="OFFER_TARGET">Best Offer Targets</option>
         </select>
 
+        <label class="toggle-chip" title="Only show listings from average regular people (hide card shops, storefronts, and multi-box scalpers)">
+          <input type="checkbox" id="filter-regular-only" />
+          <span>👤 Regular Person Only</span>
+        </label>
+
         <label class="toggle-chip" title="Only show listings with eBay Best Offer enabled">
           <input type="checkbox" id="filter-best-offer" />
           <span>Best Offer Only</span>
@@ -369,6 +419,7 @@
       <!-- Quick Priority Flag Filter Pills -->
       <div class="market-tabs-row" id="bulk-flag-pills">
         <button class="mkt-filter-pill active" data-bflag="ALL">All Bulk &amp; Collections <span class="mono" id="bf-cnt-all">(0)</span></button>
+        <button class="mkt-filter-pill" data-bflag="REGULAR">👤 Regular Person Only <span class="mono" id="bf-cnt-reg">(0)</span></button>
         <button class="mkt-filter-pill" data-bflag="CHILDHOOD">🔥 CHILDHOOD Flag <span class="mono" id="bf-cnt-child">(0)</span></button>
         <button class="mkt-filter-pill" data-bflag="VINTAGE">⚡ VINTAGE Flag <span class="mono" id="bf-cnt-vint">(0)</span></button>
         <button class="mkt-filter-pill" data-bflag="BINDER">📒 Full Binders <span class="mono" id="bf-cnt-bind">(0)</span></button>
@@ -402,17 +453,27 @@
 
     <!-- ==================== TAB: ORLANDO 32825 (FACEBOOK MARKETPLACE & LOCAL PICKUPS) ==================== -->
     <section id="view-orlando" class="tab-view">
+      <!-- Dedicated Live Hourly Skimmed Facebook Orlando Subsection -->
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h2><i class="fa-brands fa-facebook text-blue"></i> Facebook Marketplace &amp; Local Groups — East Orlando <span class="mono text-teal">32825</span> (~25-Mile Radius)</h2>
-            <p class="muted" id="fb-orlando-note">Pre-tuned to Orlando city ID <code class="mono">113943771949098</code> around <code class="mono">32825</code> (Local Pickup · Newly Listed). Click any card to open live Orlando Facebook Marketplace results directly in your regular signed-in browser.</p>
+            <h2>
+              <i class="fa-brands fa-facebook text-blue"></i>
+              Live Skimmed Facebook Listings — Local to Orlando, FL (<span class="mono text-teal">32825</span>)
+              <span class="nav-badge mono" id="tab-fb-count">0</span>
+            </h2>
+            <p class="muted">Updated every hour (<span class="mono text-teal">6:00 AM – 2:00 AM ET</span>) · <span class="mono" id="tab-fb-last-skim">Last Skim: —</span></p>
           </div>
         </div>
-        <div id="fb-orlando-searches" class="spotlight-mini-grid" style="margin-bottom:14px;"></div>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <span class="mono muted" style="font-size:11px;">ORLANDO BUY/SELL FB GROUPS:</span>
-          <div id="fb-orlando-groups" class="hunt-pills"></div>
+        <div id="tab-fb-orlando-grid" class="snipe-grid" style="margin-bottom:16px;"></div>
+
+        <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px;">
+          <div class="muted" id="fb-orlando-note" style="margin-bottom:10px;">1-Click Direct Orlando 32825 (~25-mi Local Pickup · Newly Listed) Facebook Launchers:</div>
+          <div id="fb-orlando-searches" class="spotlight-mini-grid" style="margin-bottom:12px;"></div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="mono muted" style="font-size:11px;">ORLANDO BUY/SELL FB GROUPS:</span>
+            <div id="fb-orlando-groups" class="hunt-pills"></div>
+          </div>
         </div>
       </div>
 
@@ -422,7 +483,13 @@
             <h2><i class="fa-solid fa-location-dot text-green"></i> Live Automated Orlando <span class="mono text-teal">32825</span> Area Pickups ($0 Local Pickup &amp; 328xx/327xx/347xx Sellers)</h2>
             <p class="muted">Real-time local listings within ~30–35 miles of 32825 (East Orlando, Winter Park, Oviedo, Winter Springs, Kissimmee) across eBay Local Pickup and Orlando Craigslist.</p>
           </div>
-          <input type="text" id="orlando-search" class="compact-search" placeholder="Filter Orlando 32825 pickups..." />
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <label class="toggle-chip" title="Show only private Orlando individuals (hide local card shops)">
+              <input type="checkbox" id="orlando-regular-only" />
+              <span>👤 Regular Person Only</span>
+            </label>
+            <input type="text" id="orlando-search" class="compact-search" placeholder="Filter Orlando 32825 pickups..." />
+          </div>
         </div>
         <div id="orlando-local-grid" class="snipe-grid"></div>
       </div>

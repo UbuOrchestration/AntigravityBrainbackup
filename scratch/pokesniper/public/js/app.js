@@ -15,6 +15,7 @@ const state = {
   soldData: null,
   marginsData: null,
   bulkData: null,
+  fbOrlandoData: null,
   bulkFlagFilter: 'ALL',
   modalSetCode: null,
   filters: {
@@ -25,10 +26,23 @@ const state = {
     formatId: 'ALL',
     verdict: 'ALL',
     bestOfferOnly: false,
+    regularOnly: false,
     includeWatch: false,
     sort: 'score-desc'
   }
 };
+
+function renderSellerBadgeHtml(item) {
+  if (!item) return '';
+  const reason = esc(item.sellerReason || '');
+  if (item.isRegularPerson) {
+    return `<span class="seller-badge seller-regular" title="${reason}">👤 REGULAR PERSON</span>`;
+  }
+  if (item.sellerType === 'CASUAL_SELLER') {
+    return `<span class="seller-badge seller-casual" title="${reason}">🏷️ ${esc(item.sellerBadge || 'RESELLER')}</span>`;
+  }
+  return `<span class="seller-badge seller-shop" title="${reason}">🏪 ${esc(item.sellerBadge || 'SHOP / SCALPER')}</span>`;
+}
 
 function mktBadgeClass(mkt) {
   const m = String(mkt || '').toLowerCase();
@@ -87,12 +101,13 @@ function switchTab(tabName) {
 async function fetchAllData() {
   try {
     const maxWin = document.getElementById('margins-window-filter')?.value || '6';
-    const [tiersRes, radarRes, soldRes, marginsRes, bulkRes, healthRes] = await Promise.all([
+    const [tiersRes, radarRes, soldRes, marginsRes, bulkRes, fbRes, healthRes] = await Promise.all([
       fetch(`${API_BASE}/api/tiers`),
       fetch(`${API_BASE}/api/radar?includeWatch=true`),
       fetch(`${API_BASE}/api/sold-comps`),
       fetch(`${API_BASE}/api/margins?maxSoldPct=${encodeURIComponent(maxWin)}`),
       fetch(`${API_BASE}/api/bulk-orlando`),
+      fetch(`${API_BASE}/api/facebook-orlando`),
       fetch(`${API_BASE}/api/health`)
     ]);
     if (!tiersRes.ok || !radarRes.ok) throw new Error('API unavailable');
@@ -102,6 +117,7 @@ async function fetchAllData() {
     state.soldData = soldRes.ok ? await soldRes.json() : { rows: [] };
     state.marginsData = marginsRes.ok ? await marginsRes.json() : { items: [] };
     state.bulkData = bulkRes.ok ? await bulkRes.json() : { bulkItems: [], orlandoItems: [], counts: {} };
+    state.fbOrlandoData = fbRes.ok ? await fbRes.json() : { listings: [], counts: {} };
     const health = await healthRes.json();
 
     const dot = document.getElementById('api-dot');
@@ -122,6 +138,7 @@ async function fetchAllData() {
         state.soldData = snap.soldData || { rows: [] };
         state.marginsData = snap.marginsData || { items: [] };
         state.bulkData = snap.bulkData || { bulkItems: [], orlandoItems: [], counts: {} };
+        state.fbOrlandoData = snap.fbOrlandoData || { listings: [], counts: {} };
         document.getElementById('api-status-text').textContent = 'SNAPSHOT MODE';
         populateDropdowns();
         renderAll();
@@ -156,6 +173,7 @@ function renderAll() {
   if (!state.tiersData || !state.radarData) return;
   renderKpisAndBadges();
   renderMarginsBoard();
+  renderFacebookOrlandoSubsection();
   renderTierList();
   renderRadarGrid();
   renderBulkAndOrlandoViews();
@@ -180,7 +198,7 @@ function renderKpisAndBadges() {
   const bulkBadge = document.getElementById('badge-bulk-count');
   if (bulkBadge) bulkBadge.textContent = state.bulkData?.counts?.totalBulkAndCollections || 0;
   const orlBadge = document.getElementById('badge-orlando-count');
-  if (orlBadge) orlBadge.textContent = state.bulkData?.counts?.orlandoLocalCount || 0;
+  if (orlBadge) orlBadge.textContent = (state.bulkData?.counts?.orlandoLocalCount || 0) + (state.fbOrlandoData?.counts?.total || 0);
 
   const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
   setTxt('mkt-cnt-all', `(${totalRadar})`);
@@ -190,6 +208,8 @@ function renderKpisAndBadges() {
   setTxt('mkt-cnt-depop', `(${mc['Depop'] || 0})`);
 
   document.getElementById('kpi-radar-total').textContent = totalRadar;
+  const regKpi = document.getElementById('kpi-regular-person');
+  if (regKpi) regKpi.textContent = kpis.regularPersonCount ?? 0;
   document.getElementById('kpi-sub-msrp').textContent = kpis.subMsrpCount ?? 0;
   document.getElementById('kpi-best-offer').textContent = kpis.bestOfferCount ?? 0;
   document.getElementById('kpi-blocked-total').textContent = blockedTotal;
@@ -240,10 +260,12 @@ function renderMarginsBoard() {
   const rawItems = [...(state.marginsData?.items || [])];
 
   const mktFilter = document.getElementById('margins-mkt-filter')?.value || 'ALL';
+  const regOnly = Boolean(document.getElementById('margins-regular-only')?.checked);
   const sortMode = document.getElementById('margins-sort-mode')?.value || 'msrp-closest';
   const q = (document.getElementById('margins-search')?.value || '').trim().toLowerCase();
 
   let list = rawItems.filter(it => {
+    if (regOnly && !it.isRegularPerson) return false;
     if (mktFilter !== 'ALL' && (it.marketplace || 'eBay US') !== mktFilter) return false;
     if (q && !(
       it.title.toLowerCase().includes(q) ||
@@ -268,10 +290,10 @@ function renderMarginsBoard() {
 
   const subMsrpCnt = list.filter(x => x.vsMsrpPct <= 0).length;
   const nearMsrpCnt = list.filter(x => x.vsMsrpPct <= 25).length;
-  const belowSoldCnt = list.filter(x => x.vsSoldPct <= 0).length;
+  const regCnt = list.filter(x => x.isRegularPerson).length;
   const sumPill = document.getElementById('margins-summary-pill');
   if (sumPill) {
-    sumPill.textContent = `${subMsrpCnt} Sub-MSRP · ${nearMsrpCnt} Near-MSRP (≤+25%) · ${belowSoldCnt} Below eBay SOLD`;
+    sumPill.textContent = `${regCnt} 👤 Regular Person · ${subMsrpCnt} Sub-MSRP · ${nearMsrpCnt} Near-MSRP`;
   }
 
   // Also populate Top 6 Mini Spotlight inside Desirability Tier List tab
@@ -282,12 +304,12 @@ function renderMarginsBoard() {
       return `
         <div class="spotlight-mini-card">
           <div>
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:5px;flex-wrap:wrap;">
               <span class="msrp-prox-pill ${msrpProxClass(it.vsMsrpPct)}">${it.vsMsrpPct <= 0 ? `${fmtPct(it.vsMsrpPct)} MSRP` : `${fmtPct(it.vsMsrpPct)} vs MSRP`}</span>
-              <span class="mkt-badge ${mktBadgeClass(it.marketplace)}">${esc(mktLbl)}</span>
+              ${renderSellerBadgeHtml(it)}
             </div>
             <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link" style="font-size:12.4px;">
-              #${idx + 1} · ${esc(it.setName)} — ${esc(it.formatShort)}
+              #${idx + 1} [${esc(mktLbl)}] ${esc(it.setName)} — ${esc(it.formatShort)}
             </a>
             <div class="mono muted" style="font-size:11px;">
               Landed <strong class="text-teal">${fmtUsd(it.landedPrice)}</strong> · MSRP ${fmtUsd(it.msrp)} · SOLD ${fmtUsd(it.soldPrice)} (${fmtPct(it.vsSoldPct)})
@@ -326,9 +348,10 @@ function renderMarginsBoard() {
       <tr>
         <td class="mono muted"><strong>#${idx + 1}</strong></td>
         <td>
-          <div style="display:flex;align-items:center;gap:6px;margin-bottom:3px;">
+          <div style="display:flex;align-items:center;gap:5px;margin-bottom:4px;flex-wrap:wrap;">
             <span class="tier-pill tier-${esc(it.setTier)}">${esc(it.setTier)}</span>
             <span class="mkt-badge ${mktBadgeClass(it.marketplace)}">${esc(mktLbl)}</span>
+            ${renderSellerBadgeHtml(it)}
           </div>
           <strong>${esc(it.setName)}</strong> <span class="mono text-teal" style="font-size:11px;">#${esc(it.setCode)}</span>
           <div class="muted" style="font-size:11px;">${esc(it.formatShort)} (${it.packs}pk · ${fmtUsd(it.pricePerPack)}/pk)</div>
@@ -426,8 +449,8 @@ function renderTierList() {
         : `<span class="muted mono" style="font-size:10.5px;">${s.isSpecialSet ? 'Special Set' : 'Mainline'} · ${s.releaseYear}</span>`;
 
       const bestDealHtml = hasLive && s.bestDeal
-        ? `<a href="${esc(s.bestDeal.productUrl)}" target="_blank" rel="noopener" class="direct-buy-chip" onclick="event.stopPropagation();" title="[${esc(s.bestDeal.marketplace)}] ${esc(s.bestDeal.title)}">
-             <span class="mkt-badge ${mktBadgeClass(s.bestDeal.marketplace)}">${esc(mktShortLabel(s.bestDeal.marketplace))}</span> ${esc(s.bestDeal.formatShort)}: ${fmtUsd(s.bestDeal.landedPrice)} ${s.bestDeal.acceptsBestOffer ? '· Offer ↗' : '· Buy ↗'}
+        ? `<a href="${esc(s.bestDeal.productUrl)}" target="_blank" rel="noopener" class="direct-buy-chip" onclick="event.stopPropagation();" title="[${esc(s.bestDeal.marketplace)} · ${esc(s.bestDeal.sellerBadge || '')}] ${esc(s.bestDeal.title)}">
+             ${s.bestDeal.isRegularPerson ? '<span title="Regular Person Seller">👤</span>' : '<span title="Shop / Reseller">🏪</span>'} <span class="mkt-badge ${mktBadgeClass(s.bestDeal.marketplace)}">${esc(mktShortLabel(s.bestDeal.marketplace))}</span> ${esc(s.bestDeal.formatShort)}: ${fmtUsd(s.bestDeal.landedPrice)} ${s.bestDeal.acceptsBestOffer ? '· Offer ↗' : '· Buy ↗'}
            </a>`
         : `<button class="btn btn-sm btn-ghost" data-open-hunt="${esc(s.code)}" onclick="event.stopPropagation();">
              <i class="fa-solid fa-bolt text-amber"></i> 1-Click Snipe Links
@@ -536,6 +559,7 @@ function getFilteredRadarItems() {
   if (f.formatId !== 'ALL') list = list.filter(i => i.formatId === f.formatId);
   if (f.verdict !== 'ALL') list = list.filter(i => i.verdict === f.verdict);
   if (f.bestOfferOnly) list = list.filter(i => i.acceptsBestOffer);
+  if (f.regularOnly) list = list.filter(i => i.isRegularPerson);
   if (f.q.trim()) {
     const q = f.q.trim().toLowerCase();
     list = list.filter(i =>
@@ -565,10 +589,11 @@ function renderRadarGrid() {
 
   const hasFilter = state.filters.marketplace !== 'ALL' || state.filters.tier !== 'ALL' || state.filters.setCode !== 'ALL' ||
     state.filters.formatId !== 'ALL' || state.filters.verdict !== 'ALL' ||
-    state.filters.bestOfferOnly || Boolean(state.filters.q.trim());
+    state.filters.bestOfferOnly || state.filters.regularOnly || Boolean(state.filters.q.trim());
 
   if (hasFilter) {
     const parts = [];
+    if (state.filters.regularOnly) parts.push('👤 Regular Person Only');
     if (state.filters.marketplace !== 'ALL') parts.push(state.filters.marketplace);
     if (state.filters.tier !== 'ALL') parts.push(`Tier ${state.filters.tier}`);
     if (state.filters.setCode !== 'ALL') parts.push(`Set #${state.filters.setCode}`);
@@ -633,6 +658,7 @@ function renderRadarGrid() {
               <div class="snipe-badges-row">
                 <span class="tier-pill tier-${esc(item.setTier)}">${esc(item.setTier)}</span>
                 <span class="mkt-badge ${mktBadgeClass(item.marketplace)}">${esc(mktLabel)}</span>
+                ${renderSellerBadgeHtml(item)}
                 <span class="verdict-chip verdict-${esc(item.verdict)}">${esc(item.verdictLabel)}</span>
                 <span class="mono muted" style="font-size:11px;">#${esc(item.setCode)}</span>
               </div>
@@ -691,6 +717,7 @@ function renderRadarGrid() {
 
 function renderFlagChipsHtml(flags) {
   return (flags || []).map(fl => {
+    if (fl === 'NEW THIS HOUR') return `<span class="flag-chip flag-NEW">✨ NEW THIS HOUR</span>`;
     if (fl === 'CHILDHOOD') return `<span class="flag-chip flag-CHILDHOOD">🔥 CHILDHOOD</span>`;
     if (fl === 'VINTAGE') return `<span class="flag-chip flag-VINTAGE">⚡ VINTAGE</span>`;
     if (fl === 'BINDER') return `<span class="flag-chip flag-BINDER">📒 BINDER</span>`;
@@ -722,6 +749,7 @@ function renderBulkItemCardHtml(it) {
           <div class="snipe-info">
             <div class="snipe-badges-row">
               <span class="mkt-badge ${mktBadgeClass(it.marketplace)}">${esc(mktLbl)}</span>
+              ${renderSellerBadgeHtml(it)}
               ${renderFlagChipsHtml(it.flags)}
             </div>
             <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link">
@@ -767,14 +795,122 @@ function renderBulkItemCardHtml(it) {
   `;
 }
 
+function renderFacebookOrlandoCardHtml(it) {
+  const imgHtml = it.imageUrl
+    ? `<img src="${esc(it.imageUrl)}" alt="${esc(it.title)}" loading="lazy" />`
+    : `<i class="fa-brands fa-facebook text-blue" style="font-size:26px;"></i>`;
+  const soldComparison = it.soldPrice
+    ? `${fmtPct(it.vsSoldPct)} vs ${fmtUsd(it.soldPrice)} SOLD`
+    : (it.estCards ? `~${it.estCards} cards (${fmtUsd(it.pricePerCard)}/card)` : 'Local $0 Pickup');
+
+  return `
+    <article class="snipe-card" style="${it.isNewThisHour ? 'border-color:rgba(0,245,212,0.55);' : ''}">
+      <div>
+        <div class="snipe-card-top">
+          <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-thumb-link">
+            ${imgHtml}
+          </a>
+          <div class="snipe-info">
+            <div class="snipe-badges-row">
+              <span class="mkt-badge mkt-badge-local">FB ORLANDO</span>
+              ${renderSellerBadgeHtml(it)}
+              ${renderFlagChipsHtml(it.flags)}
+            </div>
+            <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link">
+              ${esc(it.title)}
+            </a>
+            <div class="snipe-seller">
+              <span><i class="fa-solid fa-location-dot"></i> ${esc(it.location)}</span>
+              <span>·</span>
+              <span>${esc(it.sellerUsername)}</span>
+            </div>
+          </div>
+        </div>
+        <div class="snipe-metrics">
+          <div class="metric-box">
+            <span class="metric-lbl">Local Ask</span>
+            <span class="metric-val text-teal">${fmtUsd(it.price)}</span>
+            <span class="metric-sub">$0 Local Pickup</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-lbl">eBay SOLD / Vol</span>
+            <span class="metric-val ${it.vsSoldPct !== null && it.vsSoldPct <= 0 ? 'text-green' : ''}">${it.soldPrice ? fmtUsd(it.soldPrice) : (it.estCards ? `${it.estCards} cards` : 'Local Lot')}</span>
+            <span class="metric-sub">${esc(soldComparison)}</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-lbl">Target Offer</span>
+            <span class="metric-val text-amber">${fmtUsd(it.recommendedOffer || Math.round(it.price * 0.85))}</span>
+            <span class="metric-sub">Cash Pickup</span>
+          </div>
+        </div>
+      </div>
+      <div class="snipe-actions">
+        <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="btn btn-primary btn-main-cta">
+          <i class="fa-brands fa-facebook"></i> Open Facebook Listing ↗
+        </a>
+        ${it.ebaySoldUrl ? `<a href="${esc(it.ebaySoldUrl)}" target="_blank" rel="noopener" class="btn btn-secondary" title="Check eBay SOLD"><i class="fa-solid fa-gavel"></i></a>` : ''}
+      </div>
+    </article>
+  `;
+}
+
+function renderFacebookOrlandoSubsection() {
+  const fb = state.fbOrlandoData || { listings: [], counts: {} };
+  const all = fb.listings || [];
+  const regOnly = Boolean(document.getElementById('home-fb-regular-only')?.checked);
+  const flagFilter = document.getElementById('home-fb-flag-filter')?.value || 'ALL';
+
+  const stamp = fb.lastSkimmedAt ? new Date(fb.lastSkimmedAt).toLocaleString() : 'Pending next hourly skim';
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setTxt('home-fb-count', all.length);
+  setTxt('tab-fb-count', all.length);
+  setTxt('home-fb-last-skim', `Last Skim: ${stamp}`);
+  setTxt('tab-fb-last-skim', `Last Skim: ${stamp}`);
+
+  let filtered = all.filter(it => {
+    if (regOnly && !it.isRegularPerson) return false;
+    if (flagFilter === 'NEW' && !it.isNewThisHour) return false;
+    if (flagFilter === 'CHILDHOOD' && !it.isChildhood) return false;
+    if (flagFilter === 'VINTAGE' && !it.isVintage) return false;
+    if (flagFilter === 'SEALED' && !it.isSealedBox) return false;
+    if (flagFilter === 'BULK' && !it.isBulk) return false;
+    return true;
+  });
+
+  const hub = fb.facebookOrlandoHub || state.bulkData?.facebookOrlandoHub;
+  const quickButtonsHtml = hub?.marketplaceSearches
+    ? `<div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;">
+         ${hub.marketplaceSearches.slice(0, 4).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener" class="hunt-pill ebay"><i class="fa-brands fa-facebook"></i> ${esc(s.label)} ↗</a>`).join('')}
+       </div>`
+    : '';
+
+  const emptyHtml = `
+    <div class="empty-state">
+      <h3 style="margin-bottom:6px;"><i class="fa-brands fa-facebook text-blue"></i> Local Orlando FL (32825) Facebook Skim Feed Ready</h3>
+      <p class="muted">${esc(fb.statusMessage || 'Scheduled hourly (6:00 AM – 2:00 AM ET) to populate live Orlando FL Facebook Marketplace cards.')}</p>
+      ${quickButtonsHtml}
+    </div>
+  `;
+
+  const homeGrid = document.getElementById('home-fb-orlando-grid');
+  if (homeGrid) {
+    homeGrid.innerHTML = filtered.length > 0 ? filtered.map(renderFacebookOrlandoCardHtml).join('') : emptyHtml;
+  }
+  const tabGrid = document.getElementById('tab-fb-orlando-grid');
+  if (tabGrid) {
+    tabGrid.innerHTML = all.length > 0 ? all.map(renderFacebookOrlandoCardHtml).join('') : emptyHtml;
+  }
+}
+
 function renderBulkAndOrlandoViews() {
   const bd = state.bulkData;
   if (!bd) return;
 
   const counts = bd.counts || {};
   const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-  setTxt('bulk-summary-pill', `${counts.childhoodCount || 0} Childhood · ${counts.vintageCount || 0} Vintage · ${counts.binderCount || 0} Binders`);
+  setTxt('bulk-summary-pill', `${counts.regularPersonBulkCount || 0} 👤 Regular Person · ${counts.childhoodCount || 0} Childhood · ${counts.vintageCount || 0} Vintage`);
   setTxt('bf-cnt-all', `(${counts.totalBulkAndCollections || 0})`);
+  setTxt('bf-cnt-reg', `(${counts.regularPersonBulkCount || 0})`);
   setTxt('bf-cnt-child', `(${counts.childhoodCount || 0})`);
   setTxt('bf-cnt-vint', `(${counts.vintageCount || 0})`);
   setTxt('bf-cnt-bind', `(${counts.binderCount || 0})`);
@@ -786,6 +922,7 @@ function renderBulkAndOrlandoViews() {
   const bsort = document.getElementById('bulk-sort')?.value || 'priority';
 
   let blist = [...(bd.bulkItems || [])].filter(it => {
+    if (state.bulkFlagFilter === 'REGULAR' && !it.isRegularPerson) return false;
     if (state.bulkFlagFilter === 'CHILDHOOD' && !it.isChildhood) return false;
     if (state.bulkFlagFilter === 'VINTAGE' && !it.isVintage) return false;
     if (state.bulkFlagFilter === 'BINDER' && !it.isBinder) return false;
@@ -853,8 +990,10 @@ function renderBulkAndOrlandoViews() {
   }
 
   const oq = (document.getElementById('orlando-search')?.value || '').trim().toLowerCase();
+  const oRegOnly = Boolean(document.getElementById('orlando-regular-only')?.checked);
   const olist = (bd.orlandoItems || []).filter(it =>
-    !oq || it.title.toLowerCase().includes(oq) || (it.location || '').toLowerCase().includes(oq) || it.flags.join(' ').toLowerCase().includes(oq)
+    (!oRegOnly || it.isRegularPerson) &&
+    (!oq || it.title.toLowerCase().includes(oq) || (it.location || '').toLowerCase().includes(oq) || it.flags.join(' ').toLowerCase().includes(oq))
   );
   const orlGrid = document.getElementById('orlando-local-grid');
   if (orlGrid) {
@@ -1111,6 +1250,7 @@ function resetAllFilters() {
     formatId: 'ALL',
     verdict: 'ALL',
     bestOfferOnly: false,
+    regularOnly: false,
     includeWatch: false,
     sort: 'score-desc'
   };
@@ -1123,6 +1263,8 @@ function resetAllFilters() {
   document.getElementById('filter-format').value = 'ALL';
   document.getElementById('filter-verdict').value = 'ALL';
   document.getElementById('filter-best-offer').checked = false;
+  const regBox = document.getElementById('filter-regular-only');
+  if (regBox) regBox.checked = false;
   document.getElementById('filter-include-watch').checked = false;
   document.getElementById('filter-sort').value = 'score-desc';
   renderRadarGrid();
@@ -1181,6 +1323,13 @@ document.addEventListener('DOMContentLoaded', () => {
     state.filters.bestOfferOnly = e.target.checked;
     renderRadarGrid();
   });
+  const regFilterEl = document.getElementById('filter-regular-only');
+  if (regFilterEl) {
+    regFilterEl.addEventListener('change', e => {
+      state.filters.regularOnly = e.target.checked;
+      renderRadarGrid();
+    });
+  }
   document.getElementById('filter-include-watch').addEventListener('change', e => {
     state.filters.includeWatch = e.target.checked;
     renderRadarGrid();
@@ -1208,6 +1357,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const mMkt = document.getElementById('margins-mkt-filter');
   if (mMkt) mMkt.addEventListener('change', renderMarginsBoard);
+  const mReg = document.getElementById('margins-regular-only');
+  if (mReg) mReg.addEventListener('change', renderMarginsBoard);
   const mSort = document.getElementById('margins-sort-mode');
   if (mSort) mSort.addEventListener('change', renderMarginsBoard);
   const mSearch = document.getElementById('margins-search');
@@ -1232,6 +1383,8 @@ document.addEventListener('DOMContentLoaded', () => {
   if (bSort) bSort.addEventListener('change', renderBulkAndOrlandoViews);
   const oSearch = document.getElementById('orlando-search');
   if (oSearch) oSearch.addEventListener('input', renderBulkAndOrlandoViews);
+  const oReg = document.getElementById('orlando-regular-only');
+  if (oReg) oReg.addEventListener('change', renderBulkAndOrlandoViews);
 
   document.getElementById('modal-close-btn').addEventListener('click', () => {
     document.getElementById('hunt-modal').classList.add('hidden');
@@ -1245,5 +1398,14 @@ document.addEventListener('DOMContentLoaded', () => {
     if (state.modalSetCode) triggerLiveScan(state.modalSetCode);
   });
 
+  const hFbReg = document.getElementById('home-fb-regular-only');
+  if (hFbReg) hFbReg.addEventListener('change', renderFacebookOrlandoSubsection);
+  const hFbFlag = document.getElementById('home-fb-flag-filter');
+  if (hFbFlag) hFbFlag.addEventListener('change', renderFacebookOrlandoSubsection);
+  const jumpOrl = document.getElementById('btn-jump-orlando-tab');
+  if (jumpOrl) jumpOrl.addEventListener('click', () => switchTab('orlando'));
+
   fetchAllData();
+  // Auto-poll every 5 minutes so hourly (6am-2am ET) Orlando Facebook skims appear automatically without reloading
+  setInterval(fetchAllData, 5 * 60 * 1000);
 });

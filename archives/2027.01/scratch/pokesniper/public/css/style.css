@@ -477,6 +477,43 @@ a { color: inherit; }
   border-radius: 5px;
 }
 
+.flag-NEW {
+  background: linear-gradient(135deg, rgba(0, 245, 212, 0.28), rgba(16, 185, 129, 0.28));
+  color: #6ee7b7;
+  border: 1px solid rgba(0, 245, 212, 0.7);
+  box-shadow: 0 0 12px rgba(0, 245, 212, 0.22);
+}
+
+/* Regular Person vs Card Shop / Scalper Seller Indicator Badges */
+.seller-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-family: var(--font-mono);
+  font-size: 10.2px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.seller-regular {
+  background: rgba(16, 185, 129, 0.22);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.6);
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.16);
+}
+.seller-casual {
+  background: rgba(148, 163, 184, 0.16);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+.seller-shop {
+  background: rgba(239, 68, 68, 0.13);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
 /* Priority Flags for Bulk / Vintage / Childhood / Orlando 32825 */
 .flag-chip {
   display: inline-flex;
