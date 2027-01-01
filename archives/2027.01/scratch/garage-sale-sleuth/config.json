@@ -1,0 +1,29 @@
+{
+  "homeAddress": "10134 Willow Grove Ct, Orlando, FL 32825",
+  "homeCoords": {
+    "lat": 28.518082,
+    "lon": -81.238343
+  },
+  "recipientEmail": "Michaelkenna3@gmail.com",
+  "agentmailEnvPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\MealMate\\.env",
+  "agentmailPreferredInbox": "kennamealmate@agentmail.to",
+  "driveRules": {
+    "useTollRoads": true,
+    "singleStopMaxMinutes": 20,
+    "multiStopMaxMinutes": 35,
+    "clusterMaxLegMinutes": 10,
+    "minStopsForFarZone": 2,
+    "communityCountsAsMultiStop": true
+  },
+  "sources": {
+    "estatesalesNet": "https://www.estatesales.net/FL/Orlando/32825",
+    "yardSaleSearch": "https://www.yardsalesearch.com/garage-sales.html?zip=32825",
+    "gsalrOrlando": "https://gsalr.com/garage-sales-orlando-fl.html",
+    "gsalrOviedo": "https://gsalr.com/garage-sales-oviedo-fl.html",
+    "gsalrWinterPark": "https://gsalr.com/garage-sales-winter-park-fl.html",
+    "garageSaleFinder": "https://garagesalefinder.com/yard-sales/orlando-fl/",
+    "yardSalesNet": "https://www.yardsales.net/orlando-fl/",
+    "craigslistGms": "https://orlando.craigslist.org/search/gms?postal=32825&search_distance=20",
+    "facebookMarketplace32825": "https://www.facebook.com/marketplace/113943771949098/search/?daysSinceListed=7&deliveryMethod=local_pick_up&sortBy=creation_time_descend&query=garage%20sale&exact=false&radius=32"
+  }
+}

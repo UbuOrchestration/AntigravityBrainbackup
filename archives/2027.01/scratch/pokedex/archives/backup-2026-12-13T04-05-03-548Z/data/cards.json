@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "slowbro-14-112-rev",
+    "name": "Slowbro",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "14/112",
+    "finish": "Reverse Holo",
+    "edition": "Poké Ball Stamp",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/slowbro-14-112-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/MeEAAeSwhZRrD1zG/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/800957428396?_skw=Pokemon+Slowbro+14%2F112+FireRed+LeafGreen+Reverse+Holo&hash=itemba7cc872ac:g:MeEAAeSwhZRrD1zG",
+      "confirmed": true,
+      "fetchedAt": "2026-12-13T04:05:03.420Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 198.12,
+      "activeMinPrice": 109.99,
+      "activeMaxPrice": 279.99,
+      "activeSampleSize": 8,
+      "activeSource": "eBay Browse API (Active <= 120d, n=8)",
+      "soldAvgPrice": 112.75,
+      "soldMinPrice": 85,
+      "soldMaxPrice": 155,
+      "soldSampleSize": 14,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-13T04:05:03.421Z"
+    },
+    "platforms": {
+      "ebaySold120d": 112.75,
+      "ebayActive120d": 198.12,
+      "priceChartingRaw": 112.75,
+      "tcgplayerMarket": 139.5
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 112.75,
+        "lowPrice": 85,
+        "highPrice": 155
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": 157,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": 212,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 297,
+            "pop": 24,
+            "note": "Combined FRLG #14 pop tracking",
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 412,
+            "pop": 51,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 550,
+            "pop": 127,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 1926.05,
+            "pop": 55,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": 265,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / Pikawiz / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-13T04:05:03.479Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "ebaySold120d": 112.75,
+        "ebayActive120d": 198.12,
+        "tcgplayerMarket": 139.5,
+        "priceChartingRaw": 112.75
+      }
+    ],
+    "notes": "Yuka Morii artwork. EX FireRed & LeafGreen Poké Ball Reverse Holo pattern.",
+    "createdAt": "2026-12-13T04:05:03.479Z",
+    "updatedAt": "2026-12-13T04:05:03.479Z"
+  },
+  {
+    "id": "magikarp-69-110-rev",
+    "name": "Magikarp (Delta Species)",
+    "set": "EX Holon Phantoms",
+    "year": 2006,
+    "cardNumber": "69/110",
+    "finish": "Reverse Holo",
+    "edition": "Set Stamped",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/magikarp-69-110-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/O50AAeSw76lqef9N/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/267846120515?_skw=Pokemon+Magikarp+69%2F110+Holon+Phantoms+Reverse+Holo&hash=item3e5cdf7443:g:O50AAeSw76lqef9N",
+      "confirmed": true,
+      "fetchedAt": "2026-12-13T04:05:03.421Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 170.78,
+      "activeMinPrice": 56.5,
+      "activeMaxPrice": 335,
+      "activeSampleSize": 19,
+      "activeSource": "eBay Browse API (Active <= 120d, n=19)",
+      "soldAvgPrice": 95.18,
+      "soldMinPrice": 85,
+      "soldMaxPrice": 120,
+      "soldSampleSize": 18,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-13T04:05:03.421Z"
+    },
+    "platforms": {
+      "ebaySold120d": 95.18,
+      "ebayActive120d": 170.78,
+      "priceChartingRaw": 95.18,
+      "tcgplayerMarket": 220
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 95.18,
+        "lowPrice": 85,
+        "highPrice": 120
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 180,
+            "pop": 19,
+            "note": "PSA 7 & lower combined (~19); recent high comps up to ",
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 227.5,
+            "pop": 47,
+            "note": "PriceCharting avg; recent auction surges -",
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 449,
+            "pop": 96,
+            "note": "PriceCharting avg; recent auctions -",
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 870.99,
+            "pop": 28,
+            "note": "PriceCharting baseline; scarce high-end auctions ,450+",
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": 190,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / Pikawiz / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-13T04:05:03.520Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "ebaySold120d": 95.18,
+        "ebayActive120d": 170.78,
+        "tcgplayerMarket": 220,
+        "priceChartingRaw": 95.18
+      }
+    ],
+    "notes": "Metal-type Delta Species with EX Holon Phantoms stamp. Low sub-200 PSA pop.",
+    "createdAt": "2026-12-13T04:05:03.520Z",
+    "updatedAt": "2026-12-13T04:05:03.520Z"
+  },
+  {
+    "id": "marowak-7-112-holo",
+    "name": "Marowak",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "7/112",
+    "finish": "Holo",
+    "edition": "Unlimited",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/marowak-7-112-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/IYkAAeSwFTRrHeLd/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/267871083130?_skw=Pokemon+Marowak+7%2F112+FireRed+LeafGreen+Holo&hash=item3e5e5c5a7a:g:IYkAAeSwFTRrHeLd",
+      "confirmed": true,
+      "fetchedAt": "2026-12-13T04:05:03.421Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 67.44,
+      "activeMinPrice": 10,
+      "activeMaxPrice": 300,
+      "activeSampleSize": 11,
+      "activeSource": "eBay Browse API (Active <= 120d, n=11)",
+      "soldAvgPrice": 36.5,
+      "soldMinPrice": 14,
+      "soldMaxPrice": 58,
+      "soldSampleSize": 12,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-13T04:05:03.421Z"
+    },
+    "platforms": {
+      "ebaySold120d": 36.5,
+      "ebayActive120d": 67.44,
+      "priceChartingRaw": 36.5,
+      "tcgplayerMarket": 45
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 36.5,
+        "lowPrice": 14,
+        "highPrice": 58
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 13,
+            "pop": 43,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 48,
+            "pop": 93,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 115,
+            "pop": 139,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 195,
+            "pop": 68,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": 350,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / Pikawiz / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-13T04:05:03.530Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "ebaySold120d": 36.5,
+        "ebayActive120d": 67.44,
+        "tcgplayerMarket": 45,
+        "priceChartingRaw": 36.5
+      }
+    ],
+    "notes": "Standard Holo Rare (non-reverse). Only worth grading if clean 9 or 10 candidate.",
+    "createdAt": "2026-12-13T04:05:03.530Z",
+    "updatedAt": "2026-12-13T04:05:03.530Z"
+  },
+  {
+    "id": "lickitung-37-112-rev",
+    "name": "Lickitung",
+    "set": "EX FireRed & LeafGreen",
+    "year": 2004,
+    "cardNumber": "37/112",
+    "finish": "Reverse Holo",
+    "edition": "Poké Ball Stamp",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/lickitung-37-112-rev.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/OdQAAeSwL15rEPTd/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/137982879050?_skw=Pokemon+Lickitung+37%2F112+FireRed+LeafGreen+Reverse+Holo&hash=item20206ba54a:g:OdQAAeSwL15rEPTd",
+      "confirmed": true,
+      "fetchedAt": "2026-12-13T04:05:03.421Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 120.52,
+      "activeMinPrice": 29.99,
+      "activeMaxPrice": 250,
+      "activeSampleSize": 4,
+      "activeSource": "eBay Browse API (Active <= 120d, n=4)",
+      "soldAvgPrice": 45.72,
+      "soldMinPrice": 25,
+      "soldMaxPrice": 80,
+      "soldSampleSize": 8,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-13T04:05:03.421Z"
+    },
+    "platforms": {
+      "ebaySold120d": 45.72,
+      "ebayActive120d": 120.52,
+      "priceChartingRaw": 45.72,
+      "tcgplayerMarket": 62.11
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 45.72,
+        "lowPrice": 25,
+        "highPrice": 80
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 33,
+            "pop": 2,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 42,
+            "pop": 8,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 50,
+            "pop": 26,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 60,
+            "pop": 8,
+            "note": "Very low pop (48 total); raw swirl copies often outsell old slab comps",
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": 48,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / Pikawiz / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-13T04:05:03.539Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "ebaySold120d": 45.72,
+        "ebayActive120d": 120.52,
+        "tcgplayerMarket": 62.11,
+        "priceChartingRaw": 45.72
+      }
+    ],
+    "notes": "Ultra-low PSA pop (48 total). Raw NM prices currently outpace mid-grade slab comps.",
+    "createdAt": "2026-12-13T04:05:03.539Z",
+    "updatedAt": "2026-12-13T04:05:03.539Z"
+  },
+  {
+    "id": "articuno-2-62-holo",
+    "name": "Articuno",
+    "set": "Fossil",
+    "year": 1999,
+    "cardNumber": "2/62",
+    "finish": "Holo",
+    "edition": "Unlimited",
+    "language": "English",
+    "quantity": 1,
+    "estimatedCondition": "Raw",
+    "costBasis": 0,
+    "image": {
+      "localPath": "/images/cards/articuno-2-62-holo.jpg",
+      "sourceUrl": "https://i.ebayimg.com/images/g/BNoAAeSwLzprGF07/s-l1600.jpg",
+      "ebayItemUrl": "https://www.ebay.com/itm/840203766006?_skw=Pokemon+Articuno+2%2F62+Fossil+Holo&hash=itemc3a00c08f6:g:BNoAAeSwLzprGF07",
+      "confirmed": true,
+      "fetchedAt": "2026-12-13T04:05:03.421Z"
+    },
+    "ebay120d": {
+      "windowDays": 120,
+      "activeAvgPrice": 35.07,
+      "activeMinPrice": 18.25,
+      "activeMaxPrice": 100,
+      "activeSampleSize": 27,
+      "activeSource": "eBay Browse API (Active <= 120d, n=27)",
+      "soldAvgPrice": 55,
+      "soldMinPrice": 30,
+      "soldMaxPrice": 75,
+      "soldSampleSize": 40,
+      "soldSource": "PriceCharting / eBay Completed-Sold <= 120d",
+      "lastUpdated": "2026-12-13T04:05:03.421Z"
+    },
+    "platforms": {
+      "ebaySold120d": 55,
+      "ebayActive120d": 35.07,
+      "priceChartingRaw": 55,
+      "tcgplayerMarket": 75
+    },
+    "grading": {
+      "raw": {
+        "avgPrice": 55,
+        "lowPrice": 30,
+        "highPrice": 75
+      },
+      "grades": {
+        "4": {
+          "PSA": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "5": {
+          "PSA": {
+            "price": 38,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "6": {
+          "PSA": {
+            "price": 55,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "7": {
+          "PSA": {
+            "price": 80,
+            "pop": 2160,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": null,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "8": {
+          "PSA": {
+            "price": 152,
+            "pop": 2650,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": 88,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": 85,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9": {
+          "PSA": {
+            "price": 315,
+            "pop": 1020,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": 150,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": 140,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "10": {
+          "PSA": {
+            "price": 3500,
+            "pop": 68,
+            "note": null,
+            "source": null
+          },
+          "BGS": {
+            "price": 1400,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": 1100,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        },
+        "9.5": {
+          "PSA": {
+            "price": null,
+            "pop": 0,
+            "note": "PSA does not issue 9.5",
+            "source": null
+          },
+          "BGS": {
+            "price": 275,
+            "pop": null,
+            "note": null,
+            "source": null
+          },
+          "CGC": {
+            "price": 220,
+            "pop": null,
+            "note": null,
+            "source": null
+          }
+        }
+      },
+      "totalPopByGrader": {
+        "PSA": 9500,
+        "BGS": null,
+        "CGC": null
+      },
+      "gradingFeeEstimate": {
+        "PSA": 25,
+        "BGS": 22,
+        "CGC": 15
+      },
+      "popSource": "PSA / Pikawiz / PriceCharting Reports",
+      "popUpdatedAt": "2026-12-13T04:05:03.547Z"
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "ebaySold120d": 55,
+        "ebayActive120d": 35.07,
+        "tcgplayerMarket": 75,
+        "priceChartingRaw": 55
+      }
+    ],
+    "notes": "1999 WotC Fossil Unlimited Holo Rare. Huge PSA 8/9/10 premium over BGS & CGC.",
+    "createdAt": "2026-12-13T04:05:03.547Z",
+    "updatedAt": "2026-12-13T04:05:03.547Z"
+  }
+]

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FHA Assumption Radar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Minimalist Header (Icon-Only Brand Symbol + Compact Controls) -->
+  <header class="app-header">
+    <div class="brand-mark-wrap" id="brand-home" title="Reset Filters">
+      <!-- Minimalist Geometric Kannem Brand Symbol (No Text) -->
+      <svg class="brand-svg" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Brand Symbol">
+        <defs>
+          <linearGradient id="kannemTeal" x1="4" y1="4" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00f5d4"/>
+            <stop offset="55%" stop-color="#1ea8ff"/>
+            <stop offset="100%" stop-color="#000A66"/>
+          </linearGradient>
+          <linearGradient id="kannemInner" x1="12" y1="14" x2="32" y2="36" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.95"/>
+            <stop offset="100%" stop-color="#000A66" stop-opacity="0.65"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="40" height="40" rx="11" fill="#0d1424" stroke="url(#kannemTeal)" stroke-width="1.6"/>
+        <!-- Minimalist architectural roof chevron -->
+        <path d="M10.5 22.5L22 12L33.5 22.5" stroke="#00f5d4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Geometric key-pillar & assumption transfer notch -->
+        <path d="M15.5 23.5V31.5H20.5V26.5H23.5V31.5H28.5V23.5" stroke="url(#kannemInner)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="22" cy="19.2" r="2" fill="#00f5d4"/>
+      </svg>
+    </div>
+
+    <!-- Compact Live Filter Controls -->
+    <div class="header-filters">
+      <div class="filter-pill">
+        <i class="fa-solid fa-layer-group"></i>
+        <select id="filter-batch" aria-label="Running List">
+          <option value="Snipe List" selected>Snipe List (Strict ≤$40k / ≤$350k)</option>
+          <option value="Broad Net">Broad Net (Principal ≈ FMV / Expanded)</option>
+          <option value="Tabled Favorites">Tabled Favorites (Saved)</option>
+          <option value="ALL">All Running Lists</option>
+          <option value="PASSED">Passed (Hidden from Map)</option>
+        </select>
+      </div>
+
+      <div class="filter-pill area-dropdown-wrap" id="area-dropdown-wrap">
+        <button type="button" class="area-dropdown-btn" id="area-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+          <i class="fa-solid fa-location-dot"></i>
+          <span id="area-dropdown-label">Target Areas (All)</span>
+          <i class="fa-solid fa-chevron-down area-caret"></i>
+        </button>
+        <div class="area-dropdown-menu" id="area-dropdown-menu" role="menu" aria-label="Target Areas">
+          <div class="area-dropdown-actions">
+            <button type="button" class="area-act-btn" id="btn-areas-all">Check All</button>
+            <button type="button" class="area-act-btn" id="btn-areas-none">Uncheck All</button>
+          </div>
+          <div class="area-checkbox-list" id="area-checkbox-list"></div>
+        </div>
+      </div>
+
+      <div class="filter-pill">
+        <i class="fa-solid fa-shield-halved"></i>
+        <select id="filter-fha-status" aria-label="FHA Verification">
+          <option value="ALL" selected>All FHA</option>
+          <option value="confirmed_mls">✓ Verified (MLS FHA Assumable)</option>
+          <option value="verified">Confirmed + Verified FHA</option>
+          <option value="ume_index">uME Assumable Index</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <i class="fa-solid fa-house"></i>
+        <select id="filter-type" aria-label="Property Type">
+          <option value="ALL">SFH / TH / Condo</option>
+          <option value="Single Family">Single Family</option>
+          <option value="Townhome">Townhome</option>
+          <option value="Condo">Condo</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">Max/Mo</span>
+        <select id="filter-max-monthly" aria-label="Max Monthly Cost">
+          <option value="2500">≤ $2,500</option>
+          <option value="2800">≤ $2,800</option>
+          <option value="3000">≤ $3,000</option>
+          <option value="3300" selected>≤ $3,300 (Cap)</option>
+          <option value="99999">Any</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">Rate</span>
+        <select id="filter-era" aria-label="Purchase Era / Rate">
+          <option value="ALL" selected>All (~3.7% Avg)</option>
+          <option value="target35">≤ 4.05% (~3.5%)</option>
+          <option value="covid">COVID (2020–Mar '22)</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">Gap ≤</span>
+        <select id="filter-max-gap" aria-label="Max Equity Gap">
+          <option value="20000">$20k</option>
+          <option value="30000">$30k</option>
+          <option value="40000">$40k</option>
+          <option value="50000">$50k</option>
+          <option value="999999" selected>Any</option>
+        </select>
+        <select id="filter-gap-basis" aria-label="Equity Gap Basis" class="sub-select" title="Evaluate equity gap against Fair Market Value or Asking Price">
+          <option value="fmv" selected>@ FMV</option>
+          <option value="ask">@ Ask</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <span class="pill-tag">DOM</span>
+        <select id="filter-min-dom" aria-label="Min Days on Market">
+          <option value="0" selected>Any</option>
+          <option value="30">30+ d</option>
+          <option value="60">60+ d</option>
+          <option value="90">90+ d</option>
+        </select>
+      </div>
+
+      <div class="filter-pill">
+        <i class="fa-solid fa-arrow-down-wide-short"></i>
+        <select id="filter-sort" aria-label="Sort Properties">
+          <option value="best_deal" selected>Tightest Gap First</option>
+          <option value="verified_first">Verified FHA First</option>
+          <option value="rate_asc">Lowest Rate</option>
+          <option value="monthly_asc">Lowest Monthly</option>
+          <option value="dom_desc">Longest DOM</option>
+          <option value="overpriced">Most Overpriced vs FMV</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <div class="view-mode-switch" role="group" aria-label="Dashboard View Mode">
+        <button type="button" class="view-mode-btn active" data-view="split" title="Show Interactive Map + Property Cards">
+          <i class="fa-solid fa-map-location-dot"></i><span>Map + Cards</span>
+        </button>
+        <button type="button" class="view-mode-btn" data-view="map" title="Full-Screen Map Explorer (Garage Sale Sleuth Layout)">
+          <i class="fa-solid fa-map"></i><span>Full Map</span>
+        </button>
+        <button type="button" class="view-mode-btn" data-view="grid" title="Cards Only">
+          <i class="fa-solid fa-grip"></i><span>Cards</span>
+        </button>
+      </div>
+      <button class="btn-interested-nav" id="btn-interested-filter" type="button" title="Toggle Interested List">
+        <i class="fa-solid fa-heart"></i>
+        <span>Interested</span>
+        <span class="interested-count" id="interested-count">0</span>
+      </button>
+      <button class="btn btn-ghost" id="btn-sync" title="Refresh & Recompute">
+        <i class="fa-solid fa-arrows-rotate"></i>
+      </button>
+      <button class="btn btn-primary" id="btn-open-add">
+        <i class="fa-solid fa-plus"></i> Add Home
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="dashboard-main">
+
+    <!-- Compact Criteria & Metrics Strip -->
+    <section class="metrics-strip">
+      <div class="metric-tile">
+        <span class="metric-label">Qualifying FHA Matches</span>
+        <span class="metric-value text-teal" id="kpi-count">0</span>
+        <span class="metric-sub" id="kpi-total-sub">of 0 tracked</span>
+      </div>
+      <div class="metric-tile">
+        <span class="metric-label">Avg Est. Monthly Cost</span>
+        <span class="metric-value" id="kpi-avg-monthly">$0</span>
+        <span class="metric-sub">Target $2,500–$2,800</span>
+      </div>
+      <div class="metric-tile">
+        <span class="metric-label">Avg Assumed Rate</span>
+        <span class="metric-value text-teal" id="kpi-avg-rate">0.00%</span>
+        <span class="metric-sub">vs ~6.65% market</span>
+      </div>
+      <div class="metric-tile">
+        <span class="metric-label">Best FMV Equity Gap</span>
+        <span class="metric-value text-green" id="kpi-best-gap">$0</span>
+        <span class="metric-sub">Negotiated to comps</span>
+      </div>
+      <div class="metric-tile search-tile">
+        <div class="search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-input" placeholder="Search address, city, APN, owner, realtor...">
+        </div>
+        <div class="criteria-chips">
+          <span class="chip">FHA Only</span>
+          <span class="chip">No Short Sales</span>
+          <span class="chip">Cap ≤ $3,300/mo</span>
+          <span class="chip">Gap ≤ $40k</span>
+          <span class="chip">HOA ≤ $350</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pin Map Workspace (Garage Sale Sleuth Inspired) -->
+    <section id="map-section" class="map-section">
+      <div class="map-workspace" id="map-workspace">
+        <div class="map-stage">
+          <div id="fha-map"></div>
+
+          <!-- Top-Right Map Floating Controls -->
+          <div class="map-top-controls">
+            <span class="map-meta-pill" id="map-pin-count">
+              <i class="fa-solid fa-location-dot"></i> 0 Homes Pinned
+            </span>
+            <button type="button" class="map-ctrl-btn" id="btn-map-fit" title="Fit map to all visible home pins">
+              <i class="fa-solid fa-expand"></i><span>Fit Pins</span>
+            </button>
+            <button type="button" class="map-ctrl-btn" id="btn-map-home" title="Center on Current Home (10134 Willow Grove Ct)">
+              <i class="fa-solid fa-house-user"></i><span>Home</span>
+            </button>
+          </div>
+
+          <!-- Floating Detail Drawer when clicking a Home Pin -->
+          <aside id="map-detail-card" class="map-detail-card hidden" aria-live="polite">
+            <button type="button" id="btn-close-map-detail" class="map-detail-close" aria-label="Close pin preview">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="map-detail-photo-wrap">
+              <img id="map-detail-img" src="" alt="Home photo">
+              <div class="map-detail-photo-grad"></div>
+              <div class="map-detail-badges" id="map-detail-badges"></div>
+            </div>
+            <div class="map-detail-body">
+              <div class="map-detail-head">
+                <div>
+                  <div class="map-detail-title-row">
+                    <h3 id="map-detail-address"></h3>
+                    <span id="map-detail-verified" class="verified-mls-pill hidden"><i class="fa-solid fa-circle-check"></i> Verified</span>
+                  </div>
+                  <p id="map-detail-sub" class="map-detail-sub"></p>
+                </div>
+                <button type="button" id="btn-map-detail-heart" class="heart-btn" title="Save to Interested List" aria-label="Toggle Interested">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+
+              <div class="map-detail-metrics">
+                <div class="mdm-cell">
+                  <span class="mdm-lbl">Asking Price</span>
+                  <span class="mdm-val" id="map-detail-ask">$0</span>
+                </div>
+                <div class="mdm-cell">
+                  <span class="mdm-lbl">Est. Monthly</span>
+                  <span class="mdm-val" id="map-detail-monthly">$0</span>
+                </div>
+                <div class="mdm-cell">
+                  <span class="mdm-lbl">Est. Rate</span>
+                  <span class="mdm-val text-teal" id="map-detail-rate">0.00%</span>
+                </div>
+                <div class="mdm-cell">
+                  <span class="mdm-lbl">Gap @ FMV</span>
+                  <span class="mdm-val" id="map-detail-gap">$0</span>
+                </div>
+              </div>
+
+              <div class="map-detail-meta-row" id="map-detail-meta"></div>
+
+              <div class="map-detail-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="btn-map-detail-analyze">
+                  <i class="fa-solid fa-calculator"></i> Analyze
+                </button>
+                <a class="btn btn-outline btn-sm" id="btn-map-detail-gmaps" href="#" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-diamond-turn-right"></i> Maps
+                </a>
+                <button type="button" class="btn btn-pass-sm btn-sm" id="btn-map-detail-pass" title="Mark Passed — removes pin from map and blocks from future searches">
+                  <i class="fa-solid fa-ban"></i> Pass
+                </button>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Compact Bottom-Left Legend -->
+          <div class="map-legend">
+            <span class="legend-item"><span class="legend-dot dot-verified"></span>Verified FHA</span>
+            <span class="legend-item"><span class="legend-dot dot-snipe"></span>Snipe</span>
+            <span class="legend-item"><span class="legend-dot dot-broad"></span>Broad Net</span>
+            <span class="legend-item"><span class="legend-dot dot-hearted"></span>Hearted</span>
+            <span class="legend-item"><i class="fa-solid fa-house-user text-cyan"></i>Current Home</span>
+          </div>
+        </div>
+
+        <!-- Right Sidebar (Shown in Full Map View — Garage Sale Sleuth Split Layout) -->
+        <aside class="map-sidebar" id="map-sidebar">
+          <div class="map-sidebar-header">
+            <div>
+              <h3>Pinned Homes <span class="map-sidebar-count" id="map-sidebar-count">0</span></h3>
+              <div class="map-sidebar-sub" id="map-sidebar-sub">Click any home to jump to pin</div>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-sidebar-hearted-toggle" title="Quick filter to Hearted homes">
+              <i class="fa-solid fa-heart" style="color:#ff4d6d;"></i> <span id="sidebar-hearted-num">0</span>
+            </button>
+          </div>
+          <div class="map-sidebar-list" id="map-sidebar-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Qualifying Properties Grid -->
+    <section id="property-grid" class="property-grid">
+      <!-- Cards rendered dynamically by app.js -->
+    </section>
+
+    <!-- Empty State -->
+    <section id="empty-state" class="empty-state hidden">
+      <div class="empty-icon"><i class="fa-solid fa-house-circle-xmark"></i></div>
+      <h3>No properties match your active filters</h3>
+      <p>Try switching Equity Gap to <strong>@ FMV</strong>, widening the gap cap, or lowering the minimum DOM threshold.</p>
+      <button class="btn btn-outline" id="btn-reset-filters">Reset to Criteria Defaults</button>
+    </section>
+
+  </main>
+
+  <!-- DETAIL POPUP MODAL (Launched when Clicking Asking Price Button) -->
+  <div class="modal-backdrop" id="modal-detail" aria-hidden="true">
+    <div class="modal-dialog modal-detail-box" role="dialog" aria-modal="true">
+      <button class="modal-close-fab" id="btn-close-detail" aria-label="Close popup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="detail-content">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD / DOR LOOKUP MODAL -->
+  <div class="modal-backdrop" id="modal-add" aria-hidden="true">
+    <div class="modal-dialog modal-form-box" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-house-medical text-teal"></i> Add FHA Candidate</h3>
+        <button class="btn-icon" id="btn-close-add"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="form-add-property">
+        <div class="dor-lookup-banner">
+          <div class="form-row-3">
+            <div class="form-group">
+              <label>Street Address *</label>
+              <input type="text" id="add-address" placeholder="e.g. 409 Merry Brook Cir" required>
+            </div>
+            <div class="form-group">
+              <label>City *</label>
+              <select id="add-city" required>
+                <option value="Winter Haven">Winter Haven</option>
+                <option value="Lake Nona">Lake Nona</option>
+                <option value="Apopka">Apopka</option>
+                <option value="Ocoee">Ocoee</option>
+                <option value="Winter Springs">Winter Springs</option>
+                <option value="Sanford">Sanford</option>
+                <option value="Clermont">Clermont</option>
+                <option value="Oviedo">Oviedo</option>
+                <option value="Winter Garden">Winter Garden</option>
+                <option value="Lake Mary">Lake Mary</option>
+                <option value="Winter Park">Winter Park</option>
+                <option value="Alafaya">Alafaya</option>
+                <option value="East Orlando">East Orlando</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>ZIP *</label>
+              <input type="text" id="add-zip" placeholder="32771" required>
+            </div>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-dor-autofill">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Pull Florida Assessor Data & Comps
+          </button>
+          <span id="dor-lookup-status" class="lookup-status"></span>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group">
+            <label>Asking Price ($) *</label>
+            <input type="number" id="add-price" required placeholder="355000">
+          </div>
+          <div class="form-group">
+            <label>Property Type</label>
+            <select id="add-type">
+              <option value="Single Family">Single Family</option>
+              <option value="Townhome">Townhome</option>
+              <option value="Condo">Condo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>County</label>
+            <select id="add-county">
+              <option value="Seminole">Seminole</option>
+              <option value="Orange">Orange</option>
+              <option value="Lake">Lake</option>
+              <option value="Polk">Polk</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row-4">
+          <div class="form-group"><label>Beds</label><input type="number" id="add-beds" value="3" min="1" max="6"></div>
+          <div class="form-group"><label>Baths</label><input type="number" step="0.5" id="add-baths" value="2.5"></div>
+          <div class="form-group"><label>SqFt</label><input type="number" id="add-sqft" value="1800"></div>
+          <div class="form-group"><label>Year Built</label><input type="number" id="add-year" value="2018"></div>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group"><label>Days on Market</label><input type="number" id="add-dom" value="45"></div>
+          <div class="form-group"><label>HOA / Month ($)</label><input type="number" id="add-hoa" value="0"></div>
+          <div class="form-group"><label>APN (Parcel ID)</label><input type="text" id="add-apn" placeholder="From Assessor"></div>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group"><label>Purchase Date (YYYY-MM)</label><input type="text" id="add-purchase-date" placeholder="2021-08"></div>
+          <div class="form-group"><label>Purchase Price ($)</label><input type="number" id="add-purchase-price" placeholder="340000"></div>
+          <div class="form-group"><label>FHA Status</label>
+            <select id="add-fha-status">
+              <option value="Verified FHA">Verified FHA</option>
+              <option value="FHA Likely (Verify Clerk)">FHA Likely (Verify Clerk)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group"><label>Owner Name</label><input type="text" id="add-owner-name"></div>
+          <div class="form-group"><label>Owner Mailing / Contact</label><input type="text" id="add-owner-contact"></div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group"><label>Listing Realtor Name</label><input type="text" id="add-realtor-name"></div>
+          <div class="form-group"><label>Listing Realtor Phone</label><input type="text" id="add-realtor-phone"></div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group"><label>Listing URL</label><input type="url" id="add-listing-url" placeholder="https://www.redfin.com/..."></div>
+          <div class="form-group"><label>Photo URL</label><input type="url" id="add-photo-url" placeholder="https://..."></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="btn-cancel-add">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Property</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

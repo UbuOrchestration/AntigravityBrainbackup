@@ -1,0 +1,127 @@
+{
+  "6649 amory ct, unit 7, winter park, fl, 32792": {
+    "lat": 28.594803981555,
+    "lon": -81.300422651538,
+    "precision": "street"
+  },
+  "2872 yonkers court, oviedo, fl, 32765": {
+    "lat": 28.632722033407,
+    "lon": -81.194987305952,
+    "precision": "street"
+  },
+  "2578 ekana drive, oviedo, fl, 32765": {
+    "lat": 28.640628776099,
+    "lon": -81.168107396616,
+    "precision": "street"
+  },
+  "1540 westchester ave., winter park, fl, 32789": {
+    "lat": 28.583586258557,
+    "lon": -81.370560763595,
+    "precision": "street"
+  },
+  "4243 down point lane, windermere, fl, 34786": {
+    "lat": 28.499712522691,
+    "lon": -81.515969070949,
+    "precision": "street"
+  },
+  "1125 new york ave, saint cloud, fl, 34769": {
+    "lat": 28.247726973768,
+    "lon": -81.283487596874,
+    "precision": "street"
+  },
+  "3905 spring creek lane, titusville, fl, 32780": {
+    "lat": 28.568594168491,
+    "lon": -80.825945754791,
+    "precision": "street"
+  },
+  "621 loxley ct,, titusville, fl, 32780": {
+    "lat": 28.54610555629,
+    "lon": -80.804326962383,
+    "precision": "street"
+  },
+  "2263 addison avenue, clermont, fl, 34711": {
+    "lat": 28.515279366127,
+    "lon": -81.712901909322,
+    "precision": "street"
+  },
+  "2317 edmonton court, clermont, fl, 34711": {
+    "lat": 28.500989533894,
+    "lon": -81.713030890302,
+    "precision": "street"
+  },
+  "13726 tybee beach ln, orlando, fl, 32827": {
+    "lat": 28.355960277945,
+    "lon": -81.247458802669,
+    "precision": "street"
+  },
+  "2573 silver star road, orlando, fl, 32804": {
+    "lat": 28.578202398807,
+    "lon": -81.414184977309,
+    "precision": "street"
+  },
+  "1302 buckwood dr, orlando, fl, 32806": {
+    "lat": 28.501649585971,
+    "lon": -81.361797229821,
+    "precision": "street"
+  },
+  "1436 minnesota avenue, winter park, fl, 32789": {
+    "lat": 28.589407173781,
+    "lon": -81.36846048873,
+    "precision": "street"
+  },
+  "1500 jacobs road, deland, fl, 32724": {
+    "lat": 29.054699352053,
+    "lon": -81.281324303636,
+    "precision": "street"
+  },
+  "2742 sherbrooke ln unit a, palm harbor, fl, 34684": {
+    "lat": 28.080608530342,
+    "lon": -82.733504380413,
+    "precision": "street"
+  },
+  "3619 lithia pinecrest rd, valrico, fl, 33596": {
+    "lat": 27.888527546482,
+    "lon": -82.238256986972,
+    "precision": "street"
+  },
+  "1505 e. 27th ave, tampa, fl, 33605": {
+    "lat": 27.975002523184,
+    "lon": -82.442806358396,
+    "precision": "street"
+  },
+  "615 dromedary ct, kissimmee, fl, 34759": {
+    "lat": 28.121503695443,
+    "lon": -81.461984398727,
+    "precision": "street"
+  },
+  "7478 south orange blossom trail, orlando, fl, 32809": {
+    "lat": 28.458412587793,
+    "lon": -81.398582655833,
+    "precision": "street"
+  },
+  "3980 whispering pines court, mascotte, fl, 34753": {
+    "lat": 28.592299944255,
+    "lon": -81.890361260731,
+    "precision": "street"
+  },
+  "530 south ronald reagan blvd, longwood, fl, 32750": {
+    "lat": 28.691953314304,
+    "lon": -81.346112340684,
+    "precision": "street"
+  },
+  "536 west winter park street, orlando, fl, 32804": {
+    "lat": 28.57528822564,
+    "lon": -81.385751874512,
+    "precision": "street"
+  },
+  "2427 gallery view dr, winter park, fl, 32792": {
+    "lat": 28.60337801132,
+    "lon": -81.320594797413,
+    "precision": "street"
+  },
+  "2573 silver star rd, orlando, fl, 32804": {
+    "lat": 28.578202398807,
+    "lon": -81.414184977309,
+    "precision": "street"
+  }
+}

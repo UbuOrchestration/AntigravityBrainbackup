@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex — KANNEM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <!-- Top Minimalist Header (No-Text Pokédex-Adjacent KANNEM Logo + Live Search & Filters) -->
+  <header class="app-header">
+    <button class="brand-mark-btn" id="brand-home" title="Portfolio Home" aria-label="Portfolio Home">
+      <!-- Minimalist Geometric Pokédex-Adjacent Symbol in KANNEM Branding (No Text) -->
+      <svg class="brand-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pokédex Mark">
+        <defs>
+          <linearGradient id="kannemFrame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00f5d4"/>
+            <stop offset="52%" stop-color="#1ea8ff"/>
+            <stop offset="100%" stop-color="#000A66"/>
+          </linearGradient>
+          <radialGradient id="lensGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.95"/>
+            <stop offset="65%" stop-color="#1ea8ff" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#000A66" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Outer KANNEM Chassis -->
+        <rect x="2.5" y="2.5" width="43" height="43" rx="12" fill="#0b1120" stroke="url(#kannemFrame)" stroke-width="1.8"/>
+        <!-- Subtle inner architectural chamfer frame (Pokédex bezel silhouette) -->
+        <path d="M10 13.5H19.5L23 10.5H38" stroke="rgba(0,245,212,0.38)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Top-right precision indicator pips -->
+        <circle cx="29.5" cy="13.5" r="1.4" fill="#00f5d4"/>
+        <circle cx="33.5" cy="13.5" r="1.4" fill="#1ea8ff"/>
+        <circle cx="37.5" cy="13.5" r="1.4" fill="#3b82f6" opacity="0.65"/>
+        <!-- Central Minimalist Scanner Lens / Pokéball Geometry -->
+        <circle cx="24" cy="26.5" r="11" fill="url(#lensGlow)" opacity="0.35"/>
+        <circle cx="24" cy="26.5" r="9.6" stroke="url(#kannemFrame)" stroke-width="2.1"/>
+        <!-- Horizon bisect with clean KANNEM gap -->
+        <path d="M14.6 26.5H19.6M28.4 26.5H33.4" stroke="#00f5d4" stroke-width="1.9" stroke-linecap="round"/>
+        <!-- Inner Precision Core Lens -->
+        <circle cx="24" cy="26.5" r="4.1" fill="#0b1120" stroke="#00f5d4" stroke-width="1.9"/>
+        <circle cx="24" cy="26.5" r="1.7" fill="#00f5d4"/>
+      </svg>
+    </button>
+
+    <!-- Primary View Switcher -->
+    <nav class="header-nav" aria-label="Dashboard Views">
+      <button class="nav-tab active" id="nav-portfolio" data-route="home">
+        <i class="fa-solid fa-table-cells-large"></i>
+        <span>Portfolio</span>
+      </button>
+      <button class="nav-tab" id="nav-grading" data-route="grading">
+        <i class="fa-solid fa-award"></i>
+        <span>Grading Pull List</span>
+        <span class="nav-count-badge mono" id="nav-pull-count">0</span>
+      </button>
+    </nav>
+
+    <!-- Instant Pokémon Name Search Bar -->
+    <div class="search-wrap" id="header-search-wrap">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input
+        type="text"
+        id="pokemon-search"
+        class="search-input"
+        placeholder="Search Pokémon name, set, or card #..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button class="search-clear hidden" id="search-clear-btn" title="Clear search" aria-label="Clear search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Compact Filter & Action Controls -->
+    <div class="header-controls">
+      <div class="filter-pill" id="filter-set-wrap">
+        <i class="fa-solid fa-layer-group"></i>
+        <select id="filter-set" aria-label="Filter by Set">
+          <option value="ALL">All Sets</option>
+        </select>
+      </div>
+
+      <div class="filter-pill" id="filter-finish-wrap">
+        <i class="fa-solid fa-gem"></i>
+        <select id="filter-finish" aria-label="Filter by Finish">
+          <option value="ALL">All Finishes</option>
+          <option value="Holo">Holo</option>
+          <option value="Non-Holo">Non-Holo</option>
+          <option value="Reverse Holo">Reverse Holo</option>
+        </select>
+      </div>
+
+      <div class="filter-pill" id="filter-sort-wrap">
+        <i class="fa-solid fa-arrow-down-wide-short"></i>
+        <select id="filter-sort" aria-label="Sort Cards">
+          <option value="value-desc">Value: High → Low</option>
+          <option value="value-asc">Value: Low → High</option>
+          <option value="gain-desc">Gain %: High → Low</option>
+          <option value="name-asc">Name: A → Z</option>
+          <option value="recent">Recently Updated</option>
+        </select>
+      </div>
+
+      <div class="status-pill" id="ebay-status-pill" title="eBay Browse API Connection">
+        <span class="status-dot"></span>
+        <span class="status-text mono">120D LIVE</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+
+    <!-- ==================== VIEW 1: MAIN PORTFOLIO DASHBOARD ==================== -->
+    <section id="portfolio-view" class="view-section">
+
+      <!-- Portfolio KPI Strip ($0 Cost Basis) -->
+      <div class="kpi-grid">
+        <div class="kpi-card kpi-highlight">
+          <div class="kpi-top">
+            <span class="kpi-label">Portfolio Value <span class="basis-tag">$0 BASIS</span></span>
+            <i class="fa-solid fa-vault kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono" id="kpi-total-value">$0.00</div>
+          <div class="kpi-sub">
+            <span id="kpi-net-movement" class="movement-badge neutral mono">0.0% ($0.00)</span>
+            <span class="text-dim">vs. initial snapshot</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">eBay Completed-Sold (120d)</span>
+            <i class="fa-solid fa-gavel kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono text-teal" id="kpi-sold-total">$0.00</div>
+          <div class="kpi-sub">
+            <span class="text-muted">Sum of 120-day avg sold comps</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">eBay Active Listings (120d)</span>
+            <i class="fa-solid fa-tags kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono" id="kpi-active-total">$0.00</div>
+          <div class="kpi-sub">
+            <span class="text-muted">Sum of 120-day avg asking prices</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Active vs. Sold Spread</span>
+            <i class="fa-solid fa-arrows-left-right kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono" id="kpi-spread-total">—</div>
+          <div class="kpi-sub">
+            <span id="kpi-spread-pct" class="text-muted mono">Ask premium over sold</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Cataloged Vintage Cards</span>
+            <i class="fa-solid fa-clone kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono" id="kpi-card-count">0</div>
+          <div class="kpi-sub">
+            <span id="kpi-total-qty" class="text-muted mono">0 total copies</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overall Price Movement Graphs -->
+      <div class="charts-grid">
+        <div class="panel chart-panel chart-wide">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Overall Portfolio Price Movement</h2>
+              <p class="panel-subtitle">Cross-platform valuation trajectory ($0 overhead basis)</p>
+            </div>
+            <div class="timeframe-pills" id="portfolio-timeframe">
+              <button class="tf-btn" data-days="30">30D</button>
+              <button class="tf-btn" data-days="90">90D</button>
+              <button class="tf-btn active" data-days="120">120D</button>
+              <button class="tf-btn" data-days="all">ALL</button>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="portfolio-movement-chart"></canvas>
+            <div class="chart-empty-overlay hidden" id="portfolio-chart-empty">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Price movement curve plots automatically as cards &amp; snapshots are logged</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel chart-panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Card Valuation Breakdown</h2>
+              <p class="panel-subtitle" id="breakdown-subtitle">eBay 120d Sold vs. Active by card</p>
+            </div>
+            <div class="timeframe-pills" id="breakdown-mode">
+              <button class="tf-btn active" data-mode="compare">Ask vs Sold</button>
+              <button class="tf-btn" data-mode="movers">Movers %</button>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="portfolio-breakdown-chart"></canvas>
+            <div class="chart-empty-overlay hidden" id="breakdown-chart-empty">
+              <i class="fa-solid fa-chart-bar"></i>
+              <span>Add cards to compare Active vs. Sold spread &amp; top movers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card Catalog Grid -->
+      <div class="catalog-section">
+        <div class="catalog-header">
+          <div class="catalog-title-group">
+            <h2 class="section-title">Vintage Portfolio</h2>
+            <span class="count-chip mono" id="visible-count-chip">0 cards</span>
+          </div>
+          <div class="catalog-meta mono text-dim" id="last-sync-label">Ready for Card #1</div>
+        </div>
+
+        <div id="cards-grid" class="cards-grid"></div>
+
+        <!-- Clean Empty State -->
+        <div id="empty-state" class="empty-state panel hidden">
+          <div class="empty-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="32" r="24" stroke="#00f5d4" stroke-width="2" stroke-dasharray="4 4" opacity="0.5"/>
+              <circle cx="32" cy="32" r="14" stroke="#1ea8ff" stroke-width="2"/>
+              <path d="M18 32H26M38 32H46" stroke="#00f5d4" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="32" cy="32" r="5" fill="#0d111a" stroke="#00f5d4" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 id="empty-state-title">No Cards Cataloged Yet</h3>
+          <p id="empty-state-desc">List your first vintage card in chat to pull a confirmed eBay photo, 120-day Active vs. Completed-Sold pricing, and PSA / BGS / CGC grading spreads.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== VIEW 2: CARD SUB-DASHBOARD ==================== -->
+    <section id="detail-view" class="view-section hidden">
+
+      <!-- Sub-Dash Top Navigation Bar -->
+      <div class="detail-topbar">
+        <button class="btn btn-ghost" id="btn-back-portfolio">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back to Portfolio</span>
+        </button>
+        <div class="detail-actions">
+          <button class="btn btn-outline" id="btn-refresh-ebay">
+            <i class="fa-solid fa-arrows-rotate"></i>
+            <span>Refresh eBay 120d Active</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Card Hero + 120-Day eBay Market Summary -->
+      <div class="detail-hero-grid">
+        <!-- Left: Confirmed eBay Photo -->
+        <div class="panel card-photo-panel">
+          <div class="card-photo-frame" id="detail-photo-frame">
+            <img id="detail-card-img" src="" alt="Card Photo" />
+            <div class="photo-placeholder hidden" id="detail-photo-placeholder">
+              <i class="fa-regular fa-image"></i>
+              <span>No Confirmed Image</span>
+            </div>
+          </div>
+          <div class="photo-footer">
+            <span class="verified-chip" id="detail-photo-verified">
+              <i class="fa-solid fa-circle-check"></i> Confirmed eBay Photo
+            </span>
+            <a href="#" target="_blank" rel="noopener" id="detail-ebay-link" class="ebay-source-link hidden">
+              eBay Listing <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Identity + 120-Day eBay Active vs Sold Metrics -->
+        <div class="detail-summary-col">
+          <div class="panel detail-identity-panel">
+            <div class="identity-head">
+              <div>
+                <div class="badge-row" id="detail-badges"></div>
+                <h1 class="detail-card-name" id="detail-name">—</h1>
+                <p class="detail-card-meta mono" id="detail-meta">—</p>
+              </div>
+              <div class="zero-basis-box">
+                <span class="zb-label">NET VALUE ($0 BASIS)</span>
+                <span class="zb-value mono text-teal" id="detail-net-value">$0.00</span>
+                <span class="zb-sub mono" id="detail-movement-badge">0.0%</span>
+              </div>
+            </div>
+            <p class="detail-notes hidden" id="detail-notes"></p>
+          </div>
+
+          <!-- eBay 120-Day Completed-Sold vs Active Listing Comparison -->
+          <div class="panel ebay-120-panel">
+            <div class="panel-header compact">
+              <div>
+                <h2 class="panel-title">eBay 120-Day Market Window</h2>
+                <p class="panel-subtitle" id="detail-ebay-updated">Filtered to listings posted or sold within the past 120 days</p>
+              </div>
+              <span class="window-badge mono">PAST 120 DAYS</span>
+            </div>
+
+            <div class="ebay-metrics-grid">
+              <div class="ebay-metric-box sold-box">
+                <span class="em-label">Avg Completed-Sold (120d)</span>
+                <span class="em-price mono text-teal" id="detail-sold-avg">—</span>
+                <span class="em-range mono text-muted" id="detail-sold-range">Range: —</span>
+                <span class="em-source text-dim" id="detail-sold-source">—</span>
+              </div>
+
+              <div class="ebay-metric-box active-box">
+                <span class="em-label">Avg Active Listing (120d)</span>
+                <span class="em-price mono" id="detail-active-avg">—</span>
+                <span class="em-range mono text-muted" id="detail-active-range">Range: —</span>
+                <span class="em-source text-dim" id="detail-active-source">—</span>
+              </div>
+
+              <div class="ebay-metric-box spread-box">
+                <span class="em-label">Active vs. Sold Difference</span>
+                <span class="em-price mono" id="detail-ask-sold-diff">—</span>
+                <span class="em-range mono" id="detail-ask-sold-pct">—</span>
+                <span class="em-source text-dim">Asking premium / discount vs. actual sales</span>
+              </div>
+            </div>
+
+            <!-- Cross-Platform Price Strip -->
+            <div class="platform-strip" id="detail-platform-strip"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== GRADE SELECTOR & GRADER SPLIT SUB-VIEW ==================== -->
+      <div class="panel grading-section">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Grading Hub Comparison &amp; Population Breakdown</h2>
+            <p class="panel-subtitle">Select any grade button below to compare recent sales, 2026 grading fees, population counts, and net ROI across PSA, CGC, BGS, and TAG</p>
+          </div>
+          <span class="pop-source-tag mono text-dim" id="detail-pop-source">PSA / CGC / BGS / TAG Pop Reports</span>
+        </div>
+
+        <!-- 2026 Grading Hub Cost & Market Share Reference Strip -->
+        <div class="hub-reference-strip" id="hub-reference-strip">
+          <div class="hub-ref-card hub-psa">
+            <div class="hub-ref-top"><span class="hub-ref-name">PSA</span><span class="pill-badge mono">~72% Share</span></div>
+            <div class="hub-ref-meta mono">Value $39.99 (≤$500) • Std $59.99 (≤$1k) • Exp $199 (≤$2.5k)</div>
+            <div class="hub-ref-note">Upcharges on high grades • Highest vintage resale liquidity</div>
+          </div>
+          <div class="hub-ref-card hub-cgc">
+            <div class="hub-ref-top"><span class="hub-ref-name">CGC</span><span class="pill-badge mono">~18% Share</span></div>
+            <div class="hub-ref-meta mono">Bulk $17 • Econ $20 (≤$1k) • Std $55 (≤$3k, 10d)</div>
+            <div class="hub-ref-note">Fastest-growing TCG hub • Vintage ~20–35% below PSA</div>
+          </div>
+          <div class="hub-ref-card hub-bgs">
+            <div class="hub-ref-top"><span class="hub-ref-name">BGS (Beckett)</span><span class="pill-badge mono">~3% Share</span></div>
+            <div class="hub-ref-meta mono">Std $34.95* • Express $79.95 (15d) • Priority $124.95</div>
+            <div class="hub-ref-note">Subgrades + Black Label • Lower tiers frequently paused</div>
+          </div>
+          <div class="hub-ref-card hub-tag">
+            <div class="hub-ref-top"><span class="hub-ref-name">TAG</span><span class="pill-badge mono">~2% Share</span></div>
+            <div class="hub-ref-meta mono">Value $29.95 • Base $39.95 • Std DIG $59.95 • Exp $149.95</div>
+            <div class="hub-ref-note">Zero upcharges + AI 1000-pt DIG • Sparse vintage pop</div>
+          </div>
+        </div>
+
+        <!-- Grade Selector Buttons -->
+        <div class="grade-buttons-bar" id="grade-buttons-bar"></div>
+
+        <!-- Selected Grade Grader-Split View -->
+        <div class="grader-split-panel" id="grader-split-panel">
+          <div class="split-header">
+            <div class="split-title-wrap">
+              <span class="selected-grade-pill mono" id="split-grade-badge">GRADE 10</span>
+              <h3 class="split-heading" id="split-heading">Grader Split: PSA vs. CGC vs. BGS vs. TAG</h3>
+            </div>
+            <div class="split-summary-chips" id="split-summary-chips"></div>
+          </div>
+
+          <!-- 4 Grader Cards: PSA | CGC | BGS | TAG -->
+          <div class="graders-cards-grid" id="graders-cards-grid"></div>
+
+          <!-- Pairwise Price Differences + Visual Split Chart -->
+          <div class="split-analytics-grid">
+            <div class="pairwise-box">
+              <h4 class="sub-panel-title">Price &amp; Fee Differences Between Graders</h4>
+              <div class="pairwise-list" id="pairwise-diffs-list"></div>
+            </div>
+            <div class="split-chart-box">
+              <h4 class="sub-panel-title">Selected Grade: Price &amp; Population Comparison</h4>
+              <div class="split-chart-wrap">
+                <canvas id="grade-split-chart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full All-Grades Matrix Table -->
+        <div class="matrix-section">
+          <div class="matrix-header">
+            <h4 class="sub-panel-title">Complete Grade &amp; Population Matrix (Click any row to inspect 4-hub split)</h4>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="grade-matrix-table">
+              <thead>
+                <tr>
+                  <th>Grade</th>
+                  <th>PSA Price / Pop</th>
+                  <th>CGC Price / Pop</th>
+                  <th>BGS Price / Pop</th>
+                  <th>TAG Price / Pop</th>
+                  <th>Total Grade Pop</th>
+                  <th>Grader Spread (Hi–Lo)</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="grade-matrix-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Per-Card Price Movement Graph -->
+      <div class="panel card-history-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Card Price Movement History</h2>
+            <p class="panel-subtitle">Tracked gains &amp; losses across platforms over time</p>
+          </div>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="card-history-chart"></canvas>
+          <div class="chart-empty-overlay hidden" id="card-history-empty">
+            <i class="fa-solid fa-chart-area"></i>
+            <span>Additional snapshots will plot this card's price trend over time</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== VIEW 3: GRADING STRATEGY & PULL-LIST SUB-PAGE ==================== -->
+    <section id="grading-view" class="view-section hidden">
+
+      <div class="detail-topbar">
+        <div class="grading-page-head">
+          <button class="btn btn-ghost" id="btn-grading-back">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Back to Portfolio</span>
+          </button>
+          <div>
+            <h1 class="grading-page-title">Grading Strategy &amp; Pull List</h1>
+            <p class="panel-subtitle">2026 fee-adjusted ROI across PSA, CGC, BGS, and TAG — highlighting exactly which cards in your collection to pull for grading vs. sell raw</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grading Action KPI Strip -->
+      <div class="kpi-grid kpi-grid-4">
+        <div class="kpi-card kpi-highlight">
+          <div class="kpi-top">
+            <span class="kpi-label">Pull to Grade <span class="basis-tag">GRADE 7+</span></span>
+            <i class="fa-solid fa-circle-check kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono text-teal" id="gh-kpi-pull-count">0</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-pull-copies">0 copies profitable at PSA/CGC 7</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Inspect for Clean 8+</span>
+            <i class="fa-solid fa-magnifying-glass-chart kpi-icon" style="color:#f59e0b;"></i>
+          </div>
+          <div class="kpi-value mono" style="color:#f59e0b;" id="gh-kpi-watch-count">0</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-watch-copies">Grade 7 thin/loss; 8+ nets +$75+</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Sell-Raw Traps ($70+)</span>
+            <i class="fa-solid fa-triangle-exclamation kpi-icon" style="color:#ef4444;"></i>
+          </div>
+          <div class="kpi-value mono" style="color:#ef4444;" id="gh-kpi-trap-count">0</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-trap-sub">Valuable raw cards that lose money at 7–8</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Pull-List Net Uplift</span>
+            <i class="fa-solid fa-arrow-trend-up kpi-icon"></i>
+          </div>
+          <div class="kpi-value mono text-green" id="gh-kpi-uplift-7">+$0.00</div>
+          <div class="kpi-sub">
+            <span class="text-muted mono" id="gh-kpi-uplift-8">At Grade 7 (Grade 8: +$0.00)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2026 Grading Hub Cost, Upcharge & Market Share Comparison -->
+      <div class="panel hub-overview-panel">
+        <div class="panel-header compact">
+          <div>
+            <h2 class="panel-title">2026 Grading Hub Landscape (Market Share, Fees &amp; Vintage Liquidity)</h2>
+            <p class="panel-subtitle">PSA still leads vintage resale payout despite 2026 fee hikes &amp; upcharges; CGC wins on speed/cost; TAG eliminates upcharges but lacks EX-era liquidity</p>
+          </div>
+          <span class="window-badge mono">2026 TIERS</span>
+        </div>
+        <div class="hub-reference-strip" style="margin-bottom:0;">
+          <div class="hub-ref-card hub-psa">
+            <div class="hub-ref-top"><span class="hub-ref-name">PSA</span><span class="pill-badge mono">~72% Share</span></div>
+            <div class="hub-ref-meta mono">Value $39.99 (≤$500, ~95d)<br>Std $59.99 (≤$1k) • Pri $79.99 (≤$1.5k)<br>Exp $199 (≤$2.5k) • Super $349 (≤$5k)</div>
+            <div class="hub-ref-note">Strict upcharges • Highest vintage EX/e-Reader resale payout</div>
+          </div>
+          <div class="hub-ref-card hub-cgc">
+            <div class="hub-ref-top"><span class="hub-ref-name">CGC</span><span class="pill-badge mono">~18% Share</span></div>
+            <div class="hub-ref-meta mono">Bulk $17 (25+, ≤$500, ~150d)<br>Econ $20 (≤$1k, ~90d)<br>Std $55 (≤$3k, ~10d) • Exp $100 (≤$10k)</div>
+            <div class="hub-ref-note">Fastest-growing TCG hub • Vintage 7–9 usually ~20–35% below PSA</div>
+          </div>
+          <div class="hub-ref-card hub-bgs">
+            <div class="hub-ref-top"><span class="hub-ref-name">BGS (Beckett)</span><span class="pill-badge mono">~3% Share</span></div>
+            <div class="hub-ref-meta mono">Base $14.95–$17.95 (often paused)<br>Std w/ Subs $34.95 (often paused)<br>Express $79.95 (~15d) • Pri $124.95</div>
+            <div class="hub-ref-note">Subgrades + Black Label 10 • Vintage 8–9 trails PSA ~10–25%</div>
+          </div>
+          <div class="hub-ref-card hub-tag">
+            <div class="hub-ref-top"><span class="hub-ref-name">TAG</span><span class="pill-badge mono">~2% Share</span></div>
+            <div class="hub-ref-meta mono">Value $29.95 (10+) • Base $39.95 (5+)<br>Standard DIG $59.95 (~45d)<br>Priority $79.95 • Express $149.95</div>
+            <div class="hub-ref-note">Zero mandatory upcharges + AI DIG • Sparse EX-era buyer pool</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual Comparison Charts -->
+      <div class="charts-grid">
+        <div class="panel chart-panel chart-wide">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Your Flagship Cards: 4-Hub Net Profit vs. Selling Raw</h2>
+              <p class="panel-subtitle" id="gh-hub-chart-subtitle">Net gain/loss over raw after real 2026 hub fees (PSA vs. CGC vs. BGS vs. TAG)</p>
+            </div>
+            <div class="timeframe-pills" id="gh-grade-selector">
+              <button class="tf-btn active" data-gh-grade="7">Grade 7</button>
+              <button class="tf-btn" data-gh-grade="8">Grade 8</button>
+              <button class="tf-btn" data-gh-grade="9">Grade 9</button>
+              <button class="tf-btn" data-gh-grade="10">Grade 10</button>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap chart-tall">
+            <canvas id="gh-hub-compare-chart"></canvas>
+          </div>
+        </div>
+
+        <div class="panel chart-panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">2026 Grading Fee Staircase</h2>
+              <p class="panel-subtitle">Fee + upcharge jump by card's final graded value</p>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap chart-tall">
+            <canvas id="gh-fee-curve-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actionable Grading Pull-List Table -->
+      <div class="panel pull-list-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Cards to Pull for Grading (Action Board)</h2>
+            <p class="panel-subtitle">Click any card row to open its full 4-hub Grading Split &amp; Population breakdown</p>
+          </div>
+          <div class="timeframe-pills" id="gh-tier-filter">
+            <button class="tf-btn active" data-tier="pull">Pull Now (7+)</button>
+            <button class="tf-btn" data-tier="watch">Inspect 8+</button>
+            <button class="tf-btn" data-tier="trap">Sell-Raw Traps</button>
+            <button class="tf-btn" data-tier="all">All Actionable</button>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table pull-list-table">
+            <thead>
+              <tr>
+                <th>Card</th>
+                <th>Verdict</th>
+                <th>Best Hub</th>
+                <th>Raw Sold</th>
+                <th>Grade 7 Net (-Fee)</th>
+                <th>Grade 8 Net (-Fee)</th>
+                <th>Grade 9 / 10</th>
+                <th>PSA Pop / Gem%</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="gh-pull-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div id="photo-modal" class="modal-backdrop hidden">
+    <div class="modal-img-wrap">
+      <button class="modal-close" id="photo-modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <img id="modal-full-img" src="" alt="Full card preview" />
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

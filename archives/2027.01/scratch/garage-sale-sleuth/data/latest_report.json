@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-31T14:29:30.484Z",
+  "dateEt": "2026-12-31",
+  "subject": "🗺️ Garage Sale Sleuth (Thu, Dec 31, 2026): 7 Close Stops (≤20m) + 4 Multi-Stop Clusters",
+  "reportPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\garage-sale-sleuth\\reports\\garage-sales-2026-12-31.md",
+  "counts": {
+    "rawCombined": 67,
+    "uniqueDeduped": 41,
+    "within35Min": 19,
+    "tcgAlerts": 0,
+    "zone1Close": 7,
+    "zone2Clusters": 4,
+    "zone2StopsTotal": 9,
+    "droppedSoloFarCount": 3
+  },
+  "sourcesChecked": [
+    "EstateSales.NET (32825)",
+    "YardSaleSearch / EstateSales.org",
+    "GSALR (Orlando/Oviedo/Winter Park)",
+    "GarageSaleFinder",
+    "YardSales.net",
+    "Facebook Groups, Events & Recent Posts",
+    "Orlando Craigslist (gms)"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "singleThreshold": 4,
+  "minSetCardsForVariation": 3,
+  "minVariationPrice": 1.25,
+  "eseShippingCost": 2.29,
+  "groundShippingCost": 4.99,
+  "postalCode": "53536",
+  "dispatchTimeMax": 1
+}

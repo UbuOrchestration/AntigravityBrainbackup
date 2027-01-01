@@ -1,0 +1,410 @@
+[
+  {
+    "id": "backup-2027-01-01T03-50-53-330Z",
+    "timestamp": "2027-01-01T03:50:53.335Z",
+    "formattedDate": "12/31/2026, 10:50:53 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2027-01-01T03-50-53-330Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2027-01-01T03-33-29-453Z",
+    "timestamp": "2027-01-01T03:33:29.459Z",
+    "formattedDate": "12/31/2026, 10:33:29 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2027-01-01T03-33-29-453Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2027-01-01T02-50-54-815Z",
+    "timestamp": "2027-01-01T02:50:54.819Z",
+    "formattedDate": "12/31/2026, 9:50:54 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2027-01-01T02-50-54-815Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-31T14-50-54-815Z",
+    "timestamp": "2026-12-31T14:50:54.821Z",
+    "formattedDate": "12/31/2026, 9:50:54 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-31T14-50-54-815Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-31T02-50-53-780Z",
+    "timestamp": "2026-12-31T02:50:53.786Z",
+    "formattedDate": "12/30/2026, 9:50:53 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-31T02-50-53-780Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-30T14-50-53-771Z",
+    "timestamp": "2026-12-30T14:50:53.776Z",
+    "formattedDate": "12/30/2026, 9:50:53 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-30T14-50-53-771Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-30T02-50-52-701Z",
+    "timestamp": "2026-12-30T02:50:52.707Z",
+    "formattedDate": "12/29/2026, 9:50:52 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-30T02-50-52-701Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-29T14-50-52-688Z",
+    "timestamp": "2026-12-29T14:50:52.694Z",
+    "formattedDate": "12/29/2026, 9:50:52 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-29T14-50-52-688Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-29T02-50-51-619Z",
+    "timestamp": "2026-12-29T02:50:51.623Z",
+    "formattedDate": "12/28/2026, 9:50:51 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-29T02-50-51-619Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-28T14-50-51-605Z",
+    "timestamp": "2026-12-28T14:50:51.610Z",
+    "formattedDate": "12/28/2026, 9:50:51 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-28T14-50-51-605Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-28T02-50-50-536Z",
+    "timestamp": "2026-12-28T02:50:50.540Z",
+    "formattedDate": "12/27/2026, 9:50:50 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-28T02-50-50-536Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-27T14-50-50-533Z",
+    "timestamp": "2026-12-27T14:50:50.537Z",
+    "formattedDate": "12/27/2026, 9:50:50 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-27T14-50-50-533Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-27T02-50-49-474Z",
+    "timestamp": "2026-12-27T02:50:49.478Z",
+    "formattedDate": "12/26/2026, 9:50:49 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-27T02-50-49-474Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-26T14-50-49-463Z",
+    "timestamp": "2026-12-26T14:50:49.469Z",
+    "formattedDate": "12/26/2026, 9:50:49 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-26T14-50-49-463Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-26T02-50-48-392Z",
+    "timestamp": "2026-12-26T02:50:48.398Z",
+    "formattedDate": "12/25/2026, 9:50:48 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-26T02-50-48-392Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-25T14-50-48-378Z",
+    "timestamp": "2026-12-25T14:50:48.383Z",
+    "formattedDate": "12/25/2026, 9:50:48 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-25T14-50-48-378Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-25T02-50-47-281Z",
+    "timestamp": "2026-12-25T02:50:47.286Z",
+    "formattedDate": "12/24/2026, 9:50:47 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-25T02-50-47-281Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-24T19-22-29-557Z",
+    "timestamp": "2026-12-24T19:22:29.563Z",
+    "formattedDate": "12/24/2026, 2:22:29 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-24T19-22-29-557Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-24T17-11-55-488Z",
+    "timestamp": "2026-12-24T17:11:55.494Z",
+    "formattedDate": "12/24/2026, 12:11:55 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-24T17-11-55-488Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-24T17-11-39-715Z",
+    "timestamp": "2026-12-24T17:11:39.720Z",
+    "formattedDate": "12/24/2026, 12:11:39 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-24T17-11-39-715Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-24T17-11-25-341Z",
+    "timestamp": "2026-12-24T17:11:25.346Z",
+    "formattedDate": "12/24/2026, 12:11:25 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-24T17-11-25-341Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-24T13-47-44-331Z",
+    "timestamp": "2026-12-24T13:47:44.336Z",
+    "formattedDate": "12/24/2026, 8:47:44 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-24T13-47-44-331Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-24T01-47-43-267Z",
+    "timestamp": "2026-12-24T01:47:43.271Z",
+    "formattedDate": "12/23/2026, 8:47:43 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-24T01-47-43-267Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-23T13-47-43-252Z",
+    "timestamp": "2026-12-23T13:47:43.259Z",
+    "formattedDate": "12/23/2026, 8:47:43 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-23T13-47-43-252Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-23T01-47-42-198Z",
+    "timestamp": "2026-12-23T01:47:42.202Z",
+    "formattedDate": "12/22/2026, 8:47:42 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-23T01-47-42-198Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-22T13-47-42-192Z",
+    "timestamp": "2026-12-22T13:47:42.197Z",
+    "formattedDate": "12/22/2026, 8:47:42 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-22T13-47-42-192Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-22T01-47-41-143Z",
+    "timestamp": "2026-12-22T01:47:41.147Z",
+    "formattedDate": "12/21/2026, 8:47:41 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-22T01-47-41-143Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-21T13-47-41-099Z",
+    "timestamp": "2026-12-21T13:47:41.105Z",
+    "formattedDate": "12/21/2026, 8:47:41 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-21T13-47-41-099Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-19T08-52-27-022Z",
+    "timestamp": "2026-12-19T08:52:27.026Z",
+    "formattedDate": "12/19/2026, 3:52:27 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-19T08-52-27-022Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-18T20-52-25-946Z",
+    "timestamp": "2026-12-18T20:52:25.951Z",
+    "formattedDate": "12/18/2026, 3:52:25 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-18T20-52-25-946Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-18T08-52-25-945Z",
+    "timestamp": "2026-12-18T08:52:25.951Z",
+    "formattedDate": "12/18/2026, 3:52:25 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-18T08-52-25-945Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-17T20-52-24-367Z",
+    "timestamp": "2026-12-17T20:52:24.373Z",
+    "formattedDate": "12/17/2026, 3:52:24 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-17T20-52-24-367Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-17T20-43-34-292Z",
+    "timestamp": "2026-12-17T20:43:34.298Z",
+    "formattedDate": "12/17/2026, 3:43:34 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-17T20-43-34-292Z",
+    "status": "SUCCESS",
+    "filesCount": 3
+  },
+  {
+    "id": "backup-2026-12-17T19-55-46-881Z",
+    "timestamp": "2026-12-17T19:55:46.885Z",
+    "formattedDate": "12/17/2026, 2:55:46 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-17T19-55-46-881Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-17T15-31-26-736Z",
+    "timestamp": "2026-12-17T15:31:26.741Z",
+    "formattedDate": "12/17/2026, 10:31:26 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-17T15-31-26-736Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-17T03-31-26-722Z",
+    "timestamp": "2026-12-17T03:31:26.728Z",
+    "formattedDate": "12/16/2026, 10:31:26 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-17T03-31-26-722Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-16T15-31-25-057Z",
+    "timestamp": "2026-12-16T15:31:25.060Z",
+    "formattedDate": "12/16/2026, 10:31:25 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-16T15-31-25-057Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-16T03-31-25-045Z",
+    "timestamp": "2026-12-16T03:31:25.049Z",
+    "formattedDate": "12/15/2026, 10:31:25 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-16T03-31-25-045Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-15T15-31-25-013Z",
+    "timestamp": "2026-12-15T15:31:25.017Z",
+    "formattedDate": "12/15/2026, 10:31:25 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-15T15-31-25-013Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-15T02-50-46-390Z",
+    "timestamp": "2026-12-15T02:50:46.394Z",
+    "formattedDate": "12/14/2026, 9:50:46 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-15T02-50-46-390Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-14T22-32-10-681Z",
+    "timestamp": "2026-12-14T22:32:10.685Z",
+    "formattedDate": "12/14/2026, 5:32:10 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-14T22-32-10-681Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-14T14-48-13-738Z",
+    "timestamp": "2026-12-14T14:48:13.745Z",
+    "formattedDate": "12/14/2026, 9:48:13 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-14T14-48-13-738Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-14T02-48-12-681Z",
+    "timestamp": "2026-12-14T02:48:12.685Z",
+    "formattedDate": "12/13/2026, 9:48:12 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-14T02-48-12-681Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-13T14-48-12-667Z",
+    "timestamp": "2026-12-13T14:48:12.671Z",
+    "formattedDate": "12/13/2026, 9:48:12 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-13T14-48-12-667Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-13T02-48-11-620Z",
+    "timestamp": "2026-12-13T02:48:11.623Z",
+    "formattedDate": "12/12/2026, 9:48:11 PM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-13T02-48-11-620Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-12T14-48-11-589Z",
+    "timestamp": "2026-12-12T14:48:11.595Z",
+    "formattedDate": "12/12/2026, 9:48:11 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-12T14-48-11-589Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-12T14-23-47-837Z",
+    "timestamp": "2026-12-12T14:23:47.842Z",
+    "formattedDate": "12/12/2026, 9:23:47 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-12T14-23-47-837Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-10T07-20-37-028Z",
+    "timestamp": "2026-12-10T07:20:37.033Z",
+    "formattedDate": "12/10/2026, 2:20:37 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-10T07-20-37-028Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-10T06-18-53-407Z",
+    "timestamp": "2026-12-10T06:18:53.412Z",
+    "formattedDate": "12/10/2026, 1:18:53 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-10T06-18-53-407Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-10T06-06-59-621Z",
+    "timestamp": "2026-12-10T06:06:59.626Z",
+    "formattedDate": "12/10/2026, 1:06:59 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-10T06-06-59-621Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  },
+  {
+    "id": "backup-2026-12-10T05-44-50-239Z",
+    "timestamp": "2026-12-10T05:44:50.245Z",
+    "formattedDate": "12/10/2026, 12:44:50 AM",
+    "backupPath": "C:\\Users\\Ubu\\.gemini\\antigravity\\scratch\\fha-hunter\\archives\\backup-2026-12-10T05-44-50-239Z",
+    "status": "SUCCESS",
+    "filesCount": 2
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "backup-2026-12-27T14-38-49-373Z",
+    "reason": "full-live-scan",
+    "filesCount": 1,
+    "createdAt": "2026-12-27T14:38:49.376Z"
+  },
+  {
+    "id": "backup-2026-12-27T03-53-09-647Z",
+    "reason": "full-live-scan",
+    "filesCount": 1,
+    "createdAt": "2026-12-27T03:53:09.650Z"
+  },
+  {
+    "id": "backup-2026-12-27T03-51-55-591Z",
+    "reason": "hardened-live-scan",
+    "filesCount": 1,
+    "createdAt": "2026-12-27T03:51:55.595Z"
+  },
+  {
+    "id": "backup-2026-12-27T03-50-56-444Z",
+    "reason": "upgraded-live-scan",
+    "filesCount": 1,
+    "createdAt": "2026-12-27T03:50:56.449Z"
+  },
+  {
+    "id": "backup-2026-12-27T03-48-57-643Z",
+    "reason": "initial-live-scan",
+    "filesCount": 1,
+    "createdAt": "2026-12-27T03:48:57.646Z"
+  }
+]
