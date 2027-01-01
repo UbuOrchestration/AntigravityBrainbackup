@@ -11,6 +11,7 @@ const path = require('path');
 const { MODERN_SETS, SEALED_FORMATS, getSetByCode } = require('./catalog');
 const { classifySealedListing } = require('./classifier');
 const { scanLivePoshmark } = require('./poshmark_scanner');
+const { refreshCompletedSalesCache } = require('./sold_comps');
 
 const BROWSER_LISTINGS_FILE = path.join(__dirname, '..', 'data', 'browser_market_listings.json');
 
@@ -286,17 +287,26 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
     }
   }
 
-  // Pass 1: Identify clean items & compute live dynamic market median per (setCode + formatId)
-  // Using upper-middle active listings (45th-65th percentile of lowest-sorted batch) as real live market anchor
-  const cleanPriceBuckets = {};
+  // Pass 1: Fetch verified Completed-Sales Clearing Prices (`soldCache`) + find Lowest Live eBay US BIN Floor per (setCode + formatId)
+  const soldCache = await refreshCompletedSalesCache({ force: false });
+  const soldByKey = soldCache.bySetFormat || {};
+
+  const ebayLowestByKey = {};
   const blockedMap = new Map();
 
   for (const { raw, setObj } of collectedPairs) {
     const pre = classifySealedListing(raw, setObj, dismissedSet);
     if (pre.status === 'CLEAN_RADAR' || pre.status === 'MARKET_WATCH') {
       const bKey = `${pre.item.setCode}::${pre.item.formatId}`;
-      if (!cleanPriceBuckets[bKey]) cleanPriceBuckets[bKey] = new Map();
-      cleanPriceBuckets[bKey].set(pre.item.id, pre.item.landedPrice);
+      if ((raw.marketplace || 'eBay US') === 'eBay US') {
+        if (!ebayLowestByKey[bKey] || pre.item.landedPrice < ebayLowestByKey[bKey].landedPrice) {
+          ebayLowestByKey[bKey] = {
+            landedPrice: pre.item.landedPrice,
+            productUrl: pre.item.productUrl,
+            title: pre.item.title
+          };
+        }
+      }
     } else if (pre.status === 'BLOCKED_JUNK') {
       const bid = String(raw.itemId);
       if (!blockedMap.has(bid)) {
@@ -321,18 +331,7 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
     }
   }
 
-  const dynamicMedians = {};
-  for (const [bKey, idPriceMap] of Object.entries(cleanPriceBuckets)) {
-    const prices = Array.from(idPriceMap.values()).sort((a, b) => a - b);
-    if (prices.length >= 4) {
-      // Since queries sort='price' (lowest 20 active listings on eBay), the 65th percentile of the lowest 20
-      // accurately reflects the true going Buy-It-Now floor/market price while highlighting genuine outliers at the bottom!
-      const idx = Math.min(prices.length - 1, Math.floor(prices.length * 0.65));
-      dynamicMedians[bKey] = Math.round(prices[idx] * 100) / 100;
-    }
-  }
-
-  // Pass 2: Final classification with live dynamic market benchmarks attached
+  // Pass 2: Final classification benchmarked strictly against Completed Sales & Lowest Live eBay Floor (never inflated asks!)
   const seenRadarIds = new Map();
   const seenWatchIds = new Map();
 
@@ -341,9 +340,15 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
     if (prelim.status !== 'CLEAN_RADAR' && prelim.status !== 'MARKET_WATCH') continue;
 
     const bKey = `${prelim.item.setCode}::${prelim.item.formatId}`;
-    const enrichedRaw = dynamicMedians[bKey]
-      ? { ...raw, dynamicMarketEst: dynamicMedians[bKey] }
-      : raw;
+    const soldEntry = soldByKey[bKey];
+    const ebayFloor = ebayLowestByKey[bKey];
+
+    const enrichedRaw = {
+      ...raw,
+      completedSoldPrice: soldEntry ? soldEntry.soldMarketPrice : null,
+      ebayLowestLanded: ebayFloor ? ebayFloor.landedPrice : null,
+      ebayLowestUrl: ebayFloor ? ebayFloor.productUrl : null
+    };
 
     const res = classifySealedListing(enrichedRaw, setObj, dismissedSet);
     if (res.status === 'CLEAN_RADAR') {
@@ -381,7 +386,7 @@ async function runLiveSealedScan({ setCode = null, userDismissedIds = [] } = {})
   }
 
   curatedRadar.sort((a, b) => b.snipeScore - a.snipeScore || a.vsMarketPct - b.vsMarketPct);
-  overflowWatch.sort((a, b) => a.vsMarketPct - b.vsMarketPct).splice(80); // keep top 80 market comps
+  overflowWatch.sort((a, b) => a.vsMsrpPct - b.vsMsrpPct || a.vsMarketPct - b.vsMarketPct).splice(220); // retain top 220 near-MSRP / near-SOLD comps
 
   const blockedList = Array.from(seenBlockedIds.values()).slice(0, 60);
 

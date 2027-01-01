@@ -9,9 +9,11 @@ const API_BASE = window.location.protocol === 'file:'
   : '';
 
 const state = {
-  activeTab: 'tiers',
+  activeTab: 'margins',
   tiersData: null,
   radarData: null,
+  soldData: null,
+  marginsData: null,
   modalSetCode: null,
   filters: {
     q: '',
@@ -81,15 +83,20 @@ function switchTab(tabName) {
 
 async function fetchAllData() {
   try {
-    const [tiersRes, radarRes, healthRes] = await Promise.all([
+    const maxWin = document.getElementById('margins-window-filter')?.value || '6';
+    const [tiersRes, radarRes, soldRes, marginsRes, healthRes] = await Promise.all([
       fetch(`${API_BASE}/api/tiers`),
       fetch(`${API_BASE}/api/radar?includeWatch=true`),
+      fetch(`${API_BASE}/api/sold-comps`),
+      fetch(`${API_BASE}/api/margins?maxSoldPct=${encodeURIComponent(maxWin)}`),
       fetch(`${API_BASE}/api/health`)
     ]);
     if (!tiersRes.ok || !radarRes.ok) throw new Error('API unavailable');
 
     state.tiersData = await tiersRes.json();
     state.radarData = await radarRes.json();
+    state.soldData = soldRes.ok ? await soldRes.json() : { rows: [] };
+    state.marginsData = marginsRes.ok ? await marginsRes.json() : { items: [] };
     const health = await healthRes.json();
 
     const dot = document.getElementById('api-dot');
@@ -107,6 +114,8 @@ async function fetchAllData() {
         const snap = JSON.parse(snapEl.textContent);
         state.tiersData = snap.tiersData;
         state.radarData = snap.radarData;
+        state.soldData = snap.soldData || { rows: [] };
+        state.marginsData = snap.marginsData || { items: [] };
         document.getElementById('api-status-text').textContent = 'SNAPSHOT MODE';
         populateDropdowns();
         renderAll();
@@ -140,8 +149,10 @@ function populateDropdowns() {
 function renderAll() {
   if (!state.tiersData || !state.radarData) return;
   renderKpisAndBadges();
+  renderMarginsBoard();
   renderTierList();
   renderRadarGrid();
+  renderSoldCompsTable();
   renderHuntMatrix();
   renderBlockedJunk();
 }
@@ -155,6 +166,10 @@ function renderKpisAndBadges() {
   document.getElementById('badge-tier-radar').textContent = totalRadar;
   document.getElementById('badge-grid-radar').textContent = totalRadar;
   document.getElementById('badge-junk-count').textContent = blockedTotal;
+  const soldBadge = document.getElementById('badge-sold-count');
+  if (soldBadge) soldBadge.textContent = (state.soldData?.rows || []).length;
+  const marginsBadge = document.getElementById('badge-margins-count');
+  if (marginsBadge) marginsBadge.textContent = (state.marginsData?.items || []).length;
 
   const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
   setTxt('mkt-cnt-all', `(${totalRadar})`);
@@ -186,6 +201,162 @@ function renderKpisAndBadges() {
     ? new Date(state.tiersData.scannedAt).toLocaleString()
     : 'Pending initial scan...';
   document.getElementById('last-scan-label').textContent = `Live Scan: ${stamp}`;
+}
+
+function msrpProxClass(vsMsrpPct) {
+  if (vsMsrpPct <= 0) return 'msrp-sub';
+  if (vsMsrpPct <= 25) return 'msrp-near';
+  if (vsMsrpPct <= 60) return 'msrp-mid';
+  return 'msrp-high';
+}
+
+async function reloadMarginsWindow() {
+  try {
+    const maxWin = document.getElementById('margins-window-filter')?.value || '6';
+    const res = await fetch(`${API_BASE}/api/margins?maxSoldPct=${encodeURIComponent(maxWin)}`);
+    if (res.ok) {
+      state.marginsData = await res.json();
+      const marginsBadge = document.getElementById('badge-margins-count');
+      if (marginsBadge) marginsBadge.textContent = (state.marginsData?.items || []).length;
+      renderMarginsBoard();
+    }
+  } catch {}
+}
+
+function renderMarginsBoard() {
+  const tbody = document.getElementById('margins-leaderboard-tbody');
+  const spotlightRow = document.getElementById('spotlight-cards-row');
+  const rawItems = [...(state.marginsData?.items || [])];
+
+  const mktFilter = document.getElementById('margins-mkt-filter')?.value || 'ALL';
+  const sortMode = document.getElementById('margins-sort-mode')?.value || 'msrp-closest';
+  const q = (document.getElementById('margins-search')?.value || '').trim().toLowerCase();
+
+  let list = rawItems.filter(it => {
+    if (mktFilter !== 'ALL' && (it.marketplace || 'eBay US') !== mktFilter) return false;
+    if (q && !(
+      it.title.toLowerCase().includes(q) ||
+      it.setName.toLowerCase().includes(q) ||
+      it.setCode.toLowerCase().includes(q) ||
+      it.formatShort.toLowerCase().includes(q) ||
+      (it.marketplace || '').toLowerCase().includes(q)
+    )) return false;
+    return true;
+  });
+
+  if (sortMode === 'sold-tightest') {
+    list.sort((a, b) => a.absSoldPct - b.absSoldPct || a.vsMsrpPct - b.vsMsrpPct);
+  } else if (sortMode === 'sold-deepest') {
+    list.sort((a, b) => a.vsSoldPct - b.vsSoldPct || a.vsMsrpPct - b.vsMsrpPct);
+  } else if (sortMode === 'pack-asc') {
+    list.sort((a, b) => a.pricePerPack - b.pricePerPack || a.vsMsrpPct - b.vsMsrpPct);
+  } else {
+    // Default: Closest to MSRP (and Sub-MSRP) moved straight to the top!
+    list.sort((a, b) => a.vsMsrpPct - b.vsMsrpPct || a.vsSoldPct - b.vsSoldPct);
+  }
+
+  const subMsrpCnt = list.filter(x => x.vsMsrpPct <= 0).length;
+  const nearMsrpCnt = list.filter(x => x.vsMsrpPct <= 25).length;
+  const belowSoldCnt = list.filter(x => x.vsSoldPct <= 0).length;
+  const sumPill = document.getElementById('margins-summary-pill');
+  if (sumPill) {
+    sumPill.textContent = `${subMsrpCnt} Sub-MSRP · ${nearMsrpCnt} Near-MSRP (≤+25%) · ${belowSoldCnt} Below eBay SOLD`;
+  }
+
+  // Also populate Top 6 Mini Spotlight inside Desirability Tier List tab
+  if (spotlightRow) {
+    const top6 = [...rawItems].sort((a, b) => a.vsMsrpPct - b.vsMsrpPct || a.vsSoldPct - b.vsSoldPct).slice(0, 6);
+    spotlightRow.innerHTML = top6.map((it, idx) => {
+      const mktLbl = mktShortLabel(it.marketplace);
+      return `
+        <div class="spotlight-mini-card">
+          <div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px;">
+              <span class="msrp-prox-pill ${msrpProxClass(it.vsMsrpPct)}">${it.vsMsrpPct <= 0 ? `${fmtPct(it.vsMsrpPct)} MSRP` : `${fmtPct(it.vsMsrpPct)} vs MSRP`}</span>
+              <span class="mkt-badge ${mktBadgeClass(it.marketplace)}">${esc(mktLbl)}</span>
+            </div>
+            <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link" style="font-size:12.4px;">
+              #${idx + 1} · ${esc(it.setName)} — ${esc(it.formatShort)}
+            </a>
+            <div class="mono muted" style="font-size:11px;">
+              Landed <strong class="text-teal">${fmtUsd(it.landedPrice)}</strong> · MSRP ${fmtUsd(it.msrp)} · SOLD ${fmtUsd(it.soldPrice)} (${fmtPct(it.vsSoldPct)})
+            </div>
+          </div>
+          <div style="display:flex;gap:6px;padding-top:4px;">
+            <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="btn btn-sm ${it.acceptsBestOffer ? 'btn-offer' : 'btn-buy'}" style="flex:1;">
+              ${it.acceptsBestOffer ? 'Offer' : 'Buy'} on ${esc(mktLbl)} ↗
+            </a>
+            ${it.ebaySoldUrl ? `<a href="${esc(it.ebaySoldUrl)}" target="_blank" rel="noopener" class="btn btn-sm btn-secondary" title="Verify eBay SOLD"><i class="fa-solid fa-gavel"></i></a>` : ''}
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  if (!tbody) return;
+  if (list.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="8" class="muted" style="text-align:center;padding:26px;">No sealed listings match this MSRP × eBay SOLD margin filter.</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = list.map((it, idx) => {
+    const mktLbl = mktShortLabel(it.marketplace);
+    const shipNote = it.shipping > 0
+      ? `${fmtUsd(it.price)} + ${it.shippingEstimated ? '~' : ''}${fmtUsd(it.shipping)}`
+      : `${fmtUsd(it.price)} FREE ship`;
+    const msrpDiffStr = it.msrpDiffDollar <= 0
+      ? `${fmtUsd(Math.abs(it.msrpDiffDollar))} UNDER MSRP`
+      : `+${fmtUsd(it.msrpDiffDollar)} over MSRP`;
+    const soldDiffStr = it.soldDiffDollar <= 0
+      ? `${fmtUsd(Math.abs(it.soldDiffDollar))} BELOW SOLD`
+      : `+${fmtUsd(it.soldDiffDollar)} vs SOLD`;
+
+    return `
+      <tr>
+        <td class="mono muted"><strong>#${idx + 1}</strong></td>
+        <td>
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:3px;">
+            <span class="tier-pill tier-${esc(it.setTier)}">${esc(it.setTier)}</span>
+            <span class="mkt-badge ${mktBadgeClass(it.marketplace)}">${esc(mktLbl)}</span>
+          </div>
+          <strong>${esc(it.setName)}</strong> <span class="mono text-teal" style="font-size:11px;">#${esc(it.setCode)}</span>
+          <div class="muted" style="font-size:11px;">${esc(it.formatShort)} (${it.packs}pk · ${fmtUsd(it.pricePerPack)}/pk)</div>
+        </td>
+        <td style="max-width:300px;">
+          <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="snipe-title-link" style="margin-bottom:2px;">
+            ${esc(it.title)}
+          </a>
+          <div class="muted" style="font-size:11px;">Seller: ${esc(it.sellerUsername)}${it.recommendedOffer ? ` · <span class="text-amber">Target Offer: ${fmtUsd(it.recommendedOffer)}</span>` : ''}</div>
+        </td>
+        <td class="mono muted">${fmtUsd(it.msrp)}</td>
+        <td>
+          <span class="msrp-prox-pill ${msrpProxClass(it.vsMsrpPct)}">
+            ${it.vsMsrpPct <= 0 ? '★ ' : ''}${fmtPct(it.vsMsrpPct)} vs MSRP
+          </span>
+          <div class="muted mono" style="font-size:10.5px;margin-top:3px;">${esc(msrpDiffStr)}</div>
+        </td>
+        <td>
+          <div class="mono text-teal" style="font-weight:700;font-size:13.8px;">${fmtUsd(it.landedPrice)}</div>
+          <div class="muted mono" style="font-size:10.5px;">${esc(shipNote)}</div>
+        </td>
+        <td>
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span class="mono"><strong>${fmtUsd(it.soldPrice)}</strong></span>
+            <span class="sold-margin-pill ${it.vsSoldPct <= 0 ? 'sold-under' : 'sold-tight'}">${fmtPct(it.vsSoldPct)}</span>
+          </div>
+          <div class="muted mono" style="font-size:10.5px;margin-top:3px;">${esc(soldDiffStr)}</div>
+        </td>
+        <td class="text-right">
+          <div style="display:inline-flex;gap:6px;align-items:center;">
+            <a href="${esc(it.productUrl)}" target="_blank" rel="noopener" class="btn btn-sm ${it.acceptsBestOffer ? 'btn-offer' : 'btn-buy'}">
+              ${it.acceptsBestOffer ? 'Offer / Buy' : 'Buy Now'} ↗
+            </a>
+            ${it.ebaySoldUrl ? `<a href="${esc(it.ebaySoldUrl)}" target="_blank" rel="noopener" class="btn btn-sm btn-secondary" title="Open recent eBay SOLD listings (LH_Sold=1)"><i class="fa-solid fa-gavel"></i> SOLD ↗</a>` : ''}
+          </div>
+        </td>
+      </tr>
+    `;
+  }).join('');
 }
 
 function renderTierList() {
@@ -477,9 +648,9 @@ function renderRadarGrid() {
               <span class="metric-sub ${msrpClass}">${fmtPct(item.vsMsrpPct)} vs MSRP (${fmtUsd(item.msrp)})</span>
             </div>
             <div class="metric-box">
-              <span class="metric-lbl">vs Sealed Mkt</span>
+              <span class="metric-lbl">vs SOLD Comp</span>
               <span class="metric-val ${mktClass}">${fmtPct(item.vsMarketPct)}</span>
-              <span class="metric-sub">Mkt Est ${fmtUsd(item.marketEst)}</span>
+              <span class="metric-sub">Sold ${fmtUsd(item.completedSoldPrice || item.marketEst)}${item.ebayLowestLanded && item.marketplace !== 'eBay US' ? ` · eBay ${fmtUsd(item.ebayLowestLanded)}` : ''}</span>
             </div>
           </div>
           ${offerBanner}
@@ -489,9 +660,7 @@ function renderRadarGrid() {
           <a href="${esc(item.productUrl)}" target="_blank" rel="noopener" class="${ctaBtnClass}">
             ${ctaBtnLabel}
           </a>
-          <button class="btn btn-ghost" onclick="openHuntModal('${esc(item.setCode)}')" title="Compare across Poshmark, Depop, Mercari & TCGplayer">
-            <i class="fa-solid fa-compass"></i>
-          </button>
+          ${item.ebaySoldUrl ? `<a href="${esc(item.ebaySoldUrl)}" target="_blank" rel="noopener" class="btn btn-secondary" title="Open recent eBay SOLD listings (LH_Sold=1) for this exact box"><i class="fa-solid fa-gavel"></i> SOLD ↗</a>` : ''}
           <button class="btn btn-danger-ghost" data-junk-id="${esc(item.id)}" title="Move this listing to Junk (exclude from Radar)">
             <i class="fa-solid fa-trash-can"></i>
           </button>
@@ -507,6 +676,76 @@ function renderRadarGrid() {
       moveListingToJunk(id, item);
     });
   });
+}
+
+function renderSoldCompsTable() {
+  const tbody = document.getElementById('sold-comps-tbody');
+  if (!tbody) return;
+  const rows = state.soldData?.rows || [];
+  const q = (document.getElementById('sold-search')?.value || '').trim().toLowerCase();
+  const tf = document.getElementById('sold-tier-filter')?.value || 'ALL';
+
+  const filtered = rows.filter(r => {
+    if (tf !== 'ALL' && r.setTier !== tf) return false;
+    if (q && !(
+      r.setName.toLowerCase().includes(q) ||
+      r.setCode.toLowerCase().includes(q) ||
+      r.formatShort.toLowerCase().includes(q) ||
+      (r.referenceProductName || '').toLowerCase().includes(q)
+    )) return false;
+    return true;
+  });
+
+  if (filtered.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="7" class="muted" style="text-align:center;padding:22px;">No matching completed-sales benchmarks found.</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = filtered.map(r => {
+    const ebayHtml = r.lowestEbay
+      ? `<a href="${esc(r.lowestEbay.productUrl)}" target="_blank" rel="noopener" class="direct-buy-chip" title="${esc(r.lowestEbay.title)}">
+           <span class="mkt-badge mkt-badge-ebay">eBay</span> ${fmtUsd(r.lowestEbay.landedPrice)} ${r.lowestEbay.acceptsBestOffer ? '· Offer ↗' : '· Buy ↗'}
+         </a>`
+      : `<span class="muted">—</span>`;
+
+    let closetHtml = `<span class="muted">No active closet listing</span>`;
+    if (r.lowestCloset) {
+      const c = r.lowestCloset;
+      if (c.beatsSold) {
+        closetHtml = `
+          <a href="${esc(c.productUrl)}" target="_blank" rel="noopener" class="direct-buy-chip" style="border-color:rgba(16,185,129,0.5);background:rgba(16,185,129,0.14);color:#6ee7b7;" title="${esc(c.title)}">
+            <span class="mkt-badge ${mktBadgeClass(c.marketplace)}">${esc(c.marketplace)}</span> ${fmtUsd(c.landedPrice)} (${fmtPct(c.diffVsSoldPct)} BEATS SOLD) ↗
+          </a>`;
+      } else {
+        closetHtml = `
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <a href="${esc(c.productUrl)}" target="_blank" rel="noopener" class="hunt-pill" style="border-color:rgba(239,68,68,0.35);color:#fca5a5;" title="${esc(c.title)}">
+              <span class="mkt-badge ${mktBadgeClass(c.marketplace)}">${esc(c.marketplace)}</span> ${fmtUsd(c.landedPrice)} (+${c.diffVsSoldPct}% OVER SOLD) ↗
+            </a>
+            <span class="mono muted" style="font-size:10.5px;">Offer ≤ ${fmtUsd(c.maxCompetitiveOffer)}</span>
+          </div>`;
+      }
+    }
+
+    return `
+      <tr>
+        <td><span class="tier-pill tier-${esc(r.setTier)}">${esc(r.setTier)}</span></td>
+        <td>
+          <strong>${esc(r.setName)}</strong> <span class="mono text-teal" style="font-size:11px;">#${esc(r.setCode)}</span>
+          <div class="muted" style="font-size:11.5px;">${esc(r.formatShort)} · ${esc(r.referenceProductName || '')}</div>
+        </td>
+        <td class="mono muted">${fmtUsd(r.msrp)}</td>
+        <td class="mono"><strong class="text-teal">${fmtUsd(r.soldMarketPrice)}</strong>${r.lowSalePrice ? `<div class="muted" style="font-size:10.5px;">Low: ${fmtUsd(r.lowSalePrice)}</div>` : ''}</td>
+        <td>${ebayHtml}</td>
+        <td>${closetHtml}</td>
+        <td class="text-right">
+          <a href="${esc(r.ebaySoldUrl)}" target="_blank" rel="noopener" class="hunt-pill ebay">
+            <i class="fa-solid fa-gavel"></i> eBay SOLD (LH_Sold=1) ↗
+          </a>
+        </td>
+      </tr>
+    `;
+  }).join('');
 }
 
 function renderHuntMatrix() {
@@ -711,7 +950,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.getElementById('brand-reset').addEventListener('click', () => {
     resetAllFilters();
-    switchTab('tiers');
+    switchTab('margins');
   });
 
   document.getElementById('btn-live-scan').addEventListener('click', () => triggerLiveScan(null));
@@ -776,6 +1015,21 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   document.getElementById('hunt-search').addEventListener('input', renderHuntMatrix);
+  const soldSearch = document.getElementById('sold-search');
+  if (soldSearch) soldSearch.addEventListener('input', renderSoldCompsTable);
+  const soldTier = document.getElementById('sold-tier-filter');
+  if (soldTier) soldTier.addEventListener('change', renderSoldCompsTable);
+
+  const mMkt = document.getElementById('margins-mkt-filter');
+  if (mMkt) mMkt.addEventListener('change', renderMarginsBoard);
+  const mSort = document.getElementById('margins-sort-mode');
+  if (mSort) mSort.addEventListener('change', renderMarginsBoard);
+  const mSearch = document.getElementById('margins-search');
+  if (mSearch) mSearch.addEventListener('input', renderMarginsBoard);
+  const mWin = document.getElementById('margins-window-filter');
+  if (mWin) mWin.addEventListener('change', reloadMarginsWindow);
+  const jumpBtn = document.getElementById('btn-jump-full-margins');
+  if (jumpBtn) jumpBtn.addEventListener('click', () => switchTab('margins'));
 
   document.getElementById('modal-close-btn').addEventListener('click', () => {
     document.getElementById('hunt-modal').classList.add('hidden');

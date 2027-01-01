@@ -1,0 +1,24 @@
+{
+  "dismissedIds": [
+    "mercari-m62901790331"
+  ],
+  "starredIds": [],
+  "manualJunkItems": [
+    {
+      "id": "mercari-m62901790331",
+      "title": "Pokemon 30th Celebration Elite Trainer Box",
+      "productUrl": "https://www.mercari.com/us/item/m62901790331/",
+      "imageUrl": "https://u-mercari-images.mercdn.net/photos/m62901790331_1.jpg?width=2560&quality=75&_=1798764643",
+      "price": 71.78,
+      "shipping": 6.99,
+      "landedPrice": 78.77,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "tier": "S",
+      "formatId": "STANDARD_ETB",
+      "blockCode": "USER_JUNK",
+      "blockBadge": "MOVED TO JUNK",
+      "blockReason": "Manually moved to Junk from Snipe Radar"
+    }
+  ]
+}

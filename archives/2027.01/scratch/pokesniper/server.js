@@ -10,6 +10,7 @@ const path = require('path');
 
 const { SEALED_FORMATS, SET_TIER_META, MODERN_SETS, getSetByCode, getFormatById, buildHuntLinks } = require('./scripts/catalog');
 const { getEbayCredentials, runLiveSealedScan } = require('./scripts/ebay_scanner');
+const { readCompletedSalesCache, refreshCompletedSalesCache, buildEbaySoldUrl } = require('./scripts/sold_comps');
 const { runBackup } = require('./scripts/archiver');
 
 const app = express();
@@ -226,6 +227,149 @@ app.get('/api/health', (req, res) => {
 app.get('/api/tiers', (req, res) => {
   const state = getActiveCache();
   res.json(buildTiersPayload(state));
+});
+
+/**
+ * Dedicated MSRP x eBay SOLD Margin Board (/api/margins)
+ * Filters to clean factory-sealed items with close or favorable margins to Completed eBay SOLD pricing,
+ * and moves items CLOSEST TO OFFICIAL MSRP (and under MSRP) to the very top by default.
+ */
+app.get('/api/margins', (req, res) => {
+  const state = getActiveCache();
+  const maxSoldPct = req.query.maxSoldPct !== undefined ? Number(req.query.maxSoldPct) : 6.0;
+  const marketplace = req.query.marketplace || 'ALL';
+  const sortMode = req.query.sort || 'msrp-closest';
+
+  const byId = new Map();
+  for (const it of [...(state.radar || []), ...(state.marketWatch || [])]) {
+    if (!byId.has(String(it.id))) byId.set(String(it.id), it);
+  }
+
+  let candidates = [];
+  for (const it of byId.values()) {
+    const soldPrice = Number(it.completedSoldPrice || it.marketEst || 0);
+    if (soldPrice <= 0) continue;
+    const vsSoldPct = Math.round(((it.landedPrice - soldPrice) / soldPrice) * 1000) / 10;
+    if (vsSoldPct > maxSoldPct) continue;
+    if (marketplace !== 'ALL' && (it.marketplace || 'eBay US').toLowerCase() !== marketplace.toLowerCase()) continue;
+
+    const msrpDiffDollar = Math.round((it.landedPrice - it.msrp) * 100) / 100;
+    const soldDiffDollar = Math.round((it.landedPrice - soldPrice) * 100) / 100;
+    const absSoldPct = Math.round(Math.abs(vsSoldPct) * 10) / 10;
+
+    candidates.push({
+      ...it,
+      soldPrice,
+      vsSoldPct,
+      absSoldPct,
+      msrpDiffDollar,
+      soldDiffDollar
+    });
+  }
+
+  // Sort first by landedPrice asc within each (Set + Format + Marketplace) so we keep top 2 cleanest listings per bucket
+  candidates.sort((a, b) => a.landedPrice - b.landedPrice);
+  const bucketCounts = {};
+  const deduped = [];
+  for (const c of candidates) {
+    const bKey = `${c.setCode}::${c.formatId}::${c.marketplace}`;
+    bucketCounts[bKey] = (bucketCounts[bKey] || 0) + 1;
+    if (bucketCounts[bKey] <= 2) deduped.push(c);
+  }
+
+  // Primary ordering: Move items CLOSEST TO MSRP (sub-MSRP negative % first, then smallest +%) to the top!
+  if (sortMode === 'sold-tightest') {
+    deduped.sort((a, b) => a.absSoldPct - b.absSoldPct || a.vsMsrpPct - b.vsMsrpPct);
+  } else if (sortMode === 'sold-deepest') {
+    deduped.sort((a, b) => a.vsSoldPct - b.vsSoldPct || a.vsMsrpPct - b.vsMsrpPct);
+  } else if (sortMode === 'pack-asc') {
+    deduped.sort((a, b) => a.pricePerPack - b.pricePerPack || a.vsMsrpPct - b.vsMsrpPct);
+  } else {
+    // Default: 'msrp-closest' -> Sub-MSRP and closest-to-MSRP moved straight to the top, tie-broken by best margin vs SOLD
+    deduped.sort((a, b) => a.vsMsrpPct - b.vsMsrpPct || a.vsSoldPct - b.vsSoldPct);
+  }
+
+  const nearMsrpCount = deduped.filter(x => x.vsMsrpPct <= 25).length;
+  const subMsrpCount = deduped.filter(x => x.vsMsrpPct <= 0).length;
+  const belowSoldCount = deduped.filter(x => x.vsSoldPct <= 0).length;
+
+  res.json({
+    scannedAt: state.scannedAt,
+    maxSoldPct,
+    sortMode,
+    totalCount: deduped.length,
+    subMsrpCount,
+    nearMsrpCount,
+    belowSoldCount,
+    marketplaceCounts: computeMarketplaceCounts(deduped),
+    items: deduped
+  });
+});
+
+// Dedicated eBay Recent Sales & Completed Comps Ledger (all 23 sets x 6 formats)
+app.get('/api/sold-comps', async (req, res) => {
+  try {
+    let soldCache = readCompletedSalesCache();
+    if (!soldCache.totalBenchmarks) {
+      soldCache = await refreshCompletedSalesCache({ force: false });
+    }
+    const state = getActiveCache();
+    const allListings = [...(state.radar || []), ...(state.marketWatch || [])];
+
+    // Enrich each benchmark with lowest live eBay BIN and lowest cross-market (Depop/Poshmark/Mercari) listing
+    const rows = Object.values(soldCache.bySetFormat || {}).map(b => {
+      const matching = allListings.filter(i => i.setCode === b.setCode && i.formatId === b.formatId);
+      const ebayItems = matching.filter(i => i.marketplace === 'eBay US').sort((x, y) => x.landedPrice - y.landedPrice);
+      const closetItems = matching.filter(i => i.marketplace !== 'eBay US').sort((x, y) => x.landedPrice - y.landedPrice);
+
+      const lowestEbay = ebayItems[0] || null;
+      const lowestCloset = closetItems[0] || null;
+      const strictTarget = lowestEbay && lowestEbay.landedPrice < b.soldMarketPrice
+        ? lowestEbay.landedPrice
+        : b.soldMarketPrice;
+
+      let closetCompetitive = null;
+      if (lowestCloset) {
+        const diffPct = Math.round(((lowestCloset.landedPrice - strictTarget) / strictTarget) * 1000) / 10;
+        closetCompetitive = {
+          marketplace: lowestCloset.marketplace,
+          title: lowestCloset.title,
+          price: lowestCloset.price,
+          shipping: lowestCloset.shipping,
+          landedPrice: lowestCloset.landedPrice,
+          productUrl: lowestCloset.productUrl,
+          diffVsSoldPct: diffPct,
+          beatsSold: lowestCloset.landedPrice <= strictTarget,
+          maxCompetitiveOffer: Math.round(Math.max(10, strictTarget * 0.90 - lowestCloset.shipping) * 100) / 100
+        };
+      }
+
+      return {
+        ...b,
+        strictBenchmark: strictTarget,
+        lowestEbay: lowestEbay ? {
+          landedPrice: lowestEbay.landedPrice,
+          price: lowestEbay.price,
+          shipping: lowestEbay.shipping,
+          acceptsBestOffer: lowestEbay.acceptsBestOffer,
+          productUrl: lowestEbay.productUrl,
+          title: lowestEbay.title
+        } : null,
+        lowestCloset: closetCompetitive
+      };
+    });
+
+    const tierRank = { S: 0, A: 1, B: 2, C: 3 };
+    rows.sort((a, b) => (tierRank[a.setTier] ?? 9) - (tierRank[b.setTier] ?? 9) || b.soldMarketPrice - a.soldMarketPrice);
+
+    res.json({
+      updatedAt: soldCache.updatedAt,
+      totalBenchmarks: rows.length,
+      rows
+    });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
 });
 
 app.get('/api/radar', (req, res) => {

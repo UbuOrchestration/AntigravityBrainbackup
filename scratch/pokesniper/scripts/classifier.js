@@ -9,6 +9,7 @@
  */
 
 const { SEALED_FORMATS, MODERN_SETS, getFormatById } = require('./catalog');
+const { buildEbaySoldUrl } = require('./sold_comps');
 
 // 1. Open / No-Pack / Empty / Accessory-Only / Ripped-Seal Junk Patterns
 const OPEN_OR_EMPTY_PATTERNS = [
@@ -304,100 +305,68 @@ function classifySealedListing(rawItem, hintedSet = null, userDismissedIds = new
     };
   }
 
-  // Compute Arbitrage & Snipe Telemetry (uses live dynamic market median when passed, otherwise catalog baseline)
+  // Compute Arbitrage & Snipe Telemetry strictly against COMPLETED SALES & EBAY FLOOR (never inflated unsold asks!)
   const msrp = formatObj.msrp;
-  const dynamicEst = Number(rawItem.dynamicMarketEst || 0);
-  const marketEst = dynamicEst > 0
-    ? dynamicEst
-    : ((matchedSet.marketEst && matchedSet.marketEst[formatId]) ? matchedSet.marketEst[formatId] : msrp);
+  const completedSoldPrice = Number(rawItem.completedSoldPrice || 0) ||
+    ((matchedSet.marketEst && matchedSet.marketEst[formatId]) ? matchedSet.marketEst[formatId] : msrp);
+  const ebayLowestLanded = Number(rawItem.ebayLowestLanded || 0) || null;
+  const ebayLowestUrl = rawItem.ebayLowestUrl || null;
+  const isExternalCloset = (rawItem.marketplace && rawItem.marketplace !== 'eBay US');
 
-  // Reject wildly overpriced museum listings (> 2.25x marketEst) so radar stays clean
-  if (landedPrice > marketEst * 2.25) {
-    return { status: 'IGNORED_NON_TARGET', reason: 'Overpriced outlier (>2.25x market)' };
+  // For Depop / Poshmark / Mercari, a listing must beat BOTH Completed Sales AND the lowest live eBay delivered price!
+  const marketEst = (isExternalCloset && ebayLowestLanded && ebayLowestLanded < completedSoldPrice)
+    ? ebayLowestLanded
+    : completedSoldPrice;
+
+  // Reject wildly overpriced museum listings (> 2.25x completedSoldPrice)
+  if (landedPrice > completedSoldPrice * 2.25) {
+    return { status: 'IGNORED_NON_TARGET', reason: 'Overpriced outlier (>2.25x completed sales)' };
   }
 
   const packs = formatObj.packs;
   const pricePerPack = Math.round((landedPrice / packs) * 100) / 100;
   const vsMsrpPct = Math.round(((landedPrice - msrp) / msrp) * 1000) / 10;
+  const vsSoldPct = Math.round(((landedPrice - completedSoldPrice) / completedSoldPrice) * 1000) / 10;
   const vsMarketPct = Math.round(((landedPrice - marketEst) / marketEst) * 1000) / 10;
   const savingsVsMarket = Math.round((marketEst - landedPrice) * 100) / 100;
-  const estResaleAfterFees = Math.round((marketEst * 0.8675 - landedPrice) * 100) / 100;
+  const estResaleAfterFees = Math.round((completedSoldPrice * 0.8675 - landedPrice) * 100) / 100;
 
-  // Determine whether this listing qualifies for the active Snipe Radar (#)
-  // Tier-aware snipe rules matching the Desirability Tier List:
-  // - S-Tier: <= MSRP * 1.08 OR <= marketEst * 0.94 OR (acceptsBestOffer && <= marketEst * 1.03)
-  // - A-Tier: <= MSRP * 1.03 OR <= marketEst * 0.93 OR (acceptsBestOffer && <= marketEst * 1.00)
-  // - B-Tier: <= MSRP * 0.98 OR <= marketEst * 0.92 OR (acceptsBestOffer && <= MSRP * 1.05)
-  // - C-Tier: <= MSRP * 0.90 (10%-20% below MSRP!) OR (acceptsBestOffer && <= MSRP * 0.96)
-  // Plus Collection Box rule: best sniped <= ~$22 landed (or <= 88% of market on S-tier sets)
+  // STRICT SOLD-PRICE GATE:
+  // Never call a Depop/Poshmark/Mercari/eBay listing "competitive" at ask unless landedPrice <= marketEst (Completed Sales & eBay Floor)!
   let qualifiesForRadar = false;
   let verdict = 'MARKET_WATCH';
-  let verdictLabel = 'At Market';
+  let verdictLabel = vsSoldPct > 0 ? `+${vsSoldPct}% ABOVE SOLD` : 'At Sold Avg';
 
-  if (formatId === 'COLLECTION_BOX' && matchedSet.tier !== 'S' && landedPrice > 24.50 && !acceptsBestOffer) {
+  if (formatId === 'COLLECTION_BOX' && landedPrice > marketEst * 0.98 && !acceptsBestOffer) {
     qualifiesForRadar = false;
-  } else if (matchedSet.tier === 'S') {
-    if (landedPrice <= msrp * 1.05 || vsMarketPct <= -12) {
-      qualifiesForRadar = true;
-      verdict = landedPrice <= msrp ? 'UNDER_MSRP' : 'GRAIL_SNIPE';
-      verdictLabel = landedPrice <= msrp ? 'GRAIL ≤ MSRP' : `GRAIL ${vsMarketPct}% MKT`;
-    } else if (vsMarketPct <= -5) {
-      qualifiesForRadar = true;
-      verdict = 'BELOW_MARKET';
-      verdictLabel = `${vsMarketPct}% vs Market`;
-    } else if (acceptsBestOffer && vsMarketPct <= 4) {
-      qualifiesForRadar = true;
-      verdict = 'OFFER_TARGET';
-      verdictLabel = 'SEND OFFER TARGET';
-    }
-  } else if (matchedSet.tier === 'A') {
-    if (landedPrice <= msrp) {
-      qualifiesForRadar = true;
-      verdict = 'UNDER_MSRP';
-      verdictLabel = `${vsMsrpPct}% UNDER MSRP`;
-    } else if (vsMarketPct <= -7) {
-      qualifiesForRadar = true;
-      verdict = 'BELOW_MARKET';
-      verdictLabel = `${vsMarketPct}% vs Market`;
-    } else if (acceptsBestOffer && vsMarketPct <= 2) {
+  } else if (landedPrice <= msrp && landedPrice <= marketEst) {
+    // Beats BOTH Official MSRP AND Completed Sales!
+    qualifiesForRadar = true;
+    verdict = 'UNDER_MSRP';
+    verdictLabel = `${vsMsrpPct}% UNDER MSRP (${vsMarketPct}% SOLD)`;
+  } else if (vsMarketPct <= -12) {
+    // At least 12% cheaper delivered than Completed Sales & eBay Floor
+    qualifiesForRadar = true;
+    verdict = matchedSet.tier === 'S' ? 'GRAIL_SNIPE' : 'BELOW_MARKET';
+    verdictLabel = `${vsMarketPct}% vs SOLD`;
+  } else if (vsMarketPct <= -2) {
+    // 2% to 12% cheaper delivered than Completed Sales & eBay Floor
+    qualifiesForRadar = true;
+    verdict = 'BELOW_MARKET';
+    verdictLabel = `${vsMarketPct}% vs SOLD`;
+  } else if (acceptsBestOffer && vsMarketPct <= 6) {
+    // Ask + ship is within 6% of Completed Sales AND Make Offer is active -> ONLY competitive if offer is accepted!
+    const targetOfferCheck = Math.round((marketEst * 0.88 - shipping) * 100) / 100;
+    if (targetOfferCheck >= formatObj.minAuthenticFloor * 0.85 && targetOfferCheck < price) {
       qualifiesForRadar = true;
       verdict = 'OFFER_TARGET';
-      verdictLabel = 'SEND OFFER TARGET';
-    }
-  } else if (matchedSet.tier === 'B') {
-    if (landedPrice <= msrp * 0.96) {
-      qualifiesForRadar = true;
-      verdict = 'UNDER_MSRP';
-      verdictLabel = `${vsMsrpPct}% UNDER MSRP`;
-    } else if (vsMarketPct <= -7) {
-      qualifiesForRadar = true;
-      verdict = 'BELOW_MARKET';
-      verdictLabel = `${vsMarketPct}% vs Market`;
-    } else if (acceptsBestOffer && (landedPrice <= msrp * 1.04 || vsMarketPct <= 0)) {
-      qualifiesForRadar = true;
-      verdict = 'OFFER_TARGET';
-      verdictLabel = 'OFFER SUB-MSRP';
-    }
-  } else {
-    // C-Tier: Target when landed cost is sub-MSRP or >=10% below live market median
-    if (landedPrice <= msrp * 0.92) {
-      qualifiesForRadar = true;
-      verdict = 'UNDER_MSRP';
-      verdictLabel = `${vsMsrpPct}% SUB-MSRP`;
-    } else if (vsMarketPct <= -10) {
-      qualifiesForRadar = true;
-      verdict = 'BELOW_MARKET';
-      verdictLabel = `${vsMarketPct}% vs Market`;
-    } else if (acceptsBestOffer && (landedPrice <= msrp || vsMarketPct <= -4)) {
-      qualifiesForRadar = true;
-      verdict = 'OFFER_TARGET';
-      verdictLabel = 'SEND OFFER TARGET';
+      verdictLabel = vsMarketPct <= 0 ? 'COMPETITIVE · SEND OFFER' : `OFFER REQ (Ask +${vsMarketPct}%)`;
     }
   }
 
-  // Recommended instant offer price when Best Offer is active (typically 86% of ask, capped at target ceiling)
+  // Target Offer calculated strictly to land >=10% BELOW Completed Sales & eBay Floor!
   const recommendedOffer = acceptsBestOffer
-    ? Math.round(Math.max(formatObj.minAuthenticFloor + 2, Math.min(price * 0.86, marketEst * 0.88 - shipping)) * 100) / 100
+    ? Math.round(Math.max(formatObj.minAuthenticFloor * 0.85, Math.min(price * 0.88, marketEst * 0.90 - shipping)) * 100) / 100
     : null;
 
   // Snipe Score (0-100) for ranking best live opportunities at top of grid
@@ -431,8 +400,13 @@ function classifySealedListing(rawItem, hintedSet = null, userDismissedIds = new
       landedPrice,
       pricePerPack,
       msrp,
+      completedSoldPrice,
+      ebayLowestLanded,
+      ebayLowestUrl,
+      ebaySoldUrl: buildEbaySoldUrl(matchedSet, formatObj),
       marketEst,
       vsMsrpPct,
+      vsSoldPct,
       vsMarketPct,
       savingsVsMarket,
       estResaleAfterFees,

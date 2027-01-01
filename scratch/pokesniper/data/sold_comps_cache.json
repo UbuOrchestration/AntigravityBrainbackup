@@ -1,0 +1,3870 @@
+{
+  "updatedAt": "2027-01-01T07:29:52.828Z",
+  "totalBenchmarks": 94,
+  "bySetFormat": {
+    "SV03.5::PC_ETB": {
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 989.81,
+      "lowSalePrice": 999.99,
+      "referenceProductName": "151 Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501999_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501999/pokemon-sv-scarlet-and-violet-151-151-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20151%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "151 Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 989.81,
+          "lowSalePrice": 999.99
+        }
+      ]
+    },
+    "SV03.5::BOOSTER_BUNDLE": {
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 180.41,
+      "lowSalePrice": 169.99,
+      "referenceProductName": "151 Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/502000_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/502000/pokemon-sv-scarlet-and-violet-151-151-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20151%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "151 Booster Bundle",
+          "soldMarketPrice": 180.41,
+          "lowSalePrice": 169.99
+        }
+      ]
+    },
+    "SV03.5::COLLECTION_BOX": {
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "formatShort": "Collection Box (4–6pk)",
+      "msrp": 29.99,
+      "soldMarketPrice": 77.2,
+      "lowSalePrice": 75,
+      "referenceProductName": "151 Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/502001_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/502001/pokemon-sv-scarlet-and-violet-151-151-poster-collection",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20151%20%22Poster%20Collection%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "151 Poster Collection",
+          "soldMarketPrice": 77.2,
+          "lowSalePrice": 75
+        },
+        {
+          "name": "151 Binder Collection",
+          "soldMarketPrice": 203.95,
+          "lowSalePrice": 204
+        },
+        {
+          "name": "Blooming Waters Premium Collection",
+          "soldMarketPrice": 317.87,
+          "lowSalePrice": 181.98
+        }
+      ]
+    },
+    "SV03.5::UPC_SPC": {
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "formatShort": "UPC / SPC (16pk)",
+      "msrp": 119.99,
+      "soldMarketPrice": 816.97,
+      "lowSalePrice": 830,
+      "referenceProductName": "151 Ultra-Premium Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/502005_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/502005/pokemon-sv-scarlet-and-violet-151-151-ultra-premium-collection",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20151%20(%22Ultra%20Premium%20Collection%22%2C%20%22Super%20Premium%20Collection%22)%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "151 Ultra-Premium Collection",
+          "soldMarketPrice": 816.97,
+          "lowSalePrice": 830
+        }
+      ]
+    },
+    "SV03.5::STANDARD_ETB": {
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 489.45,
+      "lowSalePrice": 487.98,
+      "referenceProductName": "151 Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/503313_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/503313/pokemon-sv-scarlet-and-violet-151-151-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20151%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "151 Elite Trainer Box",
+          "soldMarketPrice": 489.45,
+          "lowSalePrice": 487.98
+        }
+      ]
+    },
+    "SV08.5::PC_ETB": {
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 397,
+      "lowSalePrice": 409,
+      "referenceProductName": "Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/593324_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/593324/pokemon-sv-prismatic-evolutions-prismatic-evolutions-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Prismatic%20Evolutions%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 397,
+          "lowSalePrice": 409
+        }
+      ]
+    },
+    "SV08.5::STANDARD_ETB": {
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 142.68,
+      "lowSalePrice": 111.99,
+      "referenceProductName": "Prismatic Evolutions Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/593355_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/593355/pokemon-sv-prismatic-evolutions-prismatic-evolutions-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Prismatic%20Evolutions%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Prismatic Evolutions Elite Trainer Box",
+          "soldMarketPrice": 142.68,
+          "lowSalePrice": 111.99
+        },
+        {
+          "name": "Prismatic Evolutions Elite Trainer Box (Dollar General Exclusive)",
+          "soldMarketPrice": 156.2,
+          "lowSalePrice": 180
+        }
+      ]
+    },
+    "SV08.5::COLLECTION_BOX": {
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "formatShort": "Collection Box (4–6pk)",
+      "msrp": 29.99,
+      "soldMarketPrice": 40.26,
+      "lowSalePrice": 34,
+      "referenceProductName": "Prismatic Evolutions Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/593359_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/593359/pokemon-sv-prismatic-evolutions-prismatic-evolutions-poster-collection",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Prismatic%20Evolutions%20%22Poster%20Collection%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Prismatic Evolutions Poster Collection",
+          "soldMarketPrice": 40.26,
+          "lowSalePrice": 34
+        },
+        {
+          "name": "Prismatic Evolutions Accessory Pouch Special Collection",
+          "soldMarketPrice": 77.71,
+          "lowSalePrice": 49.99
+        },
+        {
+          "name": "Prismatic Evolutions Binder Collection",
+          "soldMarketPrice": 115.24,
+          "lowSalePrice": 104.88
+        },
+        {
+          "name": "Prismatic Evolutions Premium Figure Collection",
+          "soldMarketPrice": 197.89,
+          "lowSalePrice": 197
+        }
+      ]
+    },
+    "SV08.5::BOOSTER_BUNDLE": {
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 85.94,
+      "lowSalePrice": 79,
+      "referenceProductName": "Prismatic Evolutions Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/600518_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/600518/pokemon-sv-prismatic-evolutions-prismatic-evolutions-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Prismatic%20Evolutions%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Prismatic Evolutions Booster Bundle",
+          "soldMarketPrice": 85.94,
+          "lowSalePrice": 79
+        }
+      ]
+    },
+    "SV08.5::UPC_SPC": {
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "formatShort": "UPC / SPC (16pk)",
+      "msrp": 119.99,
+      "soldMarketPrice": 244.51,
+      "lowSalePrice": 200,
+      "referenceProductName": "Prismatic Evolutions Super-Premium Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/622770_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/622770/pokemon-sv-prismatic-evolutions-prismatic-evolutions-super-premium-collection",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Prismatic%20Evolutions%20(%22Ultra%20Premium%20Collection%22%2C%20%22Super%20Premium%20Collection%22)%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Prismatic Evolutions Super-Premium Collection",
+          "soldMarketPrice": 244.51,
+          "lowSalePrice": 200
+        }
+      ]
+    },
+    "ME30::STANDARD_ETB": {
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 129.03,
+      "lowSalePrice": 100,
+      "referenceProductName": "30th Celebration Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704143_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704143/pokemon-me-30th-celebration-30th-celebration-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "30th Celebration Elite Trainer Box",
+          "soldMarketPrice": 129.03,
+          "lowSalePrice": 100
+        }
+      ]
+    },
+    "ME30::PC_ETB": {
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 316.42,
+      "lowSalePrice": 299.95,
+      "referenceProductName": "30th Celebration Pokemon Center Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704144_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704144/pokemon-me-30th-celebration-30th-celebration-pokemon-center-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "30th Celebration Pokemon Center Elite Trainer Box",
+          "soldMarketPrice": 316.42,
+          "lowSalePrice": 299.95
+        }
+      ]
+    },
+    "ME30::COLLECTION_BOX": {
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "formatShort": "Collection Box (4–6pk)",
+      "msrp": 29.99,
+      "soldMarketPrice": 29.85,
+      "lowSalePrice": 17,
+      "referenceProductName": "30th Celebration Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704153_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704153/pokemon-me-30th-celebration-30th-celebration-poster-collection",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Poster%20Collection%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "30th Celebration Poster Collection",
+          "soldMarketPrice": 29.85,
+          "lowSalePrice": 17
+        },
+        {
+          "name": "30th Celebration Greninja ex Box",
+          "soldMarketPrice": 44.74,
+          "lowSalePrice": 27.88
+        },
+        {
+          "name": "30th Celebration Sylveon ex Box",
+          "soldMarketPrice": 49.24,
+          "lowSalePrice": 39.99
+        },
+        {
+          "name": "30th Celebration Binder Collection",
+          "soldMarketPrice": 51.94,
+          "lowSalePrice": 34.68
+        },
+        {
+          "name": "30th Celebration Figure Collection [Mew]",
+          "soldMarketPrice": 54.62,
+          "lowSalePrice": 8
+        },
+        {
+          "name": "30th Celebration Figure Collection [Mewtwo]",
+          "soldMarketPrice": 55.16,
+          "lowSalePrice": 35
+        }
+      ]
+    },
+    "ME30::BOOSTER_BUNDLE": {
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 68.27,
+      "lowSalePrice": 59.99,
+      "referenceProductName": "30th Celebration Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704171_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704171/pokemon-me-30th-celebration-30th-celebration-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "30th Celebration Booster Bundle",
+          "soldMarketPrice": 68.27,
+          "lowSalePrice": 59.99
+        }
+      ]
+    },
+    "ME30::UPC_SPC": {
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "formatShort": "UPC / SPC (16pk)",
+      "msrp": 119.99,
+      "soldMarketPrice": 360.78,
+      "lowSalePrice": 315,
+      "referenceProductName": "30th Celebration Ultra-Premium Collection [Night]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704191_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704191/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-night",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%2030th%20Celebration%20(%22Ultra%20Premium%20Collection%22%2C%20%22Super%20Premium%20Collection%22)%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "30th Celebration Ultra-Premium Collection [Day]",
+          "soldMarketPrice": 326.68,
+          "lowSalePrice": 279
+        },
+        {
+          "name": "30th Celebration Ultra-Premium Collection [Night]",
+          "soldMarketPrice": 360.78,
+          "lowSalePrice": 315
+        },
+        {
+          "name": "30th Celebration Ultra-Premium Collection Set [Day & Night]",
+          "soldMarketPrice": 669.02,
+          "lowSalePrice": 621.44
+        }
+      ]
+    },
+    "ME02.5::STANDARD_ETB": {
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 135.47,
+      "lowSalePrice": 114.98,
+      "referenceProductName": "Ascended Heroes Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668496/pokemon-me-ascended-heroes-ascended-heroes-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Ascended%20Heroes%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Ascended Heroes Elite Trainer Box",
+          "soldMarketPrice": 135.47,
+          "lowSalePrice": 114.98
+        }
+      ]
+    },
+    "ME02.5::PC_ETB": {
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 349.28,
+      "lowSalePrice": 342,
+      "referenceProductName": "Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668497_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668497/pokemon-me-ascended-heroes-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Ascended%20Heroes%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 349.28,
+          "lowSalePrice": 342
+        }
+      ]
+    },
+    "ME02.5::COLLECTION_BOX": {
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "formatShort": "Collection Box (4–6pk)",
+      "msrp": 29.99,
+      "soldMarketPrice": 44.87,
+      "lowSalePrice": 39.99,
+      "referenceProductName": "Ascended Heroes Mega Emboar ex Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672734_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672734/pokemon-me-ascended-heroes-ascended-heroes-mega-emboar-ex-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Ascended%20Heroes%20%22Poster%20Collection%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Ascended Heroes Mega Emboar ex Box",
+          "soldMarketPrice": 44.87,
+          "lowSalePrice": 39.99
+        },
+        {
+          "name": "Ascended Heroes Mega Meganium ex Box",
+          "soldMarketPrice": 46.38,
+          "lowSalePrice": 39.99
+        },
+        {
+          "name": "Ascended Heroes Mega Feraligatr ex Box",
+          "soldMarketPrice": 48.51,
+          "lowSalePrice": 40
+        },
+        {
+          "name": "Premium Poster Collection: Mega Gardevoir",
+          "soldMarketPrice": 115.12,
+          "lowSalePrice": 108
+        },
+        {
+          "name": "Premium Poster Collection: Mega Lucario",
+          "soldMarketPrice": 116.7,
+          "lowSalePrice": 120
+        }
+      ]
+    },
+    "ME02.5::BOOSTER_BUNDLE": {
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 82.02,
+      "lowSalePrice": 65,
+      "referenceProductName": "Ascended Heroes Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668541_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668541/pokemon-me-ascended-heroes-ascended-heroes-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Ascended%20Heroes%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Ascended Heroes Booster Bundle",
+          "soldMarketPrice": 82.02,
+          "lowSalePrice": 65
+        }
+      ]
+    },
+    "ME02::PC_ETB": {
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 222.01,
+      "lowSalePrice": 190,
+      "referenceProductName": "Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654135_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654135/pokemon-me02-phantasmal-flames-phantasmal-flames-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 222.01,
+          "lowSalePrice": 190
+        }
+      ]
+    },
+    "ME02::STANDARD_ETB": {
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 167.29,
+      "lowSalePrice": 157.99,
+      "referenceProductName": "Phantasmal Flames Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654136_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654136/pokemon-me02-phantasmal-flames-phantasmal-flames-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Phantasmal Flames Elite Trainer Box",
+          "soldMarketPrice": 167.29,
+          "lowSalePrice": 157.99
+        }
+      ]
+    },
+    "ME02::BOOSTER_BOX": {
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 339.31,
+      "lowSalePrice": 338.89,
+      "referenceProductName": "Phantasmal Flames Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654137_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654137/pokemon-me02-phantasmal-flames-phantasmal-flames-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Phantasmal Flames Booster Box",
+          "soldMarketPrice": 339.31,
+          "lowSalePrice": 338.89
+        }
+      ]
+    },
+    "ME02::BOOSTER_BUNDLE": {
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 102.11,
+      "lowSalePrice": 95.06,
+      "referenceProductName": "Phantasmal Flames Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654160_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654160/pokemon-me02-phantasmal-flames-phantasmal-flames-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Phantasmal%20Flames%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Phantasmal Flames Booster Bundle",
+          "soldMarketPrice": 102.11,
+          "lowSalePrice": 95.06
+        }
+      ]
+    },
+    "ME06::BOOSTER_BOX": {
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 177.41,
+      "lowSalePrice": 169.74,
+      "referenceProductName": "Delta Reign Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712094/pokemon-me06-delta-reign-delta-reign-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Delta Reign Booster Box",
+          "soldMarketPrice": 177.41,
+          "lowSalePrice": 169.74
+        }
+      ]
+    },
+    "ME06::BOOSTER_BUNDLE": {
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 42.74,
+      "lowSalePrice": 14.99,
+      "referenceProductName": "Delta Reign Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712097_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712097/pokemon-me06-delta-reign-delta-reign-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Delta Reign Booster Bundle",
+          "soldMarketPrice": 42.74,
+          "lowSalePrice": 14.99
+        }
+      ]
+    },
+    "ME06::STANDARD_ETB": {
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 79.62,
+      "lowSalePrice": 67.67,
+      "referenceProductName": "Delta Reign Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712102/pokemon-me06-delta-reign-delta-reign-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Delta Reign Elite Trainer Box",
+          "soldMarketPrice": 79.62,
+          "lowSalePrice": 67.67
+        }
+      ]
+    },
+    "ME06::PC_ETB": {
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 157.71,
+      "lowSalePrice": 130,
+      "referenceProductName": "Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712104_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712104/pokemon-me06-delta-reign-delta-reign-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Delta%20Reign%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 157.71,
+          "lowSalePrice": 130
+        }
+      ]
+    },
+    "SV10::PC_ETB": {
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 374.08,
+      "lowSalePrice": 382.99,
+      "referenceProductName": "Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624675_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/624675/pokemon-sv10-destined-rivals-destined-rivals-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Destined%20Rivals%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 374.08,
+          "lowSalePrice": 382.99
+        }
+      ]
+    },
+    "SV10::STANDARD_ETB": {
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 113.82,
+      "lowSalePrice": 83.54,
+      "referenceProductName": "Destined Rivals Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624676_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/624676/pokemon-sv10-destined-rivals-destined-rivals-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Destined%20Rivals%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Destined Rivals Elite Trainer Box",
+          "soldMarketPrice": 113.82,
+          "lowSalePrice": 83.54
+        }
+      ]
+    },
+    "SV10::BOOSTER_BOX": {
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 368.85,
+      "lowSalePrice": 352.99,
+      "referenceProductName": "Destined Rivals Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624679_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/624679/pokemon-sv10-destined-rivals-destined-rivals-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Destined%20Rivals%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Destined Rivals Booster Box",
+          "soldMarketPrice": 368.85,
+          "lowSalePrice": 352.99
+        }
+      ]
+    },
+    "SV10::BOOSTER_BUNDLE": {
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 68.03,
+      "lowSalePrice": 55,
+      "referenceProductName": "Destined Rivals Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625670_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/625670/pokemon-sv10-destined-rivals-destined-rivals-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Destined%20Rivals%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Destined Rivals Booster Bundle",
+          "soldMarketPrice": 68.03,
+          "lowSalePrice": 55
+        }
+      ]
+    },
+    "SV08::BOOSTER_BOX": {
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 317.3,
+      "lowSalePrice": 308,
+      "referenceProductName": "Surging Sparks Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565606_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/565606/pokemon-sv08-surging-sparks-surging-sparks-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Surging%20Sparks%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Surging Sparks Booster Box",
+          "soldMarketPrice": 317.3,
+          "lowSalePrice": 308
+        }
+      ]
+    },
+    "SV08::BOOSTER_BUNDLE": {
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 59.34,
+      "lowSalePrice": 55,
+      "referenceProductName": "Surging Sparks Booster Bundle (Retail)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/679564_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/679564/pokemon-sv08-surging-sparks-surging-sparks-booster-bundle-retail",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Surging%20Sparks%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Surging Sparks Booster Bundle (Retail)",
+          "soldMarketPrice": 59.34,
+          "lowSalePrice": 55
+        },
+        {
+          "name": "Surging Sparks Booster Bundle",
+          "soldMarketPrice": 71.29,
+          "lowSalePrice": 63.69
+        }
+      ]
+    },
+    "SV08::STANDARD_ETB": {
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 145.14,
+      "lowSalePrice": 130,
+      "referenceProductName": "Surging Sparks Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565630_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/565630/pokemon-sv08-surging-sparks-surging-sparks-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Surging%20Sparks%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Surging Sparks Elite Trainer Box",
+          "soldMarketPrice": 145.14,
+          "lowSalePrice": 130
+        }
+      ]
+    },
+    "SV08::PC_ETB": {
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 241.01,
+      "lowSalePrice": 249,
+      "referenceProductName": "Surging Sparks Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565632_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/565632/pokemon-sv08-surging-sparks-surging-sparks-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Surging%20Sparks%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Surging Sparks Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 241.01,
+          "lowSalePrice": 249
+        }
+      ]
+    },
+    "SV10.5::COLLECTION_BOX": {
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "COLLECTION_BOX",
+      "formatShort": "Collection Box (4–6pk)",
+      "msrp": 29.99,
+      "soldMarketPrice": 35.26,
+      "lowSalePrice": 27,
+      "referenceProductName": "Unova Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630612_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630612/pokemon-sv-black-bolt-unova-poster-collection",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Black%20Bolt%20White%20Flare%20%22Poster%20Collection%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Unova Poster Collection",
+          "soldMarketPrice": 35.26,
+          "lowSalePrice": 27
+        },
+        {
+          "name": "Unova Victini Illustration Collection",
+          "soldMarketPrice": 63.32,
+          "lowSalePrice": 50.99
+        },
+        {
+          "name": "White Flare Binder Collection",
+          "soldMarketPrice": 72.66,
+          "lowSalePrice": 69.99
+        },
+        {
+          "name": "Black Bolt Binder Collection",
+          "soldMarketPrice": 84.55,
+          "lowSalePrice": 79.99
+        }
+      ]
+    },
+    "SV10.5::BOOSTER_BUNDLE": {
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 93.68,
+      "lowSalePrice": 73,
+      "referenceProductName": "White Flare Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630696_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630696/pokemon-sv-white-flare-white-flare-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Black%20Bolt%20White%20Flare%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "White Flare Booster Bundle",
+          "soldMarketPrice": 93.68,
+          "lowSalePrice": 73
+        },
+        {
+          "name": "Black Bolt Booster Bundle",
+          "soldMarketPrice": 102.13,
+          "lowSalePrice": 80
+        }
+      ]
+    },
+    "SV10.5::STANDARD_ETB": {
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 159.82,
+      "lowSalePrice": 140,
+      "referenceProductName": "White Flare Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630689_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630689/pokemon-sv-white-flare-white-flare-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Black%20Bolt%20White%20Flare%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "White Flare Elite Trainer Box",
+          "soldMarketPrice": 159.82,
+          "lowSalePrice": 140
+        },
+        {
+          "name": "Black Bolt Elite Trainer Box",
+          "soldMarketPrice": 170.33,
+          "lowSalePrice": 149.95
+        }
+      ]
+    },
+    "SV10.5::PC_ETB": {
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 266.44,
+      "lowSalePrice": 297,
+      "referenceProductName": "Black Bolt Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630687_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630687/pokemon-sv-black-bolt-black-bolt-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Black%20Bolt%20White%20Flare%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Black Bolt Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 266.44,
+          "lowSalePrice": 297
+        },
+        {
+          "name": "White Flare Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 274.45,
+          "lowSalePrice": 284
+        }
+      ]
+    },
+    "SV04.5::PC_ETB": {
+      "setCode": "SV04.5",
+      "setName": "Paldean Fates",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 535.18,
+      "lowSalePrice": 550,
+      "referenceProductName": "Paldean Fates Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/528039_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/528039/pokemon-sv-paldean-fates-paldean-fates-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paldean%20Fates%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paldean Fates Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 535.18,
+          "lowSalePrice": 550
+        }
+      ]
+    },
+    "SV04.5::STANDARD_ETB": {
+      "setCode": "SV04.5",
+      "setName": "Paldean Fates",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 420.85,
+      "lowSalePrice": 438.35,
+      "referenceProductName": "Paldean Fates Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/528040_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/528040/pokemon-sv-paldean-fates-paldean-fates-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paldean%20Fates%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paldean Fates Elite Trainer Box",
+          "soldMarketPrice": 420.85,
+          "lowSalePrice": 438.35
+        }
+      ]
+    },
+    "SV04.5::BOOSTER_BUNDLE": {
+      "setCode": "SV04.5",
+      "setName": "Paldean Fates",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 183.45,
+      "lowSalePrice": 160,
+      "referenceProductName": "Paldean Fates Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/528771_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/528771/pokemon-sv-paldean-fates-paldean-fates-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paldean%20Fates%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paldean Fates Booster Bundle",
+          "soldMarketPrice": 183.45,
+          "lowSalePrice": 160
+        }
+      ]
+    },
+    "SV06::PC_ETB": {
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 176.93,
+      "lowSalePrice": 163,
+      "referenceProductName": "Twilight Masquerade Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543844_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543844/pokemon-sv06-twilight-masquerade-twilight-masquerade-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Twilight%20Masquerade%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Twilight Masquerade Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 176.93,
+          "lowSalePrice": 163
+        }
+      ]
+    },
+    "SV06::STANDARD_ETB": {
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 112.07,
+      "lowSalePrice": 108.31,
+      "referenceProductName": "Twilight Masquerade Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543845_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543845/pokemon-sv06-twilight-masquerade-twilight-masquerade-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Twilight%20Masquerade%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Twilight Masquerade Elite Trainer Box",
+          "soldMarketPrice": 112.07,
+          "lowSalePrice": 108.31
+        }
+      ]
+    },
+    "SV06::BOOSTER_BOX": {
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 353.33,
+      "lowSalePrice": 329,
+      "referenceProductName": "Twilight Masquerade Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543846_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543846/pokemon-sv06-twilight-masquerade-twilight-masquerade-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Twilight%20Masquerade%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Twilight Masquerade Booster Box",
+          "soldMarketPrice": 353.33,
+          "lowSalePrice": 329
+        }
+      ]
+    },
+    "SV06::BOOSTER_BUNDLE": {
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 83.69,
+      "lowSalePrice": 73.95,
+      "referenceProductName": "Twilight Masquerade Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543852_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543852/pokemon-sv06-twilight-masquerade-twilight-masquerade-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Twilight%20Masquerade%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Twilight Masquerade Booster Bundle",
+          "soldMarketPrice": 83.69,
+          "lowSalePrice": 73.95
+        }
+      ]
+    },
+    "ME01::STANDARD_ETB": {
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 114.37,
+      "lowSalePrice": 112.5,
+      "referenceProductName": "Mega Evolution Elite Trainer Box [Mega Lucario]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/648394_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/648394/pokemon-me01-mega-evolution-mega-evolution-elite-trainer-box-mega-lucario",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20Mega%20Evolution%20Base%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Mega Evolution Elite Trainer Box [Mega Lucario]",
+          "soldMarketPrice": 114.37,
+          "lowSalePrice": 112.5
+        },
+        {
+          "name": "Mega Evolution Elite Trainer Box [Mega Gardevoir]",
+          "soldMarketPrice": 116.03,
+          "lowSalePrice": 104.99
+        }
+      ]
+    },
+    "ME01::PC_ETB": {
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 193.05,
+      "lowSalePrice": 180,
+      "referenceProductName": "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Lucario]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644282_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644282/pokemon-me01-mega-evolution-mega-evolution-pokemon-center-elite-trainer-box-exclusive-mega-lucario",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20Mega%20Evolution%20Base%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Lucario]",
+          "soldMarketPrice": 193.05,
+          "lowSalePrice": 180
+        },
+        {
+          "name": "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir]",
+          "soldMarketPrice": 195.83,
+          "lowSalePrice": 180
+        }
+      ]
+    },
+    "ME01::BOOSTER_BOX": {
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 277.41,
+      "lowSalePrice": 273,
+      "referenceProductName": "Mega Evolution Enhanced Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644300_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644300/pokemon-me01-mega-evolution-mega-evolution-enhanced-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20Mega%20Evolution%20Base%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Mega Evolution Enhanced Booster Box",
+          "soldMarketPrice": 277.41,
+          "lowSalePrice": 273
+        },
+        {
+          "name": "Mega Evolution Booster Box",
+          "soldMarketPrice": 299.88,
+          "lowSalePrice": 293.99
+        }
+      ]
+    },
+    "ME01::BOOSTER_BUNDLE": {
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 67.14,
+      "lowSalePrice": 62.42,
+      "referenceProductName": "Mega Evolution Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644362_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644362/pokemon-me01-mega-evolution-mega-evolution-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pokemon%20Mega%20Evolution%20Base%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Mega Evolution Booster Bundle",
+          "soldMarketPrice": 67.14,
+          "lowSalePrice": 62.42
+        }
+      ]
+    },
+    "ME05::BOOSTER_BOX": {
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 182.62,
+      "lowSalePrice": 174.02,
+      "referenceProductName": "Pitch Black Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692939_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692939/pokemon-me05-pitch-black-pitch-black-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Pitch Black Booster Box",
+          "soldMarketPrice": 182.62,
+          "lowSalePrice": 174.02
+        }
+      ]
+    },
+    "ME05::BOOSTER_BUNDLE": {
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 35.7,
+      "lowSalePrice": 24,
+      "referenceProductName": "Pitch Black Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692942_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692942/pokemon-me05-pitch-black-pitch-black-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Pitch Black Booster Bundle",
+          "soldMarketPrice": 35.7,
+          "lowSalePrice": 24
+        }
+      ]
+    },
+    "ME05::STANDARD_ETB": {
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 77.44,
+      "lowSalePrice": 55,
+      "referenceProductName": "Pitch Black Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692947_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692947/pokemon-me05-pitch-black-pitch-black-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Pitch Black Elite Trainer Box",
+          "soldMarketPrice": 77.44,
+          "lowSalePrice": 55
+        }
+      ]
+    },
+    "ME05::PC_ETB": {
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 109.81,
+      "lowSalePrice": 99,
+      "referenceProductName": "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692949_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692949/pokemon-me05-pitch-black-pitch-black-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Pitch%20Black%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 109.81,
+          "lowSalePrice": 99
+        }
+      ]
+    },
+    "ME04::BOOSTER_BOX": {
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 172.76,
+      "lowSalePrice": 161.99,
+      "referenceProductName": "Chaos Rising Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684444_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684444/pokemon-me04-chaos-rising-chaos-rising-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Chaos%20Rising%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Chaos Rising Booster Box",
+          "soldMarketPrice": 172.76,
+          "lowSalePrice": 161.99
+        }
+      ]
+    },
+    "ME04::STANDARD_ETB": {
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 76.55,
+      "lowSalePrice": 52,
+      "referenceProductName": "Chaos Rising Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684450_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684450/pokemon-me04-chaos-rising-chaos-rising-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Chaos%20Rising%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Chaos Rising Elite Trainer Box",
+          "soldMarketPrice": 76.55,
+          "lowSalePrice": 52
+        }
+      ]
+    },
+    "ME04::PC_ETB": {
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 115.8,
+      "lowSalePrice": 100,
+      "referenceProductName": "Chaos Rising Pokemon Center Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684452_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684452/pokemon-me04-chaos-rising-chaos-rising-pokemon-center-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Chaos%20Rising%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Chaos Rising Pokemon Center Elite Trainer Box",
+          "soldMarketPrice": 115.8,
+          "lowSalePrice": 100
+        }
+      ]
+    },
+    "ME04::BOOSTER_BUNDLE": {
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 36.3,
+      "lowSalePrice": 23,
+      "referenceProductName": "Chaos Rising Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684456_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684456/pokemon-me04-chaos-rising-chaos-rising-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Chaos%20Rising%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Chaos Rising Booster Bundle",
+          "soldMarketPrice": 36.3,
+          "lowSalePrice": 23
+        }
+      ]
+    },
+    "SV09::PC_ETB": {
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 172.14,
+      "lowSalePrice": 172.44,
+      "referenceProductName": "Journey Together Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610929_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610929/pokemon-sv09-journey-together-journey-together-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Journey%20Together%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Journey Together Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 172.14,
+          "lowSalePrice": 172.44
+        }
+      ]
+    },
+    "SV09::STANDARD_ETB": {
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 136.01,
+      "lowSalePrice": 125,
+      "referenceProductName": "Journey Together Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610930_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610930/pokemon-sv09-journey-together-journey-together-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Journey%20Together%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Journey Together Elite Trainer Box",
+          "soldMarketPrice": 136.01,
+          "lowSalePrice": 125
+        }
+      ]
+    },
+    "SV09::BOOSTER_BOX": {
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 198.77,
+      "lowSalePrice": 179.99,
+      "referenceProductName": "Journey Together Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610931_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610931/pokemon-sv09-journey-together-journey-together-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Journey%20Together%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Journey Together Booster Box",
+          "soldMarketPrice": 198.77,
+          "lowSalePrice": 179.99
+        },
+        {
+          "name": "Journey Together Enhanced Booster Box",
+          "soldMarketPrice": 222.53,
+          "lowSalePrice": 213.9
+        }
+      ]
+    },
+    "SV09::BOOSTER_BUNDLE": {
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 47.04,
+      "lowSalePrice": 39.94,
+      "referenceProductName": "Journey Together Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610953_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610953/pokemon-sv09-journey-together-journey-together-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Journey%20Together%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Journey Together Booster Bundle",
+          "soldMarketPrice": 47.04,
+          "lowSalePrice": 39.94
+        }
+      ]
+    },
+    "SV02::PC_ETB": {
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 538.84,
+      "lowSalePrice": 515,
+      "referenceProductName": "Paldea Evolved Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/493973_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/493973/pokemon-sv02-paldea-evolved-paldea-evolved-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paldea%20Evolved%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paldea Evolved Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 538.84,
+          "lowSalePrice": 515
+        }
+      ]
+    },
+    "SV02::STANDARD_ETB": {
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 205.18,
+      "lowSalePrice": 200,
+      "referenceProductName": "Paldea Evolved Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/493974_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/493974/pokemon-sv02-paldea-evolved-paldea-evolved-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paldea%20Evolved%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paldea Evolved Elite Trainer Box",
+          "soldMarketPrice": 205.18,
+          "lowSalePrice": 200
+        }
+      ]
+    },
+    "SV02::BOOSTER_BOX": {
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 472.26,
+      "lowSalePrice": 466.99,
+      "referenceProductName": "Paldea Evolved Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/493975_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/493975/pokemon-sv02-paldea-evolved-paldea-evolved-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paldea%20Evolved%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paldea Evolved Booster Box",
+          "soldMarketPrice": 472.26,
+          "lowSalePrice": 466.99
+        }
+      ]
+    },
+    "SV02::BOOSTER_BUNDLE": {
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 123.17,
+      "lowSalePrice": 121.99,
+      "referenceProductName": "Paldea Evolved Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/496914_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/496914/pokemon-sv02-paldea-evolved-paldea-evolved-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paldea%20Evolved%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paldea Evolved Booster Bundle",
+          "soldMarketPrice": 123.17,
+          "lowSalePrice": 121.99
+        }
+      ]
+    },
+    "ME03::BOOSTER_BOX": {
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 167.95,
+      "lowSalePrice": 163.98,
+      "referenceProductName": "Perfect Order Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672394_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672394/pokemon-me03-perfect-order-perfect-order-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Perfect%20Order%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Perfect Order Booster Box",
+          "soldMarketPrice": 167.95,
+          "lowSalePrice": 163.98
+        }
+      ]
+    },
+    "ME03::BOOSTER_BUNDLE": {
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 33.62,
+      "lowSalePrice": 24.99,
+      "referenceProductName": "Perfect Order Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672396_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672396/pokemon-me03-perfect-order-perfect-order-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Perfect%20Order%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Perfect Order Booster Bundle",
+          "soldMarketPrice": 33.62,
+          "lowSalePrice": 24.99
+        }
+      ]
+    },
+    "ME03::STANDARD_ETB": {
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 63.79,
+      "lowSalePrice": 48,
+      "referenceProductName": "Perfect Order Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672401_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672401/pokemon-me03-perfect-order-perfect-order-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Perfect%20Order%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Perfect Order Elite Trainer Box",
+          "soldMarketPrice": 63.79,
+          "lowSalePrice": 48
+        }
+      ]
+    },
+    "ME03::PC_ETB": {
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 105.63,
+      "lowSalePrice": 95,
+      "referenceProductName": "Perfect Order Pokemon Center Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672404_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672404/pokemon-me03-perfect-order-perfect-order-pokemon-center-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Perfect%20Order%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Perfect Order Pokemon Center Elite Trainer Box",
+          "soldMarketPrice": 105.63,
+          "lowSalePrice": 95
+        }
+      ]
+    },
+    "SV05::STANDARD_ETB": {
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 134.11,
+      "lowSalePrice": 124.59,
+      "referenceProductName": "Temporal Forces Elite Trainer Box [Iron Leaves ex]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/532848_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/532848/pokemon-sv05-temporal-forces-temporal-forces-elite-trainer-box-iron-leaves-ex",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Temporal%20Forces%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Temporal Forces Elite Trainer Box [Iron Leaves ex]",
+          "soldMarketPrice": 134.11,
+          "lowSalePrice": 124.59
+        },
+        {
+          "name": "Temporal Forces Elite Trainer Box [Walking Wake]",
+          "soldMarketPrice": 141.95,
+          "lowSalePrice": 158.98
+        }
+      ]
+    },
+    "SV05::PC_ETB": {
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 198.29,
+      "lowSalePrice": 190,
+      "referenceProductName": "Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Iron Leaves]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/532853_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/532853/pokemon-sv05-temporal-forces-temporal-forces-pokemon-center-elite-trainer-box-exclusive-iron-leaves",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Temporal%20Forces%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Iron Leaves]",
+          "soldMarketPrice": 198.29,
+          "lowSalePrice": 190
+        },
+        {
+          "name": "Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Walking Wake]",
+          "soldMarketPrice": 211.93,
+          "lowSalePrice": 199.72
+        }
+      ]
+    },
+    "SV05::BOOSTER_BOX": {
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 330.03,
+      "lowSalePrice": 329.99,
+      "referenceProductName": "Temporal Forces Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/536225_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/536225/pokemon-sv05-temporal-forces-temporal-forces-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Temporal%20Forces%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Temporal Forces Booster Box",
+          "soldMarketPrice": 330.03,
+          "lowSalePrice": 329.99
+        }
+      ]
+    },
+    "SV05::BOOSTER_BUNDLE": {
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 89.64,
+      "lowSalePrice": 115,
+      "referenceProductName": "Temporal Forces Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/541017_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/541017/pokemon-sv05-temporal-forces-temporal-forces-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Temporal%20Forces%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Temporal Forces Booster Bundle",
+          "soldMarketPrice": 89.64,
+          "lowSalePrice": 115
+        }
+      ]
+    },
+    "SV07::PC_ETB": {
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 159.58,
+      "lowSalePrice": 175.36,
+      "referenceProductName": "Stellar Crown Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/557340_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/557340/pokemon-sv07-stellar-crown-stellar-crown-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Stellar%20Crown%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Stellar Crown Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 159.58,
+          "lowSalePrice": 175.36
+        }
+      ]
+    },
+    "SV07::BOOSTER_BUNDLE": {
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 73,
+      "lowSalePrice": 69.99,
+      "referenceProductName": "Stellar Crown Booster Bundle (Retail)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/732728_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/732728/pokemon-sv07-stellar-crown-stellar-crown-booster-bundle-retail",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Stellar%20Crown%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Stellar Crown Booster Bundle (Retail)",
+          "soldMarketPrice": 73,
+          "lowSalePrice": 69.99
+        },
+        {
+          "name": "Stellar Crown Booster Bundle",
+          "soldMarketPrice": 74.94,
+          "lowSalePrice": 73.49
+        }
+      ]
+    },
+    "SV07::STANDARD_ETB": {
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 152.3,
+      "lowSalePrice": 144.99,
+      "referenceProductName": "Stellar Crown Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/557350_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/557350/pokemon-sv07-stellar-crown-stellar-crown-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Stellar%20Crown%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Stellar Crown Elite Trainer Box",
+          "soldMarketPrice": 152.3,
+          "lowSalePrice": 144.99
+        }
+      ]
+    },
+    "SV07::BOOSTER_BOX": {
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 300.19,
+      "lowSalePrice": 297,
+      "referenceProductName": "Stellar Crown Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/557354_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/557354/pokemon-sv07-stellar-crown-stellar-crown-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Stellar%20Crown%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Stellar Crown Booster Box",
+          "soldMarketPrice": 300.19,
+          "lowSalePrice": 297
+        }
+      ]
+    },
+    "SV04::PC_ETB": {
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 172.79,
+      "lowSalePrice": 182.99,
+      "referenceProductName": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Iron Valiant]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512801_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512801/pokemon-sv04-paradox-rift-paradox-rift-pokemon-center-elite-trainer-box-exclusive-iron-valiant",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paradox%20Rift%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Iron Valiant]",
+          "soldMarketPrice": 172.79,
+          "lowSalePrice": 182.99
+        },
+        {
+          "name": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Roaring Moon]",
+          "soldMarketPrice": 193.7,
+          "lowSalePrice": 190
+        }
+      ]
+    },
+    "SV04::STANDARD_ETB": {
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 134.95,
+      "lowSalePrice": 134.39,
+      "referenceProductName": "Paradox Rift Elite Trainer Box [Iron Valiant]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512813_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512813/pokemon-sv04-paradox-rift-paradox-rift-elite-trainer-box-iron-valiant",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paradox%20Rift%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paradox Rift Elite Trainer Box [Iron Valiant]",
+          "soldMarketPrice": 134.95,
+          "lowSalePrice": 134.39
+        },
+        {
+          "name": "Paradox Rift Elite Trainer Box [Roaring Moon]",
+          "soldMarketPrice": 143.22,
+          "lowSalePrice": 160.42
+        }
+      ]
+    },
+    "SV04::BOOSTER_BUNDLE": {
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 102.42,
+      "lowSalePrice": 110.85,
+      "referenceProductName": "Paradox Rift Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512820_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512820/pokemon-sv04-paradox-rift-paradox-rift-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paradox%20Rift%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paradox Rift Booster Bundle",
+          "soldMarketPrice": 102.42,
+          "lowSalePrice": 110.85
+        }
+      ]
+    },
+    "SV04::BOOSTER_BOX": {
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 280.25,
+      "lowSalePrice": 267.99,
+      "referenceProductName": "Paradox Rift Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512821_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512821/pokemon-sv04-paradox-rift-paradox-rift-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Paradox%20Rift%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Paradox Rift Booster Box",
+          "soldMarketPrice": 280.25,
+          "lowSalePrice": 267.99
+        }
+      ]
+    },
+    "SV06.5::PC_ETB": {
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 143.47,
+      "lowSalePrice": 142.74,
+      "referenceProductName": "Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552998_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/552998/pokemon-sv-shrouded-fable-shrouded-fable-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Shrouded%20Fable%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 143.47,
+          "lowSalePrice": 142.74
+        }
+      ]
+    },
+    "SV06.5::STANDARD_ETB": {
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 112.84,
+      "lowSalePrice": 110,
+      "referenceProductName": "Shrouded Fable Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552999_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/552999/pokemon-sv-shrouded-fable-shrouded-fable-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Shrouded%20Fable%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Shrouded Fable Elite Trainer Box",
+          "soldMarketPrice": 112.84,
+          "lowSalePrice": 110
+        }
+      ]
+    },
+    "SV06.5::COLLECTION_BOX": {
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "COLLECTION_BOX",
+      "formatShort": "Collection Box (4–6pk)",
+      "msrp": 29.99,
+      "soldMarketPrice": 46.35,
+      "lowSalePrice": 44.77,
+      "referenceProductName": "Kingambit Illustration Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/553000_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/553000/pokemon-sv-shrouded-fable-kingambit-illustration-collection",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Shrouded%20Fable%20%22Poster%20Collection%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Kingambit Illustration Collection",
+          "soldMarketPrice": 46.35,
+          "lowSalePrice": 44.77
+        },
+        {
+          "name": "Kingdra ex Special Illustration Collection",
+          "soldMarketPrice": 172.72,
+          "lowSalePrice": 164.7
+        },
+        {
+          "name": "Greninja ex Special Illustration Collection",
+          "soldMarketPrice": 186.38,
+          "lowSalePrice": 176.7
+        }
+      ]
+    },
+    "SV06.5::BOOSTER_BUNDLE": {
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 49.53,
+      "lowSalePrice": 43.5,
+      "referenceProductName": "Shrouded Fable Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/553031_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/553031/pokemon-sv-shrouded-fable-shrouded-fable-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Shrouded%20Fable%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Shrouded Fable Booster Bundle",
+          "soldMarketPrice": 49.53,
+          "lowSalePrice": 43.5
+        }
+      ]
+    },
+    "SV03::BOOSTER_BOX": {
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 378.16,
+      "lowSalePrice": 389,
+      "referenceProductName": "Obsidian Flames Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501257_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501257/pokemon-sv03-obsidian-flames-obsidian-flames-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Obsidian%20Flames%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Obsidian Flames Booster Box",
+          "soldMarketPrice": 378.16,
+          "lowSalePrice": 389
+        }
+      ]
+    },
+    "SV03::BOOSTER_BUNDLE": {
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 120.83,
+      "lowSalePrice": 111.99,
+      "referenceProductName": "Obsidian Flames Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501263_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501263/pokemon-sv03-obsidian-flames-obsidian-flames-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Obsidian%20Flames%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Obsidian Flames Booster Bundle",
+          "soldMarketPrice": 120.83,
+          "lowSalePrice": 111.99
+        }
+      ]
+    },
+    "SV03::STANDARD_ETB": {
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 262.25,
+      "lowSalePrice": 270,
+      "referenceProductName": "Obsidian Flames Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501264_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501264/pokemon-sv03-obsidian-flames-obsidian-flames-elite-trainer-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Obsidian%20Flames%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Obsidian Flames Elite Trainer Box",
+          "soldMarketPrice": 262.25,
+          "lowSalePrice": 270
+        }
+      ]
+    },
+    "SV03::PC_ETB": {
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 635.96,
+      "lowSalePrice": 620,
+      "referenceProductName": "Obsidian Flames Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501266_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501266/pokemon-sv03-obsidian-flames-obsidian-flames-pokemon-center-elite-trainer-box-exclusive",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Obsidian%20Flames%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Obsidian Flames Pokemon Center Elite Trainer Box (Exclusive)",
+          "soldMarketPrice": 635.96,
+          "lowSalePrice": 620
+        }
+      ]
+    },
+    "SV01::BOOSTER_BOX": {
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "formatShort": "Booster Box (36pk)",
+      "msrp": 161.64,
+      "soldMarketPrice": 299.93,
+      "lowSalePrice": 298.98,
+      "referenceProductName": "Scarlet & Violet Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/476452_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/476452/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-booster-box",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Scarlet%20Violet%20Base%20%22Booster%20Box%22%2036%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-Bundle%20-18%20-half&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Scarlet & Violet Booster Box",
+          "soldMarketPrice": 299.93,
+          "lowSalePrice": 298.98
+        }
+      ]
+    },
+    "SV01::BOOSTER_BUNDLE": {
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "formatShort": "Booster Bundle (6pk)",
+      "msrp": 26.94,
+      "soldMarketPrice": 98.41,
+      "lowSalePrice": 99.31,
+      "referenceProductName": "Scarlet & Violet Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478258_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478258/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-booster-bundle",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Scarlet%20Violet%20Base%20%22Booster%20Bundle%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-display%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Scarlet & Violet Booster Bundle",
+          "soldMarketPrice": 98.41,
+          "lowSalePrice": 99.31
+        }
+      ]
+    },
+    "SV01::STANDARD_ETB": {
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "formatShort": "Standard ETB (9pk)",
+      "msrp": 49.99,
+      "soldMarketPrice": 145.91,
+      "lowSalePrice": 139.23,
+      "referenceProductName": "Scarlet & Violet Elite Trainer Box [Koraidon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478335_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478335/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-elite-trainer-box-koraidon",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Scarlet%20Violet%20Base%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot%20-%22Pokemon%20Center%22%20-PC%20-PKC%20-2-pack%20-costco&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Scarlet & Violet Elite Trainer Box [Koraidon]",
+          "soldMarketPrice": 145.91,
+          "lowSalePrice": 139.23
+        },
+        {
+          "name": "Scarlet & Violet Elite Trainer Box [Miraidon]",
+          "soldMarketPrice": 146.95,
+          "lowSalePrice": 139.99
+        }
+      ]
+    },
+    "SV01::PC_ETB": {
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "formatShort": "PC Exclusive ETB",
+      "msrp": 59.99,
+      "soldMarketPrice": 281.5,
+      "lowSalePrice": 274,
+      "referenceProductName": "Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Koraidon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478758_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478758/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-pokemon-center-elite-trainer-box-exclusive-koraidon",
+      "ebaySoldUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon%20Scarlet%20Violet%20Base%20%22Pokemon%20Center%22%20%22Elite%20Trainer%20Box%22%20Sealed%20-empty%20-%22no%20packs%22%20-opened%20-japanese%20-korean%20-case%20-lot&_sacat=2536&LH_Sold=1&LH_Complete=1&_sop=13&LH_PrefLoc=1",
+      "variants": [
+        {
+          "name": "Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Koraidon]",
+          "soldMarketPrice": 281.5,
+          "lowSalePrice": 274
+        },
+        {
+          "name": "Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Miraidon]",
+          "soldMarketPrice": 313.9,
+          "lowSalePrice": 300
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "productId": 501999,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "productName": "151 Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501999_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501999/pokemon-sv-scarlet-and-violet-151-151-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 989.81,
+      "lowSalePrice": 999.99,
+      "midPrice": 1378.95
+    },
+    {
+      "productId": 502000,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "151 Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/502000_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/502000/pokemon-sv-scarlet-and-violet-151-151-booster-bundle",
+      "soldMarketPrice": 180.41,
+      "lowSalePrice": 169.99,
+      "midPrice": 225
+    },
+    {
+      "productId": 502001,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "151 Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/502001_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/502001/pokemon-sv-scarlet-and-violet-151-151-poster-collection",
+      "soldMarketPrice": 77.2,
+      "lowSalePrice": 75,
+      "midPrice": 86.24
+    },
+    {
+      "productId": 502004,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "151 Binder Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/502004_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/502004/pokemon-sv-scarlet-and-violet-151-151-binder-collection",
+      "soldMarketPrice": 203.95,
+      "lowSalePrice": 204,
+      "midPrice": 264.98
+    },
+    {
+      "productId": 502005,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "productName": "151 Ultra-Premium Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/502005_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/502005/pokemon-sv-scarlet-and-violet-151-151-ultra-premium-collection",
+      "soldMarketPrice": 816.97,
+      "lowSalePrice": 830,
+      "midPrice": 1100
+    },
+    {
+      "productId": 503313,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "productName": "151 Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/503313_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/503313/pokemon-sv-scarlet-and-violet-151-151-elite-trainer-box",
+      "soldMarketPrice": 489.45,
+      "lowSalePrice": 487.98,
+      "midPrice": 615
+    },
+    {
+      "productId": 609597,
+      "setCode": "SV03.5",
+      "setName": "Pokémon 151",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Blooming Waters Premium Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/609597_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/609597/pokemon-sv-scarlet-and-violet-151-blooming-waters-premium-collection",
+      "soldMarketPrice": 317.87,
+      "lowSalePrice": 181.98,
+      "midPrice": 384.99
+    },
+    {
+      "productId": 593324,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "productName": "Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/593324_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/593324/pokemon-sv-prismatic-evolutions-prismatic-evolutions-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 397,
+      "lowSalePrice": 409,
+      "midPrice": 600
+    },
+    {
+      "productId": 593355,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "productName": "Prismatic Evolutions Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/593355_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/593355/pokemon-sv-prismatic-evolutions-prismatic-evolutions-elite-trainer-box",
+      "soldMarketPrice": 142.68,
+      "lowSalePrice": 111.99,
+      "midPrice": 195
+    },
+    {
+      "productId": 593356,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Prismatic Evolutions Binder Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/593356_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/593356/pokemon-sv-prismatic-evolutions-prismatic-evolutions-binder-collection",
+      "soldMarketPrice": 115.24,
+      "lowSalePrice": 104.88,
+      "midPrice": 120
+    },
+    {
+      "productId": 593359,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Prismatic Evolutions Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/593359_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/593359/pokemon-sv-prismatic-evolutions-prismatic-evolutions-poster-collection",
+      "soldMarketPrice": 40.26,
+      "lowSalePrice": 34,
+      "midPrice": 45
+    },
+    {
+      "productId": 600518,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Prismatic Evolutions Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/600518_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/600518/pokemon-sv-prismatic-evolutions-prismatic-evolutions-booster-bundle",
+      "soldMarketPrice": 85.94,
+      "lowSalePrice": 79,
+      "midPrice": 113.17
+    },
+    {
+      "productId": 606881,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Prismatic Evolutions Accessory Pouch Special Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/606881_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/606881/pokemon-sv-prismatic-evolutions-prismatic-evolutions-accessory-pouch-special-collection",
+      "soldMarketPrice": 77.71,
+      "lowSalePrice": 49.99,
+      "midPrice": 85.86
+    },
+    {
+      "productId": 622770,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "productName": "Prismatic Evolutions Super-Premium Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/622770_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/622770/pokemon-sv-prismatic-evolutions-prismatic-evolutions-super-premium-collection",
+      "soldMarketPrice": 244.51,
+      "lowSalePrice": 200,
+      "midPrice": 330.88
+    },
+    {
+      "productId": 650799,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Prismatic Evolutions Premium Figure Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/650799_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/650799/pokemon-sv-prismatic-evolutions-prismatic-evolutions-premium-figure-collection",
+      "soldMarketPrice": 197.89,
+      "lowSalePrice": 197,
+      "midPrice": 249.99
+    },
+    {
+      "productId": 670607,
+      "setCode": "SV08.5",
+      "setName": "Prismatic Evolutions",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "productName": "Prismatic Evolutions Elite Trainer Box (Dollar General Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/670607_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/670607/pokemon-sv-prismatic-evolutions-prismatic-evolutions-elite-trainer-box-dollar-general-exclusive",
+      "soldMarketPrice": 156.2,
+      "lowSalePrice": 180,
+      "midPrice": 205
+    },
+    {
+      "productId": 704143,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "productName": "30th Celebration Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704143_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704143/pokemon-me-30th-celebration-30th-celebration-elite-trainer-box",
+      "soldMarketPrice": 129.03,
+      "lowSalePrice": 100,
+      "midPrice": 145
+    },
+    {
+      "productId": 704144,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "productName": "30th Celebration Pokemon Center Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704144_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704144/pokemon-me-30th-celebration-30th-celebration-pokemon-center-elite-trainer-box",
+      "soldMarketPrice": 316.42,
+      "lowSalePrice": 299.95,
+      "midPrice": 399.99
+    },
+    {
+      "productId": 704153,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "30th Celebration Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704153_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704153/pokemon-me-30th-celebration-30th-celebration-poster-collection",
+      "soldMarketPrice": 29.85,
+      "lowSalePrice": 17,
+      "midPrice": 35
+    },
+    {
+      "productId": 704155,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "30th Celebration Sylveon ex Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704155_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704155/pokemon-me-30th-celebration-30th-celebration-sylveon-ex-box",
+      "soldMarketPrice": 49.24,
+      "lowSalePrice": 39.99,
+      "midPrice": 50.63
+    },
+    {
+      "productId": 704168,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "30th Celebration Greninja ex Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704168_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704168/pokemon-me-30th-celebration-30th-celebration-greninja-ex-box",
+      "soldMarketPrice": 44.74,
+      "lowSalePrice": 27.88,
+      "midPrice": 49.66
+    },
+    {
+      "productId": 704169,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "30th Celebration Binder Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704169_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704169/pokemon-me-30th-celebration-30th-celebration-binder-collection",
+      "soldMarketPrice": 51.94,
+      "lowSalePrice": 34.68,
+      "midPrice": 59.99
+    },
+    {
+      "productId": 704171,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "30th Celebration Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704171_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704171/pokemon-me-30th-celebration-30th-celebration-booster-bundle",
+      "soldMarketPrice": 68.27,
+      "lowSalePrice": 59.99,
+      "midPrice": 79.97
+    },
+    {
+      "productId": 704190,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "productName": "30th Celebration Ultra-Premium Collection [Day]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704190_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704190/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-day",
+      "soldMarketPrice": 326.68,
+      "lowSalePrice": 279,
+      "midPrice": 374.95
+    },
+    {
+      "productId": 704191,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "productName": "30th Celebration Ultra-Premium Collection [Night]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704191_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704191/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-night",
+      "soldMarketPrice": 360.78,
+      "lowSalePrice": 315,
+      "midPrice": 399.99
+    },
+    {
+      "productId": 704193,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "30th Celebration Figure Collection [Mew]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704193_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704193/pokemon-me-30th-celebration-30th-celebration-figure-collection-mew",
+      "soldMarketPrice": 54.62,
+      "lowSalePrice": 8,
+      "midPrice": 60
+    },
+    {
+      "productId": 704194,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "30th Celebration Figure Collection [Mewtwo]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704194_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/704194/pokemon-me-30th-celebration-30th-celebration-figure-collection-mewtwo",
+      "soldMarketPrice": 55.16,
+      "lowSalePrice": 35,
+      "midPrice": 61.37
+    },
+    {
+      "productId": 738951,
+      "setCode": "ME30",
+      "setName": "30th Celebration",
+      "setTier": "S",
+      "formatId": "UPC_SPC",
+      "productName": "30th Celebration Ultra-Premium Collection Set [Day & Night]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/738951_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/738951/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-set-day-and-night",
+      "soldMarketPrice": 669.02,
+      "lowSalePrice": 621.44,
+      "midPrice": 680
+    },
+    {
+      "productId": 668496,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "productName": "Ascended Heroes Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668496/pokemon-me-ascended-heroes-ascended-heroes-elite-trainer-box",
+      "soldMarketPrice": 135.47,
+      "lowSalePrice": 114.98,
+      "midPrice": 180
+    },
+    {
+      "productId": 668497,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "productName": "Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668497_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668497/pokemon-me-ascended-heroes-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 349.28,
+      "lowSalePrice": 342,
+      "midPrice": 475
+    },
+    {
+      "productId": 668536,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Premium Poster Collection: Mega Lucario",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668536_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668536/pokemon-me-ascended-heroes-premium-poster-collection-mega-lucario",
+      "soldMarketPrice": 116.7,
+      "lowSalePrice": 120,
+      "midPrice": 149.75
+    },
+    {
+      "productId": 668537,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Premium Poster Collection: Mega Gardevoir",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668537_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668537/pokemon-me-ascended-heroes-premium-poster-collection-mega-gardevoir",
+      "soldMarketPrice": 115.12,
+      "lowSalePrice": 108,
+      "midPrice": 135.45
+    },
+    {
+      "productId": 668541,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Ascended Heroes Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668541_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/668541/pokemon-me-ascended-heroes-ascended-heroes-booster-bundle",
+      "soldMarketPrice": 82.02,
+      "lowSalePrice": 65,
+      "midPrice": 98.99
+    },
+    {
+      "productId": 672733,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Ascended Heroes Mega Meganium ex Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672733_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672733/pokemon-me-ascended-heroes-ascended-heroes-mega-meganium-ex-box",
+      "soldMarketPrice": 46.38,
+      "lowSalePrice": 39.99,
+      "midPrice": 57
+    },
+    {
+      "productId": 672734,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Ascended Heroes Mega Emboar ex Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672734_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672734/pokemon-me-ascended-heroes-ascended-heroes-mega-emboar-ex-box",
+      "soldMarketPrice": 44.87,
+      "lowSalePrice": 39.99,
+      "midPrice": 56.5
+    },
+    {
+      "productId": 672735,
+      "setCode": "ME02.5",
+      "setName": "Ascended Heroes",
+      "setTier": "S",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Ascended Heroes Mega Feraligatr ex Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672735_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672735/pokemon-me-ascended-heroes-ascended-heroes-mega-feraligatr-ex-box",
+      "soldMarketPrice": 48.51,
+      "lowSalePrice": 40,
+      "midPrice": 56
+    },
+    {
+      "productId": 654135,
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "PC_ETB",
+      "productName": "Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654135_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654135/pokemon-me02-phantasmal-flames-phantasmal-flames-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 222.01,
+      "lowSalePrice": 190,
+      "midPrice": 300
+    },
+    {
+      "productId": 654136,
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "STANDARD_ETB",
+      "productName": "Phantasmal Flames Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654136_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654136/pokemon-me02-phantasmal-flames-phantasmal-flames-elite-trainer-box",
+      "soldMarketPrice": 167.29,
+      "lowSalePrice": 157.99,
+      "midPrice": 185
+    },
+    {
+      "productId": 654137,
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Phantasmal Flames Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654137_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654137/pokemon-me02-phantasmal-flames-phantasmal-flames-booster-box",
+      "soldMarketPrice": 339.31,
+      "lowSalePrice": 338.89,
+      "midPrice": 407.35
+    },
+    {
+      "productId": 654160,
+      "setCode": "ME02",
+      "setName": "Phantasmal Flames",
+      "setTier": "S",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Phantasmal Flames Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/654160_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/654160/pokemon-me02-phantasmal-flames-phantasmal-flames-booster-bundle",
+      "soldMarketPrice": 102.11,
+      "lowSalePrice": 95.06,
+      "midPrice": 110
+    },
+    {
+      "productId": 712094,
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Delta Reign Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712094_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712094/pokemon-me06-delta-reign-delta-reign-booster-box",
+      "soldMarketPrice": 177.41,
+      "lowSalePrice": 169.74,
+      "midPrice": 200
+    },
+    {
+      "productId": 712097,
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Delta Reign Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712097_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712097/pokemon-me06-delta-reign-delta-reign-booster-bundle",
+      "soldMarketPrice": 42.74,
+      "lowSalePrice": 14.99,
+      "midPrice": 46.71
+    },
+    {
+      "productId": 712102,
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Delta Reign Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712102/pokemon-me06-delta-reign-delta-reign-elite-trainer-box",
+      "soldMarketPrice": 79.62,
+      "lowSalePrice": 67.67,
+      "midPrice": 90
+    },
+    {
+      "productId": 712104,
+      "setCode": "ME06",
+      "setName": "Delta Reign",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712104_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/712104/pokemon-me06-delta-reign-delta-reign-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 157.71,
+      "lowSalePrice": 130,
+      "midPrice": 186.5
+    },
+    {
+      "productId": 624675,
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624675_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/624675/pokemon-sv10-destined-rivals-destined-rivals-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 374.08,
+      "lowSalePrice": 382.99,
+      "midPrice": 599.99
+    },
+    {
+      "productId": 624676,
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Destined Rivals Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624676_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/624676/pokemon-sv10-destined-rivals-destined-rivals-elite-trainer-box",
+      "soldMarketPrice": 113.82,
+      "lowSalePrice": 83.54,
+      "midPrice": 139.99
+    },
+    {
+      "productId": 624679,
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Destined Rivals Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/624679_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/624679/pokemon-sv10-destined-rivals-destined-rivals-booster-box",
+      "soldMarketPrice": 368.85,
+      "lowSalePrice": 352.99,
+      "midPrice": 500
+    },
+    {
+      "productId": 625670,
+      "setCode": "SV10",
+      "setName": "Destined Rivals",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Destined Rivals Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/625670_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/625670/pokemon-sv10-destined-rivals-destined-rivals-booster-bundle",
+      "soldMarketPrice": 68.03,
+      "lowSalePrice": 55,
+      "midPrice": 89.99
+    },
+    {
+      "productId": 565606,
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Surging Sparks Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565606_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/565606/pokemon-sv08-surging-sparks-surging-sparks-booster-box",
+      "soldMarketPrice": 317.3,
+      "lowSalePrice": 308,
+      "midPrice": 375.44
+    },
+    {
+      "productId": 565629,
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Surging Sparks Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565629_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/565629/pokemon-sv08-surging-sparks-surging-sparks-booster-bundle",
+      "soldMarketPrice": 71.29,
+      "lowSalePrice": 63.69,
+      "midPrice": 76.25
+    },
+    {
+      "productId": 565630,
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Surging Sparks Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565630_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/565630/pokemon-sv08-surging-sparks-surging-sparks-elite-trainer-box",
+      "soldMarketPrice": 145.14,
+      "lowSalePrice": 130,
+      "midPrice": 165
+    },
+    {
+      "productId": 565632,
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Surging Sparks Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565632_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/565632/pokemon-sv08-surging-sparks-surging-sparks-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 241.01,
+      "lowSalePrice": 249,
+      "midPrice": 300
+    },
+    {
+      "productId": 679564,
+      "setCode": "SV08",
+      "setName": "Surging Sparks",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Surging Sparks Booster Bundle (Retail)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/679564_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/679564/pokemon-sv08-surging-sparks-surging-sparks-booster-bundle-retail",
+      "soldMarketPrice": 59.34,
+      "lowSalePrice": 55,
+      "midPrice": 65.95
+    },
+    {
+      "productId": 630430,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Black Bolt Binder Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630430_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630430/pokemon-sv-black-bolt-black-bolt-binder-collection",
+      "soldMarketPrice": 84.55,
+      "lowSalePrice": 79.99,
+      "midPrice": 102.12
+    },
+    {
+      "productId": 630431,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Black Bolt Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630431_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630431/pokemon-sv-black-bolt-black-bolt-booster-bundle",
+      "soldMarketPrice": 102.13,
+      "lowSalePrice": 80,
+      "midPrice": 109.99
+    },
+    {
+      "productId": 630612,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Unova Poster Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630612_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630612/pokemon-sv-black-bolt-unova-poster-collection",
+      "soldMarketPrice": 35.26,
+      "lowSalePrice": 27,
+      "midPrice": 39.99
+    },
+    {
+      "productId": 630615,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Unova Victini Illustration Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630615_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630615/pokemon-sv-black-bolt-unova-victini-illustration-collection",
+      "soldMarketPrice": 63.32,
+      "lowSalePrice": 50.99,
+      "midPrice": 71.4
+    },
+    {
+      "productId": 630686,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Black Bolt Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630686_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630686/pokemon-sv-black-bolt-black-bolt-elite-trainer-box",
+      "soldMarketPrice": 170.33,
+      "lowSalePrice": 149.95,
+      "midPrice": 185
+    },
+    {
+      "productId": 630687,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Black Bolt Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630687_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630687/pokemon-sv-black-bolt-black-bolt-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 266.44,
+      "lowSalePrice": 297,
+      "midPrice": 375.51
+    },
+    {
+      "productId": 630688,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "White Flare Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630688_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630688/pokemon-sv-white-flare-white-flare-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 274.45,
+      "lowSalePrice": 284,
+      "midPrice": 399.99
+    },
+    {
+      "productId": 630689,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "White Flare Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630689_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630689/pokemon-sv-white-flare-white-flare-elite-trainer-box",
+      "soldMarketPrice": 159.82,
+      "lowSalePrice": 140,
+      "midPrice": 165
+    },
+    {
+      "productId": 630695,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "COLLECTION_BOX",
+      "productName": "White Flare Binder Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630695_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630695/pokemon-sv-white-flare-white-flare-binder-collection",
+      "soldMarketPrice": 72.66,
+      "lowSalePrice": 69.99,
+      "midPrice": 80.7
+    },
+    {
+      "productId": 630696,
+      "setCode": "SV10.5",
+      "setName": "Black Bolt & White Flare",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "White Flare Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/630696_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/630696/pokemon-sv-white-flare-white-flare-booster-bundle",
+      "soldMarketPrice": 93.68,
+      "lowSalePrice": 73,
+      "midPrice": 95.48
+    },
+    {
+      "productId": 528039,
+      "setCode": "SV04.5",
+      "setName": "Paldean Fates",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Paldean Fates Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/528039_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/528039/pokemon-sv-paldean-fates-paldean-fates-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 535.18,
+      "lowSalePrice": 550,
+      "midPrice": 650.99
+    },
+    {
+      "productId": 528040,
+      "setCode": "SV04.5",
+      "setName": "Paldean Fates",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Paldean Fates Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/528040_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/528040/pokemon-sv-paldean-fates-paldean-fates-elite-trainer-box",
+      "soldMarketPrice": 420.85,
+      "lowSalePrice": 438.35,
+      "midPrice": 587.95
+    },
+    {
+      "productId": 528771,
+      "setCode": "SV04.5",
+      "setName": "Paldean Fates",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Paldean Fates Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/528771_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/528771/pokemon-sv-paldean-fates-paldean-fates-booster-bundle",
+      "soldMarketPrice": 183.45,
+      "lowSalePrice": 160,
+      "midPrice": 194.87
+    },
+    {
+      "productId": 543844,
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Twilight Masquerade Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543844_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543844/pokemon-sv06-twilight-masquerade-twilight-masquerade-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 176.93,
+      "lowSalePrice": 163,
+      "midPrice": 216.16
+    },
+    {
+      "productId": 543845,
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Twilight Masquerade Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543845_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543845/pokemon-sv06-twilight-masquerade-twilight-masquerade-elite-trainer-box",
+      "soldMarketPrice": 112.07,
+      "lowSalePrice": 108.31,
+      "midPrice": 125
+    },
+    {
+      "productId": 543846,
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Twilight Masquerade Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543846_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543846/pokemon-sv06-twilight-masquerade-twilight-masquerade-booster-box",
+      "soldMarketPrice": 353.33,
+      "lowSalePrice": 329,
+      "midPrice": 399.99
+    },
+    {
+      "productId": 543852,
+      "setCode": "SV06",
+      "setName": "Twilight Masquerade",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Twilight Masquerade Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/543852_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/543852/pokemon-sv06-twilight-masquerade-twilight-masquerade-booster-bundle",
+      "soldMarketPrice": 83.69,
+      "lowSalePrice": 73.95,
+      "midPrice": 88
+    },
+    {
+      "productId": 644279,
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Mega Evolution Elite Trainer Box [Mega Gardevoir]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644279_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644279/pokemon-me01-mega-evolution-mega-evolution-elite-trainer-box-mega-gardevoir",
+      "soldMarketPrice": 116.03,
+      "lowSalePrice": 104.99,
+      "midPrice": 139.99
+    },
+    {
+      "productId": 644282,
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Lucario]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644282_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644282/pokemon-me01-mega-evolution-mega-evolution-pokemon-center-elite-trainer-box-exclusive-mega-lucario",
+      "soldMarketPrice": 193.05,
+      "lowSalePrice": 180,
+      "midPrice": 230
+    },
+    {
+      "productId": 644298,
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Mega Evolution Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644298_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644298/pokemon-me01-mega-evolution-mega-evolution-booster-box",
+      "soldMarketPrice": 299.88,
+      "lowSalePrice": 293.99,
+      "midPrice": 335.94
+    },
+    {
+      "productId": 644300,
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Mega Evolution Enhanced Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644300_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644300/pokemon-me01-mega-evolution-mega-evolution-enhanced-booster-box",
+      "soldMarketPrice": 277.41,
+      "lowSalePrice": 273,
+      "midPrice": 329.99
+    },
+    {
+      "productId": 644362,
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Mega Evolution Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/644362_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/644362/pokemon-me01-mega-evolution-mega-evolution-booster-bundle",
+      "soldMarketPrice": 67.14,
+      "lowSalePrice": 62.42,
+      "midPrice": 76.3
+    },
+    {
+      "productId": 648394,
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "STANDARD_ETB",
+      "productName": "Mega Evolution Elite Trainer Box [Mega Lucario]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/648394_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/648394/pokemon-me01-mega-evolution-mega-evolution-elite-trainer-box-mega-lucario",
+      "soldMarketPrice": 114.37,
+      "lowSalePrice": 112.5,
+      "midPrice": 144.99
+    },
+    {
+      "productId": 648415,
+      "setCode": "ME01",
+      "setName": "Mega Evolution",
+      "setTier": "A",
+      "formatId": "PC_ETB",
+      "productName": "Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/648415_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/648415/pokemon-me01-mega-evolution-mega-evolution-pokemon-center-elite-trainer-box-exclusive-mega-gardevoir",
+      "soldMarketPrice": 195.83,
+      "lowSalePrice": 180,
+      "midPrice": 229.5
+    },
+    {
+      "productId": 692939,
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Pitch Black Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692939_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692939/pokemon-me05-pitch-black-pitch-black-booster-box",
+      "soldMarketPrice": 182.62,
+      "lowSalePrice": 174.02,
+      "midPrice": 207.94
+    },
+    {
+      "productId": 692942,
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Pitch Black Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692942_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692942/pokemon-me05-pitch-black-pitch-black-booster-bundle",
+      "soldMarketPrice": 35.7,
+      "lowSalePrice": 24,
+      "midPrice": 43.98
+    },
+    {
+      "productId": 692947,
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "productName": "Pitch Black Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692947_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692947/pokemon-me05-pitch-black-pitch-black-elite-trainer-box",
+      "soldMarketPrice": 77.44,
+      "lowSalePrice": 55,
+      "midPrice": 90
+    },
+    {
+      "productId": 692949,
+      "setCode": "ME05",
+      "setName": "Pitch Black",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "productName": "Pitch Black Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692949_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/692949/pokemon-me05-pitch-black-pitch-black-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 109.81,
+      "lowSalePrice": 99,
+      "midPrice": 142.48
+    },
+    {
+      "productId": 684444,
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Chaos Rising Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684444_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684444/pokemon-me04-chaos-rising-chaos-rising-booster-box",
+      "soldMarketPrice": 172.76,
+      "lowSalePrice": 161.99,
+      "midPrice": 202.99
+    },
+    {
+      "productId": 684450,
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "productName": "Chaos Rising Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684450_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684450/pokemon-me04-chaos-rising-chaos-rising-elite-trainer-box",
+      "soldMarketPrice": 76.55,
+      "lowSalePrice": 52,
+      "midPrice": 84.99
+    },
+    {
+      "productId": 684452,
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "productName": "Chaos Rising Pokemon Center Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684452_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684452/pokemon-me04-chaos-rising-chaos-rising-pokemon-center-elite-trainer-box",
+      "soldMarketPrice": 115.8,
+      "lowSalePrice": 100,
+      "midPrice": 139.97
+    },
+    {
+      "productId": 684456,
+      "setCode": "ME04",
+      "setName": "Chaos Rising",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Chaos Rising Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684456_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/684456/pokemon-me04-chaos-rising-chaos-rising-booster-bundle",
+      "soldMarketPrice": 36.3,
+      "lowSalePrice": 23,
+      "midPrice": 43
+    },
+    {
+      "productId": 610929,
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "productName": "Journey Together Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610929_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610929/pokemon-sv09-journey-together-journey-together-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 172.14,
+      "lowSalePrice": 172.44,
+      "midPrice": 220
+    },
+    {
+      "productId": 610930,
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "productName": "Journey Together Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610930_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610930/pokemon-sv09-journey-together-journey-together-elite-trainer-box",
+      "soldMarketPrice": 136.01,
+      "lowSalePrice": 125,
+      "midPrice": 151.99
+    },
+    {
+      "productId": 610931,
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Journey Together Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610931_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610931/pokemon-sv09-journey-together-journey-together-booster-box",
+      "soldMarketPrice": 198.77,
+      "lowSalePrice": 179.99,
+      "midPrice": 270
+    },
+    {
+      "productId": 610953,
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Journey Together Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610953_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/610953/pokemon-sv09-journey-together-journey-together-booster-bundle",
+      "soldMarketPrice": 47.04,
+      "lowSalePrice": 39.94,
+      "midPrice": 50
+    },
+    {
+      "productId": 623628,
+      "setCode": "SV09",
+      "setName": "Journey Together",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Journey Together Enhanced Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/623628_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/623628/pokemon-sv09-journey-together-journey-together-enhanced-booster-box",
+      "soldMarketPrice": 222.53,
+      "lowSalePrice": 213.9,
+      "midPrice": 279.93
+    },
+    {
+      "productId": 493973,
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "PC_ETB",
+      "productName": "Paldea Evolved Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/493973_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/493973/pokemon-sv02-paldea-evolved-paldea-evolved-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 538.84,
+      "lowSalePrice": 515,
+      "midPrice": 598.09
+    },
+    {
+      "productId": 493974,
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "STANDARD_ETB",
+      "productName": "Paldea Evolved Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/493974_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/493974/pokemon-sv02-paldea-evolved-paldea-evolved-elite-trainer-box",
+      "soldMarketPrice": 205.18,
+      "lowSalePrice": 200,
+      "midPrice": 249.99
+    },
+    {
+      "productId": 493975,
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Paldea Evolved Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/493975_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/493975/pokemon-sv02-paldea-evolved-paldea-evolved-booster-box",
+      "soldMarketPrice": 472.26,
+      "lowSalePrice": 466.99,
+      "midPrice": 568.23
+    },
+    {
+      "productId": 496914,
+      "setCode": "SV02",
+      "setName": "Paldea Evolved",
+      "setTier": "B",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Paldea Evolved Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/496914_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/496914/pokemon-sv02-paldea-evolved-paldea-evolved-booster-bundle",
+      "soldMarketPrice": 123.17,
+      "lowSalePrice": 121.99,
+      "midPrice": 135.97
+    },
+    {
+      "productId": 672394,
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Perfect Order Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672394_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672394/pokemon-me03-perfect-order-perfect-order-booster-box",
+      "soldMarketPrice": 167.95,
+      "lowSalePrice": 163.98,
+      "midPrice": 216.72
+    },
+    {
+      "productId": 672396,
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Perfect Order Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672396_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672396/pokemon-me03-perfect-order-perfect-order-booster-bundle",
+      "soldMarketPrice": 33.62,
+      "lowSalePrice": 24.99,
+      "midPrice": 40
+    },
+    {
+      "productId": 672401,
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Perfect Order Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672401_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672401/pokemon-me03-perfect-order-perfect-order-elite-trainer-box",
+      "soldMarketPrice": 63.79,
+      "lowSalePrice": 48,
+      "midPrice": 76.09
+    },
+    {
+      "productId": 672404,
+      "setCode": "ME03",
+      "setName": "Perfect Order",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Perfect Order Pokemon Center Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672404_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/672404/pokemon-me03-perfect-order-perfect-order-pokemon-center-elite-trainer-box",
+      "soldMarketPrice": 105.63,
+      "lowSalePrice": 95,
+      "midPrice": 125
+    },
+    {
+      "productId": 532845,
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Temporal Forces Elite Trainer Box [Walking Wake]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/532845_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/532845/pokemon-sv05-temporal-forces-temporal-forces-elite-trainer-box-walking-wake",
+      "soldMarketPrice": 141.95,
+      "lowSalePrice": 158.98,
+      "midPrice": 199.99
+    },
+    {
+      "productId": 532848,
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Temporal Forces Elite Trainer Box [Iron Leaves ex]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/532848_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/532848/pokemon-sv05-temporal-forces-temporal-forces-elite-trainer-box-iron-leaves-ex",
+      "soldMarketPrice": 134.11,
+      "lowSalePrice": 124.59,
+      "midPrice": 170
+    },
+    {
+      "productId": 532853,
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Iron Leaves]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/532853_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/532853/pokemon-sv05-temporal-forces-temporal-forces-pokemon-center-elite-trainer-box-exclusive-iron-leaves",
+      "soldMarketPrice": 198.29,
+      "lowSalePrice": 190,
+      "midPrice": 219.99
+    },
+    {
+      "productId": 536225,
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Temporal Forces Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/536225_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/536225/pokemon-sv05-temporal-forces-temporal-forces-booster-box",
+      "soldMarketPrice": 330.03,
+      "lowSalePrice": 329.99,
+      "midPrice": 399.99
+    },
+    {
+      "productId": 538775,
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Walking Wake]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/538775_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/538775/pokemon-sv05-temporal-forces-temporal-forces-pokemon-center-elite-trainer-box-exclusive-walking-wake",
+      "soldMarketPrice": 211.93,
+      "lowSalePrice": 199.72,
+      "midPrice": 229.95
+    },
+    {
+      "productId": 541017,
+      "setCode": "SV05",
+      "setName": "Temporal Forces",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Temporal Forces Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/541017_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/541017/pokemon-sv05-temporal-forces-temporal-forces-booster-bundle",
+      "soldMarketPrice": 89.64,
+      "lowSalePrice": 115,
+      "midPrice": 117.5
+    },
+    {
+      "productId": 557340,
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Stellar Crown Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/557340_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/557340/pokemon-sv07-stellar-crown-stellar-crown-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 159.58,
+      "lowSalePrice": 175.36,
+      "midPrice": 203.15
+    },
+    {
+      "productId": 557345,
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Stellar Crown Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/557345_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/557345/pokemon-sv07-stellar-crown-stellar-crown-booster-bundle",
+      "soldMarketPrice": 74.94,
+      "lowSalePrice": 73.49,
+      "midPrice": 94.92
+    },
+    {
+      "productId": 557350,
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Stellar Crown Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/557350_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/557350/pokemon-sv07-stellar-crown-stellar-crown-elite-trainer-box",
+      "soldMarketPrice": 152.3,
+      "lowSalePrice": 144.99,
+      "midPrice": 167.8
+    },
+    {
+      "productId": 557354,
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Stellar Crown Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/557354_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/557354/pokemon-sv07-stellar-crown-stellar-crown-booster-box",
+      "soldMarketPrice": 300.19,
+      "lowSalePrice": 297,
+      "midPrice": 364.35
+    },
+    {
+      "productId": 732728,
+      "setCode": "SV07",
+      "setName": "Stellar Crown",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Stellar Crown Booster Bundle (Retail)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/732728_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/732728/pokemon-sv07-stellar-crown-stellar-crown-booster-bundle-retail",
+      "soldMarketPrice": 73,
+      "lowSalePrice": 69.99,
+      "midPrice": 94.9
+    },
+    {
+      "productId": 512801,
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Iron Valiant]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512801_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512801/pokemon-sv04-paradox-rift-paradox-rift-pokemon-center-elite-trainer-box-exclusive-iron-valiant",
+      "soldMarketPrice": 172.79,
+      "lowSalePrice": 182.99,
+      "midPrice": 200
+    },
+    {
+      "productId": 512809,
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Roaring Moon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512809_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512809/pokemon-sv04-paradox-rift-paradox-rift-pokemon-center-elite-trainer-box-exclusive-roaring-moon",
+      "soldMarketPrice": 193.7,
+      "lowSalePrice": 190,
+      "midPrice": 232.86
+    },
+    {
+      "productId": 512813,
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Paradox Rift Elite Trainer Box [Iron Valiant]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512813_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512813/pokemon-sv04-paradox-rift-paradox-rift-elite-trainer-box-iron-valiant",
+      "soldMarketPrice": 134.95,
+      "lowSalePrice": 134.39,
+      "midPrice": 160.14
+    },
+    {
+      "productId": 512815,
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Paradox Rift Elite Trainer Box [Roaring Moon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512815_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512815/pokemon-sv04-paradox-rift-paradox-rift-elite-trainer-box-roaring-moon",
+      "soldMarketPrice": 143.22,
+      "lowSalePrice": 160.42,
+      "midPrice": 199.42
+    },
+    {
+      "productId": 512820,
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Paradox Rift Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512820_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512820/pokemon-sv04-paradox-rift-paradox-rift-booster-bundle",
+      "soldMarketPrice": 102.42,
+      "lowSalePrice": 110.85,
+      "midPrice": 113.95
+    },
+    {
+      "productId": 512821,
+      "setCode": "SV04",
+      "setName": "Paradox Rift",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Paradox Rift Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/512821_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/512821/pokemon-sv04-paradox-rift-paradox-rift-booster-box",
+      "soldMarketPrice": 280.25,
+      "lowSalePrice": 267.99,
+      "midPrice": 329.99
+    },
+    {
+      "productId": 552998,
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552998_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/552998/pokemon-sv-shrouded-fable-shrouded-fable-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 143.47,
+      "lowSalePrice": 142.74,
+      "midPrice": 199.69
+    },
+    {
+      "productId": 552999,
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Shrouded Fable Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/552999_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/552999/pokemon-sv-shrouded-fable-shrouded-fable-elite-trainer-box",
+      "soldMarketPrice": 112.84,
+      "lowSalePrice": 110,
+      "midPrice": 129.39
+    },
+    {
+      "productId": 553000,
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Kingambit Illustration Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/553000_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/553000/pokemon-sv-shrouded-fable-kingambit-illustration-collection",
+      "soldMarketPrice": 46.35,
+      "lowSalePrice": 44.77,
+      "midPrice": 58.48
+    },
+    {
+      "productId": 553001,
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Kingdra ex Special Illustration Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/553001_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/553001/pokemon-sv-shrouded-fable-kingdra-ex-special-illustration-collection",
+      "soldMarketPrice": 172.72,
+      "lowSalePrice": 164.7,
+      "midPrice": 180
+    },
+    {
+      "productId": 553002,
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "COLLECTION_BOX",
+      "productName": "Greninja ex Special Illustration Collection",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/553002_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/553002/pokemon-sv-shrouded-fable-greninja-ex-special-illustration-collection",
+      "soldMarketPrice": 186.38,
+      "lowSalePrice": 176.7,
+      "midPrice": 244.98
+    },
+    {
+      "productId": 553031,
+      "setCode": "SV06.5",
+      "setName": "Shrouded Fable",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Shrouded Fable Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/553031_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/553031/pokemon-sv-shrouded-fable-shrouded-fable-booster-bundle",
+      "soldMarketPrice": 49.53,
+      "lowSalePrice": 43.5,
+      "midPrice": 59.99
+    },
+    {
+      "productId": 501257,
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Obsidian Flames Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501257_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501257/pokemon-sv03-obsidian-flames-obsidian-flames-booster-box",
+      "soldMarketPrice": 378.16,
+      "lowSalePrice": 389,
+      "midPrice": 449.9
+    },
+    {
+      "productId": 501263,
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Obsidian Flames Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501263_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501263/pokemon-sv03-obsidian-flames-obsidian-flames-booster-bundle",
+      "soldMarketPrice": 120.83,
+      "lowSalePrice": 111.99,
+      "midPrice": 125
+    },
+    {
+      "productId": 501264,
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Obsidian Flames Elite Trainer Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501264_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501264/pokemon-sv03-obsidian-flames-obsidian-flames-elite-trainer-box",
+      "soldMarketPrice": 262.25,
+      "lowSalePrice": 270,
+      "midPrice": 314.93
+    },
+    {
+      "productId": 501266,
+      "setCode": "SV03",
+      "setName": "Obsidian Flames",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Obsidian Flames Pokemon Center Elite Trainer Box (Exclusive)",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/501266_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/501266/pokemon-sv03-obsidian-flames-obsidian-flames-pokemon-center-elite-trainer-box-exclusive",
+      "soldMarketPrice": 635.96,
+      "lowSalePrice": 620,
+      "midPrice": 872.5
+    },
+    {
+      "productId": 476452,
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "BOOSTER_BOX",
+      "productName": "Scarlet & Violet Booster Box",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/476452_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/476452/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-booster-box",
+      "soldMarketPrice": 299.93,
+      "lowSalePrice": 298.98,
+      "midPrice": 350
+    },
+    {
+      "productId": 478258,
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "BOOSTER_BUNDLE",
+      "productName": "Scarlet & Violet Booster Bundle",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478258_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478258/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-booster-bundle",
+      "soldMarketPrice": 98.41,
+      "lowSalePrice": 99.31,
+      "midPrice": 126.14
+    },
+    {
+      "productId": 478335,
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Scarlet & Violet Elite Trainer Box [Koraidon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478335_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478335/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-elite-trainer-box-koraidon",
+      "soldMarketPrice": 145.91,
+      "lowSalePrice": 139.23,
+      "midPrice": 164.99
+    },
+    {
+      "productId": 478336,
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "STANDARD_ETB",
+      "productName": "Scarlet & Violet Elite Trainer Box [Miraidon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478336_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478336/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-elite-trainer-box-miraidon",
+      "soldMarketPrice": 146.95,
+      "lowSalePrice": 139.99,
+      "midPrice": 179.99
+    },
+    {
+      "productId": 478756,
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Miraidon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478756_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478756/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-pokemon-center-elite-trainer-box-exclusive-miraidon",
+      "soldMarketPrice": 313.9,
+      "lowSalePrice": 300,
+      "midPrice": 376.68
+    },
+    {
+      "productId": 478758,
+      "setCode": "SV01",
+      "setName": "Scarlet & Violet Base",
+      "setTier": "C",
+      "formatId": "PC_ETB",
+      "productName": "Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Koraidon]",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/478758_200w.jpg",
+      "tcgUrl": "https://www.tcgplayer.com/product/478758/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-pokemon-center-elite-trainer-box-exclusive-koraidon",
+      "soldMarketPrice": 281.5,
+      "lowSalePrice": 274,
+      "midPrice": 295.95
+    }
+  ]
+}

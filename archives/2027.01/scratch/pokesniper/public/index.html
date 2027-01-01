@@ -37,7 +37,12 @@
     </div>
 
     <nav class="header-nav" aria-label="Primary Views">
-      <button class="nav-tab active" data-tab="tiers" id="tab-btn-tiers">
+      <button class="nav-tab active" data-tab="margins" id="tab-btn-margins">
+        <i class="fa-solid fa-scale-balanced"></i>
+        <span>MSRP × SOLD Margins</span>
+        <span class="nav-badge mono" id="badge-margins-count">0</span>
+      </button>
+      <button class="nav-tab" data-tab="tiers" id="tab-btn-tiers">
         <i class="fa-solid fa-ranking-star"></i>
         <span>Desirability Tier List</span>
         <span class="nav-badge mono" id="badge-tier-radar">0</span>
@@ -46,6 +51,11 @@
         <i class="fa-solid fa-crosshairs"></i>
         <span>Snipedex Grid</span>
         <span class="nav-badge mono" id="badge-grid-radar">0</span>
+      </button>
+      <button class="nav-tab" data-tab="sold" id="tab-btn-sold">
+        <i class="fa-solid fa-gavel"></i>
+        <span>eBay Recent Sales</span>
+        <span class="nav-badge nav-badge-muted mono" id="badge-sold-count">0</span>
       </button>
       <button class="nav-tab" data-tab="hunt" id="tab-btn-hunt">
         <i class="fa-solid fa-bolt"></i>
@@ -111,8 +121,86 @@
       </div>
     </section>
 
+    <!-- ==================== TAB 0: CLOSEST MARGINS TO EBAY SOLD (CLOSEST-TO-MSRP FIRST) ==================== -->
+    <section id="view-margins" class="tab-view active">
+      <div class="info-banner">
+        <div class="info-banner-left">
+          <i class="fa-solid fa-scale-balanced text-teal"></i>
+          <div>
+            <strong>Closest Margins to eBay SOLD — Ranked Closest-to-MSRP First:</strong>
+            Filters live sealed boxes across <strong>eBay, Depop, Mercari, and Poshmark</strong> that trade below or right beside verified <strong>eBay SOLD clearing prices</strong>, and moves items <strong>under/closest to Official MSRP straight to the top</strong> to minimize downside risk.
+          </div>
+        </div>
+        <div class="scan-timestamp mono" id="margins-summary-pill">Loading...</div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-solid fa-arrow-up-wide-short text-green"></i> MSRP-First × eBay SOLD Margin Leaderboard</h2>
+            <p class="muted">Sub-MSRP and lowest markup over MSRP are pinned to the top. Every row links directly to the product sales page and recent eBay SOLD history.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <select id="margins-mkt-filter" class="filter-select" aria-label="Marketplace Filter">
+              <option value="ALL">All 4 Marketplaces</option>
+              <option value="eBay US">eBay US</option>
+              <option value="Depop">Depop</option>
+              <option value="Mercari">Mercari</option>
+              <option value="Poshmark">Poshmark</option>
+            </select>
+            <select id="margins-window-filter" class="filter-select" aria-label="Margin Window vs SOLD">
+              <option value="6" selected>Margin: ≤ +6% of eBay SOLD (Default)</option>
+              <option value="0">Strictly ≤ eBay SOLD Only (≤ 0%)</option>
+              <option value="3">Razor-Close: ≤ +3% of eBay SOLD</option>
+              <option value="12">Offer Range: ≤ +12% of eBay SOLD</option>
+            </select>
+            <select id="margins-sort-mode" class="filter-select" aria-label="Ranking Order">
+              <option value="msrp-closest" selected>Rank: Closest to MSRP First (Top)</option>
+              <option value="sold-tightest">Rank: Closest Margin to eBay SOLD (|Δ%|)</option>
+              <option value="sold-deepest">Rank: Biggest % Below eBay SOLD</option>
+              <option value="pack-asc">Rank: Lowest $/Pack</option>
+            </select>
+            <input type="text" id="margins-search" class="compact-search" placeholder="Filter set or box..." />
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="tier-table" id="margins-leaderboard-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Market &amp; Set</th>
+                <th>Sealed Listing (Direct Link)</th>
+                <th>Official MSRP</th>
+                <th>Proximity to MSRP</th>
+                <th>Landed Cost</th>
+                <th>eBay SOLD Avg &amp; Margin</th>
+                <th class="text-right">1-Click Action</th>
+              </tr>
+            </thead>
+            <tbody id="margins-leaderboard-tbody">
+              <!-- Populated by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== TAB 1: DESIRABILITY TIER LIST ==================== -->
-    <section id="view-tiers" class="tab-view active">
+    <section id="view-tiers" class="tab-view">
+      <!-- Top Compact Spotlight inside Tier List too -->
+      <div class="panel" id="tier-top-msrp-spotlight">
+        <div class="panel-header" style="margin-bottom:10px;">
+          <div>
+            <h2><i class="fa-solid fa-trophy text-green"></i> Top Closest-to-MSRP Deals Beating / Matching eBay SOLD</h2>
+            <p class="muted">Quick top-6 snapshot of tightest MSRP + eBay SOLD margin picks across all 4 marketplaces.</p>
+          </div>
+          <button class="btn btn-sm btn-secondary" id="btn-jump-full-margins">
+            Open Full MSRP × SOLD Margin Board →
+          </button>
+        </div>
+        <div id="spotlight-cards-row" class="spotlight-mini-grid"></div>
+      </div>
       <div class="info-banner">
         <div class="info-banner-left">
           <i class="fa-solid fa-shield-halved text-teal"></i>
@@ -252,6 +340,46 @@
       <!-- Snipedex Product Cards Grid -->
       <div id="radar-grid" class="snipe-grid">
         <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2.5: EBAY RECENT SALES & COMPLETED COMPS ==================== -->
+    <section id="view-sold" class="tab-view">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2><i class="fa-solid fa-gavel text-teal"></i> eBay Recent Sales &amp; Completed Comps Benchmark</h2>
+            <p class="muted">Every Depop, Poshmark, and Mercari listing is strictly gated against <strong>Completed-Sales Clearing Prices</strong> and the <strong>Lowest Live eBay US Delivered Price</strong>. Listings priced above completed sales are demoted or flagged <em>Offer Required</em>.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <select id="sold-tier-filter" class="filter-select">
+              <option value="ALL">All Tiers (S–C)</option>
+              <option value="S">S-Tier</option>
+              <option value="A">A-Tier</option>
+              <option value="B">B-Tier</option>
+              <option value="C">C-Tier</option>
+            </select>
+            <input type="text" id="sold-search" class="compact-search" placeholder="Search set or box format..." />
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="tier-table" id="sold-comps-table">
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Set &amp; Sealed Box</th>
+                <th>MSRP</th>
+                <th>Completed SOLD Avg</th>
+                <th>Lowest Live eBay BIN</th>
+                <th>Depop / Poshmark / Mercari Check</th>
+                <th class="text-right">eBay Recent Sales</th>
+              </tr>
+            </thead>
+            <tbody id="sold-comps-tbody">
+              <!-- Populated by app.js -->
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
