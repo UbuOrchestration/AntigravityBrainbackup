@@ -161,6 +161,42 @@ body {
   color: #f0f6fc;
 }
 
+.header-search-pill {
+  min-width: 215px;
+  padding: 0.32rem 0.65rem;
+  background: rgba(8, 13, 24, 0.92);
+  border-color: rgba(0, 245, 212, 0.28);
+}
+
+.header-search-pill input {
+  background: transparent;
+  border: none;
+  color: var(--color-text-main);
+  font-family: var(--font-main);
+  font-size: 0.8rem;
+  outline: none;
+  width: 170px;
+}
+
+.header-search-pill input::placeholder {
+  color: var(--color-text-dim);
+}
+
+.clear-search-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-dim);
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.clear-search-btn:hover {
+  color: var(--color-primary);
+}
+
 .sub-select {
   border-left: 1px solid rgba(255, 255, 255, 0.12) !important;
   padding-left: 0.4rem;

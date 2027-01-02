@@ -179,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const gapBasis = $('filter-gap-basis').value; // 'fmv' or 'ask'
     const minDom = Number($('filter-min-dom').value);
     const sort = $('filter-sort').value;
-    const q = ($('search-input').value || '').trim().toLowerCase();
+    const q = ($('header-search-input')?.value || $('search-input')?.value || '').trim().toLowerCase();
 
     let list = state.properties.filter(p => {
       const c = p.computed;
@@ -210,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (state.new72Only && !isAddedWithin72h(p)) return false;
       if (state.interestedOnly) {
         if (!p.interested) return false;
-      } else if (!state.new72Only) {
+      } else if (!state.new72Only && !q) {
         if (batch !== 'ALL' && batch !== 'PASSED' && pBatch !== batch) return false;
       }
       const propArea = (p.area || p.city || '').trim();
@@ -1306,7 +1306,15 @@ document.addEventListener('DOMContentLoaded', () => {
   function initEventListeners() {
     ['filter-batch', 'filter-fha-status', 'filter-type', 'filter-era', 'filter-max-monthly', 'filter-max-gap', 'filter-gap-basis', 'filter-min-dom', 'filter-sort']
       .forEach(id => $(id)?.addEventListener('change', renderDashboard));
-    $('search-input').addEventListener('input', renderDashboard);
+    const syncSearch = (val) => {
+      if ($('header-search-input') && $('header-search-input').value !== val) $('header-search-input').value = val;
+      if ($('search-input') && $('search-input').value !== val) $('search-input').value = val;
+      $('btn-clear-search')?.classList.toggle('hidden', !val.trim());
+      renderDashboard();
+    };
+    $('header-search-input')?.addEventListener('input', (e) => syncSearch(e.target.value));
+    $('search-input')?.addEventListener('input', (e) => syncSearch(e.target.value));
+    $('btn-clear-search')?.addEventListener('click', () => syncSearch(''));
 
     // Multi-select Target Areas dropdown toggle & quick actions
     const areaWrap = $('area-dropdown-wrap');
@@ -1441,7 +1449,9 @@ document.addEventListener('DOMContentLoaded', () => {
     $('filter-gap-basis').value = 'fmv';
     $('filter-min-dom').value = '0';
     $('filter-sort').value = 'verified_first';
+    if ($('header-search-input')) $('header-search-input').value = '';
     $('search-input').value = '';
+    $('btn-clear-search')?.classList.add('hidden');
     renderDashboard();
   }
 });

@@ -40,6 +40,14 @@
 
     <!-- Compact Live Filter Controls -->
     <div class="header-filters">
+      <div class="filter-pill header-search-pill">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="header-search-input" placeholder="Search address, city, ZIP..." aria-label="Search address">
+        <button type="button" id="btn-clear-search" class="clear-search-btn hidden" title="Clear search" aria-label="Clear search">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
       <div class="filter-pill">
         <i class="fa-solid fa-layer-group"></i>
         <select id="filter-batch" aria-label="Running List">

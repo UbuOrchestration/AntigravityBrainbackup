@@ -194,7 +194,7 @@
     "lng": -81.324987,
     "propertyType": "Single Family",
     "isShortSale": false,
-    "interested": false,
+    "interested": true,
     "askingPrice": 425000,
     "beds": 3,
     "baths": 2,
@@ -275,7 +275,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2027-01-01",
+    "lastChecked": "2027-01-02",
     "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$387,219) @ 4.95% vs Conservative FMV ($370,626) = $0 gap (FHA Likely (Verify Clerk)).",
     "addedAt": "2027-01-01T16:00:00.000Z"
   },
@@ -1897,7 +1897,7 @@
     "county": "Polk",
     "propertyType": "Single Family",
     "isShortSale": false,
-    "interested": false,
+    "interested": true,
     "askingPrice": 286900,
     "beds": 3,
     "baths": 2,
@@ -1962,7 +1962,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-02",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-27)! Fits strict <=$40k gap & <=$350k single-income criteria (FHA Likely (Verify Clerk)). Verify exact FHA terms & listing agent contact.",
     "locationMetrics": {
       "schoolDistrict": {
@@ -3542,7 +3542,7 @@
     "county": "Polk",
     "propertyType": "Single Family",
     "isShortSale": false,
-    "interested": false,
+    "interested": true,
     "askingPrice": 299000,
     "beds": 3,
     "baths": 2,
@@ -3608,7 +3608,7 @@
       }
     ],
     "status": "New Lead",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-02",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$230,026 @ 6.75% vs Conservative FMV $223,081 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Svetlana Hardwick (865) 712-7723.",
     "lat": 27.950631,
     "lng": -81.694127,
@@ -12450,165 +12450,6 @@
     "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
-    "id": "prop-2559-sedge-grass-way",
-    "address": "2559 Sedge Grass Way",
-    "city": "Orlando",
-    "area": "Lake Nona",
-    "state": "FL",
-    "zip": "32824",
-    "county": "Orange",
-    "propertyType": "Townhome",
-    "isShortSale": false,
-    "interested": true,
-    "askingPrice": 338900,
-    "beds": 3,
-    "baths": 2.5,
-    "sqft": 1571,
-    "yearBuilt": 2019,
-    "dom": 135,
-    "hoaMonthly": 201,
-    "mlsId": "O6433958",
-    "listingUrl": "https://www.redfin.com/FL/Orlando/2559-Sedge-Grass-Way-32824/home/160593560",
-    "photoUrl": "https://ssl.cdn-redfin.com/photo/118/mbphoto/958/genMid.O6433958_0.jpg",
-    "apn": "302418759000820",
-    "altKey": "302418759000820",
-    "assessorUrl": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/302418759000820",
-    "ownerName": "JAMES DAVID HACKLER AND KHANITTHA PAKKARATO LIVING TRUST",
-    "ownerMailingAddress": "3375 HIELD RD, MELBOURNE, FL, 32904",
-    "homesteaded": false,
-    "realtorName": "Christopher Coburn, LLC",
-    "realtorBrokerage": "eXp Realty",
-    "realtorPhone": "(407) 373-3926",
-    "purchaseDate": "2025-09-29",
-    "purchasePrice": 337000,
-    "loanType": "FHA",
-    "fhaStatus": "MLS Assumable (Verify FHA)",
-    "verifiedInterestRate": 4.125,
-    "annualTax": 4859,
-    "comps": [
-      {
-        "address": "12432 TURTLE GRASS DR",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1685,
-        "yearBuilt": 2019,
-        "salePrice": 330000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 196
-      },
-      {
-        "address": "12055 SCRUB PALM LN",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2.5,
-        "sqft": 1685,
-        "yearBuilt": 2019,
-        "salePrice": 342000,
-        "saleDate": "2026-11",
-        "pricePerSqft": 203
-      },
-      {
-        "address": "747 IOWA WOODS CIR E",
-        "city": "Orlando",
-        "beds": 3,
-        "baths": 2,
-        "sqft": 1488,
-        "yearBuilt": 1984,
-        "salePrice": 275000,
-        "saleDate": "2026-10",
-        "pricePerSqft": 185
-      },
-      {
-        "address": "12444 TURTLE GRASS DR",
-        "city": "Orlando",
-        "beds": 4,
-        "baths": 2.5,
-        "sqft": 1912,
-        "yearBuilt": 2019,
-        "salePrice": 390000,
-        "saleDate": "2026-10",
-        "pricePerSqft": 204
-      }
-    ],
-    "locationMetrics": {
-      "schoolDistrict": {
-        "district": "Orange County Public Schools (OCPS)",
-        "districtGrade": "B",
-        "districtNote": "South Lake Nona / Meadow Woods (32824) corridor — near SR-417 & Medical City",
-        "schools": [
-          {
-            "level": "Elem",
-            "name": "Wyndham Lakes / Meadow Woods Elem",
-            "rating": "6/10"
-          },
-          {
-            "level": "Mid",
-            "name": "South Creek / Meadow Woods Mid",
-            "rating": "5/10"
-          },
-          {
-            "level": "High",
-            "name": "Cypress Creek / Lake Nona High",
-            "rating": "6/10"
-          }
-        ]
-      },
-      "lifestyle": {
-        "rating": 8.6,
-        "grade": "A-",
-        "summary": "South Lake Nona / Sedge Grass (32824) — Conservation-backing townhome with 4.125% assumable mortgage",
-        "amenities": [
-          "4.125% Assumable Rate in MLS",
-          "No Rear Neighbors (Conservation)",
-          "119 DOM Negotiation Leverage",
-          "SR-417 & Lake Nona Medical City"
-        ]
-      },
-      "highways": [
-        {
-          "name": "SR-417",
-          "exit": "Central FL GreeneWay · Exit 17 Boggy Creek Rd",
-          "distanceMi": 5.5,
-          "driveMins": 13
-        },
-        {
-          "name": "Florida's Turnpike",
-          "exit": "Exit 249 · Osceola Pkwy",
-          "distanceMi": 5.7,
-          "driveMins": 14
-        }
-      ],
-      "groceries": [
-        {
-          "name": "ALDI",
-          "detail": "13824 Landstar Blvd",
-          "distanceMi": 3,
-          "driveMins": 8
-        },
-        {
-          "name": "Publix at Meadow Woods",
-          "detail": "13850 Landstar Blvd",
-          "distanceMi": 7.8,
-          "driveMins": 14
-        },
-        {
-          "name": "Publix at Lake Nona Plaza",
-          "detail": "13900 Narcoossee Rd",
-          "distanceMi": 10.9,
-          "driveMins": 19
-        }
-      ]
-    },
-    "status": "Verifying FHA Terms",
-    "lastChecked": "2026-12-31",
-    "notes": "MLS CONFIRMED 4.125% ASSUMABLE MORTGAGE + TINY ~$13K GAP (119 DOM)! Bought Sep 2025 @ $337k, asking $338.9k -> Est. Monthly ONLY ~$2,470/mo! Verify with Christopher Coburn whether the assumable loan is FHA (vs VA) and confirm exact balance!",
-    "batch": "Tabled Favorites",
-    "lat": 28.393509,
-    "lng": -81.350218,
-    "addedAt": "2026-12-24T16:00:00.000Z"
-  },
-  {
     "id": "prop-428-ruth-st",
     "address": "428 Ruth St",
     "city": "Longwood",
@@ -12911,7 +12752,7 @@
       ]
     },
     "status": "New Lead",
-    "lastChecked": "2027-01-01",
+    "lastChecked": "2027-01-02",
     "notes": "JUL 2020 ~2.85% COVID RATE (28 DOM)! Official OCPA deed: Jul 15, 2020 for $280,900, asking $340k -> Est. Monthly ONLY ~$2,057/mo (saves ~$915/mo!). Verify FHA via Orange Comptroller.",
     "batch": "Tabled Favorites",
     "lat": 28.545592,
