@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2027-01-01T12:30:31.699Z",
+  "fetchedAt": "2027-01-02T12:30:26.958Z",
   "window": {
-    "todayStr": "2027-01-01",
-    "endStr": "2027-01-04"
+    "todayStr": "2027-01-02",
+    "endStr": "2027-01-05"
   },
   "counts": {
     "EstateSales.NET": 9,
-    "YardSaleSearch": 18,
-    "GSALR (Orlando/Oviedo/WP)": 26,
+    "YardSaleSearch": 13,
+    "GSALR (Orlando/Oviedo/WP)": 44,
     "GarageSaleFinder": 0,
-    "YardSales.net": 11
+    "YardSales.net": 16
   },
   "listings": [
     {
@@ -27,11 +27,11 @@
       "description": "Happy New Year! Online only general auction with a focus on vinyl records, and other items. Local Pickup is offered BY APPOINTMENT. Combined shipping is encouraged...",
       "organizer": "World City Auctions",
       "photos": [
-        "https://p1.liveauctioneers.com/10529/443578/251372031_1_m.jpg?version=1798569881",
-        "https://p1.liveauctioneers.com/10529/443578/251372032_1_m.jpg?version=1798569881",
-        "https://p1.liveauctioneers.com/10529/443578/251372033_1_m.jpg?version=1798569882",
-        "https://p1.liveauctioneers.com/10529/443578/251372034_1_m.jpg?version=1798569882",
-        "https://p1.liveauctioneers.com/10529/443578/251372035_1_m.jpg?version=1798569882",
+        "https://p1.liveauctioneers.com/10529/443578/251372031_1_m.jpg?version=1798570188",
+        "https://p1.liveauctioneers.com/10529/443578/251372032_1_m.jpg?version=1798570188",
+        "https://p1.liveauctioneers.com/10529/443578/251372033_1_m.jpg?version=1798570188",
+        "https://p1.liveauctioneers.com/10529/443578/251372034_1_m.jpg?version=1798570188",
+        "https://p1.liveauctioneers.com/10529/443578/251372035_1_m.jpg?version=1798570188",
         "https://picturescdn.estatesales.net/orglogos/172550/639124035328968324.jpg"
       ]
     },
@@ -40,7 +40,7 @@
       "saleType": "Estate Sale",
       "title": "Hathaway Estate Sales - Orlando",
       "url": "https://www.estatesales.net/FL/Orlando/32837/5200026",
-      "street": "",
+      "street": "14539 Potanow Trail",
       "city": "Orlando",
       "state": "FL",
       "zip": "32837",
@@ -88,30 +88,54 @@
     {
       "source": "EstateSales.NET",
       "saleType": "Estate Sale",
-      "title": "Berner's 75th Anniversary Auction",
-      "url": "https://www.estatesales.net/FL/Deland/32724/5185872",
+      "title": "Selected Works of Art",
+      "url": "https://www.estatesales.net/FL/Deltona/32725/5199669",
       "street": "",
       "city": "",
       "state": "FL",
       "zip": "",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-02",
-      "dateLabel": "2027-01-01 to 2027-01-02",
-      "description": "Berner's 75th Anniversary Auction. Premier auction featuring Rolex, Tiffany, Lalique, Louis Vuitton, as well as several marble and bronze statues, gold and diamond jewelry, sterling silver, and more! We offer in person and online bidding. Premier auction held the first Friday of every month. We have an assortment of beautiful antiques, artwork, designer pieces, collectible coins and exquisite jewelry, as well as eclectic, unique, one of a kind and hard to find items. Shipping available through our local UPS. They can be reached at 386-734-4086 for information.",
-      "organizer": "Berner's Auction, Inc",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-06",
+      "dateLabel": "2027-01-05 to 2027-01-06",
+      "description": "This auction presents a carefully selected collection of works of art, highlighting refined craftsmanship, elegant forms, and timeless aesthetic appeal. We invite collectors and enthusiasts worldwide to explore the sale and participate in bidding.",
+      "organizer": "Easton Gallery",
       "photos": [
-        "https://p1.liveauctioneers.com/7437/441126/249578236_1_m.jpg?version=1796699277",
-        "https://p1.liveauctioneers.com/7437/441126/249578237_1_m.jpg?version=1796699277",
-        "https://p1.liveauctioneers.com/7437/441126/249578238_1_m.jpg?version=1796699277",
-        "https://p1.liveauctioneers.com/7437/441126/249578239_1_m.jpg?version=1796699277",
-        "https://p1.liveauctioneers.com/7437/441126/249578240_1_m.jpg?version=1796699277",
-        "https://picturescdn.estatesales.net/orglogos/158276/638370560439158271.jpg"
+        "https://p1.liveauctioneers.com/10784/443311/251184418_1_m.jpg?version=1798476850",
+        "https://p1.liveauctioneers.com/10784/443311/251184419_1_m.jpg?version=1798476850",
+        "https://p1.liveauctioneers.com/10784/443311/251184420_1_m.jpg?version=1798476850",
+        "https://p1.liveauctioneers.com/10784/443311/251184421_1_m.jpg?version=1798476850",
+        "https://p1.liveauctioneers.com/10784/443311/251184422_1_m.jpg?version=1798476850"
       ]
     },
     {
       "source": "EstateSales.NET",
       "saleType": "Estate Sale",
-      "title": "Hi, It’s Terri in Mascotte again!! 2nd half of sale",
+      "title": "MULTI ESTATE AUCTION KICKING OFF AUCTON YEAR 2027",
+      "url": "https://www.estatesales.net/FL/Saint-Cloud/34769/5202321",
+      "street": "1125",
+      "city": "Saint Cloud",
+      "state": "FL",
+      "zip": "34769",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-03",
+      "description": "DINNING ROOMS LIVING ROOMS PATIOS SETS BEDROOMS COLLECTABLES MISC BOX LOTS LEATHER BOOTS LEATHER SOFA AND CHAIR ESTATE INVENTORY AND MUCH MORE",
+      "organizer": "5 Points Furniture & Auction",
+      "photos": [
+        "https://picturescdn.estatesales.net/5202321/1-2/70181b19-b12d-4338-899a-ac7c732adaec.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/2fff47bf-8244-4b0e-a1b4-dac2d63f5a66.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/a340f2bf-e47f-4458-83e2-99c82728201b.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/5c7f995e-19a3-48e6-89b3-4b488dcbf40e.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/6f66bcab-60ea-494c-830a-7baae44c8cb9.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-1/5b9dd05d-e0aa-4d56-be8d-5318e13addb0.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-1/f75794a2-ddcc-4360-a07c-e280855cc307.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-1/aa1249c6-13da-4545-86fb-6ee88d1692ea.jpg"
+      ]
+    },
+    {
+      "source": "EstateSales.NET",
+      "saleType": "Estate Sale",
+      "title": "Hi, It’s Terri in Mascotte again!!LAST DAY..DOLLAR DAY!!!",
       "url": "https://www.estatesales.net/FL/Mascotte/34753/5199318",
       "street": "3980 Whispering Pines Court",
       "city": "Mascotte",
@@ -161,26 +185,26 @@
     {
       "source": "EstateSales.NET",
       "saleType": "Estate Sale",
-      "title": "DISTRESSED ESTATE AUCTION | Fine Art, Jewelry & Luxury Watches | The Villages",
-      "url": "https://www.estatesales.net/FL/The-Villages/32162/5200623",
-      "street": "1105 Lake Shore Dr",
-      "city": "The Villages",
+      "title": "Over stocked and proud of it. Lots to sell.",
+      "url": "https://www.estatesales.net/FL/Melbourne/32901/5199750",
+      "street": "424 north harbor city blvd.",
+      "city": "Melbourne",
       "state": "FL",
-      "zip": "32162",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
-      "dateLabel": "2027-01-01",
-      "description": "NEW YEAR’S DAY | ONE-DAY-ONLY DISTRESSED ESTATE AUCTION | Fine Art, Jewelry & Luxury Watches | The Villages EVENT DESCRIPTION WHY PAY RETAIL WHEN YOU CAN WIN AT AUCTION? Start the New Year with an extraordinary opportunity to acquire fine art, exquisite estate jewelry, luxury watches, certified diamonds, Colombian emeralds and rare gemstones. Discover exceptional pieces and compete for them in a live auction. Once the hammer falls, your opportunity to bid on that lot is gone! Every item guaranteed authentic. 📍 The Waterfront Inn at Lake Sumter Landing 1105 Lake Shore Drive, The Villages, FL 📅 Friday, January 1,...",
-      "organizer": "Bond Street Auctions",
+      "zip": "32901",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-02 to 2027-01-03",
+      "description": "Moved Offsite To Warehouse",
+      "organizer": "Estate Sales by Southern Trading Company",
       "photos": [
-        "https://picturescdn.estatesales.net/5200623/1-2/44cac1aa-fc60-4c68-ad4c-a16bfce27e6b.jpg",
-        "https://picturescdn.estatesales.net/5077167/1-2/708957d0-8220-424e-9d9e-b7107f443ea8.jpg",
-        "https://picturescdn.estatesales.net/5077167/1-2/c9b2a7ef-6e5b-42a4-8002-ada74236e1f7.jpg",
-        "https://picturescdn.estatesales.net/5077167/1-2/f531e2af-815e-4c3a-adc2-7901cf75681d.jpg",
-        "https://picturescdn.estatesales.net/5077167/1-2/bbeaf143-5578-4e43-aa16-d751c3169845.jpg",
-        "https://picturescdn.estatesales.net/5200623/1-1/9251e048-4778-4bf9-9496-1232524602f9.jpg",
-        "https://picturescdn.estatesales.net/5077167/1-1/a8bad6dd-f871-4c9a-89e1-20a74dda2912.jpg",
-        "https://picturescdn.estatesales.net/5077167/1-1/4833573e-f8c4-4045-a487-b86e30189510.jpg"
+        "https://picturescdn.estatesales.net/5199750/1-2/22347099-36ce-4cd9-9925-d717bf925e19.jpg",
+        "https://picturescdn.estatesales.net/5199750/1-2/103db2c8-d467-47b6-9d17-70d2e3ffebbb.jpg",
+        "https://picturescdn.estatesales.net/5199750/1-2/f14f6c95-1129-4777-bac7-ddbaf93c56f4.jpg",
+        "https://picturescdn.estatesales.net/5199750/1-2/2a0945a6-52ba-48df-a783-99307efc4492.jpg",
+        "https://picturescdn.estatesales.net/5199750/1-2/eb2cf51b-e5c8-4409-9b98-7cf1ad3a6084.jpg",
+        "https://picturescdn.estatesales.net/5199750/1-1/d4fbff35-b370-49f1-9001-2b4c8f35aab0.jpg",
+        "https://picturescdn.estatesales.net/5199750/1-1/e686aeb2-ab70-41c4-b47f-55d15907b99c.jpg",
+        "https://picturescdn.estatesales.net/5199750/1-1/1d6116c3-4f24-41c0-97b5-4f2879228e90.jpg"
       ]
     },
     {
@@ -206,31 +230,6 @@
         "https://picturescdn.estatesales.net/5201307/1-1/bdd4feee-5b06-46a1-bca9-2c513eb8ea0d.jpg",
         "https://picturescdn.estatesales.net/5201307/1-1/0c00f507-80ff-4e65-a201-5cc3fed804f3.jpg",
         "https://picturescdn.estatesales.net/5201307/1-1/624fff73-dab0-402c-af28-615737135824.jpg"
-      ]
-    },
-    {
-      "source": "EstateSales.NET",
-      "saleType": "Estate Sale",
-      "title": "Milone Vintage in Clearwater- by appointment!",
-      "url": "https://www.estatesales.net/FL/Clearwater/33759/5198889",
-      "street": "",
-      "city": "Clearwater",
-      "state": "FL",
-      "zip": "33759",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-02",
-      "dateLabel": "2027-01-01 to 2027-01-02",
-      "description": "Join us for a special New Year’s Day Estate Sale! This smaller, carefully curated sale has a little bit of everything, including a nice collection of Asian antiques and decorative pieces. Highlights include an antique carved Chinese furniture panel, Qing Dynasty porcelain tray, Satsuma-style fishbowl planter, Chinese composition baby doll, Chinese Hundred Shou table lamp, and a Chinese lacquered garden stool/plant stand. You’ll also find Villeroy & Boch china, Spode dishes, jewelry, accent furniture, a beautiful corner desk, additional antiques, a fun gnome collection, and plenty more! This sale is by appointment only. Call or text 727-534-5345 to schedule your...",
-      "organizer": "Milone Vintage Estate Sales",
-      "photos": [
-        "https://picturescdn.estatesales.net/5198889/1-2/3116850b-6847-4a86-87eb-9d473312b1be.jpg",
-        "https://picturescdn.estatesales.net/5198889/1-2/e9459cc7-3bbf-4ea4-afdc-bccffb67a57d.jpg",
-        "https://picturescdn.estatesales.net/5198889/1-2/b5ed0cbe-a0b0-48bb-9f5b-f48c6e619905.jpg",
-        "https://picturescdn.estatesales.net/5198889/1-2/19f99834-201d-4602-be5e-752f8ada7cd5.jpg",
-        "https://picturescdn.estatesales.net/5198889/1-2/5d900385-9fc0-4c51-910b-e552c59af18c.jpg",
-        "https://picturescdn.estatesales.net/5198889/1-1/12a8a0d0-b5d9-440e-b8ad-5224f4a30ca4.jpg",
-        "https://picturescdn.estatesales.net/5198889/1-1/321d4816-d5e1-45ff-a13e-9090bc7868b8.jpg",
-        "https://picturescdn.estatesales.net/5198889/1-1/3434c1b9-1414-40b9-b2c0-67f8994de12f.jpg"
       ]
     },
     {
@@ -274,6 +273,25 @@
     {
       "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
+      "title": "Saturday New Year Bargain Deals",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487325",
+      "street": "1255 Belle Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.696826,
+      "lon": -81.31513,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "1 / 2 /26 READ AD LETS MAKE A DEAL SOME OF THIS AND SOME OF THAT WAREHOUSE...",
+      "photos": [
+        "https://ps.tlstatic.com/image/w100-c100:70/2027/01/01/s/5/9/415659/aaxQ-0.jpeg"
+      ]
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
       "title": "New Year, New Closet (Because Ours Is Moving Out!) 🎉",
       "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486743",
       "street": "2716 Coventry Ln",
@@ -287,7 +305,7 @@
       "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Skip the gym for one morning and get your cardio in by digging through some...",
       "photos": [
-        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c100:70/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c100:70/2026/12/30/s/4/3/196486743/Xut01-0.jpeg"
       ]
     },
     {
@@ -331,6 +349,44 @@
     {
       "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
+      "title": "Yard Sale",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487391",
+      "street": "681 Courtland Blvd",
+      "city": "Deltona",
+      "state": "FL",
+      "zip": "32738",
+      "lat": 28.88198,
+      "lon": -81.179041,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Multitude of different item tools older speaker cabinets art stuff school...",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c100:70/2027/01/01/s/4/1/21852641/X4Tiu-0.jpeg"
+      ]
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage Sale Saturday Jan. 2Nd 8-2",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487411",
+      "street": "4239 Volusia Dr",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32822",
+      "lat": 28.48204,
+      "lon": -81.293297,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Garage sale 8-2 on Saturday Jan 2nd. VHS, DVDs, cassette tapes, comic books,...",
+      "photos": [
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c100:70/2027/01/01/s/5/7/39023257/7UDoi-0.jpeg"
+      ]
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
       "title": "Furniture, Appliances, Electronics",
       "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487025",
       "street": "1000 Plantation Lakes Cir",
@@ -350,21 +406,55 @@
     {
       "source": "YardSaleSearch",
       "saleType": "Garage/Yard Sale",
-      "title": "Massive Estate Sale – 2 Full Storage Units – Everything Must Go!",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486477",
-      "street": "1327 Hoffner Ave",
+      "title": "Garage And Book Sale",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487227",
+      "street": "2927 Conover Ave",
       "city": "Orlando",
       "state": "FL",
-      "zip": "32809",
-      "lat": 28.47553,
-      "lon": -81.361584,
-      "startDate": "2026-12-29",
-      "endDate": "2027-01-01",
-      "dateLabel": "2026-12-29 to 2027-01-01",
-      "description": "🚨 MASSIVE ESTATE & STORAGE CLEARANCE SALE – ORLANDO, FL 🚨 The contents of...",
+      "zip": "32812",
+      "lat": 28.512819,
+      "lon": -81.316711,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Many books starting at 50 cents Many Vintage Books starting at $2 Many clothes...",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/29/s/2/9/21851729/dLxF-0.jpeg"
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c100:70/2027/01/01/s/7/3/39023073/llYj-0.jpeg"
       ]
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage Sale - Crafter Heaven",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487245",
+      "street": "Wildlife Pl",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.5447738,
+      "lon": -81.2300596,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Games, puzzles, all kinds of stuff...",
+      "photos": []
+    },
+    {
+      "source": "YardSaleSearch",
+      "saleType": "Garage/Yard Sale",
+      "title": "Cheap Yard Sale",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487307",
+      "street": "9727 Ethanwood St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.538428,
+      "lon": -81.249108,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Men and Women T-Shirts Toys Miter Saw Ryobi trimmer 94 Miata Parts Bookshelves...",
+      "photos": []
     },
     {
       "source": "YardSaleSearch",
@@ -381,194 +471,7 @@
       "endDate": "2027-01-02",
       "dateLabel": "2027-01-02",
       "description": "Final reductions, $5 Tables, $10 Tables and the rest has been drastically...",
-      "photos": []
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Huge Garage Sale",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486959",
-      "street": "228 Hubbell St",
-      "city": "Edgewater",
-      "state": "FL",
-      "zip": "32132",
-      "lat": 28.995863,
-      "lon": -80.908087,
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-02",
-      "dateLabel": "2026-12-31 to 2027-01-02",
-      "description": "Massive storage clean out!...",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/1/1/21852211/THSf-0.jpeg"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Massive Warehouse Sale – Everything Must Go!",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485509",
-      "street": "400 Imperial Blvd",
-      "city": "Cape Canaveral",
-      "state": "FL",
-      "zip": "32920",
-      "lat": 28.399927,
-      "lon": -80.609253,
-      "startDate": "2026-12-22",
-      "endDate": "2027-01-05",
-      "dateLabel": "2026-12-22 to 2027-01-05",
-      "description": "COMMERCIAL SHELVING • OFFICE FURNITURE • EQUIPMENT • ARTWORK & MORE!...",
-      "photos": [
-        "https://ps.tlstatic.com/image/w150-c150:105/2026/12/22/s/7/3/415573/6GbE1-0.jpeg"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Moving Sale",
-      "title": "Massive Suntree Garage Sale – Everything Must Go!",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196484921",
-      "street": "973 Wimbledon Dr",
-      "city": "Melbourne",
-      "state": "FL",
-      "zip": "32940",
-      "lat": 28.2057,
-      "lon": -80.697055,
-      "startDate": "2027-01-03",
-      "endDate": "2027-01-03",
-      "dateLabel": "2027-01-03",
-      "description": "MASSIVE SUNTREE GARAGE SALE – EVERYTHING MUST GO! We're clearing out the...",
-      "photos": []
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Pickers Paradise",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485885",
-      "street": "29400 S US-27",
-      "city": "Lake Hamilton",
-      "state": "FL",
-      "zip": "33851",
-      "lat": 28.034519,
-      "lon": -81.636999,
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-08",
-      "dateLabel": "2027-01-02 to 2027-01-08",
-      "description": "We have lots of collectibles, sport cards, Pokemon, comics, Legos, action...",
-      "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/25/s/4/3/21851143/X9Eek-0.jpeg"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Records, Cd's, Tapes Sale",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196482315",
-      "street": "5009 S Ridgewood Ave",
-      "city": "Port Orange",
-      "state": "FL",
-      "zip": "32127",
-      "lat": 29.13302568,
-      "lon": -80.98209426,
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-02",
-      "dateLabel": "2027-01-02",
-      "description": "Vinyl records (***, LPs, albums) cd's and tapes 125+ albums 700+...",
-      "photos": [
-        "https://dop6twngijzdg.cloudfront.net/image/w100-c100:70/2024/11/20/s/t/K/7L7tK/ZBh0-0.jpeg"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Great Small Furniture And Home Decor - Always Discounted!",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486093",
-      "street": "204 Burns Ln",
-      "city": "Winter Haven",
-      "state": "FL",
-      "zip": "33884",
-      "lat": 28.021529,
-      "lon": -81.675299,
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-02",
-      "dateLabel": "2027-01-01 to 2027-01-02",
-      "description": "Stop by Rick's Thrifty Picks at Ney Ney's Attic for cool...",
-      "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/27/s/5/3/21851353/XjXct-0.jpeg"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Beautiful Treasures - Now 20% Off Our Below Market Pricing",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486095",
-      "street": "201 Burns Ln",
-      "city": "Winter Haven",
-      "state": "FL",
-      "zip": "33884",
-      "lat": 28.021529,
-      "lon": -81.675299,
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-02",
-      "dateLabel": "2027-01-02",
-      "description": "OUR SALE CONTINUES! GET 20% OFF our quality vintage treasures that are always...",
-      "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/27/s/5/5/21851355/XUHLo-0.jpeg"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Online Sale",
-      "title": "Estate Antique Furniture, Collectibles, Farm Tractor, Jewelry, Tools, Sewing Machines, Plant Nursery Supplies",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485415",
-      "street": "",
-      "city": "Lake Wales",
-      "state": "FL",
-      "zip": "33898",
-      "lat": 27.9519,
-      "lon": -81.58313,
-      "startDate": "2026-12-22",
-      "endDate": "2027-01-12",
-      "dateLabel": "2026-12-22 to 2027-01-12",
-      "description": "Pioneer Lake Wales, FL family liquidation including Vintage Spanish Renaissance...",
-      "photos": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2479149-teua4e8fzun2a6d6-t.webp"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Estate Sales Of Central Florida",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485033",
-      "street": "",
-      "city": "Melbourne",
-      "state": "FL",
-      "zip": "32904",
-      "lat": 28.06545,
-      "lon": -80.63993,
-      "startDate": "2026-12-22",
-      "endDate": "2027-01-04",
-      "dateLabel": "2026-12-22 to 2027-01-04",
-      "description": "See what's selling ...",
-      "photos": [
-        "https://eso-cdn.tlcdn.workers.dev/f/s-2478984-mih8l3bemsm1jvd1-t.webp"
-      ]
-    },
-    {
-      "source": "YardSaleSearch",
-      "saleType": "Garage/Yard Sale",
-      "title": "Garage Sale Saturday Jan 02 9-12",
-      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487031",
-      "street": "624 Georgia Ave",
-      "city": "Melbourne",
-      "state": "FL",
-      "zip": "32901",
-      "lat": 28.062545,
-      "lon": -80.632467,
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-02",
-      "dateLabel": "2027-01-02",
-      "description": "New mattresses in box $25+, bed frames $25+, Cummins Onan propane generator...",
-      "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/8/1/21852281/5djB-0.jpeg",
         "https://sl.tlstatic.com/media/2026/12/05/i/p/Q/NwpQ/XrT0r-1.jpeg"
       ]
     },
@@ -613,21 +516,57 @@
     {
       "source": "GSALR",
       "saleType": "Garage/Yard Sale",
-      "title": "MASSIVE ESTATE SALE – 2 FULL STORAGE UNITS – EVERYTHING MUST GO!",
-      "url": "https://gsalr.com/massive-estate-sale-2-orlando-fl-39022321.html",
-      "street": "1327 Hoffner Ave",
+      "title": "Garage and Book Sale",
+      "url": "https://gsalr.com/garage-and-book-sale-orlando-fl-39023073.html",
+      "street": "2927 Conover Ave",
       "city": "Orlando",
       "state": "FL",
-      "zip": "32809",
-      "lat": 28.47553,
-      "lon": -81.361584,
-      "startDate": "2026-12-29",
-      "endDate": "2027-01-01",
-      "dateLabel": "2026-12-29 to 2027-01-01",
-      "description": "🚨 MASSIVE ESTATE & STORAGE CLEARANCE SALE – ORLANDO, FL 🚨 The contents of TWO large storage units from a 5,000 sq. ft. home must go! Come shop a huge selection of items, including: 🛋️ Designer...",
+      "zip": "32812",
+      "lat": 28.512819,
+      "lon": -81.316711,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Many books starting at 50 cents Many Vintage Books starting at $2 Many clothes all sizes starting at $1 Home deco, kitchen items, pillows, blankets etc Fashion Jewelry HOME MADE FREEZE DRIED FRUITS...",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/29/s/2/9/21851729/dLxF-0.jpeg"
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/7/3/39023073/llYj-0.jpeg"
       ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage Sale Saturday Jan. 2nd 8-2",
+      "url": "https://gsalr.com/garage-sale-saturday-jan-orlando-fl-39023257.html",
+      "street": "4239 Volusia Dr",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32822",
+      "lat": 28.48204,
+      "lon": -81.293297,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Garage sale 8-2 on Saturday Jan 2nd. VHS, DVDs, cassette tapes, comic books, action figures, toys, collectibles and more.",
+      "photos": [
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/5/7/39023257/7UDoi-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Cheap Yard Sale",
+      "url": "https://gsalr.com/cheap-yard-sale-orlando-fl-39023153.html",
+      "street": "9727 Ethanwood St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.538428,
+      "lon": -81.249108,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Men and Women T-Shirts Toys Miter Saw Ryobi trimmer 94 Miata Parts Bookshelves And more",
+      "photos": []
     },
     {
       "source": "GSALR",
@@ -645,8 +584,25 @@
       "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Skip the gym for one morning and get your cardio in by digging through some great deals instead. We’re clearing out the house to start the year fresh, and our clutter is your treasure. ​When:...",
       "photos": [
-        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/Xut01-0.jpeg"
       ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage sale - Crafter Heaven",
+      "url": "https://gsalr.com/garage-sale-crafter-heaven-orlando-fl-39023091.html",
+      "street": "Wildlife Pl",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.5447738,
+      "lon": -81.2300596,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Games, puzzles, all kinds of stuff",
+      "photos": []
     },
     {
       "source": "GSALR",
@@ -665,6 +621,25 @@
       "description": "Massive estate sale every room is full. Everything is for sale except for large appliances. Garage full of tools, shop vacs and so much more, King Sleep Number bed, Queen bed with Beautyrest...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852311/X9Uuf-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Saturday New Year Bargain Deals",
+      "url": "https://gsalr.com/saturday-new-year-bargain-winter-springs-fl-39023171.html",
+      "street": "1255 Belle Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.696826,
+      "lon": -81.31513,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "1 / 2 /26 READ AD LETS MAKE A DEAL SOME OF THIS AND SOME OF THAT WAREHOUSE HOLIDAY SATURDAY SALE LOTS OF DEALS ON LOTS OF ITEMS, ALSO PACKAGE DEALS. SPEAKERS MUSIC INSTRUMENTS 🎶 RECORDS CD DVD...",
+      "photos": [
+        "https://ps.tlstatic.com/image/w100-c10:7/2027/01/01/s/5/9/415659/aaxQ-0.jpeg"
       ]
     },
     {
@@ -705,6 +680,25 @@
     },
     {
       "source": "GSALR",
+      "saleType": "Online Sale",
+      "title": "ATX Auctions Orlando North Sanford FL Weekly Online Auction",
+      "url": "https://gsalr.com/atx-auctions-orlando-north-sanford-fl-39023137.html",
+      "street": "3503 St Johns Pkwy #181",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "lat": 28.8013355,
+      "lon": -81.309306,
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-08",
+      "dateLabel": "2027-01-05 to 2027-01-08",
+      "description": "Text ORLANDONORTH to 289289 for auction alerts. Msg & data rates may apply. ATX Auctions Orlando North in Sanford holds online auctions every week. This auction closes Friday, January 8, 2027 at 2...",
+      "photos": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479874-dcn1it82h9fejbh1-t.webp"
+      ]
+    },
+    {
+      "source": "GSALR",
       "saleType": "Garage/Yard Sale",
       "title": "Yard sale New Year's weekend Sanford Jan. 1st-3rd Fri/Sat/Sun 10am-3pm",
       "url": "https://gsalr.com/yard-sale-new-years-sanford-fl-39022783.html",
@@ -720,6 +714,25 @@
       "description": "Large time capsule house yard sale at 1610 S. Park Avenue in Sanford (corner of Park Avenue and 17th Street, just past the railroad tracks near the Sanford Church of Christ). Friday January 1st...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/8/9/21852189/OonJ-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Yard sale",
+      "url": "https://gsalr.com/yard-sale-deltona-fl-39023237.html",
+      "street": "681 Courtland Blvd",
+      "city": "Deltona",
+      "state": "FL",
+      "zip": "32738",
+      "lat": 28.88198,
+      "lon": -81.179041,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Multitude of different item tools older speaker cabinets art stuff school supplies baby clothes furniture some electronics",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2027/01/01/s/4/1/21852641/X4Tiu-0.jpeg"
       ]
     },
     {
@@ -799,6 +812,59 @@
     {
       "source": "GSALR",
       "saleType": "Garage/Yard Sale",
+      "title": "Saturday New Year Bargain Deals",
+      "url": "https://gsalr.com/saturday-new-year-bargain-winter-springs-fl-39023171.html",
+      "street": "1255 Belle Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.696826,
+      "lon": -81.31513,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "1 / 2 /26 READ AD LETS MAKE A DEAL SOME OF THIS AND SOME OF THAT WAREHOUSE HOLIDAY SATURDAY SALE LOTS OF DEALS ON LOTS OF ITEMS, ALSO PACKAGE DEALS. SPEAKERS MUSIC INSTRUMENTS 🎶 RECORDS CD DVD...",
+      "photos": [
+        "https://ps.tlstatic.com/image/w100-c10:7/2027/01/01/s/5/9/415659/aaxQ-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage sale - Crafter Heaven",
+      "url": "https://gsalr.com/garage-sale-crafter-heaven-orlando-fl-39023091.html",
+      "street": "Wildlife Pl",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.5447738,
+      "lon": -81.2300596,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Games, puzzles, all kinds of stuff",
+      "photos": []
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Cheap Yard Sale",
+      "url": "https://gsalr.com/cheap-yard-sale-orlando-fl-39023153.html",
+      "street": "9727 Ethanwood St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.538428,
+      "lon": -81.249108,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Men and Women T-Shirts Toys Miter Saw Ryobi trimmer 94 Miata Parts Bookshelves And more",
+      "photos": []
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
       "title": "Yard sale New Year's weekend Sanford Jan. 1st-3rd Fri/Sat/Sun 10am-3pm",
       "url": "https://gsalr.com/yard-sale-new-years-sanford-fl-39022783.html",
       "street": "1610 S Park Ave",
@@ -813,6 +879,25 @@
       "description": "Large time capsule house yard sale at 1610 S. Park Avenue in Sanford (corner of Park Avenue and 17th Street, just past the railroad tracks near the Sanford Church of Christ). Friday January 1st...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/8/9/21852189/OonJ-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Online Sale",
+      "title": "ATX Auctions Orlando North Sanford FL Weekly Online Auction",
+      "url": "https://gsalr.com/atx-auctions-orlando-north-sanford-fl-39023137.html",
+      "street": "3503 St Johns Pkwy #181",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "lat": 28.8013355,
+      "lon": -81.309306,
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-08",
+      "dateLabel": "2027-01-05 to 2027-01-08",
+      "description": "Text ORLANDONORTH to 289289 for auction alerts. Msg & data rates may apply. ATX Auctions Orlando North in Sanford holds online auctions every week. This auction closes Friday, January 8, 2027 at 2...",
+      "photos": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479874-dcn1it82h9fejbh1-t.webp"
       ]
     },
     {
@@ -837,20 +922,58 @@
     {
       "source": "GSALR",
       "saleType": "Garage/Yard Sale",
-      "title": "MASSIVE ESTATE SALE – 2 FULL STORAGE UNITS – EVERYTHING MUST GO!",
-      "url": "https://gsalr.com/massive-estate-sale-2-orlando-fl-39022321.html",
-      "street": "1327 Hoffner Ave",
+      "title": "Garage and Book Sale",
+      "url": "https://gsalr.com/garage-and-book-sale-orlando-fl-39023073.html",
+      "street": "2927 Conover Ave",
       "city": "Orlando",
       "state": "FL",
-      "zip": "32809",
-      "lat": 28.47553,
-      "lon": -81.361584,
-      "startDate": "2026-12-29",
-      "endDate": "2027-01-01",
-      "dateLabel": "2026-12-29 to 2027-01-01",
-      "description": "🚨 MASSIVE ESTATE & STORAGE CLEARANCE SALE – ORLANDO, FL 🚨 The contents of TWO large storage units from a 5,000 sq. ft. home must go! Come shop a huge selection of items, including: 🛋️ Designer...",
+      "zip": "32812",
+      "lat": 28.512819,
+      "lon": -81.316711,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Many books starting at 50 cents Many Vintage Books starting at $2 Many clothes all sizes starting at $1 Home deco, kitchen items, pillows, blankets etc Fashion Jewelry HOME MADE FREEZE DRIED FRUITS...",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/29/s/2/9/21851729/dLxF-0.jpeg"
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/7/3/39023073/llYj-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage Sale Saturday Jan. 2nd 8-2",
+      "url": "https://gsalr.com/garage-sale-saturday-jan-orlando-fl-39023257.html",
+      "street": "4239 Volusia Dr",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32822",
+      "lat": 28.48204,
+      "lon": -81.293297,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Garage sale 8-2 on Saturday Jan 2nd. VHS, DVDs, cassette tapes, comic books, action figures, toys, collectibles and more.",
+      "photos": [
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/5/7/39023257/7UDoi-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Yard sale",
+      "url": "https://gsalr.com/yard-sale-deltona-fl-39023237.html",
+      "street": "681 Courtland Blvd",
+      "city": "Deltona",
+      "state": "FL",
+      "zip": "32738",
+      "lat": 28.88198,
+      "lon": -81.179041,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Multitude of different item tools older speaker cabinets art stuff school supplies baby clothes furniture some electronics",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2027/01/01/s/4/1/21852641/X4Tiu-0.jpeg"
       ]
     },
     {
@@ -869,7 +992,7 @@
       "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Skip the gym for one morning and get your cardio in by digging through some great deals instead. We’re clearing out the house to start the year fresh, and our clutter is your treasure. ​When:...",
       "photos": [
-        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/Xut01-0.jpeg"
       ]
     },
     {
@@ -888,9 +1011,7 @@
       "dateLabel": "2026-12-31 to 2027-01-02",
       "description": "Massive storage clean out!",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852211/THSf-0.jpeg",
-        "https://sl.tlstatic.com/media/2026/12/05/i/p/Q/NwpQ/XrT0r-1.jpeg",
-        "https://sl.tlstatic.com/media/2026/12/05/i/p/H/NwpH/4fVU-1.jpeg"
+        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852211/THSf-0.jpeg"
       ]
     },
     {
@@ -953,6 +1074,78 @@
     {
       "source": "GSALR",
       "saleType": "Garage/Yard Sale",
+      "title": "Garage and Book Sale",
+      "url": "https://gsalr.com/garage-and-book-sale-orlando-fl-39023073.html",
+      "street": "2927 Conover Ave",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32812",
+      "lat": 28.512819,
+      "lon": -81.316711,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Many books starting at 50 cents Many Vintage Books starting at $2 Many clothes all sizes starting at $1 Home deco, kitchen items, pillows, blankets etc Fashion Jewelry HOME MADE FREEZE DRIED FRUITS...",
+      "photos": [
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/7/3/39023073/llYj-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Saturday New Year Bargain Deals",
+      "url": "https://gsalr.com/saturday-new-year-bargain-winter-springs-fl-39023171.html",
+      "street": "1255 Belle Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "lat": 28.696826,
+      "lon": -81.31513,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "1 / 2 /26 READ AD LETS MAKE A DEAL SOME OF THIS AND SOME OF THAT WAREHOUSE HOLIDAY SATURDAY SALE LOTS OF DEALS ON LOTS OF ITEMS, ALSO PACKAGE DEALS. SPEAKERS MUSIC INSTRUMENTS 🎶 RECORDS CD DVD...",
+      "photos": [
+        "https://ps.tlstatic.com/image/w100-c10:7/2027/01/01/s/5/9/415659/aaxQ-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Cheap Yard Sale",
+      "url": "https://gsalr.com/cheap-yard-sale-orlando-fl-39023153.html",
+      "street": "9727 Ethanwood St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.538428,
+      "lon": -81.249108,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Men and Women T-Shirts Toys Miter Saw Ryobi trimmer 94 Miata Parts Bookshelves And more",
+      "photos": []
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage sale - Crafter Heaven",
+      "url": "https://gsalr.com/garage-sale-crafter-heaven-orlando-fl-39023091.html",
+      "street": "Wildlife Pl",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "lat": 28.5447738,
+      "lon": -81.2300596,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Games, puzzles, all kinds of stuff",
+      "photos": []
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
       "title": "Great stuff left, make offers and find your treasure. Oviedo, Sat 9 to 1",
       "url": "https://gsalr.com/great-stuff-left-make-oviedo-fl-39022287.html",
       "street": "306 Clonts St",
@@ -970,20 +1163,20 @@
     {
       "source": "GSALR",
       "saleType": "Garage/Yard Sale",
-      "title": "MASSIVE ESTATE SALE – 2 FULL STORAGE UNITS – EVERYTHING MUST GO!",
-      "url": "https://gsalr.com/massive-estate-sale-2-orlando-fl-39022321.html",
-      "street": "1327 Hoffner Ave",
+      "title": "Garage Sale Saturday Jan. 2nd 8-2",
+      "url": "https://gsalr.com/garage-sale-saturday-jan-orlando-fl-39023257.html",
+      "street": "4239 Volusia Dr",
       "city": "Orlando",
       "state": "FL",
-      "zip": "32809",
-      "lat": 28.47553,
-      "lon": -81.361584,
-      "startDate": "2026-12-29",
-      "endDate": "2027-01-01",
-      "dateLabel": "2026-12-29 to 2027-01-01",
-      "description": "🚨 MASSIVE ESTATE & STORAGE CLEARANCE SALE – ORLANDO, FL 🚨 The contents of TWO large storage units from a 5,000 sq. ft. home must go! Come shop a huge selection of items, including: 🛋️ Designer...",
+      "zip": "32822",
+      "lat": 28.48204,
+      "lon": -81.293297,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Garage sale 8-2 on Saturday Jan 2nd. VHS, DVDs, cassette tapes, comic books, action figures, toys, collectibles and more.",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/29/s/2/9/21851729/dLxF-0.jpeg"
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/5/7/39023257/7UDoi-0.jpeg"
       ]
     },
     {
@@ -1002,7 +1195,7 @@
       "dateLabel": "2027-01-01 to 2027-01-02",
       "description": "Skip the gym for one morning and get your cardio in by digging through some great deals instead. We’re clearing out the house to start the year fresh, and our clutter is your treasure. ​When:...",
       "photos": [
-        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/Xut01-0.jpeg"
       ]
     },
     {
@@ -1026,6 +1219,25 @@
     },
     {
       "source": "GSALR",
+      "saleType": "Online Sale",
+      "title": "ATX Auctions Orlando North Sanford FL Weekly Online Auction",
+      "url": "https://gsalr.com/atx-auctions-orlando-north-sanford-fl-39023137.html",
+      "street": "3503 St Johns Pkwy #181",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "lat": 28.8013355,
+      "lon": -81.309306,
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-08",
+      "dateLabel": "2027-01-05 to 2027-01-08",
+      "description": "Text ORLANDONORTH to 289289 for auction alerts. Msg & data rates may apply. ATX Auctions Orlando North in Sanford holds online auctions every week. This auction closes Friday, January 8, 2027 at 2...",
+      "photos": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479874-dcn1it82h9fejbh1-t.webp"
+      ]
+    },
+    {
+      "source": "GSALR",
       "saleType": "Garage/Yard Sale",
       "title": "Yard sale New Year's weekend Sanford Jan. 1st-3rd Fri/Sat/Sun 10am-3pm",
       "url": "https://gsalr.com/yard-sale-new-years-sanford-fl-39022783.html",
@@ -1041,6 +1253,25 @@
       "description": "Large time capsule house yard sale at 1610 S. Park Avenue in Sanford (corner of Park Avenue and 17th Street, just past the railroad tracks near the Sanford Church of Christ). Friday January 1st...",
       "photos": [
         "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/8/9/21852189/OonJ-0.jpeg"
+      ]
+    },
+    {
+      "source": "GSALR",
+      "saleType": "Garage/Yard Sale",
+      "title": "Yard sale",
+      "url": "https://gsalr.com/yard-sale-deltona-fl-39023237.html",
+      "street": "681 Courtland Blvd",
+      "city": "Deltona",
+      "state": "FL",
+      "zip": "32738",
+      "lat": 28.88198,
+      "lon": -81.179041,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "description": "Multitude of different item tools older speaker cabinets art stuff school supplies baby clothes furniture some electronics",
+      "photos": [
+        "https://gsf.tlstatic.com/image/w100-c10:7/2027/01/01/s/4/1/21852641/X4Tiu-0.jpeg"
       ]
     },
     {
@@ -1092,6 +1323,108 @@
       "zip": "",
       "lat": 28.88644,
       "lon": -81.290164,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage Sale Saturday Jan. 2nd 8-2",
+      "url": "https://www.yardsales.net/s/7HiEK",
+      "street": "4239 Volusia Dr",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.48204,
+      "lon": -81.293297,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "Saturday New Year Bargain Deals",
+      "url": "https://www.yardsales.net/s/7Hi9P",
+      "street": "1255 Belle Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.696826,
+      "lon": -81.31513,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "Cheap Yard Sale",
+      "url": "https://www.yardsales.net/s/7Hi9S",
+      "street": "9727 Ethanwood St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.538428,
+      "lon": -81.249108,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "ATX Auctions Orlando North Sanford FL Weekly Online Auction",
+      "url": "https://www.yardsales.net/s/7HizW",
+      "street": "3503 St Johns Pkwy #181",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.8013355,
+      "lon": -81.309306,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage sale - Crafter Heaven",
+      "url": "https://www.yardsales.net/s/7HizS",
+      "street": "Wildlife Pl",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.5447738,
+      "lon": -81.2300596,
+      "startDate": "",
+      "endDate": "",
+      "dateLabel": "This Weekend",
+      "description": "",
+      "photos": []
+    },
+    {
+      "source": "YardSales.net",
+      "saleType": "Garage/Yard Sale",
+      "title": "Garage and Book Sale",
+      "url": "https://www.yardsales.net/s/7HiGJ",
+      "street": "2927 Conover Ave",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "",
+      "lat": 28.512819,
+      "lon": -81.316711,
       "startDate": "",
       "endDate": "",
       "dateLabel": "This Weekend",
@@ -1177,23 +1510,6 @@
       "zip": "",
       "lat": 28.582861,
       "lon": -81.504213,
-      "startDate": "",
-      "endDate": "",
-      "dateLabel": "This Weekend",
-      "description": "",
-      "photos": []
-    },
-    {
-      "source": "YardSales.net",
-      "saleType": "Garage/Yard Sale",
-      "title": "MASSIVE ESTATE SALE - 2 FULL STORAGE UNITS - EVERYTHING MUST GO!",
-      "url": "https://www.yardsales.net/s/7HeJy",
-      "street": "1327 Hoffner Ave",
-      "city": "Orlando",
-      "state": "FL",
-      "zip": "",
-      "lat": 28.47553,
-      "lon": -81.361584,
       "startDate": "",
       "endDate": "",
       "dateLabel": "This Weekend",

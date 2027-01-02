@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2027-01-01T12:31:08.904Z",
-  "dateEt": "2027-01-01",
-  "prettyDay": "Fri, Jan 1, 2027",
+  "generatedAt": "2027-01-02T12:31:04.899Z",
+  "dateEt": "2027-01-02",
+  "prettyDay": "Sat, Jan 2, 2027",
   "home": {
     "address": "10134 Willow Grove Ct, Orlando, FL 32825",
     "lat": 28.518082,
     "lon": -81.238343
   },
   "counts": {
-    "rawCombined": 64,
-    "uniqueDeduped": 30,
-    "within35Min": 10,
+    "rawCombined": 82,
+    "uniqueDeduped": 27,
+    "within35Min": 15,
     "tcgAlerts": 0,
-    "zone1Close": 2,
-    "zone2Clusters": 1,
-    "zone2StopsTotal": 2,
-    "droppedSoloFarCount": 6
+    "zone1Close": 6,
+    "zone2Clusters": 2,
+    "zone2StopsTotal": 6,
+    "droppedSoloFarCount": 3
   },
   "sourcesChecked": [
     "EstateSales.NET (32825)",
@@ -28,7 +28,223 @@
   ],
   "listings": [
     {
-      "id": "sale_ch7jrg_0",
+      "id": "sale_lir794_0",
+      "title": "Cheap Yard Sale",
+      "saleType": "Garage/Yard Sale",
+      "street": "9727 Ethanwood St",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "addressDisplay": "9727 Ethanwood St, Orlando, FL 32825",
+      "lat": 28.538428,
+      "lon": -81.249108,
+      "coordPrecision": "exact",
+      "driveMinutes": 6.8,
+      "straightMiles": 1.6,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "times": "",
+      "description": "Men and Women T-Shirts Toys Miter Saw Ryobi trimmer 94 Miata Parts Bookshelves And more",
+      "photos": [],
+      "sources": [
+        "YardSaleSearch",
+        "GSALR",
+        "YardSales.net"
+      ],
+      "urls": [
+        {
+          "source": "YardSaleSearch",
+          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487307"
+        },
+        {
+          "source": "GSALR",
+          "url": "https://gsalr.com/cheap-yard-sale-orlando-fl-39023153.html"
+        },
+        {
+          "source": "YardSales.net",
+          "url": "https://www.yardsales.net/s/7Hi9S"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=9727%20Ethanwood%20St%2C%20Orlando%2C%20FL%2C%2032825",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [],
+        "toolTags": [
+          "Brand Tools",
+          "Saws"
+        ],
+        "furnitureTags": [],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 200
+      }
+    },
+    {
+      "id": "sale_l2evg5_1",
+      "title": "Garage Sale - Crafter Heaven",
+      "saleType": "Garage/Yard Sale",
+      "street": "Wildlife Pl",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32825",
+      "addressDisplay": "Wildlife Pl, Orlando, FL 32825",
+      "lat": 28.5447738,
+      "lon": -81.2300596,
+      "coordPrecision": "exact",
+      "driveMinutes": 9.5,
+      "straightMiles": 1.9,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "times": "",
+      "description": "Games, puzzles, all kinds of stuff...",
+      "photos": [],
+      "sources": [
+        "YardSaleSearch",
+        "GSALR",
+        "YardSales.net"
+      ],
+      "urls": [
+        {
+          "source": "YardSaleSearch",
+          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487245"
+        },
+        {
+          "source": "GSALR",
+          "url": "https://gsalr.com/garage-sale-crafter-heaven-orlando-fl-39023091.html"
+        },
+        {
+          "source": "YardSales.net",
+          "url": "https://www.yardsales.net/s/7HizS"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=Wildlife%20Pl%2C%20Orlando%2C%20FL%2C%2032825",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [],
+        "toolTags": [],
+        "furnitureTags": [],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 0
+      }
+    },
+    {
+      "id": "sale_b6hje8_2",
+      "title": "Garage Sale Saturday Jan. 2Nd 8-2",
+      "saleType": "Garage/Yard Sale",
+      "street": "4239 Volusia Dr",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32822",
+      "addressDisplay": "4239 Volusia Dr, Orlando, FL 32822",
+      "lat": 28.48204,
+      "lon": -81.293297,
+      "coordPrecision": "exact",
+      "driveMinutes": 14.6,
+      "straightMiles": 4.2,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "times": "",
+      "description": "Garage sale 8-2 on Saturday Jan 2nd. VHS, DVDs, cassette tapes, comic books, action figures, toys, collectibles and more.",
+      "photos": [
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c100:70/2027/01/01/s/5/7/39023257/7UDoi-0.jpeg",
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/5/7/39023257/7UDoi-0.jpeg"
+      ],
+      "sources": [
+        "YardSaleSearch",
+        "GSALR",
+        "YardSales.net"
+      ],
+      "urls": [
+        {
+          "source": "YardSaleSearch",
+          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487411"
+        },
+        {
+          "source": "GSALR",
+          "url": "https://gsalr.com/garage-sale-saturday-jan-orlando-fl-39023257.html"
+        },
+        {
+          "source": "YardSales.net",
+          "url": "https://www.yardsales.net/s/7HiEK"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=4239%20Volusia%20Dr%2C%20Orlando%2C%20FL%2C%2032822",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [
+          "Comics",
+          "Collectibles/Toys"
+        ],
+        "toolTags": [],
+        "furnitureTags": [],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 60
+      }
+    },
+    {
+      "id": "sale_qj5frg_3",
+      "title": "Garage And Book Sale",
+      "saleType": "Garage/Yard Sale",
+      "street": "2927 Conover Ave",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32812",
+      "addressDisplay": "2927 Conover Ave, Orlando, FL 32812",
+      "lat": 28.512819,
+      "lon": -81.316711,
+      "coordPrecision": "exact",
+      "driveMinutes": 14.7,
+      "straightMiles": 4.8,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "times": "",
+      "description": "Many books starting at 50 cents Many Vintage Books starting at $2 Many clothes all sizes starting at $1 Home deco, kitchen items, pillows, blankets etc Fashion Jewelry HOME MADE FREEZE DRIED FRUITS...",
+      "photos": [
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c100:70/2027/01/01/s/7/3/39023073/llYj-0.jpeg",
+        "https://d3sp8ubbhnru9d.cloudfront.net/image/w100-c10:7/2027/01/01/s/7/3/39023073/llYj-0.jpeg"
+      ],
+      "sources": [
+        "YardSaleSearch",
+        "GSALR",
+        "YardSales.net"
+      ],
+      "urls": [
+        {
+          "source": "YardSaleSearch",
+          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487227"
+        },
+        {
+          "source": "GSALR",
+          "url": "https://gsalr.com/garage-and-book-sale-orlando-fl-39023073.html"
+        },
+        {
+          "source": "YardSales.net",
+          "url": "https://www.yardsales.net/s/7HiGJ"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=2927%20Conover%20Ave%2C%20Orlando%2C%20FL%2C%2032812",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [],
+        "toolTags": [],
+        "furnitureTags": [],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 0
+      }
+    },
+    {
+      "id": "sale_ch7jrg_4",
       "title": "Let it Go Lifestyle in Orlando",
       "saleType": "Garage/Yard Sale",
       "street": "",
@@ -69,7 +285,7 @@
       }
     },
     {
-      "id": "sale_yslcfc_1",
+      "id": "sale_yslcfc_5",
       "title": "Great Stuff Left, Make Offers And Find Your Treasure. Oviedo, Sat 9 To 1",
       "saleType": "Garage/Yard Sale",
       "street": "306 Clonts St",
@@ -87,7 +303,9 @@
       "dateLabel": "2027-01-02",
       "times": "",
       "description": "Final reductions, $5 Tables, $10 Tables and the rest has been drastically reduced!! Come and find your treasures!! Antique cut glass, crystal, crystal decanters, paper weights, antique lamps,...",
-      "photos": [],
+      "photos": [
+        "https://sl.tlstatic.com/media/2026/12/05/i/p/Q/NwpQ/XrT0r-1.jpeg"
+      ],
       "sources": [
         "YardSaleSearch",
         "GSALR",
@@ -120,61 +338,7 @@
       }
     },
     {
-      "id": "sale_cw7q2_2",
-      "title": "Massive Estate Sale – 2 Full Storage Units – Everything Must Go!",
-      "saleType": "Garage/Yard Sale",
-      "street": "1327 Hoffner Ave",
-      "city": "Orlando",
-      "state": "FL",
-      "zip": "32809",
-      "addressDisplay": "1327 Hoffner Ave, Orlando, FL 32809",
-      "lat": 28.47553,
-      "lon": -81.361584,
-      "coordPrecision": "exact",
-      "driveMinutes": 22.2,
-      "straightMiles": 8,
-      "startDate": "2026-12-29",
-      "endDate": "2027-01-01",
-      "dateLabel": "2026-12-29 to 2027-01-01",
-      "times": "",
-      "description": "🚨 MASSIVE ESTATE & STORAGE CLEARANCE SALE – ORLANDO, FL 🚨 The contents of TWO large storage units from a 5,000 sq. ft. home must go! Come shop a huge selection of items, including: 🛋️ Designer...",
-      "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/29/s/2/9/21851729/dLxF-0.jpeg",
-        "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/29/s/2/9/21851729/dLxF-0.jpeg"
-      ],
-      "sources": [
-        "YardSaleSearch",
-        "GSALR",
-        "YardSales.net"
-      ],
-      "urls": [
-        {
-          "source": "YardSaleSearch",
-          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486477"
-        },
-        {
-          "source": "GSALR",
-          "url": "https://gsalr.com/massive-estate-sale-2-orlando-fl-39022321.html"
-        },
-        {
-          "source": "YardSales.net",
-          "url": "https://www.yardsales.net/s/7HeJy"
-        }
-      ],
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=1327%20Hoffner%20Ave%2C%20Orlando%2C%20FL%2C%2032809",
-      "score": {
-        "isTcgHit": false,
-        "tcgTags": [],
-        "hobbyTags": [],
-        "toolTags": [],
-        "furnitureTags": [],
-        "babyTags": [],
-        "isCommunity": false,
-        "priorityScore": 0
-      }
-    },
-    {
-      "id": "sale_2kuubm_3",
+      "id": "sale_2kuubm_6",
       "title": "Multi Family Yard Sale New & Used Gifts to Tech",
       "saleType": "Garage/Yard Sale",
       "street": "3322 Helen Ave",
@@ -215,7 +379,7 @@
       }
     },
     {
-      "id": "sale_k15aoz_4",
+      "id": "sale_k15aoz_7",
       "title": "Huge Estate Sale In Winter Springs Fri-Sat 9Am-2Pm",
       "saleType": "Garage/Yard Sale",
       "street": "610 Fruitwood Ave",
@@ -271,59 +435,7 @@
       }
     },
     {
-      "id": "sale_qoviqi_5",
-      "title": "Hathaway Estate Sales - Orlando",
-      "saleType": "Estate Sale",
-      "street": "",
-      "city": "Orlando",
-      "state": "FL",
-      "zip": "32837",
-      "addressDisplay": "Orlando, FL 32837 (approx area — check post for exact street drop)",
-      "lat": 28.3743,
-      "lon": -81.4041,
-      "coordPrecision": "zip_approx",
-      "driveMinutes": 26.5,
-      "straightMiles": 14.1,
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-03",
-      "dateLabel": "2027-01-02 to 2027-01-03",
-      "times": "",
-      "description": "If you’re looking for something to do after New Year’s Day, then join us for our first sale of 2027! We’ll be open on Saturday and Sunday so stop in and take a look. We’ve got: 1997 Mercedes 320 with 25,000 miles Lladro figurines Disney items Living room furniture Dining furniture Bedroom furniture Home decor Kitchen items Garage items Lamps Much more!",
-      "photos": [
-        "https://picturescdn.estatesales.net/5200026/1-2/5536e4e7-1f46-488c-a92f-c83c5a3e6e34.jpg",
-        "https://picturescdn.estatesales.net/5200026/1-2/90c96166-707d-4a24-97e0-34bbae1dabc6.jpg",
-        "https://picturescdn.estatesales.net/5200026/1-2/350c972a-a924-4a62-a0f2-5acd2481290f.jpg",
-        "https://picturescdn.estatesales.net/5200026/1-2/2bcfb03b-9060-4801-9b60-ff008f3b3537.jpg",
-        "https://picturescdn.estatesales.net/5200026/1-2/2bba7d6a-7853-44d4-8163-025a644f7de6.jpg",
-        "https://picturescdn.estatesales.net/5200026/1-1/7852f085-da06-4015-b973-e6d16ee908a4.jpg",
-        "https://picturescdn.estatesales.net/5200026/1-1/6e5bfad3-1dd0-4f65-9a88-b765e3a0a9bd.jpg",
-        "https://picturescdn.estatesales.net/5200026/1-1/7f1f515d-ff55-4834-bb8e-fd91af7c0516.jpg"
-      ],
-      "sources": [
-        "EstateSales.NET"
-      ],
-      "urls": [
-        {
-          "source": "EstateSales.NET",
-          "url": "https://www.estatesales.net/FL/Orlando/32837/5200026"
-        }
-      ],
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=28.3743%2C-81.4041",
-      "score": {
-        "isTcgHit": false,
-        "tcgTags": [],
-        "hobbyTags": [],
-        "toolTags": [],
-        "furnitureTags": [
-          "Furniture"
-        ],
-        "babyTags": [],
-        "isCommunity": false,
-        "priorityScore": 85
-      }
-    },
-    {
-      "id": "sale_dz70v6_6",
+      "id": "sale_dz70v6_8",
       "title": "Central Florida Food Service Company",
       "saleType": "Garage/Yard Sale",
       "street": "580 Sanford Ave",
@@ -364,7 +476,7 @@
       }
     },
     {
-      "id": "sale_3h8xwb_7",
+      "id": "sale_3h8xwb_9",
       "title": "Yard Sale New Year's Weekend Sanford Jan. 1St-3Rd Fri/Sat/Sun 10Am-3Pm",
       "saleType": "Garage/Yard Sale",
       "street": "1610 S Park Ave",
@@ -418,7 +530,113 @@
       }
     },
     {
-      "id": "sale_pqhod_8",
+      "id": "sale_h4h97c_10",
+      "title": "Saturday New Year Bargain Deals",
+      "saleType": "Garage/Yard Sale",
+      "street": "1255 Belle Ave",
+      "city": "Winter Springs",
+      "state": "FL",
+      "zip": "32708",
+      "addressDisplay": "1255 Belle Ave, Winter Springs, FL 32708",
+      "lat": 28.696826,
+      "lon": -81.31513,
+      "coordPrecision": "exact",
+      "driveMinutes": 30.3,
+      "straightMiles": 13.2,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "times": "",
+      "description": "1 / 2 /26 READ AD LETS MAKE A DEAL SOME OF THIS AND SOME OF THAT WAREHOUSE HOLIDAY SATURDAY SALE LOTS OF DEALS ON LOTS OF ITEMS, ALSO PACKAGE DEALS. SPEAKERS MUSIC INSTRUMENTS 🎶 RECORDS CD DVD...",
+      "photos": [
+        "https://ps.tlstatic.com/image/w100-c100:70/2027/01/01/s/5/9/415659/aaxQ-0.jpeg",
+        "https://ps.tlstatic.com/image/w100-c10:7/2027/01/01/s/5/9/415659/aaxQ-0.jpeg"
+      ],
+      "sources": [
+        "YardSaleSearch",
+        "GSALR",
+        "YardSales.net"
+      ],
+      "urls": [
+        {
+          "source": "YardSaleSearch",
+          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487325"
+        },
+        {
+          "source": "GSALR",
+          "url": "https://gsalr.com/saturday-new-year-bargain-winter-springs-fl-39023171.html"
+        },
+        {
+          "source": "YardSales.net",
+          "url": "https://www.yardsales.net/s/7Hi9P"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=1255%20Belle%20Ave%2C%20Winter%20Springs%2C%20FL%2C%2032708",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [],
+        "toolTags": [],
+        "furnitureTags": [],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 0
+      }
+    },
+    {
+      "id": "sale_64xftq_11",
+      "title": "Hathaway Estate Sales - Orlando",
+      "saleType": "Estate Sale",
+      "street": "14539 Potanow Trail",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32837",
+      "addressDisplay": "14539 Potanow Trail, Orlando, FL 32837",
+      "lat": 28.349640804035,
+      "lon": -81.430107527734,
+      "coordPrecision": "street",
+      "driveMinutes": 32.1,
+      "straightMiles": 16.5,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-02 to 2027-01-03",
+      "times": "",
+      "description": "If you’re looking for something to do after New Year’s Day, then join us for our first sale of 2027! We’ll be open on Saturday and Sunday so stop in and take a look. We’ve got: 1997 Mercedes 320 with 25,000 miles Lladro figurines Disney items Living room furniture Dining furniture Bedroom furniture Home decor Kitchen items Garage items Lamps Much more!",
+      "photos": [
+        "https://picturescdn.estatesales.net/5200026/1-2/5536e4e7-1f46-488c-a92f-c83c5a3e6e34.jpg",
+        "https://picturescdn.estatesales.net/5200026/1-2/90c96166-707d-4a24-97e0-34bbae1dabc6.jpg",
+        "https://picturescdn.estatesales.net/5200026/1-2/350c972a-a924-4a62-a0f2-5acd2481290f.jpg",
+        "https://picturescdn.estatesales.net/5200026/1-2/2bcfb03b-9060-4801-9b60-ff008f3b3537.jpg",
+        "https://picturescdn.estatesales.net/5200026/1-2/2bba7d6a-7853-44d4-8163-025a644f7de6.jpg",
+        "https://picturescdn.estatesales.net/5200026/1-1/7852f085-da06-4015-b973-e6d16ee908a4.jpg",
+        "https://picturescdn.estatesales.net/5200026/1-1/6e5bfad3-1dd0-4f65-9a88-b765e3a0a9bd.jpg",
+        "https://picturescdn.estatesales.net/5200026/1-1/7f1f515d-ff55-4834-bb8e-fd91af7c0516.jpg"
+      ],
+      "sources": [
+        "EstateSales.NET"
+      ],
+      "urls": [
+        {
+          "source": "EstateSales.NET",
+          "url": "https://www.estatesales.net/FL/Orlando/32837/5200026"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=14539%20Potanow%20Trail%2C%20Orlando%2C%20FL%2C%2032837",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [],
+        "toolTags": [],
+        "furnitureTags": [
+          "Furniture"
+        ],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 85
+      }
+    },
+    {
+      "id": "sale_pqhod_12",
       "title": "New Year, New Closet (Because Ours Is Moving Out!) 🎉",
       "saleType": "Garage/Yard Sale",
       "street": "2716 Coventry Ln",
@@ -437,8 +655,8 @@
       "times": "",
       "description": "Skip the gym for one morning and get your cardio in by digging through some great deals instead. We’re clearing out the house to start the year fresh, and our clutter is your treasure. ​When:...",
       "photos": [
-        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c100:70/2026/12/30/s/4/3/196486743/WYsu-0.jpeg",
-        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/WYsu-0.jpeg"
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c100:70/2026/12/30/s/4/3/196486743/Xut01-0.jpeg",
+        "https://d82cz7nyq77ak.cloudfront.net/image/w100-c10:7/2026/12/30/s/4/3/196486743/Xut01-0.jpeg"
       ],
       "sources": [
         "YardSaleSearch",
@@ -472,7 +690,7 @@
       }
     },
     {
-      "id": "sale_dxyyrw_9",
+      "id": "sale_dxyyrw_13",
       "title": "Furniture, Appliances, Electronics",
       "saleType": "Garage/Yard Sale",
       "street": "1000 Plantation Lakes Cir",
@@ -529,7 +747,107 @@
       }
     },
     {
-      "id": "sale_5fz1ta_10",
+      "id": "sale_59zy23_14",
+      "title": "ATX Auctions Orlando North Sanford FL Weekly Online Auction",
+      "saleType": "Online Sale",
+      "street": "3503 St Johns Pkwy #181",
+      "city": "Sanford",
+      "state": "FL",
+      "zip": "32771",
+      "addressDisplay": "3503 St Johns Pkwy #181, Sanford, FL 32771",
+      "lat": 28.8013355,
+      "lon": -81.309306,
+      "coordPrecision": "exact",
+      "driveMinutes": 33.6,
+      "straightMiles": 20,
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-08",
+      "dateLabel": "2027-01-05 to 2027-01-08",
+      "times": "",
+      "description": "Text ORLANDONORTH to 289289 for auction alerts. Msg & data rates may apply. ATX Auctions Orlando North in Sanford holds online auctions every week. This auction closes Friday, January 8, 2027 at 2...",
+      "photos": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479874-dcn1it82h9fejbh1-t.webp"
+      ],
+      "sources": [
+        "GSALR",
+        "YardSales.net"
+      ],
+      "urls": [
+        {
+          "source": "GSALR",
+          "url": "https://gsalr.com/atx-auctions-orlando-north-sanford-fl-39023137.html"
+        },
+        {
+          "source": "YardSales.net",
+          "url": "https://www.yardsales.net/s/7HizW"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=3503%20St%20Johns%20Pkwy%20%23181%2C%20Sanford%2C%20FL%2C%2032771",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [],
+        "toolTags": [],
+        "furnitureTags": [],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 0
+      }
+    },
+    {
+      "id": "sale_rtdw6k_15",
+      "title": "MULTI ESTATE AUCTION KICKING OFF AUCTON YEAR 2027",
+      "saleType": "Estate Sale",
+      "street": "1125",
+      "city": "Saint Cloud",
+      "state": "FL",
+      "zip": "34769",
+      "addressDisplay": "1125, Saint Cloud, FL 34769 (approx area — check post for exact street drop)",
+      "lat": 28.2484,
+      "lon": -81.2842,
+      "coordPrecision": "zip_approx",
+      "driveMinutes": 36.8,
+      "straightMiles": 18.8,
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "dateLabel": "2027-01-03",
+      "times": "",
+      "description": "DINNING ROOMS LIVING ROOMS PATIOS SETS BEDROOMS COLLECTABLES MISC BOX LOTS LEATHER BOOTS LEATHER SOFA AND CHAIR ESTATE INVENTORY AND MUCH MORE",
+      "photos": [
+        "https://picturescdn.estatesales.net/5202321/1-2/70181b19-b12d-4338-899a-ac7c732adaec.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/2fff47bf-8244-4b0e-a1b4-dac2d63f5a66.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/a340f2bf-e47f-4458-83e2-99c82728201b.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/5c7f995e-19a3-48e6-89b3-4b488dcbf40e.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-2/6f66bcab-60ea-494c-830a-7baae44c8cb9.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-1/5b9dd05d-e0aa-4d56-be8d-5318e13addb0.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-1/f75794a2-ddcc-4360-a07c-e280855cc307.jpg",
+        "https://picturescdn.estatesales.net/5202321/1-1/aa1249c6-13da-4545-86fb-6ee88d1692ea.jpg"
+      ],
+      "sources": [
+        "EstateSales.NET"
+      ],
+      "urls": [
+        {
+          "source": "EstateSales.NET",
+          "url": "https://www.estatesales.net/FL/Saint-Cloud/34769/5202321"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=1125%2C%20Saint%20Cloud%2C%20FL%2C%2034769",
+      "score": {
+        "isTcgHit": false,
+        "tcgTags": [],
+        "hobbyTags": [],
+        "toolTags": [],
+        "furnitureTags": [
+          "Seating/Sofa"
+        ],
+        "babyTags": [],
+        "isCommunity": false,
+        "priorityScore": 85
+      }
+    },
+    {
+      "id": "sale_5fz1ta_16",
       "title": "Let it Go Lifestyle in Ocoee-Coke Collectors Dream!",
       "saleType": "Garage/Yard Sale",
       "street": "",
@@ -570,7 +888,7 @@
       }
     },
     {
-      "id": "sale_igwbbf_11",
+      "id": "sale_igwbbf_17",
       "title": "Huge End-Of-Year Garage Sale – Everything Must Go! Amazing Deal",
       "saleType": "Garage/Yard Sale",
       "street": "300 Bonita Rd",
@@ -626,94 +944,63 @@
       }
     },
     {
-      "id": "sale_wtuw4k_12",
-      "title": "Massive Warehouse Sale – Everything Must Go!",
+      "id": "sale_rets8m_18",
+      "title": "Yard Sale",
       "saleType": "Garage/Yard Sale",
-      "street": "400 Imperial Blvd",
-      "city": "Cape Canaveral",
+      "street": "681 Courtland Blvd",
+      "city": "Deltona",
       "state": "FL",
-      "zip": "32920",
-      "addressDisplay": "400 Imperial Blvd, Cape Canaveral, FL 32920",
-      "lat": 28.399927,
-      "lon": -80.609253,
+      "zip": "32738",
+      "addressDisplay": "681 Courtland Blvd, Deltona, FL 32738",
+      "lat": 28.88198,
+      "lon": -81.179041,
       "coordPrecision": "exact",
-      "driveMinutes": 56.5,
-      "straightMiles": 39.1,
-      "startDate": "2026-12-22",
-      "endDate": "2027-01-05",
-      "dateLabel": "2026-12-22 to 2027-01-05",
+      "driveMinutes": 47.1,
+      "straightMiles": 25.4,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
       "times": "",
-      "description": "COMMERCIAL SHELVING • OFFICE FURNITURE • EQUIPMENT • ARTWORK & MORE!...",
+      "description": "Multitude of different item tools older speaker cabinets art stuff school supplies baby clothes furniture some electronics",
       "photos": [
-        "https://ps.tlstatic.com/image/w150-c150:105/2026/12/22/s/7/3/415573/6GbE1-0.jpeg"
+        "https://gsf.tlstatic.com/image/w100-c100:70/2027/01/01/s/4/1/21852641/X4Tiu-0.jpeg",
+        "https://gsf.tlstatic.com/image/w100-c10:7/2027/01/01/s/4/1/21852641/X4Tiu-0.jpeg"
       ],
       "sources": [
-        "YardSaleSearch"
+        "YardSaleSearch",
+        "GSALR"
       ],
       "urls": [
         {
           "source": "YardSaleSearch",
-          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485509"
+          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487391"
+        },
+        {
+          "source": "GSALR",
+          "url": "https://gsalr.com/yard-sale-deltona-fl-39023237.html"
         }
       ],
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=400%20Imperial%20Blvd%2C%20Cape%20Canaveral%2C%20FL%2C%2032920",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=681%20Courtland%20Blvd%2C%20Deltona%2C%20FL%2C%2032738",
       "score": {
         "isTcgHit": false,
         "tcgTags": [],
         "hobbyTags": [],
-        "toolTags": [],
+        "toolTags": [
+          "Tools"
+        ],
         "furnitureTags": [
           "Furniture"
         ],
-        "babyTags": [],
+        "babyTags": [
+          "Baby Clothes"
+        ],
         "isCommunity": false,
-        "priorityScore": 85
+        "priorityScore": 380
       }
     },
     {
-      "id": "sale_8owugd_13",
-      "title": "Massive Suntree Garage Sale – Everything Must Go!",
-      "saleType": "Moving Sale",
-      "street": "973 Wimbledon Dr",
-      "city": "Melbourne",
-      "state": "FL",
-      "zip": "32940",
-      "addressDisplay": "973 Wimbledon Dr, Melbourne, FL 32940",
-      "lat": 28.2057,
-      "lon": -80.697055,
-      "coordPrecision": "exact",
-      "driveMinutes": 63.9,
-      "straightMiles": 39.4,
-      "startDate": "2027-01-03",
-      "endDate": "2027-01-03",
-      "dateLabel": "2027-01-03",
-      "times": "",
-      "description": "MASSIVE SUNTREE GARAGE SALE – EVERYTHING MUST GO! We're clearing out the...",
-      "photos": [],
-      "sources": [
-        "YardSaleSearch"
-      ],
-      "urls": [
-        {
-          "source": "YardSaleSearch",
-          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196484921"
-        }
-      ],
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=973%20Wimbledon%20Dr%2C%20Melbourne%2C%20FL%2C%2032940",
-      "score": {
-        "isTcgHit": false,
-        "tcgTags": [],
-        "hobbyTags": [],
-        "toolTags": [],
-        "furnitureTags": [],
-        "babyTags": [],
-        "isCommunity": false,
-        "priorityScore": 0
-      }
-    },
-    {
-      "id": "sale_9adxi_14",
-      "title": "Hi, It’s Terri in Mascotte again!! 2nd half of sale",
+      "id": "sale_jusfaa_19",
+      "title": "Hi, It’s Terri in Mascotte again!!LAST DAY..DOLLAR DAY!!!",
       "saleType": "Estate Sale",
       "street": "3980 Whispering Pines Court",
       "city": "Mascotte",
@@ -762,56 +1049,8 @@
       }
     },
     {
-      "id": "sale_io8gvz_15",
-      "title": "Pickers Paradise",
-      "saleType": "Garage/Yard Sale",
-      "street": "29400 S US-27",
-      "city": "Lake Hamilton",
-      "state": "FL",
-      "zip": "33851",
-      "addressDisplay": "29400 S US-27, Lake Hamilton, FL 33851",
-      "lat": 28.034519,
-      "lon": -81.636999,
-      "coordPrecision": "exact",
-      "driveMinutes": 68.9,
-      "straightMiles": 41.3,
-      "startDate": "2027-01-02",
-      "endDate": "2027-01-08",
-      "dateLabel": "2027-01-02 to 2027-01-08",
-      "times": "",
-      "description": "We have lots of collectibles, sport cards, Pokemon, comics, Legos, action...",
-      "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/25/s/4/3/21851143/X9Eek-0.jpeg"
-      ],
-      "sources": [
-        "YardSaleSearch"
-      ],
-      "urls": [
-        {
-          "source": "YardSaleSearch",
-          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485885"
-        }
-      ],
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=10134%20Willow%20Grove%20Ct%2C%20Orlando%2C%20FL%2032825&destination=29400%20S%20US-27%2C%20Lake%20Hamilton%2C%20FL%2C%2033851",
-      "score": {
-        "isTcgHit": true,
-        "tcgTags": [
-          "Pokemon"
-        ],
-        "hobbyTags": [
-          "Comics",
-          "Collectibles/Toys"
-        ],
-        "toolTags": [],
-        "furnitureTags": [],
-        "babyTags": [],
-        "isCommunity": false,
-        "priorityScore": 1060
-      }
-    },
-    {
-      "id": "sale_x5r3n1_16",
-      "title": "Huge Garage Sale",
+      "id": "sale_a765gt_20",
+      "title": "Huge garage sale",
       "saleType": "Garage/Yard Sale",
       "street": "228 Hubbell St",
       "city": "Edgewater",
@@ -827,22 +1066,16 @@
       "endDate": "2027-01-02",
       "dateLabel": "2026-12-31 to 2027-01-02",
       "times": "",
-      "description": "Massive storage clean out!...",
+      "description": "Massive storage clean out!",
       "photos": [
-        "https://gsf.tlstatic.com/image/w100-c100:70/2026/12/31/s/1/1/21852211/THSf-0.jpeg",
         "https://gsf.tlstatic.com/image/w100-c10:7/2026/12/31/s/1/1/21852211/THSf-0.jpeg",
         "https://sl.tlstatic.com/media/2026/12/05/i/p/Q/NwpQ/XrT0r-1.jpeg",
         "https://sl.tlstatic.com/media/2026/12/05/i/p/H/NwpH/4fVU-1.jpeg"
       ],
       "sources": [
-        "YardSaleSearch",
         "GSALR"
       ],
       "urls": [
-        {
-          "source": "YardSaleSearch",
-          "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486959"
-        },
         {
           "source": "GSALR",
           "url": "https://gsalr.com/huge-garage-sale-edgewater-fl-39022805.html"

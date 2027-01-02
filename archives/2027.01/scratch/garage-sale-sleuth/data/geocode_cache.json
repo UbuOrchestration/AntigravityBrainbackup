@@ -128,5 +128,15 @@
     "lat": 28.908862872033,
     "lon": -81.976331466149,
     "precision": "street"
+  },
+  "14539 potanow trail, orlando, fl, 32837": {
+    "lat": 28.349640804035,
+    "lon": -81.430107527734,
+    "precision": "street"
+  },
+  "424 north harbor city blvd., melbourne, fl, 32901": {
+    "lat": 28.115324130423,
+    "lon": -80.621388129596,
+    "precision": "street"
   }
 }
