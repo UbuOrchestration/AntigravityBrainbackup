@@ -474,6 +474,7 @@ async function main() {
         ...(c.verifiedRemainingBalance ? { verifiedRemainingBalance: c.verifiedRemainingBalance } : {}),
         comps,
         status: 'New Lead',
+        addedAt: new Date().toISOString(),
         lastChecked: TODAY,
         notes: ''
       };

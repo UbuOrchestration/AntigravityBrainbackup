@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     selectedMapId: null,
     viewMode: (localStorage.getItem(VIEW_MODE_KEY) || 'split'),
     interestedOnly: false,
+    new72Only: false,
     allAreas: [],
     selectedAreas: new Set(),
     areasInitialized: false,
@@ -38,6 +39,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const safeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : '#';
   const hasValidCoord = (p) => typeof p?.lat === 'number' && typeof p?.lng === 'number' && Number.isFinite(p.lat) && Number.isFinite(p.lng);
   const isPassed = (p) => String(p?.status || '').trim().toLowerCase() === 'passed';
+  const isAddedWithin72h = (p) => {
+    const raw = p?.addedAt || p?.lastChecked;
+    if (!raw) return false;
+    const ts = Date.parse(raw.length === 10 ? `${raw}T12:00:00Z` : raw);
+    return Number.isFinite(ts) && (Date.now() - ts) <= 72 * 60 * 60 * 1000;
+  };
 
   function haversineMiles(lat1, lng1, lat2, lng2) {
     const R = 3958.8;
@@ -200,9 +207,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!String(p.loanType || 'FHA').toUpperCase().includes('FHA')) return false;
 
       // Interactive controls
+      if (state.new72Only && !isAddedWithin72h(p)) return false;
       if (state.interestedOnly) {
         if (!p.interested) return false;
-      } else {
+      } else if (!state.new72Only) {
         if (batch !== 'ALL' && batch !== 'PASSED' && pBatch !== batch) return false;
       }
       const propArea = (p.area || p.city || '').trim();
@@ -563,22 +571,29 @@ document.addEventListener('DOMContentLoaded', () => {
     // Update Interactive Map Pins & Sidebar
     renderMapPins(list, gapBasis, autoFitMap);
 
-    // Update Interested List pill count & active state (exclude Passed)
+    // Update Interested & New (72h) pill counts & active states (exclude Passed)
     const activeTotal = state.properties.filter(p => !isPassed(p)).length;
     const passedTotal = state.properties.length - activeTotal;
     const interestedTotal = state.properties.filter(p => p.interested && !isPassed(p)).length;
+    const new72Total = state.properties.filter(p => !isPassed(p) && isAddedWithin72h(p)).length;
     const intCountEl = $('interested-count');
     const intBtnEl = $('btn-interested-filter');
     if (intCountEl) intCountEl.textContent = interestedTotal;
     if (intBtnEl) intBtnEl.classList.toggle('active', state.interestedOnly);
+    const new72CountEl = $('new72-count');
+    const new72BtnEl = $('btn-new72-filter');
+    if (new72CountEl) new72CountEl.textContent = new72Total;
+    if (new72BtnEl) new72BtnEl.classList.toggle('active', state.new72Only);
 
     // KPI Strip
     $('kpi-count').textContent = list.length;
-    $('kpi-total-sub').textContent = state.interestedOnly
-      ? `in your Interested List (${interestedTotal} saved)`
-      : ($('filter-batch')?.value === 'PASSED'
-          ? `passed (hidden from map & future scans)`
-          : `of ${activeTotal} active FHA homes${passedTotal > 0 ? ` (${passedTotal} passed)` : ''}`);
+    $('kpi-total-sub').textContent = state.new72Only
+      ? `added within the past 72 hours (${new72Total} total new)`
+      : (state.interestedOnly
+          ? `in your Interested List (${interestedTotal} saved)`
+          : ($('filter-batch')?.value === 'PASSED'
+              ? `passed (hidden from map & future scans)`
+              : `of ${activeTotal} active FHA homes${passedTotal > 0 ? ` (${passedTotal} passed)` : ''}`));
 
     if (list.length > 0) {
       const avgMonthly = Math.round(list.reduce((s, p) => s + p.computed.estimatedMonthlyCost, 0) / list.length);
@@ -1311,6 +1326,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
+    $('btn-new72-filter')?.addEventListener('click', () => {
+      state.new72Only = !state.new72Only;
+      renderDashboard();
+    });
+
     $('btn-interested-filter')?.addEventListener('click', () => {
       state.interestedOnly = !state.interestedOnly;
       renderDashboard();
@@ -1410,6 +1430,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function resetFilters() {
     state.interestedOnly = false;
+    state.new72Only = false;
     if ($('filter-batch')) $('filter-batch').value = 'Snipe List';
     setAllAreas(true);
     if ($('filter-fha-status')) $('filter-fha-status').value = 'ALL';

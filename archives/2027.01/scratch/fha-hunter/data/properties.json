@@ -79,7 +79,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$243,775) @ 5.95% vs Conservative FMV ($212,167) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME)."
+    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$243,775) @ 5.95% vs Conservative FMV ($212,167) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-3903-lake-margaret-dr",
@@ -177,7 +178,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$331,789) @ 6.45% vs Conservative FMV ($341,648) = $9,859 gap (uME Assumable (Verify FHA) · Indexed on uME)."
+    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$331,789) @ 6.45% vs Conservative FMV ($341,648) = $9,859 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-4931-tellson-pl",
@@ -274,7 +276,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$387,219) @ 4.95% vs Conservative FMV ($370,626) = $0 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$387,219) @ 4.95% vs Conservative FMV ($370,626) = $0 gap (FHA Likely (Verify Clerk)).",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-622-colorado-woods-ct",
@@ -371,7 +374,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$394,744) @ 5.95% vs Conservative FMV ($283,028) = $0 gap (FHA Likely (Verify Clerk))."
+    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$394,744) @ 5.95% vs Conservative FMV ($283,028) = $0 gap (FHA Likely (Verify Clerk)).",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-732-honeyrock-st",
@@ -452,7 +456,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$361,185) @ 6.2% vs Conservative FMV ($334,075) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME)."
+    "notes": "BROAD NET OPPORTUNITY (2027-01-01)! Remaining principal (~$361,185) @ 6.2% vs Conservative FMV ($334,075) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-635-belgrove-st",
@@ -530,9 +535,10 @@
         "pricePerSqft": 211
       }
     ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-31",
-    "notes": "EXPLICIT MLS ASSUMABLE AT 5.25% (2026-12-31) + INDEXED ON uME! MLS advertises assumable mortgage at 5.25% — confirm with listing agent (Rhee Carter) that loan is FHA (non-VA) and verify exact remaining principal."
+    "status": "Passed",
+    "lastChecked": "2027-01-02",
+    "notes": "EXPLICIT MLS ASSUMABLE AT 5.25% (2026-12-31) + INDEXED ON uME! MLS advertises assumable mortgage at 5.25% — confirm with listing agent (Rhee Carter) that loan is FHA (non-VA) and verify exact remaining principal.",
+    "addedAt": "2026-12-31T16:00:00.000Z"
   },
   {
     "id": "prop-2863-avalona-dr",
@@ -610,9 +616,10 @@
         "pricePerSqft": 220
       }
     ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-31",
-    "notes": "EXPLICIT MLS ASSUMABLE AT 5.25% (2026-12-31) + INDEXED ON uME! MLS advertises assumable mortgage at 5.25% — confirm with listing agent (Dominick Florio) that loan is FHA (non-VA) and verify exact remaining principal."
+    "status": "Passed",
+    "lastChecked": "2027-01-02",
+    "notes": "EXPLICIT MLS ASSUMABLE AT 5.25% (2026-12-31) + INDEXED ON uME! MLS advertises assumable mortgage at 5.25% — confirm with listing agent (Dominick Florio) that loan is FHA (non-VA) and verify exact remaining principal.",
+    "addedAt": "2026-12-31T16:00:00.000Z"
   },
   {
     "id": "prop-338-foxhill-dr",
@@ -693,7 +700,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "SANFORD / NE ORLANDO SNIPE (2027-01-01)! Fits strict <=$40k gap & <=$350k single-income criteria (uME Assumable (Verify FHA) · Indexed on uME). Verify exact FHA terms & listing agent contact."
+    "notes": "SANFORD / NE ORLANDO SNIPE (2027-01-01)! Fits strict <=$40k gap & <=$350k single-income criteria (uME Assumable (Verify FHA) · Indexed on uME). Verify exact FHA terms & listing agent contact.",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-614-becklow-st",
@@ -774,7 +782,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "SANFORD / DEBARY BROAD NET (2026-12-31)! Indexed on uME — 2024 build @ ~6.3% est. rate (near market; verify if seller has a builder buydown rate)."
+    "notes": "SANFORD / DEBARY BROAD NET (2026-12-31)! Indexed on uME — 2024 build @ ~6.3% est. rate (near market; verify if seller has a builder buydown rate).",
+    "addedAt": "2026-12-31T16:00:00.000Z"
   },
   {
     "id": "prop-14618-unbridled-dr",
@@ -872,7 +881,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "SANFORD / NE ORLANDO BROAD NET (2027-01-01)! Est. Principal (~$405,549) @ 6.3% vs Conservative FMV ($406,326) = $777 gap (uME Assumable (Verify FHA) · Indexed on uME)."
+    "notes": "SANFORD / NE ORLANDO BROAD NET (2027-01-01)! Est. Principal (~$405,549) @ 6.3% vs Conservative FMV ($406,326) = $777 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-14819-affirmed-ct",
@@ -970,7 +980,8 @@
     ],
     "status": "New Lead",
     "lastChecked": "2027-01-01",
-    "notes": "SANFORD / NE ORLANDO BROAD NET (2027-01-01)! Est. Principal (~$406,855) @ 6.3% vs Conservative FMV ($389,466) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME)."
+    "notes": "SANFORD / NE ORLANDO BROAD NET (2027-01-01)! Est. Principal (~$406,855) @ 6.3% vs Conservative FMV ($389,466) = $0 gap (uME Assumable (Verify FHA) · Indexed on uME).",
+    "addedAt": "2027-01-01T16:00:00.000Z"
   },
   {
     "id": "prop-1664-peterson-pl",
@@ -1116,7 +1127,8 @@
       ]
     },
     "lat": 28.763645,
-    "lng": -81.296746
+    "lng": -81.296746,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-6021-blissful-st",
@@ -1259,7 +1271,8 @@
       ]
     },
     "lat": 28.468374,
-    "lng": -81.704647
+    "lng": -81.704647,
+    "addedAt": "2026-12-30T16:00:00.000Z"
   },
   {
     "id": "prop-1525-still-dr",
@@ -1335,8 +1348,8 @@
         "pricePerSqft": 226
       }
     ],
-    "status": "New Lead",
-    "lastChecked": "2026-12-31",
+    "status": "Passed",
+    "lastChecked": "2027-01-02",
     "notes": "BROAD NET OPPORTUNITY (2026-12-30)! Remaining principal (~$319,782) @ 6.4% vs Conservative FMV ($283,075) = $0 gap (FHA Likely (Verify Clerk)).",
     "locationMetrics": {
       "schoolDistrict": {
@@ -1402,7 +1415,8 @@
       ]
     },
     "lat": 28.369135,
-    "lng": -81.66617
+    "lng": -81.66617,
+    "addedAt": "2026-12-30T16:00:00.000Z"
   },
   {
     "id": "prop-15349-willow-arbor-cir",
@@ -1562,7 +1576,8 @@
       ]
     },
     "lat": 28.364808,
-    "lng": -81.364572
+    "lng": -81.364572,
+    "addedAt": "2026-12-30T16:00:00.000Z"
   },
   {
     "id": "prop-12309-holly-jane-ct",
@@ -1722,7 +1737,8 @@
       ]
     },
     "lat": 28.390978,
-    "lng": -81.380083
+    "lng": -81.380083,
+    "addedAt": "2026-12-30T16:00:00.000Z"
   },
   {
     "id": "prop-1508-majestic-ln",
@@ -1867,7 +1883,8 @@
       ]
     },
     "lat": 27.963496,
-    "lng": -81.711483
+    "lng": -81.711483,
+    "addedAt": "2026-12-30T16:00:00.000Z"
   },
   {
     "id": "prop-3184-royal-tern-dr",
@@ -2011,7 +2028,8 @@
       ]
     },
     "lat": 28.061241,
-    "lng": -81.676915
+    "lng": -81.676915,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-329-lake-daisy-loop",
@@ -2156,7 +2174,8 @@
       ]
     },
     "lat": 27.992923,
-    "lng": -81.653662
+    "lng": -81.653662,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-221-avenue-p-nw",
@@ -2301,7 +2320,8 @@
       ]
     },
     "lat": 28.0378,
-    "lng": -81.728399
+    "lng": -81.728399,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-297-meadowbrook-blvd",
@@ -2446,7 +2466,8 @@
       ]
     },
     "lat": 28.077234,
-    "lng": -81.677258
+    "lng": -81.677258,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-551-lake-smart-blvd",
@@ -2592,7 +2613,8 @@
       ]
     },
     "lat": 28.055743,
-    "lng": -81.718211
+    "lng": -81.718211,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-624-sarner-pass-way",
@@ -2737,7 +2759,8 @@
       ]
     },
     "lat": 28.083929,
-    "lng": -81.682628
+    "lng": -81.682628,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-276-arbuthnot-st",
@@ -2884,7 +2907,8 @@
       ]
     },
     "lat": 28.066756,
-    "lng": -81.730732
+    "lng": -81.730732,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-86-lake-daisy-blvd",
@@ -3029,7 +3053,8 @@
       ]
     },
     "lat": 27.992428,
-    "lng": -81.652711
+    "lng": -81.652711,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-751-grove-st",
@@ -3174,7 +3199,8 @@
       ]
     },
     "lat": 28.025745,
-    "lng": -81.672396
+    "lng": -81.672396,
+    "addedAt": "2026-12-27T16:00:00.000Z"
   },
   {
     "id": "prop-715-sw-avenue-b-sw",
@@ -3256,7 +3282,8 @@
     "lastChecked": "2026-12-31",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$189,600 @ 2.7% vs Conservative FMV $239,128 = $20,400 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Cathy Stripling (863) 557-7727.",
     "lat": 28.020878,
-    "lng": -81.735548
+    "lng": -81.735548,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2801-wingfoot-ct",
@@ -3336,7 +3363,8 @@
     "lastChecked": "2026-12-31",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$229,187 @ 6.25% vs Conservative FMV $185,470 = $0 gap (FHA Likely (Verify Clerk)). Contact Nancy Cini (727) 612-0375.",
     "lat": 28.007384,
-    "lng": -81.646236
+    "lng": -81.646236,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-3789-giorgio-dr",
@@ -3417,7 +3445,8 @@
     "lastChecked": "2026-12-31",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$254,962 @ 6.2% vs Conservative FMV $213,570 = $0 gap (FHA Likely (Verify Clerk)). Contact Matt Everett (231) 563-3176.",
     "lat": 27.95587,
-    "lng": -81.692972
+    "lng": -81.692972,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-271-mariposa",
@@ -3499,7 +3528,8 @@
     "lastChecked": "2026-12-31",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$210,094 @ 5.25% vs Conservative FMV $202,005 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Rebecca Guy, PA (954) 908-9131.",
     "lat": 28.013671,
-    "lng": -81.67608
+    "lng": -81.67608,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-3927-palazzo-pl",
@@ -3581,7 +3611,8 @@
     "lastChecked": "2026-12-31",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$230,026 @ 6.75% vs Conservative FMV $223,081 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Svetlana Hardwick (865) 712-7723.",
     "lat": 27.950631,
-    "lng": -81.694127
+    "lng": -81.694127,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-516-mckenna-dr",
@@ -3662,7 +3693,8 @@
     "lastChecked": "2026-12-31",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$194,567 @ 6.25% vs Conservative FMV $223,325 = $28,758 gap (FHA Likely (Verify Clerk)). Contact Jesse Carriedo (863) 438-6605.",
     "lat": 28.077411,
-    "lng": -81.679185
+    "lng": -81.679185,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-422-sunfish-dr",
@@ -3745,7 +3777,8 @@
     "notes": "CONFIRMED FHA ASSUMABLE AT ~2.75% IN LIVE MLS REMARKS (2026-12-24)! Closed Oct 2019 @ $192k -> Est. Balance ~$157k, ONLY ~$1,326/mo all-in ($95 HOA, no CDD, 2-car garage in Lake Lucerne)! Contact Ken Pozek (407) 813-2773.",
     "umeUrl": "https://www.umeprojects.com/homes/winterhaven-fl/422-sunfish-drive--O6463828",
     "lat": 28.083386,
-    "lng": -81.678487
+    "lng": -81.678487,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-104-canterbury-bell-dr",
@@ -3826,7 +3859,8 @@
     "lastChecked": "2027-01-01",
     "notes": "AUTO-DISCOVERED SNIPE (2026-12-24)! Est. balance ~$284,991 @ 5.25% vs Conservative FMV $310,400 = $25,409 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Teresa Jones (407) 376-2130.",
     "lat": 28.685178,
-    "lng": -81.210582
+    "lng": -81.210582,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-703-avenue-l-se",
@@ -3907,7 +3941,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$259,440 @ 6.15% vs Conservative FMV $218,219 = $0 gap (FHA Likely (Verify Clerk)). Contact Sandra Wyhnanskyj, PA (305) 498-3837.",
     "lat": 28.010622,
-    "lng": -81.716004
+    "lng": -81.716004,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-1989-carnostie-rd",
@@ -3989,7 +4024,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$328,610 @ 5.05% vs Conservative FMV $233,903 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Kimberly Jones (727) 742-8875.",
     "lat": 27.947573,
-    "lng": -81.691704
+    "lng": -81.691704,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-4519-rapallo-ave",
@@ -4070,7 +4106,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$329,666 @ 6.15% vs Conservative FMV $237,789 = $0 gap (FHA Likely (Verify Clerk)). Contact Krystal Maddox (863) 514-6555.",
     "lat": 27.955396,
-    "lng": -81.690457
+    "lng": -81.690457,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-4956-jackson-st",
@@ -4152,7 +4189,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$261,624 @ 6.1% vs Conservative FMV $243,700 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Anthony Medina (863) 251-5662.",
     "lat": 27.99091,
-    "lng": -81.659926
+    "lng": -81.659926,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-3408-costello-cir",
@@ -4233,7 +4271,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$279,427 @ 6.25% vs Conservative FMV $214,114 = $0 gap (FHA Likely (Verify Clerk)). Contact Rachel Reyes (407) 201-6300.",
     "lat": 27.953282,
-    "lng": -81.694528
+    "lng": -81.694528,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-412-ne-avenue-m-ne",
@@ -4314,7 +4353,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$245,649 @ 6.25% vs Conservative FMV $204,492 = $0 gap (FHA Likely (Verify Clerk)). Contact Julie Joseph (561) 633-8470.",
     "lat": 28.034454,
-    "lng": -81.721973
+    "lng": -81.721973,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-1425-engelberg-st",
@@ -4396,7 +4436,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$320,475 @ 6.5% vs Conservative FMV $239,489 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Jacqueline Mazurowski (863) 206-0110.",
     "lat": 28.083236,
-    "lng": -81.684847
+    "lng": -81.684847,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-609-lucerne-blvd",
@@ -4478,7 +4519,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$293,848 @ 6.5% vs Conservative FMV $272,868 = $0 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Christine Pasqualino (863) 812-2679.",
     "lat": 28.078149,
-    "lng": -81.702123
+    "lng": -81.702123,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-128-aldean-dr",
@@ -4558,7 +4600,8 @@
     "lastChecked": "2027-01-01",
     "notes": "CONFIRMED FHA ASSUMABLE IN MLS REMARKS + INDEXED ON uME (2026-12-24)! 4bd/2ba Sanford pool home ($0 HOA), closed Sep 2021 @ $360k (~2.75% est. rate, ~$311k bal vs $345.6k Cons. FMV = ~$35k gap @ FMV)! Contact Lara Cato (407) 402-3762.",
     "lat": 28.789026,
-    "lng": -81.313636
+    "lng": -81.313636,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-449-kays-landing-dr",
@@ -4639,7 +4682,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$329,819 @ 5.25% vs Conservative FMV $363,557 = $33,738 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Ronnie Holloman (407) 296-0995.",
     "lat": 28.796524,
-    "lng": -81.304678
+    "lng": -81.304678,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-6420-windsor-lake-cir",
@@ -4721,7 +4765,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Est. balance ~$223,708 @ 5.25% vs Conservative FMV $273,687 = $41,292 gap (uME Assumable (Verify FHA) · Indexed on uME). Contact Yomari Ayala (407) 484-6446.",
     "realtorEmail": "yomari@casabellagroup.com",
     "lat": 28.768368,
-    "lng": -81.275933
+    "lng": -81.275933,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-9218-shepton-st",
@@ -4819,7 +4864,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-24)! Remaining principal (~$324,188) is close to Conservative FMV ($384,521) with $40,812 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/9218-sheptonst--O6456749",
     "lat": 28.549786,
-    "lng": -81.25528
+    "lng": -81.25528,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2857-clever-ln",
@@ -4902,7 +4948,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$354,880) is close to Conservative FMV ($382,698) with $27,818 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/winterpark-fl/2857-clever-lane--O6434185",
     "lat": 28.621631,
-    "lng": -81.30783
+    "lng": -81.30783,
+    "addedAt": "2026-12-20T16:00:00.000Z"
   },
   {
     "id": "prop-4485-weeping-willow-cir",
@@ -4975,7 +5022,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$366,894) is close to Conservative FMV ($398,722) with $13,096 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/4485-weepingwillow-circle--O6401687",
     "lat": 28.655211,
-    "lng": -81.286195
+    "lng": -81.286195,
+    "addedAt": "2026-12-20T16:00:00.000Z"
   },
   {
     "id": "prop-135-heron-bay-cir",
@@ -5054,7 +5102,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-20)! Remaining principal (~$262,346) is close to Conservative FMV ($301,152) with $38,806 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.747431,
-    "lng": -81.357244
+    "lng": -81.357244,
+    "addedAt": "2026-12-20T16:00:00.000Z"
   },
   {
     "id": "prop-12144-water-poppy-ct",
@@ -5151,7 +5200,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$378,560) is close to Conservative FMV ($371,102) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.553617,
-    "lng": -81.16672
+    "lng": -81.16672,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-13224-st-cole-ct",
@@ -5248,7 +5298,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$356,498) is close to Conservative FMV ($315,178) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.55709,
-    "lng": -81.185277
+    "lng": -81.185277,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-14623-sweet-acacia-dr",
@@ -5345,7 +5396,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$352,393) is close to Conservative FMV ($379,201) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.521529,
-    "lng": -81.137213
+    "lng": -81.137213,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-980-spring-palms-loop",
@@ -5442,7 +5494,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$401,134) is close to Conservative FMV ($414,080) with $12,946 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.545376,
-    "lng": -81.154778
+    "lng": -81.154778,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1076-spring-palms-loop",
@@ -5539,7 +5592,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$355,955) is close to Conservative FMV ($389,272) with $33,317 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.545507,
-    "lng": -81.15343
+    "lng": -81.15343,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-9241-toby-ln",
@@ -5636,7 +5690,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$330,786) is close to Conservative FMV ($340,241) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.599389,
-    "lng": -81.256485
+    "lng": -81.256485,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-10103-chesham-dr",
@@ -5733,7 +5788,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$376,254) is close to Conservative FMV ($355,223) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.611405,
-    "lng": -81.242058
+    "lng": -81.242058,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-2818-e-michigan-st",
@@ -5830,7 +5886,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$383,167) is close to Conservative FMV ($346,381) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.512951,
-    "lng": -81.346587
+    "lng": -81.346587,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1502-montcalm-st",
@@ -5930,7 +5987,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$372,678) is close to Conservative FMV ($349,136) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/1502-montcalm-street--O6425673",
     "lat": 28.499639,
-    "lng": -81.359556
+    "lng": -81.359556,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-8346-mattituck-cir",
@@ -6027,7 +6085,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$366,723) is close to Conservative FMV ($441,175) with $23,277 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.505076,
-    "lng": -81.27031
+    "lng": -81.27031,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-5592-pineland-run",
@@ -6124,7 +6183,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$376,258) is close to Conservative FMV ($340,269) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.483104,
-    "lng": -81.230628
+    "lng": -81.230628,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-7323-fulcrum-ave",
@@ -6221,7 +6281,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$390,541) is close to Conservative FMV ($445,189) with $34,459 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.459957,
-    "lng": -81.338144
+    "lng": -81.338144,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-314-madeira-ave",
@@ -6321,7 +6382,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$253,764) is close to Conservative FMV ($363,646) with $41,236 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/314-madeira-avenue--O6458775",
     "lat": 28.540158,
-    "lng": -81.265923
+    "lng": -81.265923,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-3135-berridge-ln",
@@ -6418,7 +6480,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$339,829) is close to Conservative FMV ($300,954) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.511431,
-    "lng": -81.32007
+    "lng": -81.32007,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1700-edmundshire-rd",
@@ -6515,7 +6578,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,082) is close to Conservative FMV ($312,781) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.522531,
-    "lng": -81.332929
+    "lng": -81.332929,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-10201-vista-cove-ln",
@@ -6615,7 +6679,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$293,871) is close to Conservative FMV ($317,324) with $23,453 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10201-vistacove-lane--O6379602",
     "lat": 28.561773,
-    "lng": -81.24201
+    "lng": -81.24201,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-833-park-manor-dr",
@@ -6712,7 +6777,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,825) is close to Conservative FMV ($364,781) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.556635,
-    "lng": -81.228379
+    "lng": -81.228379,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1444-kenny-ct",
@@ -6812,7 +6878,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$265,857) is close to Conservative FMV ($262,936) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/wintergarden-fl/1444-kenny-court--O6448407",
     "lat": 28.563371,
-    "lng": -81.563441
+    "lng": -81.563441,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1753-terrapin-rd",
@@ -6909,7 +6976,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$411,892) is close to Conservative FMV ($354,321) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.595936,
-    "lng": -81.515844
+    "lng": -81.515844,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-755-marotta-loop",
@@ -7006,7 +7074,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$279,339) is close to Conservative FMV ($247,724) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.604826,
-    "lng": -81.553784
+    "lng": -81.553784,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-2011-nancy-ann-ter",
@@ -7103,7 +7172,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$319,593) is close to Conservative FMV ($242,568) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.594873,
-    "lng": -81.527164
+    "lng": -81.527164,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-3495-sandalwood-isle-way",
@@ -7200,7 +7270,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$392,746) is close to Conservative FMV ($407,907) with $15,161 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.618682,
-    "lng": -81.502684
+    "lng": -81.502684,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1911-terrapin-rd",
@@ -7297,7 +7368,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$378,041) is close to Conservative FMV ($392,256) with $10,959 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.598725,
-    "lng": -81.516125
+    "lng": -81.516125,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-2368-treasure-hill-st",
@@ -7377,7 +7449,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$355,560) is close to Conservative FMV ($385,257) with $29,697 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/minneola-fl/2368-treasurehill-street--O6453067",
     "lat": 28.615416,
-    "lng": -81.721085
+    "lng": -81.721085,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1854-sundance-chase-rd",
@@ -7460,7 +7533,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$360,302) is close to Conservative FMV ($373,822) with $13,520 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/minneola-fl/1854-sundancechase-road--O6444016",
     "lat": 28.610022,
-    "lng": -81.717377
+    "lng": -81.717377,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1794-sundance-chase-rd",
@@ -7539,7 +7613,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$381,726) is close to Conservative FMV ($422,551) with $35,774 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.610141,
-    "lng": -81.719312
+    "lng": -81.719312,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-17610-blazing-star-cir",
@@ -7618,7 +7693,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$383,793) is close to Conservative FMV ($387,601) with $3,808 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.398838,
-    "lng": -81.657641
+    "lng": -81.657641,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1403-retreat-cir",
@@ -7697,7 +7773,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$299,878) is close to Conservative FMV ($271,094) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.36715,
-    "lng": -81.662515
+    "lng": -81.662515,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-844-rivers-crossing-st",
@@ -7776,7 +7853,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$373,905) is close to Conservative FMV ($327,171) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.359784,
-    "lng": -81.670286
+    "lng": -81.670286,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-16809-glenbrook-blvd",
@@ -7857,7 +7935,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$392,922) is close to Conservative FMV ($281,469) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/16809-glenbrook-boulevard--L4963308",
     "lat": 28.371804,
-    "lng": -81.677235
+    "lng": -81.677235,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-16610-broadford-ln",
@@ -7936,7 +8015,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$373,416) is close to Conservative FMV ($440,185) with $26,583 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.385692,
-    "lng": -81.679362
+    "lng": -81.679362,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-6002-blissful-st",
@@ -8016,7 +8096,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$407,821) is close to Conservative FMV ($389,557) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/6002-blissful-street--O6414167",
     "lat": 28.468658,
-    "lng": -81.704289
+    "lng": -81.704289,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-17718-blazing-star-cir",
@@ -8096,7 +8177,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$388,910) is close to Conservative FMV ($387,601) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/17718-blazingstar-circle--G5114291",
     "lat": 28.397832,
-    "lng": -81.661092
+    "lng": -81.661092,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-3850-beacon-ridge-way",
@@ -8175,7 +8257,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$386,654) is close to Conservative FMV ($365,515) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.509593,
-    "lng": -81.726115
+    "lng": -81.726115,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-11535-clair-pl",
@@ -8255,7 +8338,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$331,516) is close to Conservative FMV ($365,602) with $34,086 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.51506,
-    "lng": -81.781181
+    "lng": -81.781181,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-14825-greater-pines-blvd",
@@ -8335,7 +8419,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$384,117) is close to Conservative FMV ($438,939) with $15,883 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/clermont-fl/14825-greaterpines-boulevard--G5113117",
     "lat": 28.538058,
-    "lng": -81.709567
+    "lng": -81.709567,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-14205-falls-church-dr-2012",
@@ -8432,7 +8517,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$250,152) is close to Conservative FMV ($212,236) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.359814,
-    "lng": -81.406753
+    "lng": -81.406753,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-2217-paprika-dr",
@@ -8531,7 +8617,8 @@
     "notes": "CONFIRMED FHA ASSUMABLE IN MLS REMARKS (2026-12-19)! Added to Broad Net running list — contact listing agent to confirm exact balance & transfer terms.",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/2217-paprika-drive--S5161111",
     "lat": 28.386326,
-    "lng": -81.408486
+    "lng": -81.408486,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-4385-campsite-loop",
@@ -8628,7 +8715,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$407,358) is close to Conservative FMV ($400,814) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.352338,
-    "lng": -81.316434
+    "lng": -81.316434,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-14856-harvest-st",
@@ -8727,7 +8815,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$380,574) is close to Conservative FMV ($359,154) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/14856-harvest-street--S5152346",
     "lat": 28.351971,
-    "lng": -81.316044
+    "lng": -81.316044,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-3725-plainview-dr",
@@ -8825,7 +8914,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$353,794) is close to Conservative FMV ($406,762) with $6,206 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/3725-plainview-drive--O6442971",
     "lat": 28.366324,
-    "lng": -81.322637
+    "lng": -81.322637,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-10837-wyne-tree-ct",
@@ -8922,7 +9012,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$326,725) is close to Conservative FMV ($294,847) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.393577,
-    "lng": -81.338895
+    "lng": -81.338895,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-8659-vedder-ln",
@@ -9020,7 +9111,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$410,677) is close to Conservative FMV ($400,602) with $0 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/8659-vedder-lane--O6425015",
     "lat": 28.440564,
-    "lng": -81.243332
+    "lng": -81.243332,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-11574-buoy-point-pl",
@@ -9118,7 +9210,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$343,457) is close to Conservative FMV ($367,755) with $24,298 gap (FHA Likely (Verify Clerk)).",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/11574-buoypoint-place--O6427162",
     "lat": 28.442342,
-    "lng": -81.218755
+    "lng": -81.218755,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-10558-green-ivy-ln",
@@ -9215,7 +9308,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$358,768) is close to Conservative FMV ($343,114) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.427109,
-    "lng": -81.233461
+    "lng": -81.233461,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-2257-brookridge-trl",
@@ -9297,7 +9391,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$282,389) is close to Conservative FMV ($290,283) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2257-brookridge-trail--O6428704",
     "lat": 28.763166,
-    "lng": -81.299845
+    "lng": -81.299845,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1354-captiva-cv",
@@ -9371,7 +9466,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$379,708) is close to Conservative FMV ($364,478) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1354-captiva-cove--O6452514",
     "lat": 28.82991,
-    "lng": -81.336105
+    "lng": -81.336105,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-3110-emerald-acres-ln",
@@ -9450,7 +9546,8 @@
     "lastChecked": "2027-01-01",
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$360,768) is close to Conservative FMV ($337,081) with $0 gap (FHA Likely (Verify Clerk)).",
     "lat": 28.816432,
-    "lng": -81.305223
+    "lng": -81.305223,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1910-william-clark-ave",
@@ -9532,7 +9629,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$239,680) is close to Conservative FMV ($303,728) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1910-williamclark-avenue--O6363683",
     "lat": 28.795063,
-    "lng": -81.277526
+    "lng": -81.277526,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-3329-eastgrove-ter",
@@ -9614,7 +9712,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$401,438) is close to Conservative FMV ($366,102) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/3329-eastgrove-terrace--O6427707",
     "lat": 28.796993,
-    "lng": -81.228098
+    "lng": -81.228098,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1570-grand-rue-dr",
@@ -9697,7 +9796,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$270,012) is close to Conservative FMV ($295,946) with $25,934 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/1570-grandrue-drive--O6454267",
     "lat": 28.678518,
-    "lng": -81.307798
+    "lng": -81.307798,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-304-shadow-oak-dr",
@@ -9779,7 +9879,8 @@
     "notes": "BROAD NET OPPORTUNITY (2026-12-19)! Remaining principal (~$375,295) is close to Conservative FMV ($361,328) with $0 gap (Verified FHA (Loan Index)).",
     "umeUrl": "https://www.umeprojects.com/homes/casselberry-fl/304-shadowoak-drive--O6431201",
     "lat": 28.664357,
-    "lng": -81.298924
+    "lng": -81.298924,
+    "addedAt": "2026-12-19T16:00:00.000Z"
   },
   {
     "id": "prop-1314-scarlet-oak-loop",
@@ -9939,7 +10040,8 @@
       ]
     },
     "lat": 28.549292,
-    "lng": -81.61766
+    "lng": -81.61766,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-15703-markham-dr",
@@ -10082,7 +10184,8 @@
       ]
     },
     "lat": 28.392642,
-    "lng": -81.69383
+    "lng": -81.69383,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-1514-muir-cir",
@@ -10230,7 +10333,8 @@
     "lastChecked": "2026-12-31",
     "notes": "TOP SINGLE-INCOME SNIPE (213 DOM, $33 HOA)! Official Lake deed: Sep 2024 for $315k -> Est. Bal ~$300k vs. Conservative FMV $299.5k = $0 equity gap & ~$2,483/mo all-in! Ask Freddie Crespo (407) 688-4355 to verify FHA loan & rate.",
     "lat": 28.561265,
-    "lng": -81.729947
+    "lng": -81.729947,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2286-chatham-place-dr",
@@ -10400,7 +10504,8 @@
     "lastChecked": "2027-01-01",
     "notes": "TOP UNDER-$330K PRINCIPAL SNIPE (124 DOM)! Official OCPA deed: May 20, 2022 for $339k (~4.95% window) -> Est. Bal ~$308k vs. Conservative FMV $334.7k = $26.7k gap & ~$2,789/mo! Verify FHA on Orange Comptroller.",
     "lat": 28.367765,
-    "lng": -81.355054
+    "lng": -81.355054,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-10083-eagle-creek-center-blvd",
@@ -10570,7 +10675,8 @@
     "lastChecked": "2027-01-01",
     "notes": "A-RATED LAKE NONA GOLF COMMUNITY SNIPE (119 DOM)! Official OCPA deed: Mar 21, 2022 for $375k (~4.05%!) -> Listed $20k below purchase at $355k! Est. Bal ~$335k vs. Conservative FMV $348.7k = ONLY $13.5k gap & ~$2,904/mo!",
     "lat": 28.364152,
-    "lng": -81.239811
+    "lng": -81.239811,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2806-raindrop-run-st",
@@ -10719,7 +10825,8 @@
     "lastChecked": "2026-12-31",
     "notes": "UNDER-$330K RECENT-BUYER SNIPE! Official Lake deed: Nov 2025 for $333.9k -> Est. Bal ~$323.6k vs. Conservative FMV $326.4k = ONLY $2,874 gap! Confirm with Alex Hammond (352) 502-2707 if FHA + builder rate buydown.",
     "lat": 28.388582,
-    "lng": -81.67733
+    "lng": -81.67733,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-836-elm-forest-dr",
@@ -10867,7 +10974,8 @@
     "lastChecked": "2026-12-31",
     "notes": "NO-HOA MINNEOLA SNIPE (121 DOM)! Seller asking $389k is WAY above conservative same-street comps ($285.6k FMV, 818 Elm Forest sold Aug 2026 for $259.9k!). Bought Jul 2023 for $325k -> Est. Bal ~$305.7k = $0 gap at FMV! Verify FHA & rate.",
     "lat": 28.568876,
-    "lng": -81.738514
+    "lng": -81.738514,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2011-adair-st",
@@ -11040,7 +11148,8 @@
     "notes": "VERIFIED FHA + NO HOA + $285k BALANCE (70 DOM)! Verified remaining balance $285,201 vs. Conservative FMV $256.7k ($0 gap at FMV; note verified rate is 7.22%, so only makes sense as a zero-down/low-cash assumption or refinance play — check if seller offers concessions!).",
     "umeUrl": "https://www.umeprojects.com/homes/ocoee-fl/2011-adair-street--G5118632",
     "lat": 28.595149,
-    "lng": -81.534211
+    "lng": -81.534211,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-520-e-magnolia-ave",
@@ -11191,7 +11300,8 @@
     "notes": "VERIFIED FHA + NO HOA IN A-RATED LONGWOOD (90 DOM)! Verified balance $339,266 vs. Conservative FMV $324.2k = $0 gap at FMV! Note verified rate is 6.82% — confirm terms & seller concessions with Ancizar Alzate (941) 541-9862.",
     "umeUrl": "https://www.umeprojects.com/homes/longwood-fl/520-magnolia-avenue--O6440972",
     "lat": 28.70179,
-    "lng": -81.337668
+    "lng": -81.337668,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-385-cape-honeysuckle-pl",
@@ -11340,7 +11450,8 @@
     "lastChecked": "2027-01-01",
     "notes": "TOWNS AT LAKE MONROE COMMONS (142 DOM)! Official FL DOR deed: May 2025 for $355k -> listed $7k below purchase at $348k (Conservative same-street FMV $308.8k = $0 gap!). WATCH-OUTS: confirm FHA vs. Conv & rate with Emma Pilarte (954) 701-1221, and check active tenant lease expiration (FHA requires 60-day owner-occupancy).",
     "lat": 28.814381,
-    "lng": -81.290156
+    "lng": -81.290156,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-11087-leafshore-loop",
@@ -11510,7 +11621,8 @@
     "lastChecked": "2026-12-31",
     "notes": "FRESH LISTING $19K UNDER MAY 2023 PURCHASE! Official OCPA deed: May 13, 2023 for $374,300 -> listed at $355,000 (Conservative same-subdivision FMV $340.3k = $0 gap!). Ask Michael Wathen (407) 205-7660 if FHA + builder rate buydown!",
     "lat": 28.48398,
-    "lng": -81.230546
+    "lng": -81.230546,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-14445-chinese-elm-dr",
@@ -11676,7 +11788,8 @@
     "lastChecked": "2027-01-01",
     "notes": "A-RATED AVALON PARK BOUGHT-HIGH SNIPE (116 DOM)! Official OCPA deed: Jun 30, 2022 for $382,371 (~5.25% rate!) -> listed $13k below purchase at $369k! Est. Bal ~$349k (at upper edge of $350k limit) -> ≤ $20k gap! Verify FHA on Orange Comptroller.",
     "lat": 28.52066,
-    "lng": -81.139883
+    "lng": -81.139883,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-1070-spring-palms-loop",
@@ -11842,7 +11955,8 @@
     "lastChecked": "2027-01-01",
     "notes": "A-RATED ALAFAYA 198-DOM SNIPE! Official OCPA deed: Feb 6, 2023 for $373,800 -> sitting 6+ months at $369k (Est. Bal ~$348k -> ≤ $21k gap!). Confirm FHA & any builder rate buydown with The Wilkins Way LLC.",
     "lat": 28.545508,
-    "lng": -81.153492
+    "lng": -81.153492,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-987-spring-palms-loop",
@@ -12008,7 +12122,8 @@
     "lastChecked": "2027-01-01",
     "notes": "A-RATED ALAFAYA 231-DOM SNIPE! Official OCPA deed: Feb 11, 2023 for $376,400 -> sitting nearly 8 months (Est. Bal ~$350k -> ≤ $28k gap!). Ask Mihai Echim (321) 599-3232 if FHA + seller concessions!",
     "lat": 28.545173,
-    "lng": -81.154466
+    "lng": -81.154466,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-617-pinebranch",
@@ -12167,7 +12282,8 @@
     "interested": true,
     "batch": "Tabled Favorites",
     "lat": 28.691309,
-    "lng": -81.216933
+    "lng": -81.216933,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2326-carrabelle",
@@ -12330,7 +12446,8 @@
     "batch": "Tabled Favorites",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2326-carrabelle-way--O6443033",
     "lat": 28.789115,
-    "lng": -81.219267
+    "lng": -81.219267,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2559-sedge-grass-way",
@@ -12488,7 +12605,8 @@
     "notes": "MLS CONFIRMED 4.125% ASSUMABLE MORTGAGE + TINY ~$13K GAP (119 DOM)! Bought Sep 2025 @ $337k, asking $338.9k -> Est. Monthly ONLY ~$2,470/mo! Verify with Christopher Coburn whether the assumable loan is FHA (vs VA) and confirm exact balance!",
     "batch": "Tabled Favorites",
     "lat": 28.393509,
-    "lng": -81.350218
+    "lng": -81.350218,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-428-ruth-st",
@@ -12639,7 +12757,8 @@
     "batch": "Tabled Favorites",
     "umeUrl": "https://www.umeprojects.com/homes/longwood-fl/428-ruthst--G5116020",
     "lat": 28.680419,
-    "lng": -81.43831
+    "lng": -81.43831,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-10004-red-eagle-dr",
@@ -12796,7 +12915,8 @@
     "notes": "JUL 2020 ~2.85% COVID RATE (28 DOM)! Official OCPA deed: Jul 15, 2020 for $280,900, asking $340k -> Est. Monthly ONLY ~$2,057/mo (saves ~$915/mo!). Verify FHA via Orange Comptroller.",
     "batch": "Tabled Favorites",
     "lat": 28.545592,
-    "lng": -81.250787
+    "lng": -81.250787,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-302-muscogee-ln",
@@ -12953,7 +13073,8 @@
     "notes": "MAY 2020 ~3.00% COVID RATE (75 DOM)! Official OCPA deed: May 27, 2020 for $269,500, asking $335k -> Est. Monthly ONLY ~$2,027/mo (saves ~$914/mo!). Verify FHA via Orange Comptroller.",
     "batch": "Tabled Favorites",
     "lat": 28.544224,
-    "lng": -81.250657
+    "lng": -81.250657,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2590-e-state-road-46",
@@ -13098,7 +13219,8 @@
     "notes": "VERIFIED 2.78% FHA + NO HOA (69 DOM)! 1,405 SF SFH priced at $210k — verified balance $178.3k -> ONLY $1,228/mo all-in & $31.7k gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/2590-stateroad-46--O6448868",
     "lat": 28.787056,
-    "lng": -81.235288
+    "lng": -81.235288,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2063-harebell-ln",
@@ -13261,7 +13383,8 @@
     "notes": "VERIFIED 4.00% FHA SITTING 260 DAYS ON MARKET! 1,485 SF (15 SF under 1,500 SF Snipe box) townhome in Ocoee 34761 — verified balance $257.9k -> ONLY $2,182/mo & $42.6k gap (260 DOM = huge negotiation leverage!).",
     "umeUrl": "https://www.umeprojects.com/homes/ocoee-fl/2063-harebell-lane--O6392905",
     "lat": 28.588454,
-    "lng": -81.512453
+    "lng": -81.512453,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-6187-chapledale-dr",
@@ -13421,7 +13544,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET CLOSE-TO-FMV GEM (42 DOM)! 1,403 SF townhome in Lee Vista 32829 — bought May 2022 (~4.95%) -> Bal ~$304.4k vs Ask $305k = ONLY $639 gap & ~$2,755/mo!",
     "lat": 28.47494,
-    "lng": -81.243374
+    "lng": -81.243374,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-600-northern-way-1608",
@@ -13566,7 +13690,8 @@
     "notes": "VERIFIED 5.70% FHA IN A-RATED WINTER SPRINGS (300 DOM)! Sitting 10 months — verified balance $227.2k -> ~$2,204/mo & $44.8k gap (300 DOM negotiation target!).",
     "umeUrl": "https://www.umeprojects.com/homes/wintersprings-fl/600-northern-way-unit-1608--G5108558",
     "lat": 28.682499,
-    "lng": -81.258729
+    "lng": -81.258729,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-17349-serenidad-blvd",
@@ -13708,7 +13833,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET $0 GAP SNIPE (210 DOM)! Clermont 34714 townhome (HOA $356/mo — $6 over strict cap) — Bal ~$284.2k vs Conservative FMV $271.8k = $0 gap & ~$2,662/mo!",
     "lat": 28.368696,
-    "lng": -81.667619
+    "lng": -81.667619,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-1653-retreat-cir",
@@ -13850,7 +13976,8 @@
     "lastChecked": "2026-12-31",
     "notes": "BROAD NET $0 GAP SNIPE (136 DOM)! Clermont 34714 townhome (HOA $385/mo) — Bal ~$295.2k (~5.75%) vs Conservative FMV $271.8k = $0 gap & ~$2,672/mo!",
     "lat": 28.366324,
-    "lng": -81.663022
+    "lng": -81.663022,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-13015-lexington-summit-st",
@@ -14010,7 +14137,8 @@
     "lastChecked": "2027-01-01",
     "notes": "A-RATED AVALON PARK (8/10 TIMBER CREEK HS, 63 DOM)! 1,476 SF townhome — Bal ~$294.1k vs Conservative FMV $318.4k = $24.3k gap & ~$2,835/mo!",
     "lat": 28.55753,
-    "lng": -81.197035
+    "lng": -81.197035,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-2122-korat-ln",
@@ -14173,7 +14301,8 @@
     "notes": "VERIFIED FHA IN MAITLAND 32751 ($16/MO HOA, 62 DOM)! 4bd/2ba 1,800 SF SFH — verified FHA balance $320.9k @ 6.27% (principal well under $330k!).",
     "umeUrl": "https://www.umeprojects.com/homes/maitland-fl/2122-korat-lane--O6450101",
     "lat": 28.628977,
-    "lng": -81.406766
+    "lng": -81.406766,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-10221-winding-creek-ln",
@@ -14336,7 +14465,8 @@
     "notes": "VERIFIED FHA + $17 HOA IN ALAFAYA 32825 (39 DOM)! Principal ($380.6k) exceeds Conservative FMV ($342.1k) -> $0 equity gap! Confirm if seller has buydown or concessions.",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10221-windingcreek-lane--O6455935",
     "lat": 28.533214,
-    "lng": -81.236949
+    "lng": -81.236949,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-896-spring-palms-loop",
@@ -14499,7 +14629,8 @@
     "notes": "VERIFIED FHA IN A-RATED AVALON PARK (245 DOM)! Verified balance $377.9k vs Conservative FMV $378k -> ONLY $67 equity gap after 8 months on market!",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/896-springpalms-loop--O6398933",
     "lat": 28.544596,
-    "lng": -81.155584
+    "lng": -81.155584,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-1371-captiva-cv",
@@ -14635,7 +14766,8 @@
     "notes": "VERIFIED 6.27% FHA IN A-RATED SEMINOLE COUNTY (290 DOM)! Sitting nearly 10 months — verified balance $368.1k vs Ask $385k = $16.9k gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/1371-captiva-cove--O6384208",
     "lat": 28.830186,
-    "lng": -81.33581
+    "lng": -81.33581,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-4162-looking-glass-pl",
@@ -14780,7 +14912,8 @@
     "notes": "VERIFIED 6.12% FHA 4BD SFH IN WEST SANFORD ($75 HOA)! Verified balance $378.3k vs Conservative FMV $339.4k = $0 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/4162-lookingglass-place--O6460722",
     "lat": 28.792999,
-    "lng": -81.22143
+    "lng": -81.22143,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-801-pecan-ave",
@@ -14917,7 +15050,8 @@
     "notes": "VERIFIED FHA + NO HOA 4BD/3BA 2,142 SF IN SANFORD (199 DOM)! Verified balance $389.8k vs Conservative FMV $375.8k = $0 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/801-pecan-avenue--O6412730",
     "lat": 28.805017,
-    "lng": -81.278806
+    "lng": -81.278806,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-10923-leafshore-loop",
@@ -15080,7 +15214,8 @@
     "notes": "VERIFIED FHA 4BD/3BA TOWNHOME IN LEE VISTA (44 DOM)! Verified balance $376.0k vs Conservative FMV $378.1k -> ONLY $2,169 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/orlando-fl/10923-leafshore-loop--S5160638",
     "lat": 28.482975,
-    "lng": -81.229658
+    "lng": -81.229658,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-3198-eastgrove-ter",
@@ -15225,7 +15360,8 @@
     "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (193 DOM)! Verified balance $366.3k vs Conservative FMV $375.5k -> ONLY $9,276 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/3198-eastgrove-terrace--O6414437",
     "lat": 28.796243,
-    "lng": -81.229039
+    "lng": -81.229039,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   },
   {
     "id": "prop-4171-basinside-ct",
@@ -15370,6 +15506,7 @@
     "notes": "VERIFIED FHA 4BD SFH IN WEST SANFORD (78 DOM)! Verified balance $363.7k vs Conservative FMV $374.3k -> ONLY $10,521 equity gap!",
     "umeUrl": "https://www.umeprojects.com/homes/sanford-fl/4171-basinside-court--O6446113",
     "lat": 28.797075,
-    "lng": -81.21554
+    "lng": -81.21554,
+    "addedAt": "2026-12-24T16:00:00.000Z"
   }
 ]

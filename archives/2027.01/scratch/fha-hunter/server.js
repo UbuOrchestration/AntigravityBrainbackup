@@ -109,7 +109,7 @@ app.post('/api/properties', (req, res) => {
     id: 'prop-' + Date.now(),
     status: 'New Lead',
     fhaStatus: 'Pending Clerk Verification',
-    addedAt: new Date().toISOString().split('T')[0],
+    addedAt: new Date().toISOString(),
     lastChecked: new Date().toISOString().split('T')[0],
     ...req.body
   };

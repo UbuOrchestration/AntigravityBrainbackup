@@ -513,6 +513,58 @@ body {
   color: #fff;
 }
 
+.btn-new72-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--color-panel);
+  border: 1px solid var(--color-panel-border);
+  color: var(--color-text-main);
+  padding: 0.46rem 0.82rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+}
+
+.btn-new72-nav i {
+  color: var(--color-primary);
+}
+
+.btn-new72-nav:hover {
+  border-color: rgba(0, 245, 212, 0.7);
+  background: rgba(0, 245, 212, 0.1);
+}
+
+.btn-new72-nav.active {
+  background: rgba(0, 245, 212, 0.2);
+  border-color: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(0, 245, 212, 0.35);
+}
+
+.new72-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: rgba(0, 245, 212, 0.2);
+  color: var(--color-primary);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.btn-new72-nav.active .new72-count {
+  background: var(--color-primary);
+  color: #04131c;
+}
+
 .btn-heart-detail.is-interested {
   background: rgba(255, 77, 109, 0.2);
   border-color: rgba(255, 77, 109, 0.75);
